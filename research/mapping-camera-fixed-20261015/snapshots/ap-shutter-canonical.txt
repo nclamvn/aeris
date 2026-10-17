@@ -1,0 +1,229 @@
+Camera Shutter Configuration — Copter  documentation
+Home
+Copter
+Plane
+Rover
+Blimp
+Sub
+AntennaTracker
+Mission Planner
+APM Planner 2
+MAVProxy
+Companion Computers
+Developer
+Downloads
+Mission Planner
+APM Planner 2
+Advanced User Tools
+Developer Tools
+Firmware
+Community
+Support Forums
+Facebook
+Developer Chat (Discord)
+Developer Voice (Discord)
+Contact us
+Getting involved
+Commercial Support
+Development Team
+UAS Training Centers
+Stores
+About
+News
+History
+License
+Trademark
+Acknowledgments
+Wiki Editing Guide
+Partners Program
+Offline
+Copter
+Introduction to Copter
+Choosing an Autopilot
+Ground Control Stations
+First Time Setup
+First Flight and Tuning
+Traditional Helicopters
+Mission Planning
+If A Problem Arises
+Advanced Configuration
+Peripheral Hardware
+ADS-B Receiver
+Airspeed Sensor
+AIS (Automatic Identification System)
+Barometer (external)
+BlackBox Logger using an AutoPilot
+Button Inputs
+Buzzer
+Cameras & Gimbals
+Gimbals
+Cameras
+Common fixes for poor video quality
+ADTi Cameras and Gimbals
+AVT Gimbals
+Brushless PWM
+CADDXFPV GM1, GM2, GM3 gimbals
+DJI RS2 and RS3-Pro gimbals
+Gremsy Pixy U Gimbal
+Servo Gimbal
+SimpleBGC Gimbal Controller
+Siyi ZR10, ZR30 and A8
+SToRM32 Gimbal Controller
+ViewPro gimbals
+Xacti gimbals
+XFRobot gimbals
+FLIR Vue Pro Thermal Camera
+Airpixel ENTIRE Geotagger
+Airpixel TAG-E Geotagger
+Seagull IR Camera Trigger
+Seagull MAP2 Camera Trigger
+Seagull MAP-X2 Camera Trigger and Logger
+Seagull REC Camera Trigger
+StratosnapperV2 Camera Trigger
+DIY Camera Trigger using Relay
+Camera Triggering Configuration
+RunCam Camera Control
+Gimbal / Mount Controls
+Camera Controls
+Topotek Gimbal
+Companion Computers
+Crop Sprayer
+Display (Onboard)
+DroneCAN Adapter Node
+DroneCAN Peripherals
+ESCs and Motors
+Ethernet Adapters and Switches
+External AHRS Systems
+First Person View Video
+Fuel Flow and Level Sensors
+Generators
+GPS/Compass
+Grippers
+Joystick or Gamepad
+Landing Gear/ Retractable Camera Mount
+LEDs (external)
+Non-GPS navigation
+On-Screen Display (OSD)
+Optical Flow Sensor
+Parachute
+Power Modules
+Power Tether
+PPM Encoder
+Precision Landing and Loiter
+Radio Control Systems
+Rangefinders (Sonar, Lidar, Depth Cameras)
+Relay Switch
+Remote Id (aka Drone Id)
+RPM Sensor
+Safety Switch
+Servos and Actuators
+Smart Batteries
+Telemetry Radio
+Temperature Sensors
+Video (High Definition)
+Winch
+Additional Information
+User Alerts
+Individual
+Partners
+SWAG Shop
+Copter
+Peripheral Hardware
+Cameras and Gimbals
+Camera Shutter Configuration
+Edit on GitHub
+Camera Shutter Configuration
+¶
+ArduPilot allows you to configure a
+servo output
+or
+relay
+to control a camera trigger from
+an RC transmitter, a ground station or during a mission
+.
+This article explains in general what connections and settings are required but in most cases the autopilot’s servo output or relay voltage will be converted into a format understood by the particular camera used and the setup details will depend upon what hardware is used (infrared, cable, etc).  These two pages may provide more details
+DIY article for a Pixhawk using a relay based trigger
+Servo control connection and configuration
+¶
+Connect one of the autopilot’s PWM output (aka servo outputs) to the camera or the camera control cable that accepts PWM input.
+As mentioned on the
+servos wiki page
+there are some autopilot specific limitations on which PWM outputs may be used:
+For autopilots with IOMCU (e.g. label outputs as MAIN OUT and AUX OUT), it is easiest to use AUX OUT 1 to 6.
+For autopilots without an IOMCU any output may be used
+Configure the autopilot by setting these parameters:
+Set
+SERVOx_FUNCTION
+= 10 (CameraTrigger) where “x” is the PWM output connected to the camera
+Set
+CAM1_TYPE
+= 1 (Servo) and reboot the autopilot
+Set
+CAM1_SERVO_ON
+to the pwm value to output to trigger taking a picture (e.g. 1300)
+Set
+CAM1_SERVO_OFF
+to the pwm value to output when
+not
+taking a picture (e.g. 1100)
+Set
+CAM1_DURATION
+to the time (in seconds) that the pwm value should remain high (e.g 0.1)
+Relay control connection and configuration
+¶
+Warning
+This function is a GPIO and has limited current capabilities.
+Connect one of the autopilot’s GPIO pins to the camera or the camera control cable that accepts high/low voltage input.  As mentioned on the
+relay wiki page
+the autopilot’s servo/motor outputs can normally be used but, in addition, some autopilots have dedicated pins purely for use as relays/GPIOs.
+Configure the autopilot by setting these parameters:
+If using 4.5 (or earlier) only the 1st relay can be used so set
+RELAY_PIN
+to the GPIO pin used
+If using 4.6 (or higher) any relay can be used.  Below are settings if the first relay is used.
+Set
+RELAY1_FUNCTION
+= 4 (Camera)
+Set
+RELAY1_PIN
+to the GPIO pin used
+Set
+SERVOx_FUNCTION
+= -1 (GPIO) where “x” is the servo output channel used.  This is not required in the rare case where an autopilot’s dedicated GPIO pins are used.
+Set
+CAM1_DURATION
+to the time (in seconds) that the relay is held high
+Set
+CAM1_RELAY_ON
+= 0 to swap the relay voltage.  E.g. GPIO output would now be normally high by default, and then low to trigger the camera shutter
+Camera shutter feedback logging
+¶
+ArduPilot logs TRIG messages when it
+triggers
+the camera.  If the camera provides a GPIO output (e.g. camera flash hotshoe) then this can be used to also log CAM messages at the exact moment that pictures are taken.
+Connect the camera’s GPIO output  to one of the autopilot’s
+GPIO pins
+(e.g. AUX OUT).  As mentioned above there are restrictions on which pins may be used.
+Set the following parameters:
+Set
+SERVOx_FUNCTION
+= -1 (GPIO) where “x” is the servo output channel used.  This is not required in the rare case where the autopilot’s dedicated GPIO pins are useds
+Set
+CAM1_FEEDBAK_PIN
+to the pin number connected to the hotshoe
+Set
+CAM1_FEEDBAK_POL
+= 0 if the hotshoe voltage goes low when a picture is taken or 1 if the voltage goes high
+See
+digital input pin
+for more details.
+Consider using the
+Seagulls SYNC2 Shoe Horn Adapter
+Previous
+Next
+Questions, issues, and suggestions about this page can be raised on the
+forums
+. Issues and suggestions may be posted on the forums or the
+Github Issue Tracker
+.
+© Copyright 2024, ArduPilot Dev Team.

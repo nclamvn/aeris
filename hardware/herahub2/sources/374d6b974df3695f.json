@@ -1,0 +1,20 @@
+{
+  "source": {
+    "relative_path": "RTR Variant Specification/Anh Hoàng-HVKTQS/HeraSight Standard/HeraSight-Brochure-digital.pdf",
+    "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/HeraSight Standard/HeraSight-Brochure-digital.pdf",
+    "bytes": 1385031,
+    "status": "inventoried_only",
+    "sha256": "374d6b974df3695f78dae217f55010522f64005e582603f83d3c7bd1ac288f6a"
+  },
+  "extraction_scope": "read-only content, not approval or hardware verification",
+  "pages": [
+    {
+      "page": 1,
+      "text": "HERASIGHT\n240x\nHERASight combines 240X stable zoom, RGB and thermal imaging, \nreal-time Edge AI, laser ranging, and target geolocation, helping \ncommercial teams inspect assets, track objects, classify anomalies, \nand place precise target locations on the map during the mission.\nStable Zoom \n30x OPTICAL RGB + THERMAL PRECISE TARGET COORDINATES TAP TO CENTER "
+    },
+    {
+      "page": 2,
+      "text": "Act with \ncoordinates.\n03 — TARGETING Integrated laser rangefinder.\nPinpoint target geo-coordinates \nfrom laser + gimbal data.\nLive map overlay during the \nmission.\nSee further.\nSee clearer.\nDecide faster.\nOn the edge.\n01 — VISION\n02 — INTELLIGENCE\n30x optical, 12x digital RGB.\n640x512 thermal, day or night.\nSolid stabilization even at 240x \nzoom. \nObject classification, recognition, \nand counting on RGB and thermal.\nTrack-with-memory holds lock \nthrough occlusion.\nTap-to-center on any target. No \ncloud. No latency.\n240x STABLE ZOOM\nJETSON ORIN / XAVIER\n2 / 4 KM LASER RANGE\n30x optical · 12x digital\nRGB CAMERA THERMAL LASER RANGEFINDER\nEDGE AI QUICK RELEASE\nsales@rtrobotics.com · www.rtrobotics.com\nSee further. Decide faster. \nAct with coordinates.\nSTABILIZATION\n640 x 512 2 km / 4 km\nUp to 240x zoom Jetson Orin / Xavier RtR universal one-click\nINVENT BUILD PROVE"
+    }
+  ]
+}

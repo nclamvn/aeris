@@ -1,0 +1,197 @@
+{
+  "source": {
+    "relative_path": "RTR Variant Specification/Anh Hoàng-HVKTQS/HeraHub 2.0/HeraHub 2.0-HVKTQS-V1.0-Spec-VI.docx",
+    "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/HeraHub 2.0/HeraHub 2.0-HVKTQS-V1.0-Spec-VI.docx",
+    "bytes": 764408,
+    "status": "inventoried_only",
+    "sha256": "4bb786fea32265e23e39211e0e0e333f7f24dc0b76a9f9bae7003ae5aa181643"
+  },
+  "extraction_scope": "read-only content, not approval or hardware verification",
+  "blocks": [
+    {
+      "location": "body[2]/p",
+      "text": "HeraHub là trạm điều khiển mặt đất (GCS – Ground Control Station) hỗ trợ nhiều tải( payload) hoạt động cùng một thời điểm, đa kênh liên kết, được thiết kế cho các nhiệm vụ bay drone mà mỗi nhiệm vụ đòi hỏi tổ hợp tải trọng và phương thức truyền dẫn dữ liệu khác nhau. Thiết bị có khả năng thu sáu luồng video, điều khiển sáu camera, và kích hoạt các cơ cấu chấp hành mang theo như hệ thống thả hàng, đèn chiếu sáng, loa phóng thanh hoặc khí tài nhiệm vụ khác, tất cả từ một giao diện vận hành duy nhất. Modem kết nối được tích hợp sẵn, cùng khả năng sẵn sàng kết nối Starlink, cáp quang và Tether. Cho phép kíp vận hành lựa chọn phương thức truyền dữ liệu phù hợp với điều kiện tác chiến - khu vực biệt lập, cơ sở công nghiệp, hiện trường khẩn cấp hoặc nhiệm vụ hoạt động liên tục thời gian dài với hệ thống Tetheri. Với thời gian hoạt động không giới hạn, màn hình độ sáng 1800 nits, dải nhiệt độ hoạt động -25°C đến 45°C và tuân thủ tiêu chuẩn NDAA, HeraHub đảm bảo khả năng kiểm soát ổn định cho các nhiệm vụ phức tạp."
+    },
+    {
+      "location": "body[8]/p",
+      "text": "Đặc điểm chính"
+    },
+    {
+      "location": "body[10]/p",
+      "text": "Nguồn điện không giới hạn - Hai pin hoán đổi nóng (hot-swap) đảm bảo hoạt động liên tục trong các nhiệm vụ kéo dài, không cần tắt máy để thay pin, không có thời gian gián đoạn."
+    },
+    {
+      "location": "body[11]/p",
+      "text": "Hệ thống liên kết RF dạng module - module RF có thể hoán đổi, tương thích với Microhard, DoodleLabs, RFD900, Silvus Technologies, DTC và nhiều hãng khác, cho phép khả năng tương thích rộng với nhiều chuẩn đường truyền."
+    },
+    {
+      "location": "body[12]/p",
+      "text": "Màn hình đọc rõ dưới ánh nắng – Màn hình cảm ứng 10.1 inch, độ sáng 1800 nits, đảm bảo quan sát rõ trong điều kiện ngoài trời nắng gắt."
+    },
+    {
+      "location": "body[13]/p",
+      "text": "Đa kênh liên kết đồng thời - RF, mạng di động (Cellular), Starlink, đường truyền hữu tuyến (Tether), cáp quang."
+    },
+    {
+      "location": "body[14]/p",
+      "text": "Tuân thủ tiêu chuẩn NDAA - Toàn bộ linh kiện đáp ứng tiêu chuẩn NDAA, phù hợp cho các nhiệm vụ của cơ quan nhà nước và hạ tầng trọng yếu."
+    },
+    {
+      "location": "body[15]/p",
+      "text": "Trạm cơ sở RTK tích hợp (RTK Base Station) - RTK GNSS tích hợp cho phép định vị với sai số cỡ centimet, đáp ứng các quy trình yêu cầu độ chính xác cao."
+    },
+    {
+      "location": "body[16]/p",
+      "text": "Chế độ song công vận hành (Dual-Operator) - Điều khiển một drone bằng hai HeraHub: một trạm điều khiển bay, một trạm điều khiển tải - phù hợp cho nhiệm vụ phức tạp."
+    },
+    {
+      "location": "body[17]/p",
+      "text": "Quản lý đa luồng video - Giám sát đồng thời tối đa 6 luồng video 1080p theo thời gian thực."
+    },
+    {
+      "location": "body[18]/p",
+      "text": "Chế độ huấn luyện viên (Trainer Mode) - cho phép giáo viên/kíp trưởng giám sát và giành quyền điều khiển ngay lập tức khi cần - phù hợp để huấn luyện đội bay."
+    },
+    {
+      "location": "body[19]/p",
+      "text": "Năng lực xử lý AI – Vi xử lý Qualcomm QCS8550 6 nhân: 1 nhân Prime xung nhịp tối đa 3.2 GHz, 2 nhân Performance tối đa 2.8 GHz và 3 nhân Efficiency tối đa 2.0 GHz."
+    },
+    {
+      "location": "body[20]/p",
+      "text": "Bộ điều khiển tùy biến toàn diện - 8 nút bấm, 4 cần điều khiển (joystick), 4 công tắc, các núm xoay, bánh xe cuộn và nút chức năng chiến thuật, tất cả đều có thể lập trình lại."
+    },
+    {
+      "location": "body[23]/p",
+      "text": "Thông số kỹ thuật"
+    },
+    {
+      "location": "body[25]/table/r1/c1",
+      "text": "Thông số"
+    },
+    {
+      "location": "body[25]/table/r2/c1",
+      "text": "Screen"
+    },
+    {
+      "location": "body[25]/table/r2/c2",
+      "text": "10.1\" LCD, 1280*800, 1800 nits"
+    },
+    {
+      "location": "body[25]/table/r3/c1",
+      "text": "Processor"
+    },
+    {
+      "location": "body[25]/table/r3/c2",
+      "text": "Qualcomm QCS8550\n1x GoldPlus @ 3.2 GHz + 2x Gold @ 2.8 GHz + 3x Silver @ 2.0 GHz\nRAM 16GB"
+    },
+    {
+      "location": "body[25]/table/r4/c1",
+      "text": "GPU"
+    },
+    {
+      "location": "body[25]/table/r4/c2",
+      "text": "Adreno 740 GPU\nRay tracing, OpenGL ES 3.2, Vulkan 1.2,\nOpenCL 3.0 full profile, Adreno NN direct"
+    },
+    {
+      "location": "body[25]/table/r5/c1",
+      "text": "Thời gian hoạt động"
+    },
+    {
+      "location": "body[25]/table/r5/c2",
+      "text": "Không giới hạn (hỗ trợ hotswap); 2.5 giờ mỗi bộ pin"
+    },
+    {
+      "location": "body[25]/table/r6/c1",
+      "text": "Hiển thị video"
+    },
+    {
+      "location": "body[25]/table/r6/c2",
+      "text": "Hỗ trợ tối đa 6 luồng 1080p đồng thời"
+    },
+    {
+      "location": "body[25]/table/r7/c1",
+      "text": "Kết nối"
+    },
+    {
+      "location": "body[25]/table/r7/c2",
+      "text": "Hỗ trợ đa liên kết: RF, di động, Starlink, Tether. \nTích hợp RTK-GNSS"
+    },
+    {
+      "location": "body[25]/table/r8/c1",
+      "text": "Sạc pin"
+    },
+    {
+      "location": "body[25]/table/r8/c2",
+      "text": "Chế độ sạc tiêu chuẩn & sạc nhanh (sạc được tối đa 4 pin)"
+    },
+    {
+      "location": "body[25]/table/r9/c1",
+      "text": "Đầu vào lập trình được"
+    },
+    {
+      "location": "body[25]/table/r9/c2",
+      "text": "Trim, giới hạn, dead zone, đảo chiều, đánh giá kênh RC"
+    },
+    {
+      "location": "body[25]/table/r10/c1",
+      "text": "Cổng giao tiếp"
+    },
+    {
+      "location": "body[25]/table/r10/c2",
+      "text": "Cổng hiển thị USB-C\nUSB 3.0, Ethernet, Audio 3.5mm, SIM."
+    },
+    {
+      "location": "body[25]/table/r11/c1",
+      "text": "Bộ nhớ"
+    },
+    {
+      "location": "body[25]/table/r11/c2",
+      "text": "512GB, có thể nâng cấp SSD lên 1TB"
+    },
+    {
+      "location": "body[25]/table/r12/c1",
+      "text": "Hệ điều hành"
+    },
+    {
+      "location": "body[25]/table/r12/c2",
+      "text": "Android 13"
+    },
+    {
+      "location": "body[25]/table/r13/c1",
+      "text": "Kích thước"
+    },
+    {
+      "location": "body[25]/table/r13/c2",
+      "text": "13.8\" x 7.9\" x 2.2\" (350mm x 202mm x 57mm)"
+    },
+    {
+      "location": "body[25]/table/r14/c1",
+      "text": "Trọng lượng"
+    },
+    {
+      "location": "body[25]/table/r14/c2",
+      "text": "6.2 lbs (2.8 kg)"
+    },
+    {
+      "location": "body[25]/table/r15/c1",
+      "text": "Nhiệt độ hoạt động"
+    },
+    {
+      "location": "body[25]/table/r15/c2",
+      "text": "-25° đến 45°"
+    },
+    {
+      "location": "body[25]/table/r16/c1",
+      "text": "Bảo mật phần cứng và dữ liệu"
+    },
+    {
+      "location": "body[25]/table/r16/c2",
+      "text": "Tuân thủ NDAA"
+    }
+  ],
+  "tracked_changes": {
+    "insertions": 0,
+    "deletions": 0,
+    "view": "Inserted text included, deleted runs excluded; no changes accepted in source"
+  }
+}

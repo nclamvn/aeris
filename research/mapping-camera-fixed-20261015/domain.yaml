@@ -1,0 +1,14 @@
+domain: mapping-camera-fixed-20261015
+entity_label: Selected primary mapping acquisition references
+schema:
+  type_field: null
+  fields: [finding, demoApplicability]
+rollup_field: null
+universe:
+  estimate: null
+  basis: Selected references, not a census or product compliance matrix
+alias_map: {}
+ambiguous_clusters:
+  - [Mapping on stabilized gimbal, Focal length policy, Focus distinct from focal length]
+domain_gates:
+  no_inferred_fields: [finding]

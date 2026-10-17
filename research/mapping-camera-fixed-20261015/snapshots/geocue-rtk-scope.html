@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head>
+
+
+  <meta name="gRootRelPath" content=".."/>
+	<meta name="gCommonRootRelPath" content=".."/>
+  <meta name="gTopicId" content="1.10.0_2"/>
+  <script type="text/javascript" src="../template/scripts/rh.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/common.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topic.min.js"></script>
+  <script type="text/javascript" src="../template/scripts/topicwidgets.min.js"></script>
+<script type="text/javascript" src="../whxdata/projectsettings.js"></script>
+  <link rel="stylesheet" type="text/css" href="../template/styles/topic.min.css"/>
+  <link rel="stylesheet" type="text/css" href="../template/Charcoal_Grey/topicheader.css"/>
+  <meta name="topic-status" content="Draft"/>
+
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <meta name="generator" content="Adobe RoboHelp 2022"/>
+  <title>Import True View Cycle</title>
+  <link rel="StyleSheet" href="assets/css/help.css" type="text/css"/>
+</head>
+
+<body>
+  <div class="topic-header rh-hide" id="rh-topic-header">
+    <div class="logo">
+    </div>
+    <div class="nav">
+      <div class="title" title="LP360 Help">
+        <span>LP360 Help</span>
+      </div>
+      <div class="gotohome" title="Click here to see this page in full context">
+        <a href="#" onclick="rh._.goToFullLayout()">Click here to see this page in full context</a>
+      </div>
+    </div>
+  </div>
+  <div class="topic-header-shadow rh-hide" id="rh-topic-header-shadow"></div>
+
+
+
+  <h1><img alt="" border="0" src="../assets/images/Graphics/QCoherent_Banner1.png" style="border: none;"/></h1>
+  <h1>Import Cycle</h1>
+  <p><img height="174" src="../assets/images/image176.png" width="91"/></p>
+  <p>Importing a Cycle is the first step, post flight, of a TrueView workflow.  A Cycle can be imported into LP360 to form a new Project or, if a Project already exists, to add a Cycle to that project.  </p>
+  <p>All TrueView sensors write their various data streams to a standard file folder structure called a “Cycle.”  The original meaning of cycle was an on/off cycle of the sensor.  It is possible to have multiple collections (flights, in the case of a drone) in a single Cycle so it is not necessarily correct to think of cycle as being synonymous with a flight.</p>
+  <p>The source data from a TrueView flight will consist of a folder with at least one cycle folder named Cycle_dddddd_tttttt showing the date and time of the data collection.<span style="mso-spacerun: yes;"> </span>Each cycle folder will contain one or more flight sub-folders with the same naming convention Flight_dddddd_tttttt to segregate the source data if there were multiple take-offs and landings during the cycle.<span style="mso-spacerun: yes;"> </span> Each cycle folder will also contain a System sub-folder with the associated configuration files and logs for that cycle.</p>
+  <p style="margin-left: 40px;"><img alt="" border="0" src="../assets/images/Graphics/import-cycle-1.png" style="border: none;"/></p>
+  <h2>How to Import a Cycle File</h2>
+  <ol style="list-style: decimal;">
+    <li>
+      <p>The first step is to select how the cycle will be imported. Cycles can be imported from a project folder, from a previously set-up archive or from a Guest Flight. If your cycle is from an RTK drone, such as the Phantom 4 RTK, select this method. You can also use this wizard to create an archive without creating a new project.<br/>
+        <br/>
+        <img alt="" border="0" src="../assets/images/Graphics/import-cycle-1.png" style="border: none;"/>
+      </p>
+    </li>
+    <li>
+      <p>Browse to and select the file location or select a flight from an established archive.<br/>
+        <br/>
+        .<img alt="" border="0" src="../assets/images/Graphics/Import-cycle-2.png" style="border: none;"/>
+      </p>
+    </li>
+    <li>
+      <p>The base station observation files will be pulled from the input information. Any ancillary files can be added using this dialog.<br/>
+        <br/>
+        <img alt="" border="0" src="../assets/images/Graphics/import-cycle-5.png" style="border: none;"/>
+      </p>
+    </li>
+    <li>
+      <p>Select the location for the output project files. The project name will default to the name of the original input folder but can be changed if needed. Select the spatial reference system.<br/>
+        <br/>
+        <img alt="" border="0" src="../assets/images/Graphics/import-cycle-4.png" style="border: none;"/>
+      </p>
+    </li>
+    <li>
+      <p>Enter the base station location either by using a previously set-up survey nail or by manually entering the location information.<br/>
+        <br/>
+        <img alt="" border="0" src="../assets/images/Graphics/import-cycle-6.png" style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);"/>
+      </p>
+    </li>
+    <li>
+      <p>Click<span style="font-weight: bold;"> Finish</span> when ready to begin.  </p>
+    </li>
+  </ol>
+  <h2>Layers Created Upon Completion of Import</h2>
+  <table bgcolor="#FFFFFF" cellspacing="0" style="margin-left: 20px;" width="65.501%">
+    <colgroup>
+      <col style="width: 18.581%;"/>
+      <col style="width: 52.984%;"/>
+      <col style="width: 28.435%;"/>
+    </colgroup>
+    <tbody>
+      <tr>
+        <td style="vertical-align: Top;">
+          <p style="margin-left: 0px; font-weight: bold; 
+											 margin-top: 0.5pt; margin-bottom: 0.5pt;">Layer Type</p>
+        </td>
+        <td style="vertical-align: Top;">
+          <p style="margin-left: 0px; font-weight: bold; 
+											 margin-top: 0.5pt; margin-bottom: 0.5pt;">Data</p>
+        </td>
+        <td style="vertical-align: Top;">
+          <p style="margin-left: 0px; font-weight: bold; 
+											 margin-top: 0.5pt; margin-bottom: 0.5pt;">Notes</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="vertical-align: Top;">
+          <p style="margin-left: 0px; margin-top: 0.5pt; 
+											 margin-bottom: 0.5pt;">xxx_Stations</p>
+        </td>
+        <td style="vertical-align: Top;">
+          <p style="margin-left: 0px; margin-top: 0.5pt; 
+											 margin-bottom: 0.5pt;">Contains the camera station calculated from the photocenter of each camera.  Essentially a dual photocenter that contains both the left and right oblique images.</p>
+        </td>
+        <td style="vertical-align: Top;">
+          <p style="margin-left: 0px; margin-top: 0.5pt; 
+											 margin-bottom: 0.5pt;">Can be used to view the oblique image pairs using Feature Analyst.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="vertical-align: Top;">
+          <p style="margin-left: 0px; margin-top: 0.5pt; 
+											 margin-bottom: 0.5pt;">xxx_Photos</p>
+        </td>
+        <td style="vertical-align: Top;">
+          <p style="margin-left: 0px; margin-top: 0.5pt; 
+											 margin-bottom: 0.5pt;">Contains the photocenters for each camera.</p>
+        </td>
+        <td style="vertical-align: Top;">
+          <p style="margin-left: 0px; margin-top: 0.5pt; 
+											 margin-bottom: 0.5pt;">Can be used to view the oblique images for each camera using Feature Analyst.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="vertical-align: Top;">
+          <p style="margin-left: 0px; margin-top: 0.5pt; 
+											 margin-bottom: 0.5pt;">xxx_Trajectory Points</p>
+        </td>
+        <td style="vertical-align: Top;">
+          <p style="margin-left: 0px; margin-top: 0.5pt; 
+											 margin-bottom: 0.5pt;">Contains the 1 PPS GNSS “heartbeat” real-time positions of the sensor.</p>
+        </td>
+        <td style="vertical-align: Top;">
+          <p style="margin-left: 0px; margin-top: 0.5pt; 
+											 margin-bottom: 0.5pt;">Provides visual representation of flight path; not used for processing.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="vertical-align: Top;">
+          <p style="margin-left: 0px; margin-top: 0.5pt; 
+											 margin-bottom: 0.5pt;">xxx_LogPoints</p>
+        </td>
+        <td style="vertical-align: Top;">
+          <p style="margin-left: 0px; margin-top: 0.5pt; 
+											 margin-bottom: 0.5pt;">Used to view system log file entries.</p>
+        </td>
+        <td style="vertical-align: Top;">
+          <p style="margin-left: 0px; margin-top: 0.5pt; 
+											 margin-bottom: 0.5pt;">Primarily used for trouble-shooting and debug.</p>
+        </td>
+      </tr>
+      <tr>
+        <td style="vertical-align: Top;">
+          <p style="margin-left: 0px; margin-top: 0.5pt; 
+											 margin-bottom: 0.5pt;">xxx_TrajectoryLine</p>
+        </td>
+        <td style="vertical-align: Top;">
+          <p style="margin-left: 0px; margin-top: 0.5pt; 
+											 margin-bottom: 0.5pt;">Vector representation of the trajectory points.</p>
+        </td>
+        <td style="vertical-align: Top;">
+          <p style="margin-left: 0px; margin-top: 0.5pt; 
+											 margin-bottom: 0.5pt;"> </p>
+        </td>
+      </tr>
+      <tr>
+        <td style="vertical-align: Top;">
+          <p style="margin-left: 0px; margin-top: 0.5pt; 
+											 margin-bottom: 0.5pt;">Xxx_GoogleHybrid</p>
+        </td>
+        <td style="vertical-align: Top;">
+          <p style="margin-left: 0px; margin-top: 0.5pt; 
+											 margin-bottom: 0.5pt;">WMS layer added for visual reference.</p>
+        </td>
+        <td style="vertical-align: Top;">
+          <p style="margin-left: 0px; margin-top: 0.5pt; 
+											 margin-bottom: 0.5pt;"> </p>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <p> </p>
+
+</body></html>

@@ -1,0 +1,22 @@
+fact_keys:
+- facts
+skip_files:
+- source_hashes
+status_provenance:
+  CONFIRMED_INTENT: verified_primary
+  PROPOSED: claim
+  UNKNOWN: claim
+  INT: claim
+  FLAGGED: flagged
+  BOM_LISTED: claim
+primary_evidence_patterns: []
+primary_provenance: verified_primary
+default_provenance: claim
+keys:
+  id: id
+  status: status
+  value: value
+  claim: claim
+  verified_value: verified_value
+  evidence: evidence
+  provenance: provenance_level

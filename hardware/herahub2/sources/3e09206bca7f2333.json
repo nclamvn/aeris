@@ -1,0 +1,3473 @@
+{
+  "source": {
+    "relative_path": "RTR Variant Specification/BCA/HERA_2.0_Báo giá_anh Tùng 2208 - đã sửa.xlsx",
+    "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/BCA/HERA_2.0_Báo giá_anh Tùng 2208 - đã sửa.xlsx",
+    "bytes": 1904352,
+    "status": "inventoried_only",
+    "sha256": "3e09206bca7f23331c57cf848b4b07d464c55fdd40353f5886d8665d33811f39"
+  },
+  "extraction_scope": "read-only content, not approval or hardware verification",
+  "sheets": [
+    {
+      "sheet": "Báo giá 1 hệ thống",
+      "state": "visible",
+      "rows": [
+        [
+          {
+            "cell": "C2",
+            "value": "Công ty Cổ phần Real-time Robotics Việt Nam",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "C3",
+            "value": "Địa chỉ: 40/10 Khổng Tử, Phường Tăng Nhơn Phú, TP Hồ Chí Minh ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "C4",
+            "value": "SĐT: (+84) 909 735 829",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "C5",
+            "value": "Website: www.rtrobotics.com",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B7",
+            "value": "BẢNG BÁO GIÁ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B8",
+            "value": "Kính gửi: anh Tùng ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B9",
+            "value": "Lời đầu tiên, công ty Real-time Robotics Việt Nam xin trân trọng cảm ơn quý khách hàng đã quan tâm đến sản phẩm của công ty chúng tôi. \nReal-time Robotics Việt Nam xin gửi đến quý khách hàng bảng báo giá chi tiết như sau:",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "E10",
+            "value": "Tỷ giá 1 USD =",
+            "number_format": "General"
+          },
+          {
+            "cell": "F10",
+            "value": 26310.0,
+            "number_format": "_(* #,##0_);_(* \\(#,##0\\);_(* \\-_);_(@_)"
+          }
+        ],
+        [
+          {
+            "cell": "B11",
+            "value": "Thiết bị đi kèm báo giá",
+            "number_format": "General"
+          },
+          {
+            "cell": "C11",
+            "value": "Số lượng",
+            "number_format": "General"
+          },
+          {
+            "cell": "D11",
+            "value": "Giá USD",
+            "number_format": "General"
+          },
+          {
+            "cell": "E11",
+            "value": "Thành tiền USD",
+            "number_format": "General"
+          },
+          {
+            "cell": "F11",
+            "value": "Thành tiền VNĐ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A12",
+            "value": "A",
+            "number_format": "General"
+          },
+          {
+            "cell": "B12",
+            "value": "Hệ thống Hera V2",
+            "number_format": "General"
+          },
+          {
+            "cell": "C12",
+            "value": 1.0,
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A13",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B13",
+            "value": "HERA System bao gồm: 01 drone, 01 tay điều khiển HeraHub, 01 pin, 01 trạm sạc, 01 tool kit, 01 thùng nhựa cứng cho HERA kèm foam, 01 balo ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C13",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "D13",
+            "value": 39050.0,
+            "number_format": "#,##0"
+          },
+          {
+            "cell": "E13",
+            "value": "=D13*C13",
+            "number_format": "#,##0",
+            "cached_value": 39050
+          },
+          {
+            "cell": "F13",
+            "value": "=E13*$F$10",
+            "number_format": "#,##0",
+            "cached_value": 1027405500
+          }
+        ],
+        [
+          {
+            "cell": "A14",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B14",
+            "value": "Camera HeraSight",
+            "number_format": "General"
+          },
+          {
+            "cell": "C14",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "D14",
+            "value": 14600.0,
+            "number_format": "#,##0"
+          },
+          {
+            "cell": "E14",
+            "value": "=D14*C14",
+            "number_format": "#,##0",
+            "cached_value": 14600
+          },
+          {
+            "cell": "F14",
+            "value": "=E14*$F$10",
+            "number_format": "#,##0",
+            "cached_value": 384126000
+          }
+        ],
+        [
+          {
+            "cell": "A15",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B15",
+            "value": "Loa và gimbal ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C15",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "D15",
+            "value": 2550.0,
+            "number_format": "#,##0"
+          },
+          {
+            "cell": "E15",
+            "value": "=D15*C15",
+            "number_format": "#,##0",
+            "cached_value": 2550
+          },
+          {
+            "cell": "F15",
+            "value": "=E15*$F$10",
+            "number_format": "#,##0",
+            "cached_value": 67090500
+          }
+        ],
+        [
+          {
+            "cell": "A16",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B16",
+            "value": "Đèn và gimbal ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C16",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "D16",
+            "value": "=2550",
+            "number_format": "#,##0",
+            "cached_value": 2550
+          },
+          {
+            "cell": "E16",
+            "value": "=D16*C16",
+            "number_format": "#,##0",
+            "cached_value": 2550
+          },
+          {
+            "cell": "F16",
+            "value": "=E16*$F$10",
+            "number_format": "#,##0",
+            "cached_value": 67090500
+          }
+        ],
+        [
+          {
+            "cell": "A17",
+            "value": 5.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B17",
+            "value": "Pin máy bay dự phòng ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C17",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "D17",
+            "value": 1600.0,
+            "number_format": "#,##0"
+          },
+          {
+            "cell": "E17",
+            "value": "=D17*C17",
+            "number_format": "#,##0",
+            "cached_value": 4800
+          },
+          {
+            "cell": "F17",
+            "value": "=E17*$F$10",
+            "number_format": "#,##0",
+            "cached_value": 126288000
+          }
+        ],
+        [
+          {
+            "cell": "A18",
+            "value": 6.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B18",
+            "value": "Bệ thả ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C18",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "D18",
+            "value": 2200.0,
+            "number_format": "#,##0"
+          },
+          {
+            "cell": "E18",
+            "value": "=D18*C18",
+            "number_format": "#,##0",
+            "cached_value": 2200
+          },
+          {
+            "cell": "F18",
+            "value": "=E18*$F$10",
+            "number_format": "#,##0",
+            "cached_value": 57882000
+          }
+        ],
+        [
+          {
+            "cell": "A19",
+            "value": 7.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B19",
+            "value": "Cánh carbon ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C19",
+            "value": 8.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "D19",
+            "value": 100.0,
+            "number_format": "#,##0"
+          },
+          {
+            "cell": "E19",
+            "value": "=D19*C19",
+            "number_format": "#,##0",
+            "cached_value": 800
+          },
+          {
+            "cell": "F19",
+            "value": "=E19*$F$10",
+            "number_format": "#,##0",
+            "cached_value": 21048000
+          }
+        ],
+        [
+          {
+            "cell": "A20",
+            "value": 8.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B20",
+            "value": "Phần mềm bản quyền vĩnh viễn, trong đó nâng cấp miễn phí trong 3 năm kể từ khi bán.",
+            "number_format": "General"
+          },
+          {
+            "cell": "C20",
+            "value": "Hỗ trợ miễn phí",
+            "number_format": "General"
+          },
+          {
+            "cell": "D20",
+            "value": 0.0,
+            "number_format": "#,##0"
+          },
+          {
+            "cell": "E20",
+            "value": 0.0,
+            "number_format": "#,##0"
+          },
+          {
+            "cell": "F20",
+            "value": "=E20*$F$10",
+            "number_format": "#,##0",
+            "cached_value": 0
+          }
+        ],
+        [
+          {
+            "cell": "A21",
+            "value": "B",
+            "number_format": "General"
+          },
+          {
+            "cell": "B21",
+            "value": "Khoá đào tạo ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B22",
+            "value": "Khoá đào tạo (5 ngày, tối đa 4 người tham gia)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C22",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "D22",
+            "value": 7600.0,
+            "number_format": "#,##0"
+          },
+          {
+            "cell": "E22",
+            "value": 7600.0,
+            "number_format": "#,##0"
+          },
+          {
+            "cell": "F22",
+            "value": "=E22*$F$10",
+            "number_format": "#,##0",
+            "cached_value": 199956000
+          }
+        ],
+        [
+          {
+            "cell": "A23",
+            "value": "C",
+            "number_format": "General"
+          },
+          {
+            "cell": "B23",
+            "value": "Vận chuyển",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B24",
+            "value": "Vận chuyển từ Hồ Chí Minh đến Hà Nội",
+            "number_format": "General"
+          },
+          {
+            "cell": "C24",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "D24",
+            "value": 50.0,
+            "number_format": "#,##0"
+          },
+          {
+            "cell": "E24",
+            "value": "=D24*C24",
+            "number_format": "#,##0",
+            "cached_value": 50
+          },
+          {
+            "cell": "F24",
+            "value": "=E24*F10",
+            "number_format": "#,##0",
+            "cached_value": 1315500
+          }
+        ],
+        [
+          {
+            "cell": "A25",
+            "value": "D",
+            "number_format": "General"
+          },
+          {
+            "cell": "B25",
+            "value": "Tổng ",
+            "number_format": "General"
+          },
+          {
+            "cell": "E25",
+            "value": "=SUM(E26:E27)",
+            "number_format": "#,##0",
+            "cached_value": 81620
+          },
+          {
+            "cell": "F25",
+            "value": "=E25*$F$10",
+            "number_format": "#,##0",
+            "cached_value": 2147422200
+          }
+        ],
+        [
+          {
+            "cell": "A26",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B26",
+            "value": "Thuế VAT 10%",
+            "number_format": "General"
+          },
+          {
+            "cell": "E26",
+            "value": "=E27*10%",
+            "number_format": "#,##0",
+            "cached_value": 7420
+          },
+          {
+            "cell": "F26",
+            "value": "=E26*$F$10",
+            "number_format": "#,##0",
+            "cached_value": 195220200
+          }
+        ],
+        [
+          {
+            "cell": "A27",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B27",
+            "value": "Tổng cộng chưa bao gồm thuế",
+            "number_format": "General"
+          },
+          {
+            "cell": "E27",
+            "value": "=SUM(E13:E24)",
+            "number_format": "#,##0",
+            "cached_value": 74200
+          },
+          {
+            "cell": "F27",
+            "value": "=E27*$F$10",
+            "number_format": "#,##0",
+            "cached_value": 1952202000
+          }
+        ],
+        [
+          {
+            "cell": "A28",
+            "value": "E",
+            "number_format": "General"
+          },
+          {
+            "cell": "B28",
+            "value": "Trang bị lựa chọn",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A29",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B29",
+            "value": "Giá gắn Startlink",
+            "number_format": "General"
+          },
+          {
+            "cell": "C29",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "D29",
+            "value": 2000.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "E29",
+            "value": "=D29*C29",
+            "number_format": "#,##0",
+            "cached_value": 2000
+          },
+          {
+            "cell": "F29",
+            "value": "=E29*$F$10",
+            "number_format": "#,##0",
+            "cached_value": 52620000
+          }
+        ],
+        [
+          {
+            "cell": "A30",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B30",
+            "value": "Gói cài đặt kết nối Aero Tunnel Startlink trên máy chủ của khách hàng",
+            "number_format": "General"
+          },
+          {
+            "cell": "C30",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "D30",
+            "value": 1000.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "E30",
+            "value": "=D30*C30",
+            "number_format": "#,##0",
+            "cached_value": 1000
+          },
+          {
+            "cell": "F30",
+            "value": "=E30*$F$10",
+            "number_format": "#,##0",
+            "cached_value": 26310000
+          }
+        ],
+        [
+          {
+            "cell": "A31",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B31",
+            "value": "Gói cài đặt phần mềm stream xuống điện thoại di động trên máy chủ khách hàng",
+            "number_format": "General"
+          },
+          {
+            "cell": "C31",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "D31",
+            "value": 1000.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "E31",
+            "value": "=D31*C31",
+            "number_format": "#,##0",
+            "cached_value": 1000
+          },
+          {
+            "cell": "F31",
+            "value": "=E31*$F$10",
+            "number_format": "#,##0",
+            "cached_value": 26310000
+          }
+        ],
+        [
+          {
+            "cell": "A32",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B32",
+            "value": "Gói đăng kí quản lý user miễn phí trong vòng 3 năm ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C32",
+            "value": "Hỗ trợ miễn phí",
+            "number_format": "General"
+          },
+          {
+            "cell": "D32",
+            "value": 0.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "E32",
+            "value": 0.0,
+            "number_format": "#,##0"
+          },
+          {
+            "cell": "F32",
+            "value": 0.0,
+            "number_format": "#,##0"
+          }
+        ],
+        [
+          {
+            "cell": "B35",
+            "value": "1. Điều khoản giá: ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B36",
+            "value": "- Giá đã bao gồm phí VAT và phí vận chuyển                       ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B37",
+            "value": "2. Tỷ giá quy đổi ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B38",
+            "value": "- Giá trị Hợp Đồng được xác định và thanh toán bằng Đồng Việt Nam (VND). Giá trị tương đương bằng USD chỉ được sử dụng cho mục đích tham chiếu. Trường hợp cần quy đổi, tỷ giá áp dụng là tỷ giá bán ra của ngân hàng thương mại do hai bên thỏa thuận tại thời điểm ký kết Hợp Đồng",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B39",
+            "value": "3. Thời gian giao hàng:",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B40",
+            "value": "- 12 tuần kể từ khi thanh toán đợt 1 ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B41",
+            "value": "4. Hiệu lực báo giá: \nBáo giá có hiệu lực 15 ngày kể từ ngày phát hành ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B42",
+            "value": "5. Ghi chú khác: ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B43",
+            "value": "- Báo giá được lập trên cơ sở thông tin hiện tại. Mọi thay đổi về yêu cầu kỹ thuật, số lượng, phương thức vận chuyển có thể ảnh hưởng tới tổng giá trị cuối cùng ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B44",
+            "value": "6. Điều khoản thanh toán \nThanh toán đợt 1: 50% giá trị đơn hàng sau khi ký Hợp đồng mua bán \nThanh toán đợt 2: 50% giá trị còn lại, thanh toán 100% khi nhận hàng",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B45",
+            "value": "Rất hân hạnh được phục vụ dự án của quý công ty.",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B46",
+            "value": "Mọi chi tiết vui lòng liên hệ:",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B47",
+            "value": "Ms. Uyên Đinh - SĐT (+84) 9111 00357",
+            "number_format": "General"
+          },
+          {
+            "cell": "C47",
+            "value": "Email: uyen.dinh@rtrobotics.me",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B48",
+            "value": "Trân trọng kính chào!",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "D49",
+            "value": "TP.Hồ Chí Minh, ngày 15 tháng 09 năm 2026",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "D50",
+            "value": "Công ty Cổ phần Real-time Robotics Việt Nam",
+            "number_format": "General"
+          }
+        ]
+      ]
+    },
+    {
+      "sheet": "HERA",
+      "state": "visible",
+      "rows": [
+        [
+          {
+            "cell": "A2",
+            "value": "A",
+            "number_format": "General"
+          },
+          {
+            "cell": "B2",
+            "value": "HERA 2.0",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A4",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B4",
+            "value": "Kích thước – Gọn trong ba lô",
+            "number_format": "General"
+          },
+          {
+            "cell": "C4",
+            "value": "Khi gấp (đã gồm cánh quạt, pin và camera):\n22.5” x 14” x 9.5” (57cm x 36cm x 24cm)\nKhi mở (cánh quạt đang gấp): 41” x 45” x 24” (105cm x 114cm x 62cm)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A5",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B5",
+            "value": "Cổng gắn tải",
+            "number_format": "General"
+          },
+          {
+            "cell": "C5",
+            "value": "Mang đồng thời 4 tải \n4 cổng gắn tải, mỗi cổng hỗ trợ:\n- Công suất cấp nguồn: 120W\n- Kết nối: Ethernet 100M, USB-C, UART, PWM, SBUS",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A6",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B6",
+            "value": "Khả năng nâng tải",
+            "number_format": "General"
+          },
+          {
+            "cell": "C6",
+            "value": "Trọng lượng tải tối đa: 30 lb (13.6 kg)\nTrọng lượng cất cánh tối đa khi mang tải: 65.2 lb (29.6 kg)\nTrọng lượng cất cánh khi không mang tải: 35.2 lb (16 kg)\n",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A7",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B7",
+            "value": "Thời gian bay",
+            "number_format": "General"
+          },
+          {
+            "cell": "C7",
+            "value": "56 phút (không mang tải)\n40 phút khi mang tải 6 lb (2.7 kg)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A8",
+            "value": 6.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B8",
+            "value": "Thời gian triển khai",
+            "number_format": "General"
+          },
+          {
+            "cell": "C8",
+            "value": "Dưới 1 phút",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A9",
+            "value": 7.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B9",
+            "value": "Máy tính nhúng",
+            "number_format": "General"
+          },
+          {
+            "cell": "C9",
+            "value": "Tích hợp sẵn AI\nNvidia Xavier NX, LPDDR4x 128-bit\nBộ nhớ lưu trữ 512GB",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A10",
+            "value": 8.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B10",
+            "value": "Tốc độ bay ngang tối đa",
+            "number_format": "General"
+          },
+          {
+            "cell": "C10",
+            "value": "72 km/h",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A11",
+            "value": 9.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B11",
+            "value": "Tốc độ cất cánh tối đa",
+            "number_format": "General"
+          },
+          {
+            "cell": "C11",
+            "value": "18 km/h",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A12",
+            "value": 10.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B12",
+            "value": "Tốc độ hạ cánh tối đa",
+            "number_format": "General"
+          },
+          {
+            "cell": "C12",
+            "value": "14,4 km/h",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A13",
+            "value": 11.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B13",
+            "value": "Độ cao bay tối đa (so với mực nước biển)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C13",
+            "value": "5 km",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A14",
+            "value": 12.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B14",
+            "value": "Độ cao bay tối đa (so với mặt đất)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C14",
+            "value": "0,5 km",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A15",
+            "value": 12.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B15",
+            "value": "Quãng đường bay tối đa",
+            "number_format": "General"
+          },
+          {
+            "cell": "C15",
+            "value": "35 km",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A16",
+            "value": 13.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B16",
+            "value": "Khả năng kháng gió tối đa",
+            "number_format": "General"
+          },
+          {
+            "cell": "C16",
+            "value": "46,8 km/h (Cấp 6 theo thang Beaufort)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A17",
+            "value": 14.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B17",
+            "value": "GNSS (hệ thống vệ tinh định vị toàn cầu)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C17",
+            "value": "GNSS kép, thu đồng thời 4 hệ thống: GPS, Galileo, GLONASS, BEIDOU\nHỗ trợ RTK.\nĐộ chính xác giữ vị trí (hover) – trạng thái RTK fix\nPhương đứng: 0.4 m\nPhương ngang: 0.4 m",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A18",
+            "value": 15.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B18",
+            "value": "Remote ID (định danh từ xa)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C18",
+            "value": "Tích hợp sẵn",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A19",
+            "value": 16.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B19",
+            "value": "Camera FPV (góc nhìn thứ nhất)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C19",
+            "value": "1080p, DFOV: 125°-175°, hỗ trợ điều kiện thiếu sáng",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A20",
+            "value": 17.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B20",
+            "value": "Cảm biến tránh vật cản",
+            "number_format": "General"
+          },
+          {
+            "cell": "C20",
+            "value": "Radar sóng milimet (mmWave) 4 hướng: trước, sau, trái, phải.",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A21",
+            "value": 18.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B21",
+            "value": "Dải tần hoạt động",
+            "number_format": "General"
+          },
+          {
+            "cell": "C21",
+            "value": "Băng tần ISM (915MHz, 2.4GHz)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A22",
+            "value": 19.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B22",
+            "value": "Khoảng cách điều khiển và truyền hình ảnh",
+            "number_format": "General"
+          },
+          {
+            "cell": "C22",
+            "value": "6.2 dặm (10 km) với ăng-ten 3 dBi",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A23",
+            "value": 20.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B23",
+            "value": "Kết nối",
+            "number_format": "General"
+          },
+          {
+            "cell": "C23",
+            "value": "Hỗ trợ đa kênh (multi-link): RF, mạng di động (Cellular), Starlink, dây nối (Tether).",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A24",
+            "value": 21.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B24",
+            "value": "Pin",
+            "number_format": "General"
+          },
+          {
+            "cell": "C24",
+            "value": "Pin thông minh.\nĐiện áp danh định: 43.2V\nDung lượng: 35000 mAh \nThời gian xạc pin: 45 phút",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A25",
+            "value": 22.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B25",
+            "value": "Bộ sạc",
+            "number_format": "General"
+          },
+          {
+            "cell": "C25",
+            "value": "Số cổng sạc: 2\nCông suất: 3000W@220V, 1200W@110V",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A26",
+            "value": 23.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B26",
+            "value": "Hệ thống dây nối nguồn (Tether)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C26",
+            "value": "Có hỗ trợ chế độ Tether",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A27",
+            "value": 24.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B27",
+            "value": "Cấp bảo vệ chống bụi và nước (IP)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C27",
+            "value": "IP 54",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A28",
+            "value": 25.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B28",
+            "value": "Nhiệt độ hoạt động",
+            "number_format": "General"
+          },
+          {
+            "cell": "C28",
+            "value": "-25° đến 45° ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A29",
+            "value": "B",
+            "number_format": "General"
+          },
+          {
+            "cell": "B29",
+            "value": "HERAHub 2.0",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A31",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B31",
+            "value": "Màn hình",
+            "number_format": "General"
+          },
+          {
+            "cell": "C31",
+            "value": "LCD 10.1\", 1280*800, 1800 nits, đọc rõ dưới ánh nắng",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A32",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B32",
+            "value": "Bộ xử lý",
+            "number_format": "General"
+          },
+          {
+            "cell": "C32",
+            "value": "Qualcomm QCS8550\n1x GoldPlus @ 3.2 GHz + 2x Gold @ 2.8 GHz + 3x Silver @ 2.0 GHz\nRAM 16GB",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A33",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B33",
+            "value": "GPU (bộ xử lý đồ họa)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C33",
+            "value": "GPU Adreno 740\nRay tracing, OpenGL ES 3.2, Vulkan 1.2,\nOpenCL 3.0 full profile, Adreno NN direct",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A34",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B34",
+            "value": "Thời gian hoạt động",
+            "number_format": "General"
+          },
+          {
+            "cell": "C34",
+            "value": "Không giới hạn (thay pin nóng – hot-swap); 2.5 giờ mỗi bộ pin",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A35",
+            "value": 5.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B35",
+            "value": "Dung lượng pin",
+            "number_format": "General"
+          },
+          {
+            "cell": "C35",
+            "value": "3000mAh",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A36",
+            "value": 6.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B36",
+            "value": "Luồng video",
+            "number_format": "General"
+          },
+          {
+            "cell": "C36",
+            "value": "Hỗ trợ tối đa 6 luồng 1080p đồng thời",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A37",
+            "value": 7.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B37",
+            "value": "Kết nối",
+            "number_format": "General"
+          },
+          {
+            "cell": "C37",
+            "value": "Hỗ trợ đa kênh (multi-link): RF, mạng di động (Cellular), Starlink, dây nối (Tether).\nHỗ trợ tích hợp RTK",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A38",
+            "value": 8.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B38",
+            "value": "Sạc pin",
+            "number_format": "General"
+          },
+          {
+            "cell": "C38",
+            "value": "Chế độ sạc tiêu chuẩn và sạc nhanh (sạc tối đa 4 viên pin)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A39",
+            "value": 9.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B39",
+            "value": "Cho phép cấu hình kênh điều khiển",
+            "number_format": "General"
+          },
+          {
+            "cell": "C39",
+            "value": "Trim (bù), giới hạn hành trình, vùng chết (dead zone), đảo chiều, kiểm tra kênh RC",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A40",
+            "value": 10.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B40",
+            "value": "Cổng giao tiếp",
+            "number_format": "General"
+          },
+          {
+            "cell": "C40",
+            "value": "Cổng xuất hình USB-C (DisplayPort)\nUSB 3.0, Ethernet, audio 3.5mm, khe SIM.",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A41",
+            "value": 11.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B41",
+            "value": "Bộ nhớ lưu trữ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C41",
+            "value": "512GB, nâng cấp SSD lên 1TB",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A42",
+            "value": 12.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B42",
+            "value": "Hệ điều hành",
+            "number_format": "General"
+          },
+          {
+            "cell": "C42",
+            "value": "Android 13",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A43",
+            "value": 13.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B43",
+            "value": "Kích thước",
+            "number_format": "General"
+          },
+          {
+            "cell": "C43",
+            "value": "13.8\" x 7.9\" x 2.2\" (350mm x 202mm x57mm)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A44",
+            "value": 14.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B44",
+            "value": "Trọng lượng",
+            "number_format": "General"
+          },
+          {
+            "cell": "C44",
+            "value": "6.2 lbs (2.8 kg)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A45",
+            "value": 15.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B45",
+            "value": "Nhiệt độ hoạt động",
+            "number_format": "General"
+          },
+          {
+            "cell": "C45",
+            "value": "-25° đến 45° ",
+            "number_format": "General"
+          }
+        ]
+      ]
+    },
+    {
+      "sheet": "HERASIGHT",
+      "state": "visible",
+      "rows": [
+        [
+          {
+            "cell": "A1",
+            "value": "A",
+            "number_format": "General"
+          },
+          {
+            "cell": "B1",
+            "value": "HeraSight Standard",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A3",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B3",
+            "value": "Trọng lượng (gồm camera EO-IR và gimbal)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C3",
+            "value": "850g (1.87 lbs)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A4",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B4",
+            "value": "Kích thước tải (D x R x C)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C4",
+            "value": "6.22\" x 4.25\" x 6.73\"(158mm x 108mm x 171mm)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A5",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B5",
+            "value": "Tháo lắp nhanh (Quick Release)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C5",
+            "value": "Có",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A6",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B6",
+            "value": "Hiệu năng AI",
+            "number_format": "General"
+          },
+          {
+            "cell": "C6",
+            "value": "Jetson Xavier NX – 21 TOPS\n(Tùy chọn: nâng cấp Jetson Orin NX – 100 TOPS)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A7",
+            "value": 5.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B7",
+            "value": "Hệ giảm chấn",
+            "number_format": "General"
+          },
+          {
+            "cell": "C7",
+            "value": "Giảm chấn RTR",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A8",
+            "value": 6.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B8",
+            "value": "Điện áp đầu vào",
+            "number_format": "General"
+          },
+          {
+            "cell": "C8",
+            "value": "12V ~ 60V",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A9",
+            "value": 7.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B9",
+            "value": "Công suất tiêu thụ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C9",
+            "value": "54 W",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A10",
+            "value": 8.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B10",
+            "value": "Dòng làm việc",
+            "number_format": "General"
+          },
+          {
+            "cell": "C10",
+            "value": "2.3 A",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A11",
+            "value": 9.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B11",
+            "value": "Nhiệt độ bảo quản",
+            "number_format": "General"
+          },
+          {
+            "cell": "C11",
+            "value": "-20℃ to 50℃",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A12",
+            "value": 10.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B12",
+            "value": "Nhiệt độ hoạt động",
+            "number_format": "General"
+          },
+          {
+            "cell": "C12",
+            "value": "-20℃ to 50℃",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A13",
+            "value": 11.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B13",
+            "value": "Phương thức điều khiển tải trọng",
+            "number_format": "General"
+          },
+          {
+            "cell": "C13",
+            "value": "UART\nEthernet\nSBUS",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A14",
+            "value": 12.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B14",
+            "value": "Nền tảng UAV hỗ trợ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C14",
+            "value": "Pixhawk / CubePilot / Skynode (Auterion)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A15",
+            "value": 13.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B15",
+            "value": "Nền tảng điều khiển bay (Autopilot) hỗ trợ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C15",
+            "value": "Ardupilot / PX4",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A16",
+            "value": 14.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B16",
+            "value": "Bộ điều khiển hỗ trợ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C16",
+            "value": "HeraHub hoặc bộ điều khiển bên thứ ba có cổng Ethernet, chạy Linux, Android hoặc Windows.",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A17",
+            "value": 15.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B17",
+            "value": "SDK (bộ công cụ phát triển)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C17",
+            "value": "HeraSight SDK",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A18",
+            "value": "B",
+            "number_format": "General"
+          },
+          {
+            "cell": "B18",
+            "value": "Gimbal (chống rung)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A19",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B19",
+            "value": "Biên độ rung góc",
+            "number_format": "General"
+          },
+          {
+            "cell": "C19",
+            "value": "±0.005°",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A20",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B20",
+            "value": "Vị trí gắn gimbal",
+            "number_format": "General"
+          },
+          {
+            "cell": "C20",
+            "value": "Trước, sau, giữa",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A21",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B21",
+            "value": "Chế độ gimbal",
+            "number_format": "General"
+          },
+          {
+            "cell": "C21",
+            "value": "Tắt | Khóa hướng (Lock) | Bám theo (Follow)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A22",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B22",
+            "value": "Dải điều khiển",
+            "number_format": "General"
+          },
+          {
+            "cell": "C22",
+            "value": "Nghiêng dọc (Tilt): +45°, -135°\nXoay ngang (Pan): ±300°",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A23",
+            "value": 5.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B23",
+            "value": "Dải cơ khí",
+            "number_format": "General"
+          },
+          {
+            "cell": "C23",
+            "value": "Nghiêng dọc (Tilt): +75°, -225°\nXoay ngang (Pan): ±325°\nNghiêng ngang (Roll): ±160°",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A24",
+            "value": 6.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B24",
+            "value": "Tốc độ điều khiển tối đa",
+            "number_format": "General"
+          },
+          {
+            "cell": "C24",
+            "value": "Nghiêng dọc (Tilt): 100°/s\nXoay ngang (Pan): 100°/s\nNghiêng ngang (Roll): 100°/s",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A25",
+            "value": "C",
+            "number_format": "General"
+          },
+          {
+            "cell": "B25",
+            "value": "CAMERA QUANG HỌC EO (Sony FCB-EV9520L)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A26",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B26",
+            "value": "Cảm biến ảnh",
+            "number_format": "General"
+          },
+          {
+            "cell": "C26",
+            "value": "Cảm biến CMOS STARVIS 2, loại 1/2.8\"",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A27",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B27",
+            "value": "Số điểm ảnh hiệu dụng",
+            "number_format": "General"
+          },
+          {
+            "cell": "C27",
+            "value": "2.13 MP",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A28",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B28",
+            "value": "Ống kính",
+            "number_format": "General"
+          },
+          {
+            "cell": "C28",
+            "value": "f = 4.3 mm đến 129 mm, F1.6 đến F4.7",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A29",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B29",
+            "value": "Zoom (thu phóng)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C29",
+            "value": "Quang học: 30x\nKỹ thuật số: 12x\nSiêu phân giải (Super Resolution): 30x\nTổng hợp: 360x",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A30",
+            "value": 5.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B30",
+            "value": "Độ phân giải",
+            "number_format": "General"
+          },
+          {
+            "cell": "C30",
+            "value": "Ảnh: 1920 x 1080 (2.13 MP)\nVideo: 1920 x 1080 (FullHD@60fps)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A31",
+            "value": 6.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B31",
+            "value": "Định dạng",
+            "number_format": "General"
+          },
+          {
+            "cell": "C31",
+            "value": "Ảnh: JPEG\nVideo: MP4, H265",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A32",
+            "value": 7.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B32",
+            "value": "Độ nhạy sáng tối thiểu",
+            "number_format": "General"
+          },
+          {
+            "cell": "C32",
+            "value": "0.009 lx (tốc độ màn trập: 1/30 giây)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A33",
+            "value": 8.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B33",
+            "value": "Điều khiển khẩu độ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C33",
+            "value": "16 nấc",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A34",
+            "value": 9.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B34",
+            "value": "Tốc độ màn trập",
+            "number_format": "General"
+          },
+          {
+            "cell": "C34",
+            "value": "1/1 đến 1/10000 giây, 22 nấc",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A35",
+            "value": 10.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B35",
+            "value": "Chế độ phơi sáng",
+            "number_format": "General"
+          },
+          {
+            "cell": "C35",
+            "value": "Tự động hoàn toàn, Thủ công, Ưu tiên (màn trập/khẩu độ), Bù phơi sáng EV, Spot AE, Slow AE",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A36",
+            "value": 11.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B36",
+            "value": "Chế độ xuyên sương (Defog)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C36",
+            "value": "Bật/Tắt (Thấp, Trung bình, Cao)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A37",
+            "value": 12.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B37",
+            "value": "Chống rung hình ảnh",
+            "number_format": "General"
+          },
+          {
+            "cell": "C37",
+            "value": "Chống rung Super image stabilizer (Super / Super+)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A38",
+            "value": "D",
+            "number_format": "General"
+          },
+          {
+            "cell": "B38",
+            "value": "CAMERA HỒNG NGOẠI (IR)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A39",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B39",
+            "value": "Định dạng ma trận cảm biến",
+            "number_format": "General"
+          },
+          {
+            "cell": "C39",
+            "value": "640x512",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A40",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B40",
+            "value": "Tần số khung hình",
+            "number_format": "General"
+          },
+          {
+            "cell": "C40",
+            "value": "30Hz",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A41",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B41",
+            "value": "Kích thước điểm ảnh",
+            "number_format": "General"
+          },
+          {
+            "cell": "C41",
+            "value": "12 µm",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A42",
+            "value": 5.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B42",
+            "value": "Dải phổ nhiệt",
+            "number_format": "General"
+          },
+          {
+            "cell": "C42",
+            "value": "8-14 μm",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A43",
+            "value": 6.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B43",
+            "value": "Đo nhiệt độ tuyệt đối (Radiometric)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C43",
+            "value": "Có tùy chọn hỗ trợ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A44",
+            "value": 7.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B44",
+            "value": "Dải nhiệt độ đo của cảnh",
+            "number_format": "General"
+          },
+          {
+            "cell": "C44",
+            "value": "đến 140 °C (chế độ high gain)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A45",
+            "value": 8.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B45",
+            "value": "Tùy chọn ống kính",
+            "number_format": "General"
+          },
+          {
+            "cell": "C45",
+            "value": "18mm/14mm/6.2mm/4.9mm/9.1mm",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A46",
+            "value": 9.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B46",
+            "value": "Zoom kỹ thuật số",
+            "number_format": "General"
+          },
+          {
+            "cell": "C46",
+            "value": "Zoom 1x đến 8x",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A47",
+            "value": 10.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B47",
+            "value": "Bảng màu nhiệt",
+            "number_format": "General"
+          },
+          {
+            "cell": "C47",
+            "value": "Có (White Hot, Rainbow, Ironbow, Arctic, Gradedfire, Black Hot, Rainbow HC, Globow, Lava, Hottest)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A48",
+            "value": 11.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B48",
+            "value": "Độ phân giải",
+            "number_format": "General"
+          },
+          {
+            "cell": "C48",
+            "value": "Ảnh: 640x512\nVideo: 640x512 @ 30Hz",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A49",
+            "value": 12.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B49",
+            "value": "Định dạng",
+            "number_format": "General"
+          },
+          {
+            "cell": "C49",
+            "value": "Ảnh: JPEG\nVideo: MP4, H265",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A50",
+            "value": 13.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B50",
+            "value": "Độ nhạy nhiệt (NETD)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C50",
+            "value": " ≤40 mK",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A51",
+            "value": 14.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B51",
+            "value": "Hiệu chỉnh trường phẳng (FFC)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C51",
+            "value": "Tự động/Thủ công",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A52",
+            "value": "E",
+            "number_format": "General"
+          },
+          {
+            "cell": "B52",
+            "value": "MÁY ĐO KHOẢNG CÁCH LASER (LRF)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A53",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B53",
+            "value": "Cự ly đo (m)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C53",
+            "value": "6 km với mục tiêu lớn điển hình, tầm nhìn ≥ 16 km\n3 km khi tầm nhìn ≥ 8 km, kích thước mục tiêu tương đương 2.3 m × 2.3 m",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A54",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B54",
+            "value": "Chế độ đo liên tục",
+            "number_format": "General"
+          },
+          {
+            "cell": "C54",
+            "value": "Đơn lẻ, 1 Hz, 5 Hz, 10 Hz",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A55",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B55",
+            "value": "Độ chính xác (m)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C55",
+            "value": "Tối đa 1 m",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A56",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B56",
+            "value": "An toàn laser",
+            "number_format": "General"
+          },
+          {
+            "cell": "C56",
+            "value": "EN60825 Cấp 1 (Class 1)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A57",
+            "value": "E",
+            "number_format": "General"
+          },
+          {
+            "cell": "B57",
+            "value": "LƯU TRỮ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A58",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B58",
+            "value": "Ổ SSD tháo rời",
+            "number_format": "General"
+          },
+          {
+            "cell": "C58",
+            "value": "SSD RTR tháo rời, dung lượng đến 500GB",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A59",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B59",
+            "value": "Hệ thống tệp hỗ trợ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C59",
+            "value": "exFAT",
+            "number_format": "General"
+          }
+        ]
+      ]
+    },
+    {
+      "sheet": "Loa+gimbal",
+      "state": "visible",
+      "rows": [
+        [
+          {
+            "cell": "A1",
+            "value": "A",
+            "number_format": "General"
+          },
+          {
+            "cell": "B1",
+            "value": "GIỚI THIỆU CHUNG",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A3",
+            "value": "A1",
+            "number_format": "General"
+          },
+          {
+            "cell": "B3",
+            "value": "TÍNH NĂNG",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A4",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B4",
+            "value": "API tải mở cho đơn vị tích hợp",
+            "number_format": "General"
+          },
+          {
+            "cell": "C4",
+            "value": "Bật/tắt từ xa và điều chỉnh độ âm lượng (0–100 %) qua lệnh Ethernet / MAVLink / SBus",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A5",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B5",
+            "value": "Lõi loa còi Whelen chuẩn cảnh sát",
+            "number_format": "General"
+          },
+          {
+            "cell": "C5",
+            "value": "Loa còi Whelen dòng WSSC chuẩn cảnh sát; LS1 đưa công nghệ cảnh báo khẩn cấp đã được kiểm chứng vào nhiệm vụ an ninh công cộng bằng UAV",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A6",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B6",
+            "value": "Hỗ trợ giọng nói trực tiếp và âm cảnh báo",
+            "number_format": "General"
+          },
+          {
+            "cell": "C6",
+            "value": "Hỗ trợ phát giọng nói (PA), âm còi hú, còi hơi và phát bản ghi âm sẵn.",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A7",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B7",
+            "value": "Tối ưu cho nhiệm vụ an ninh công cộng",
+            "number_format": "General"
+          },
+          {
+            "cell": "C7",
+            "value": "Phù hợp cho tìm kiếm cứu nạn, ứng phó khẩn cấp, kiểm soát đám đông và cảnh báo vành đai",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A8",
+            "value": 5.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B8",
+            "value": "Đồng bộ điều khiển tải trọng",
+            "number_format": "General"
+          },
+          {
+            "cell": "C8",
+            "value": "Hỗ trợ điều khiển đồng bộ với DualSight, HeraSight, HeraSight LR1, Spotlight S1",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A9",
+            "value": "B",
+            "number_format": "General"
+          },
+          {
+            "cell": "B9",
+            "value": "THÔNG SỐ KỸ THUẬT",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A10",
+            "value": "B1",
+            "number_format": "General"
+          },
+          {
+            "cell": "B10",
+            "value": "THÔNG SỐ CHUNG",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A11",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B11",
+            "value": "Trọng lượng",
+            "number_format": "General"
+          },
+          {
+            "cell": "C11",
+            "value": "1.72 ± 0.02 kg",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A12",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B12",
+            "value": "Kích thước",
+            "number_format": "General"
+          },
+          {
+            "cell": "C12",
+            "value": "5.9”x5.5”x9.4” (150mm x 140mm x 240mm) ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A13",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B13",
+            "value": "Nguồn điện",
+            "number_format": "General"
+          },
+          {
+            "cell": "C13",
+            "value": "12V-2.5A",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A14",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B14",
+            "value": "Công suất định mức",
+            "number_format": "General"
+          },
+          {
+            "cell": "C14",
+            "value": "30W",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A15",
+            "value": 5.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B15",
+            "value": "Phương thức điều khiển",
+            "number_format": "General"
+          },
+          {
+            "cell": "C15",
+            "value": "Ethernet\nUART-Mavlink\nSbus",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A16",
+            "value": 6.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B16",
+            "value": "Nhiệt độ bảo quản",
+            "number_format": "General"
+          },
+          {
+            "cell": "C16",
+            "value": "-40 to 50°C",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A17",
+            "value": 7.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B17",
+            "value": "Nhiệt độ làm việc",
+            "number_format": "General"
+          },
+          {
+            "cell": "C17",
+            "value": "-30 to 50°C",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A18",
+            "value": 8.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B18",
+            "value": "SDK (bộ công cụ phát triển)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C18",
+            "value": "RTR SDK",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A20",
+            "value": "B2",
+            "number_format": "General"
+          },
+          {
+            "cell": "B20",
+            "value": "LOA",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A21",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B21",
+            "value": "Loa",
+            "number_format": "General"
+          },
+          {
+            "cell": "C21",
+            "value": "Loa Whelen, dòng WSSC",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A22",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B22",
+            "value": "Cự ly phát âm hiệu quả",
+            "number_format": "General"
+          },
+          {
+            "cell": "C22",
+            "value": "400 m",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A23",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B23",
+            "value": "Mức áp suất âm thanh",
+            "number_format": "General"
+          },
+          {
+            "cell": "C23",
+            "value": "106 dB @3m ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A24",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B24",
+            "value": "Âm còi / âm cảnh báo",
+            "number_format": "General"
+          },
+          {
+            "cell": "C24",
+            "value": "10 âm còi Scan-Lock™ tùy chọn",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A25",
+            "value": "B3",
+            "number_format": "General"
+          },
+          {
+            "cell": "B25",
+            "value": "GIMBAL (MÂM XOAY ỔN ĐỊNH)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A26",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B26",
+            "value": "Hệ ổn định",
+            "number_format": "General"
+          },
+          {
+            "cell": "C26",
+            "value": "2 trục",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A27",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B27",
+            "value": "Cách gắn",
+            "number_format": "General"
+          },
+          {
+            "cell": "C27",
+            "value": "Ngàm tháo nhanh RTR (Quick Release)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A28",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B28",
+            "value": "Dải cơ khí",
+            "number_format": "General"
+          },
+          {
+            "cell": "C28",
+            "value": "Xoay ngang (Yaw): ±320\nNghiêng dọc (Tilt): +75 đến -130",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A29",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B29",
+            "value": "Dải điều khiển",
+            "number_format": "General"
+          },
+          {
+            "cell": "C29",
+            "value": "Xoay ngang (Yaw): ±180\nNghiêng dọc (Tilt): +70 -> -120\n\n",
+            "number_format": "General"
+          }
+        ]
+      ]
+    },
+    {
+      "sheet": "Đèn pha+gimbal",
+      "state": "visible",
+      "rows": [
+        [
+          {
+            "cell": "A1",
+            "value": "A",
+            "number_format": "General"
+          },
+          {
+            "cell": "B1",
+            "value": "GIỚI THIỆU CHUNG",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A3",
+            "value": "A1",
+            "number_format": "General"
+          },
+          {
+            "cell": "B3",
+            "value": "TÍNH NĂNG",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A4",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B4",
+            "value": "API tải mở cho đơn vị tích hợp",
+            "number_format": "General"
+          },
+          {
+            "cell": "C4",
+            "value": "Bật/tắt từ xa và điều chỉnh độ sáng  (0–100 %) qua lệnh Ethernet / MAVLink / SBus",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A5",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B5",
+            "value": "Gimbal đèn pha ổn định 3 trục",
+            "number_format": "General"
+          },
+          {
+            "cell": "C5",
+            "value": "Gimbal ổn định 3 trục giữ hướng chùm sáng ổn định khi treo (hover), khi cơ động bay và khi bám mục tiêu.",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A6",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B6",
+            "value": "Đồng bộ gimbal",
+            "number_format": "General"
+          },
+          {
+            "cell": "C6",
+            "value": "Hỗ trợ điều khiển đồng bộ với các tải trọng DualSight, HeraSight, HeraSight LR",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A7",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B7",
+            "value": "Độ rọi tầm xa",
+            "number_format": "General"
+          },
+          {
+            "cell": "C7",
+            "value": "Đạt 50 lux ở 50 m và 13 lux ở 100 m - hiệu quả cho tìm kiếm cứu nạn (SAR), chiếu sáng hiện trường thi hành pháp luật và an ninh vành đai trong bóng tối hoàn toàn.",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A8",
+            "value": 5.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B8",
+            "value": "Chế độ nháy (Strobe)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C8",
+            "value": "Nháy ở tần số 5 Hz để cảnh báo đám đông, phát tín hiệu phân tách vùng trời hoặc gây mất phương hướng đối tượng chống đối trong hoạt động thi hành pháp luật.",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A9",
+            "value": "B",
+            "number_format": "General"
+          },
+          {
+            "cell": "B9",
+            "value": "THÔNG SỐ KỸ THUẬT",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A10",
+            "value": "B1",
+            "number_format": "General"
+          },
+          {
+            "cell": "B10",
+            "value": "THÔNG SỐ CHUNG",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A11",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B11",
+            "value": "Trọng lượng",
+            "number_format": "General"
+          },
+          {
+            "cell": "C11",
+            "value": "0.98 ± 0.02 kg",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A12",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B12",
+            "value": "Kích thước",
+            "number_format": "General"
+          },
+          {
+            "cell": "C12",
+            "value": "6.2”x5.7”x7” (160mm x 145mm x 180mm ) ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A13",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B13",
+            "value": "Nguồn điện",
+            "number_format": "General"
+          },
+          {
+            "cell": "C13",
+            "value": "12V-6.7A",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A14",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B14",
+            "value": "Công suất định mức",
+            "number_format": "General"
+          },
+          {
+            "cell": "C14",
+            "value": "80W",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A15",
+            "value": 5.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B15",
+            "value": "Phương thức điều khiển",
+            "number_format": "General"
+          },
+          {
+            "cell": "C15",
+            "value": "Ethernet\nUART-MAVlink\nSbus",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A16",
+            "value": 6.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B16",
+            "value": "Tiêu chuẩn an toàn quang sinh học",
+            "number_format": "General"
+          },
+          {
+            "cell": "C16",
+            "value": "IEC 62471: Nhóm rủi ro 1",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A17",
+            "value": 7.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B17",
+            "value": "Nhiệt độ bảo quản",
+            "number_format": "General"
+          },
+          {
+            "cell": "C17",
+            "value": "-40 to 50°C",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A18",
+            "value": 8.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B18",
+            "value": "Nhiệt độ làm việc",
+            "number_format": "General"
+          },
+          {
+            "cell": "C18",
+            "value": "-30 to 50°C",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A19",
+            "value": 9.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B19",
+            "value": "SDK (bộ công cụ phát triển)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C19",
+            "value": "RTR SDK",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A21",
+            "value": "B2",
+            "number_format": "General"
+          },
+          {
+            "cell": "B21",
+            "value": "ĐỘ RỌI CHIẾU SÁNG",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A22",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B22",
+            "value": "Độ rọi tâm chùm sáng tối đa",
+            "number_format": "General"
+          },
+          {
+            "cell": "C22",
+            "value": "50 lux ở 50 m\n13 lux ở 100 m",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A23",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B23",
+            "value": "Góc chùm sáng (FOV)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C23",
+            "value": "15°",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A24",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B24",
+            "value": "Nhiệt độ màu điển hình",
+            "number_format": "General"
+          },
+          {
+            "cell": "C24",
+            "value": "6500K ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A25",
+            "value": "B3",
+            "number_format": "General"
+          },
+          {
+            "cell": "B25",
+            "value": "GIMBAL ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A26",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B26",
+            "value": "Hệ ổn định",
+            "number_format": "General"
+          },
+          {
+            "cell": "C26",
+            "value": "3 trục",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A27",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B27",
+            "value": "Cách gắn",
+            "number_format": "General"
+          },
+          {
+            "cell": "C27",
+            "value": "Tháo nhanh RTR (Quick Release)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A28",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B28",
+            "value": "Dải cơ khí",
+            "number_format": "General"
+          },
+          {
+            "cell": "C28",
+            "value": " Xoay ngang (Yaw): ±320\n Nghiêng ngang (Roll): ±50 \n Nghiêng dọc (Tilt): +75 đến -130",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A29",
+            "value": 5.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B29",
+            "value": "Dải điều khiển",
+            "number_format": "General"
+          },
+          {
+            "cell": "C29",
+            "value": "Xoay ngang (Yaw): ±180\nNghiêng dọc (Tilt): +70 -> -120\n\n",
+            "number_format": "General"
+          }
+        ]
+      ]
+    },
+    {
+      "sheet": "Bệ thả",
+      "state": "visible",
+      "rows": [
+        [
+          {
+            "cell": "A1",
+            "value": "A",
+            "number_format": "General"
+          },
+          {
+            "cell": "B1",
+            "value": "Bệ thả ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A3",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B3",
+            "value": "Có thể thả tối đa 6 vật thể có hình dáng và khối lượng khác nhau",
+            "number_format": "General"
+          },
+          {
+            "cell": "C3",
+            "value": "Có",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A4",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B4",
+            "value": "Cơ chế thả từng vật thể độc lập ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C4",
+            "value": "Có",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A5",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B5",
+            "value": "Tổng khối lượng tối đa của các vật thể cần thả (bao gồm bệ thả)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C5",
+            "value": "12 kg ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A6",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B6",
+            "value": "Thời gian gắn bệ thả vào máy bay",
+            "number_format": "General"
+          },
+          {
+            "cell": "C6",
+            "value": "Dưới 6 giây",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A7",
+            "value": 5.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B7",
+            "value": "Thời gian gắn vật thể cần thả vào bệ thả",
+            "number_format": "General"
+          },
+          {
+            "cell": "C7",
+            "value": "Dưới 3 giây",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A8",
+            "value": 7.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B8",
+            "value": "Khối lượng tối đa của bệ thả",
+            "number_format": "General"
+          },
+          {
+            "cell": "C8",
+            "value": "1000 gram",
+            "number_format": "General"
+          }
+        ]
+      ]
+    }
+  ]
+}

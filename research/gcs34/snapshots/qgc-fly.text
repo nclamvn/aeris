@@ -1,0 +1,368 @@
+Fly View | QGC Guide (Stable_V5.1)
+Skip to content
+QGC Guide (Stable_V5.1)
+QGroundControl
+Website
+Download QGC (stable)
+Download QGC (daily build)
+Source Code
+Docs Source Code
+Flight Stacks
+PX4
+ArduPilot
+Dronecode
+PX4
+QGroundControl
+MAVSDK
+MAVLINK
+Dronecode Camera Manager
+Support
+Version
+master
+v5.1
+v5.0
+v4.4
+Search
+K
+English
+中文 (Chinese)
+한국어 (Korean)
+Türkçe (Turkish)
+English
+中文 (Chinese)
+한국어 (Korean)
+Türkçe (Turkish)
+Appearance
+Menu
+Return to top
+Sidebar Navigation
+Overview
+What's New
+Download and Install
+UI Overview
+First Flight Guide
+Support
+Fly
+Toolbar & Indicators
+Fly Tools
+Instrument Panel
+Attitude/Compass
+Camera & Video
+Video
+Video Overlay
+3D View
+Plan
+GeoFence
+Rally Points
+Pattern
+Survey
+Structure Scan
+Corridor Scan
+Pattern Presets
+Fixed Wing Landing Pattern
+MAVLink Actions
+Vehicle Configuration
+Summary
+PX4
+Actuators / Motors
+Airframe
+Flight Modes
+PID Tuning
+Power
+Radio
+Safety
+Sensors
+ArduPilot
+ESC
+Failsafes
+Flight Modes
+Flight Safety
+Frame
+Gimbal
+Logging
+Motors
+Power
+Radio
+Remote Support
+Scripting
+Sensors
+Servo Outputs
+Tuning
+ArduCopter Tuning
+ArduSub Tuning
+Vehicle-Specific
+Joystick
+Firmware
+Parameters
+Settings
+General
+Fly View
+3D View
+Plan View
+ADSB Server
+Comm Links
+Maps
+NTRIP / RTK
+PX4 Log Transfer
+Remote ID
+Telemetry
+Video
+Help
+Analyze
+Log Viewer
+Log Download
+Replay Flight Data
+GeoTag Images (PX4)
+MAVLink Console (PX4)
+MAVLink Inspector
+Reference
+Troubleshooting
+Console Logging
+Setup Problems
+Usage Problems
+Connection problems
+Parameter Download failures
+Plan Upload/Download failures
+Resume Mission failures
+Standard Modes / External Flight Mode failures
+Missing Actuators Page (PX4)
+Privacy Policy
+Developer's Guide
+Getting Started with source & builds
+Build using Containers
+Navigating the Source Code
+API Reference (Doxygen)
+Class Hierarchy
+QGC Release/Branching Process
+Communication Flow
+Plugin Architecture
+User Interface Design
+Multi-Device Design Pattern
+Font and Colour Palette
+UI Controls
+Fact System
+Top Level Views
+Settings View
+Setup View
+Generated Vehicle Config Pages
+Plan View
+Dynamic UI for mission item editing
+Fly View
+File Formats
+Parameters
+Plan
+MAVLink Logs
+Settings Override Files
+Developer Tools
+Mock Link
+Command Line Options
+Custom Builds
+Initial Repository Setup For Custom Build
+Custom Build Plugins
+Resources Overrides
+Customization
+First Run Prompts
+Toolbar customization
+Fly View Customization
+Release/Branching Process For Custom Builds
+MAVLink
+Code Submission
+Coding Style
+Unit Tests
+Pull Requests
+Licenses
+On this page
+Fly View
+​
+Having trouble?
+For connection issues, see
+Connection Problems
+. For mission resume issues during flight, see
+Resume Mission Failures
+.
+The Fly View is used to command and monitor the vehicle.
+Overview
+​
+View Selector:
+Allows you to switch between the main views (Fly, Plan, Analyze, Vehicle Configuration, Application Settings).
+Status Indicators
+:
+Shows flight status and mode as well as the status of the main components of the vehicle.
+Actions
+:
+Allows you to command the vehicle to take a specific action.
+Camera Tools
+:
+Switch between still and video modes, start/stop capture, and control camera settings.
+Video
+:
+Display the video from the vehicle. Allows you to toggle between video or map as the main display.
+Telemetry Values
+:
+Displays configurable telemetry values.
+Attitude/Compass
+:
+Provides virtual horizon and heading information.
+Map:
+Displays the positions of all connected vehicles and the mission for the current vehicle. Can be switched between multiple variations.
+You can drag the map to move it around (the map automatically re-centres on the vehicle after a certain amount of time).
+You can zoom the map in and out using the zoom buttons, mouse wheel, track pad or pinch on a tablet.
+Once flying, you can click on the map to set a
+Go to
+or
+Orbit at
+location.
+There are a number of other elements that are not displayed by default and are only displayed in certain conditions or for certain vehicle types.
+Actions/Tasks
+​
+The following sections describe how to perform common operations/tasks in the Fly View.
+INFO
+Many of the available options depend on both the vehicle type and its current state.
+Actions associated with a map position
+​
+There are a number of actions which can be taken which are associated with a specific position on the map. To use these actions:
+Click on the map at a specific position
+A popup will display showing you the list of available actions
+Select the action you want
+Confirm the action
+Examples of map position actions are Go To Location, Orbit and so forth.
+Pause
+​
+You can pause most operations, including taking off, landing, RTL, mission execution, orbit at location. The vehicle behaviour when paused depends on the vehicle type; typically a multicopter will hover, and a fixed wing vehicle will circle.
+INFO
+You cannot pause a
+Goto location
+operation.
+To pause:
+Press the
+Pause
+button in the
+Fly Tools
+.
+Optionally set a new altitude using the right-side vertical slider.
+Confirm
+the action.
+Missions
+​
+Start Mission
+​
+You can start a mission when the vehicle is landed (the start mission confirmation button is often displayed by default).
+To start a mission from landed:
+Press the
+Action
+button on the
+Fly Tools
+Select the
+Start Mission
+action from the dialog.
+Confirm
+the action to start the mission.
+Continue Mission
+​
+You can
+continue
+mission from the
+next
+waypoint when you're flying (the
+Continue Mission
+confirmation button is often displayed by default after you takeoff).
+INFO
+Continue and
+Resume mission
+are different! Continue is used to restart a mission that has been paused, or where you have taken off, so you've already missed a takeoff mission command. Resume mission is used when you've used a RTL or landed midway through a mission (e.g. for a battery change) and then wish to continue the next mission item (i.e. it takes you to where you were up to in the mission, rather than continuing from your place in the mission).
+You can continue the current mission while (unless already in a mission!):
+Press the
+Action
+button on the
+Fly Tools
+Select the
+Continue Mission
+action from the dialog.
+Confirm
+the action to continue the mission.
+Resume Mission
+​
+Resume Mission
+is used to resume a mission after performing an
+RTL/Return
+or
+Land
+from within a mission (in order, for example, to perform a battery change).
+INFO
+If you are performing a battery change,
+do not
+disconnect QGC from the vehicle after disconnecting the battery. After you insert the new battery
+QGroundControl
+will detect the vehicle again and automatically restore the connection.
+After landing you will be prompted with a
+Flight Plan complete
+dialog, which gives you the option to remove the plan from the vehicle, leave it on the vehicle, or to resume the mission from the last waypoint that was traveled through.
+If you select to resume the mission, then
+QGroundControl
+will rebuild the mission and upload it to the vehicle. Then
+confirm
+the action to continue the mission.
+INFO
+A mission cannot simply resume from the last mission item that the vehicle executed, because there may be multiple items at the last waypoint that affect the next stage of the mission (e.g. speed commands or camera control commands). Instead
+QGroundControl
+rebuilds the mission, starting from the last mission item flown, and automatically prepending any relevant commands to the front of the mission.
+Remove Mission Prompt After Landing
+​
+You will be prompted to remove the mission from the vehicle after the mission completes and the vehicle lands and disarms. This is meant to prevent issues where stale missions are unknowingly left on a vehicle, potentially resulting in unexpected behavior.
+Display Video
+​
+When video streaming is enabled,
+QGroundControl
+will display the video stream for the currently selected vehicle in the "video switcher window" at the bottom left of the map. You can press the switcher anywhere to toggle
+Video
+and
+Map
+to foreground.
+INFO
+Video streaming is configured/enabled in
+Application Settings > General tab > Video
+.
+You can further configure video display using controls on the switcher:
+Resize the switcher by dragging the icon in the top right corner.
+Hide the switcher by pressing the toggle icon in the lower left.
+Detach the video switcher window by pressing on the icon in its top left corner (once detached, you can move and resize the window just like any other in your OS). If you close the detached window the switcher will re-lock to the QGC Fly view.
+Record Video
+​
+If supported by the camera and vehicle,
+QGroundControl
+can start and stop video recording on the camera itself.
+QGroundControl
+can also record the video stream and save it locally.
+TIP
+Video stored on the camera may be of much higher quality, but it is likely that your ground station will have a much larger recording capacity.
+Record Video Stream (on GCS)
+​
+Video stream recording is controlled on the
+video stream instrument page
+. Press the red circle to start recording a new video (a new video file is created each time the circle is pressed); the circle will change into a red square while recording is in progress.
+Video stream recording is configured in the
+Application Settings > General tab
+:
+Video Recording
+- specifies the recording file format and storage limits.
+INFO
+Videos are saved in Matroska format (.mkv) by default. This format is relatively robust against corruption in case of errors.
+Miscellaneous
+- Streamed video is saved under the
+Application Load/Save Path
+.
+TIP
+The stored video includes just the video stream itself. To record video with QGroundControl application elements displayed, you should use separate screen recording software.
+Record Video on Camera
+​
+Start/stop video recording
+on the camera itself
+using the
+camera instrument page
+. First toggle to video mode, then select the red button to start recording.
+Edit on GitHub
+Pager
+Previous page
+Support
+Next page
+Toolbar & Indicators

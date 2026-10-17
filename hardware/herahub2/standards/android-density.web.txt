@@ -1,0 +1,276 @@
+Support different pixel densities  |  Compatibility  |  Android Developers (https://developer.android.com/training/multiscreen/screendensities)
+citeturn10view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://developer.android.com/training/multiscreen/screendensities","lineno":null}); Total lines: 321
+L0: [Button: ]
+L1: 
+L2: cite0†Essentials cite1†Design & Plan cite2†Develop cite3†Google Play cite4†Blog L3: 
+L4: [Input: Search]
+L5: 
+L6: `/`
+L7: 
+L8:   * English
+L9:   * Deutsch
+L10:   * Español – América Latina
+L11:   * Français
+L12:   * Indonesia
+L13:   * Italiano
+L14:   * Polski
+L15:   * Português – Brasil
+L16:   * Tiếng Việt
+L17:   * Türkçe
+L18:   * Русский
+L19:   * עברית
+L20:   * العربيّة
+L21:   * فارسی
+L22:   * हिंदी
+L23:   * বাংলা
+L24:   * ภาษาไทย
+L25:   * 中文 – 简体
+L26:   * 中文 – 繁體
+L27:   * 日本語
+L28:   * 한국어
+L29: cite5†Android Studio Sign in
+L30: 
+L31: [Input: Filter]
+L32: 
+L33: [Button: ]
+L34: 
+L35:   * Device compatibility
+L36: # Support different pixel densities Stay organized with collections Save and categorize content based on your preferences.
+L37: Android devices not only have cite6†different screen sizes —handsets, tablets, TVs, etc.—but also have screens with different pixel sizes. One device might have 160 pixels per inch, while another device fits 480 pixels in the same space. If you don't consider these variations in pixel density, the system might scale your images, resulting in blurry images, or the images might appear at the wrong size.
+L38: This page shows you how you can design your app to support different pixel densities by using resolution-independent units of measurements and providing alternative bitmap resources for each pixel density.
+L39: 
+L40: Watch the following video for an overview of these techniques.
+L41: 
+L42: For more information about designing icon assets, see the cite7†Material Design icon guidelines†m3.material.io .
+L43: ## Use density-independent pixels
+L44: 
+L45: Avoid using pixels to define distances or sizes. Defining dimensions with pixels is a problem because different screens have different pixel densities, so the same number of pixels corresponds to different physical sizes on different devices.
+L46: 
+L47: cite8†Image: An image showing two example device displays with different densities Figure 1: Two screens of the same size can have a different number of pixels.
+L48: To preserve the visible size of your UI on screens with different densities, design your UI using density-independent pixels (dp) as your unit of measurement. One dp is a virtual pixel unit that's roughly equal to one pixel on a medium-density screen (160 dpi, or the "baseline" density). Android translates this value to the appropriate number of real pixels for each other density.
+L49: Consider the two devices in figure 1. A view that is 100 pixels wide appears much larger on the device on the left. A view defined to be 100 dp wide appears the same size on both screens.
+L50: 
+L51: When defining text sizes, you can instead use scalable pixels (sp) as your units. The sp unit is the same size as a dp, by default, but it resizes based on the user's preferred text size. Never use sp for layout sizes.
+L52: For example, to specify spacing between two views, use dp:
+L53: 
+L54:     <Button android:layout_width="wrap_content"
+L55:         android:layout_height="wrap_content"
+L56:         android:text="@string/clickme"
+L57:         android:layout_marginTop="20dp" />
+L58: 
+L59: When specifying text size, use sp:
+L60: 
+L61:     <TextView android:layout_width="match_parent"
+L62:         android:layout_height="wrap_content"
+L63:         android:textSize="20sp" />
+L64: ### Convert dp units to pixel units
+L65: 
+L66: In some cases, you need to express dimensions in dp and then convert them to pixels. The conversion of dp units to screen pixels is as follows:
+L67: 
+L68: `px = dp * (dpi / 160)`
+L69: 
+L70: Note: Never hardcode this equation to calculate pixels. Instead, use `cite9†TypedValue.applyDimension() `, which converts many types of dimensions (dp, sp, etc.) to pixels for you.
+L71: Imagine an app in which a scroll or fling gesture is recognized after the user's finger has moved at least 16 pixels. On a baseline screen, a user's finger must move `16 pixels / 160 dpi`, which equals 1/10 of an inch (or 2.5 mm), before the gesture is recognized.
+L72: 
+L73: On a device with a high-density display (240 dpi), the user's finger must move `16 pixels / 240 dpi`, which equals 1/15 of an inch (or 1.7 mm). The distance is much shorter, and the app therefore appears more sensitive to the user.
+L74: To fix this issue, express the gesture threshold in code in dp and then convert it to actual pixels. For example:
+L75: ### Kotlin
+L76: 
+L77:     // The gesture threshold expressed in dp
+L78:     private const val GESTURE_THRESHOLD_DP = 16.0f
+L79: 
+L80:     private var gestureThreshold: Int = 0
+L81: 
+L82:     // Convert the dps to pixels, based on density scale
+L83:     gestureThreshold = TypedValue.applyDimension(
+L84:       COMPLEX_UNIT_DIP,
+L85:       GESTURE_THRESHOLD_DP + 0.5f,
+L86:       resources.displayMetrics).toInt()
+L87: 
+L88:     // Use gestureThreshold as a distance in pixels...
+L89: ### Java
+L90: 
+L91:     // The gesture threshold expressed in dp
+L92:     private final float GESTURE_THRESHOLD_DP = 16.0f;
+L93: 
+L94:     // Convert the dps to pixels, based on density scale
+L95:     int gestureThreshold = (int) TypedValue.applyDimension(
+L96:       COMPLEX_UNIT_DIP,
+L97:       GESTURE_THRESHOLD_DP + 0.5f,
+L98:       cite10†getResources() .cite11†getDisplayMetrics() );
+L99: 
+L100:     // Use gestureThreshold as a distance in pixels...
+L101: The `cite12†DisplayMetrics.density ` field specifies the scale factor used to convert dp units to pixels according to the current pixel density. On a medium-density screen, `DisplayMetrics.density` equals 1.0, and on a high-density screen it equals 1.5. On an extra-high-density screen, it equals 2.0, and on a low-density screen, it equals 0.75. This figure is used by `cite9†TypedValue.applyDimension() ` to get the actual pixel count for the current screen.
+L102: ### Use pre-scaled configuration values
+L103: 
+L104: You can use the `cite13†ViewConfiguration ` class to access common distances, speeds, and times used by the Android system. For instance, the distance in pixels used by the framework as the scroll threshold can be obtained with `cite14†getScaledTouchSlop() `:
+L105: 
+L106: ### Kotlin
+L107: 
+L108:     private val GESTURE_THRESHOLD_DP = ViewConfiguration.get(myContext).scaledTouchSlop
+L109: ### Java
+L110: 
+L111:     private final int GESTURE_THRESHOLD_DP = ViewConfiguration.get(myContext).getScaledTouchSlop();
+L112: 
+L113: Methods in `ViewConfiguration` starting with the `getScaled` prefix are guaranteed to return a value in pixels that display properly regardless of the current pixel density.
+L114: ## Prefer vector graphics
+L115: 
+L116: An alternative to creating multiple density-specific versions of an image is to create just one vector graphic. Vector graphics create an image using XML to define paths and colors, instead of using pixel bitmaps. As such, vector graphics can scale to any size without scaling artifacts, though they're usually best for illustrations such as icons, not photographs.
+L117: Vector graphics are often provided as SVG (Scalable Vector Graphics) files, but Android doesn't support this format so you must convert SVG files to Android's cite15†vector drawable format.
+L118: 
+L119: You can convert an SVG to a vector drawable using Android Studio's cite16†Vector Asset Studio as follows:
+L120: 
+L121:   1. In the Project window, right-click the res directory and select New > Vector Asset.
+L122:   2. Select Local file (SVG, PSD).
+L123:   3. Locate the file you want to import and make any adjustments.
+L124: cite17†Image: An image showing how to import SVGs in Android Studio Figure 2: Importing an SVG with Android Studio.
+L125: 
+L126: You might notice some errors in the Asset Studio window indicating that vector drawables don't support some properties of the file. This doesn't prevent you from importing the file; the unsupported properties are ignored.
+L127: 
+L128:   4. Click Next.
+L129: 
+L130:   5. On the next screen, confirm the cite18†source set where you want the file in your project and click Finish.
+L131: Because one vector drawable can be used on all pixel densities, this file goes in your default drawables directory, as shown in the following hierarchy. You don't need to use density-specific directories.
+L132: 
+L133:     res/
+L134:       drawable/
+L135:         ic_android_launcher.xml
+L136: 
+L137: 
+L138: For more information about creating vector graphics, read the cite15†vector drawable documentation.
+L139: ## Provide alternative bitmaps
+L140: 
+L141: To provide good graphical quality on devices with different pixel densities, provide multiple versions of each bitmap in your app—one for each density bucket, at a corresponding resolution. Otherwise, Android must scale your bitmap so it occupies the same visible space on each screen, resulting in scaling artifacts such as blurring.
+L142: cite19†Image: An image showing relative sizes for bitmaps at different density sizes Figure 3: Relative sizes for bitmaps in different density buckets.
+L143: 
+L144: There are several density buckets available for use in your apps. Table 1 describes the different configuration qualifiers available and what screen types they apply to.
+L145: 
+L146: Table 1. Configuration qualifiers for different pixel densities.
+L147: Density qualifier  | Description
+L148: --- | ---
+L149: `ldpi`  | Resources for low-density (ldpi) screens (~120 dpi).
+L150: `mdpi`  | Resources for medium-density (mdpi) screens (~160 dpi). This is the baseline density.
+L151: `hdpi`  | Resources for high-density (hdpi) screens (~240 dpi).
+L152: `xhdpi`  | Resources for extra-high-density (xhdpi) screens (~320 dpi).
+L153: `xxhdpi`  | Resources for extra-extra-high-density (xxhdpi) screens (~480 dpi).
+L154: `xxxhdpi`  | Resources for extra-extra-extra-high-density (xxxhdpi) uses (~640 dpi).
+L155: `nodpi`  | Resources for all densities. These are density-independent resources. The system doesn't scale resources tagged with this qualifier, regardless of the current screen's density.
+L156: `tvdpi`  | Resources for screens somewhere between mdpi and hdpi; approximately ~213 dpi. This isn't considered a "primary" density group. It is mostly intended for televisions, and most apps don't need it—providing mdpi and hdpi resources is sufficient for most apps, and the system scales them as appropriate. If you find it necessary to provide `tvdpi` resources, size them at a factor of 1.33 * mdpi. For example, a 100x100 pixel image for mdpi screens is 133x133 pixels for tvdpi.
+L157: To create alternative bitmap drawables for different densities, follow the 3:4:6:8:12:16 scaling ratio between the six primary densities. For example, if you have a bitmap drawable that's 48x48 pixels for medium-density screens, the sizes are:
+L158:   * 36x36 (0.75x) for low density (ldpi)
+L159:   * 48x48 (1.0x baseline) for medium density (mdpi)
+L160:   * 72x72 (1.5x) for high density (hdpi)
+L161:   * 96x96 (2.0x) for extra-high density (xhdpi)
+L162:   * 144x144 (3.0x) for extra-extra-high density (xxhdpi)
+L163:   * 192x192 (4.0x) for extra-extra-extra-high density (xxxhdpi)
+L164: Place the generated image files in the appropriate subdirectory under `res/`:
+L165: 
+L166:     res/
+L167:       drawable-xxxhdpi/
+L168:         awesome_image.png
+L169:       drawable-xxhdpi/
+L170:         awesome_image.png
+L171:       drawable-xhdpi/
+L172:         awesome_image.png
+L173:       drawable-hdpi/
+L174:         awesome_image.png
+L175:       drawable-mdpi/
+L176:         awesome_image.png
+L177: Then, any time you reference `@drawable/awesomeimage`, the system selects the appropriate bitmap based on the screen's dpi. If you don't provide a density-specific resource for that density, the system locates the next-best match and scales it to fit the screen.
+L178: Tip: If you have drawable resources that you don't want the system to scale, such as when you're performing some adjustments to the image yourself at runtime, place them in a directory with the `nodpi` configuration qualifier. Resources with this qualifier are considered density-agnostic, and the system doesn't scale them.
+L179: 
+L180: For more information about other configuration qualifiers and how Android selects the appropriate resources for the current screen configuration, see the cite20†App resources overview .
+L181: ### Put app icons in mipmap directories
+L182: 
+L183: As with other bitmap assets, you need to provide density-specific versions of your app icon. However, some app launchers display your app icon as much as 25% larger than what's called for by the device's density bucket.
+L184: 
+L185: For example, if a device's density bucket is xxhdpi and the largest app icon you provide is in `drawable-xxhdpi`, the app launcher scales up this icon, which makes it appear less crisp.
+L186: To avoid this, put all your app icons in `mipmap` directories instead of `drawable` directories. Unlike `drawable` directories, all `mipmap` directories are retained in the APK, even if you build density-specific APKs. This lets launcher apps pick the best resolution icon to display on the home screen.
+L187: 
+L188:     res/
+L189:       mipmap-xxxhdpi/
+L190:         launcher_icon.png
+L191:       mipmap-xxhdpi/
+L192:         launcher_icon.png
+L193:       mipmap-xhdpi/
+L194:         launcher_icon.png
+L195:       mipmap-hdpi/
+L196:         launcher_icon.png
+L197:       mipmap-mdpi/
+L198:         launcher_icon.png
+L199: In the previous example of an xxhdpi device, you can provide a higher-density launcher icon in the `mipmap-xxxhdpi` directory.
+L200: 
+L201: For icon design guidelines, see the cite21†System icons†material.io .
+L202: 
+L203: For help building app icons, see cite22†Create app icons with Image Asset Studio .
+L204: ## Advice for uncommon density issues
+L205: 
+L206: This section describes how Android performs scaling for bitmaps on different pixel densities and how you can further control how bitmaps are drawn on different densities. Unless your app manipulates graphics or you have encountered problems when running on different pixel densities, you can ignore this section.
+L207: To better understand how you can support multiple densities when manipulating graphics at runtime, you need to know how the system helps ensure the proper scale for bitmaps. This is done in the following ways:
+L208: 
+L209:   1. Pre-scaling of resources, such as bitmap drawables
+L210: Based on the density of the current screen, the system uses any density-specific resources from your app. If resources are not available in the correct density, the system loads the default resources and scales them up or down as needed. The system assumes that default resources (those from a directory without configuration qualifiers) are designed for the baseline pixel density (mdpi) and resizes those bitmaps to the appropriate size for the current pixel density.
+L211: If you request the dimensions of a pre-scaled resource, the system returns values representing the dimensions after scaling. For example, a bitmap designed at 50x50 pixels for an mdpi screen is scaled to 75x75 pixels on an hdpi screen (if there is no alternative resource for hdpi), and the system reports the size as such.
+L212: There are some situations in which you might not want Android to pre-scale a resource. The easiest way to avoid pre-scaling is to put the resource in a resource directory with the `nodpi` configuration qualifier. For example:
+L213: 
+L214:     res/drawable-nodpi/icon.png
+L215: 
+L216: When the system uses the `icon.png` bitmap from this folder, it doesn't scale it based on the current device density.
+L217: 
+L218:   2. Auto-scaling of pixel dimensions and coordinates
+L219: You can disable pre-scaling dimensions and images by setting cite23†`android:anyDensity` to `"false"` in the manifest or programmatically for a `cite24†Bitmap ` by setting `cite25†inScaled ` to `"false"`. In this case, the system auto-scales any absolute pixel coordinates and pixel dimension values at draw time. It does this to ensure that pixel-defined screen elements are still displayed at approximately the same physical size that they can be displayed at the baseline pixel density (mdpi).
+L220: The system handles this scaling transparently to the app and reports the scaled pixel dimensions to the app, rather than physical pixel dimensions.
+L221: For instance, suppose a device has a WVGA high-density screen, which is 480x800 and about the same size as a traditional HVGA screen—but it's running an app that has disabled pre-scaling. In this case, the system "lies" to the app when it queries for screen dimensions and reports 320x533, the approximate mdpi translation for the pixel density.
+L222: Then, when the app does drawing operations, such as invalidating a rectangle from (10,10) to (100, 100), the system transforms the coordinates by scaling them the appropriate amount, and actually invalidates the region (15,15) to (150, 150). This discrepancy might cause unexpected behavior if your app directly manipulates the scaled bitmap, but this is considered a reasonable trade-off to ensure the best possible app performance. If you encounter this situation, read cite26†Convert dp units to pixel units .
+L223: Usually, you don't disable pre-scaling. The best way to support multiple screens is to follow the basic techniques described on this page.
+L224: If your app manipulates bitmaps or directly interacts with pixels on the screen in some other way, you might need to take additional steps to support different pixel densities. For example, if you respond to touch gestures by counting the number of pixels that a finger crosses, you need to use the appropriate density-independent pixel values, instead of actual pixels, but you can cite26†convert between dp and px values .
+L225: ## Test on all pixel densities
+L226: 
+L227: Test your app on multiple devices with different pixel densities so you can ensure your UI scales correctly. Testing on a physical device when possible; use the cite27†Android Emulator if you don't have access to physical devices for all the different pixel densities.
+L228: 
+L229: If you want to test on physical devices but don't want to buy the devices, you can use cite28†Firebase Test Lab†firebase.google.com to access devices in a Google data center.
+L230: Content and code samples on this page are subject to the licenses described in the cite29†Content License . Java and OpenJDK are trademarks or registered trademarks of Oracle and/or its affiliates.
+L231: 
+L232: Last updated 2026-03-05 UTC.
+L233: 
+L234:   * cite30†X†x.com L235: 
+L236: Follow @AndroidDev on X
+L237: 
+L238:   * cite31†YouTube†www.youtube.com L239: 
+L240: Check out Android Developers on YouTube
+L241: 
+L242:   * cite32†LinkedIn†www.linkedin.com L243: 
+L244: Connect with the Android Developers community on LinkedIn
+L245: 
+L246:   * ### More Android
+L247:     * cite33†Android†www.android.com L248:     * cite34†Android for Enterprise†www.android.com L249:     * cite35†Security†www.android.com L250:     * cite36†Source†source.android.com L251:     * cite37†News L252:     * cite38†Blog†android-developers.googleblog.com L253:     * cite39†Podcasts L254:   * ### Discover
+L255: 
+L256:     * cite40†Gaming L257:     * cite41†Machine Learning L258:     * cite42†Health & Fitness L259:     * cite43†Camera & Media L260:     * cite44†Privacy L261:     * cite45†5G L262:   * ### Android Devices
+L263:     * cite46†Large screens L264:     * cite47†Wear OS L265:     * cite48†ChromeOS devices L266:     * cite49†Android for cars L267:     * cite50†Android TV L268:   * ### Releases
+L269: 
+L270:     * cite51†Android 17 L271:     * cite52†Android 16 L272:     * cite53†Android 15 L273:     * cite54†Android 14 L274:     * cite55†Android 13 L275:     * cite56†Android 12 L276:     * cite57†Android 11 L277:   * ### Documentation and Downloads
+L278: 
+L279:     * cite58†Android Studio guide L280:     * cite59†Developers guides L281:     * cite60†API reference L282:     * cite5†Download Studio L283:     * cite61†Android NDK L284:   * ### Support
+L285:     * cite62†Report platform bug†issuetracker.google.com L286:     * cite63†Report documentation bug†issuetracker.google.com L287:     * cite64†Google Play support†support.google.com L288:     * cite65†Join research studies†g.co L289: 
+L290:   * cite66†Android L291:   * cite67†Chrome†developer.chrome.com L292:   * cite68†Firebase†firebase.google.com L293:   * cite69†Google Cloud Platform†cloud.google.com L294:   * cite70†All products†developers.google.com L295:   * cite71†Privacy†policies.google.com L296:   * cite29†License L297:   * cite72†Brand guidelines L298:   * Get news and tips by email cite73†Subscribe L299: 
+L300:   * English
+L301:   * Deutsch
+L302:   * Español – América Latina
+L303:   * Français
+L304:   * Indonesia
+L305:   * Italiano
+L306:   * Polski
+L307:   * Português – Brasil
+L308:   * Tiếng Việt
+L309:   * Türkçe
+L310:   * Русский
+L311:   * עברית
+L312:   * العربيّة
+L313:   * فارسی
+L314:   * हिंदी
+L315:   * বাংলা
+L316:   * ภาษาไทย
+L317:   * 中文 – 简体
+L318:   * 中文 – 繁體
+L319:   * 日本語
+L320:   * 한국어

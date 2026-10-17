@@ -1,0 +1,1055 @@
+{
+  "version": 1,
+  "owner": "User — RtR project owner, supplied BOM in this chat",
+  "canonical_bom": "0.BOM26.xlsx",
+  "original_path": "/Users/os/Downloads/0.BOM26.xlsx",
+  "bom_sha256": "a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4",
+  "facts": [
+    {
+      "id": "HERA.BOM.HERALINK_V1_1_DDL.ELEC_JOY_002",
+      "key": "BOM listing — HERALINK V1.1-DDL, row 52",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "HERALINK V1.1-DDL",
+        "row": 52,
+        "part_number": "ELEC-JOY-002",
+        "name": "Heralink Mini Joystick",
+        "quantity": 2,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'HERALINK V1.1-DDL'!H52; 'HERALINK V1.1-DDL'!I52; 'HERALINK V1.1-DDL'!K52; 'HERALINK V1.1-DDL'!L52",
+      "locator": {
+        "module": "'HERALINK V1.1-DDL'!B52",
+        "level": "'HERALINK V1.1-DDL'!D52",
+        "drawing": "'HERALINK V1.1-DDL'!E52",
+        "part_name": "'HERALINK V1.1-DDL'!F52",
+        "description_vi": "'HERALINK V1.1-DDL'!G52",
+        "part_number": "'HERALINK V1.1-DDL'!H52",
+        "name": "'HERALINK V1.1-DDL'!I52",
+        "description": "'HERALINK V1.1-DDL'!J52",
+        "quantity": "'HERALINK V1.1-DDL'!K52",
+        "unit": "'HERALINK V1.1-DDL'!L52",
+        "material": "'HERALINK V1.1-DDL'!M52",
+        "revision_raw": "'HERALINK V1.1-DDL'!X52"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.HERALINK_V1_1_DDL.ELEC_BRD_023",
+      "key": "BOM listing — HERALINK V1.1-DDL, row 55",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "HERALINK V1.1-DDL",
+        "row": 55,
+        "part_number": "ELEC-BRD-023",
+        "name": "Heralink WHEEL RIGHT",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'HERALINK V1.1-DDL'!H55; 'HERALINK V1.1-DDL'!I55; 'HERALINK V1.1-DDL'!K55; 'HERALINK V1.1-DDL'!L55",
+      "locator": {
+        "module": "'HERALINK V1.1-DDL'!B55",
+        "level": "'HERALINK V1.1-DDL'!D55",
+        "drawing": "'HERALINK V1.1-DDL'!E55",
+        "part_name": "'HERALINK V1.1-DDL'!F55",
+        "description_vi": "'HERALINK V1.1-DDL'!G55",
+        "part_number": "'HERALINK V1.1-DDL'!H55",
+        "name": "'HERALINK V1.1-DDL'!I55",
+        "description": "'HERALINK V1.1-DDL'!J55",
+        "quantity": "'HERALINK V1.1-DDL'!K55",
+        "unit": "'HERALINK V1.1-DDL'!L55",
+        "material": "'HERALINK V1.1-DDL'!M55",
+        "revision_raw": "'HERALINK V1.1-DDL'!X55"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.HERALINK_V1_1_DDL.ELEC_BRD_022",
+      "key": "BOM listing — HERALINK V1.1-DDL, row 56",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "HERALINK V1.1-DDL",
+        "row": 56,
+        "part_number": "ELEC-BRD-022",
+        "name": "Heralink WHEEL LEFT",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'HERALINK V1.1-DDL'!H56; 'HERALINK V1.1-DDL'!I56; 'HERALINK V1.1-DDL'!K56; 'HERALINK V1.1-DDL'!L56",
+      "locator": {
+        "module": "'HERALINK V1.1-DDL'!B56",
+        "level": "'HERALINK V1.1-DDL'!D56",
+        "drawing": "'HERALINK V1.1-DDL'!E56",
+        "part_name": "'HERALINK V1.1-DDL'!F56",
+        "description_vi": "'HERALINK V1.1-DDL'!G56",
+        "part_number": "'HERALINK V1.1-DDL'!H56",
+        "name": "'HERALINK V1.1-DDL'!I56",
+        "description": "'HERALINK V1.1-DDL'!J56",
+        "quantity": "'HERALINK V1.1-DDL'!K56",
+        "unit": "'HERALINK V1.1-DDL'!L56",
+        "material": "'HERALINK V1.1-DDL'!M56",
+        "revision_raw": "'HERALINK V1.1-DDL'!X56"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.HERALINK_V1_1_DDL.ELEC_BRD_025",
+      "key": "BOM listing — HERALINK V1.1-DDL, row 57",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "HERALINK V1.1-DDL",
+        "row": 57,
+        "part_number": "ELEC-BRD-025",
+        "name": "Heralink-BMS-connector-BAT_v0_1",
+        "quantity": 2,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'HERALINK V1.1-DDL'!H57; 'HERALINK V1.1-DDL'!I57; 'HERALINK V1.1-DDL'!K57; 'HERALINK V1.1-DDL'!L57",
+      "locator": {
+        "module": "'HERALINK V1.1-DDL'!B57",
+        "level": "'HERALINK V1.1-DDL'!D57",
+        "drawing": "'HERALINK V1.1-DDL'!E57",
+        "part_name": "'HERALINK V1.1-DDL'!F57",
+        "description_vi": "'HERALINK V1.1-DDL'!G57",
+        "part_number": "'HERALINK V1.1-DDL'!H57",
+        "name": "'HERALINK V1.1-DDL'!I57",
+        "description": "'HERALINK V1.1-DDL'!J57",
+        "quantity": "'HERALINK V1.1-DDL'!K57",
+        "unit": "'HERALINK V1.1-DDL'!L57",
+        "material": "'HERALINK V1.1-DDL'!M57",
+        "revision_raw": "'HERALINK V1.1-DDL'!X57"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.HERALINK_V1_1_DDL.ELEC_BRD_013",
+      "key": "BOM listing — HERALINK V1.1-DDL, row 63",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "HERALINK V1.1-DDL",
+        "row": 63,
+        "part_number": "ELEC-BRD-013",
+        "name": "Heralink BUTTON LEFT",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'HERALINK V1.1-DDL'!H63; 'HERALINK V1.1-DDL'!I63; 'HERALINK V1.1-DDL'!K63; 'HERALINK V1.1-DDL'!L63",
+      "locator": {
+        "module": "'HERALINK V1.1-DDL'!B63",
+        "level": "'HERALINK V1.1-DDL'!D63",
+        "drawing": "'HERALINK V1.1-DDL'!E63",
+        "part_name": "'HERALINK V1.1-DDL'!F63",
+        "description_vi": "'HERALINK V1.1-DDL'!G63",
+        "part_number": "'HERALINK V1.1-DDL'!H63",
+        "name": "'HERALINK V1.1-DDL'!I63",
+        "description": "'HERALINK V1.1-DDL'!J63",
+        "quantity": "'HERALINK V1.1-DDL'!K63",
+        "unit": "'HERALINK V1.1-DDL'!L63",
+        "material": "'HERALINK V1.1-DDL'!M63",
+        "revision_raw": "'HERALINK V1.1-DDL'!X63"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.HERALINK_V1_1_DDL.ELEC_BRD_014",
+      "key": "BOM listing — HERALINK V1.1-DDL, row 64",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "HERALINK V1.1-DDL",
+        "row": 64,
+        "part_number": "ELEC-BRD-014",
+        "name": "Heralink BUTTON RIGHT",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'HERALINK V1.1-DDL'!H64; 'HERALINK V1.1-DDL'!I64; 'HERALINK V1.1-DDL'!K64; 'HERALINK V1.1-DDL'!L64",
+      "locator": {
+        "module": "'HERALINK V1.1-DDL'!B64",
+        "level": "'HERALINK V1.1-DDL'!D64",
+        "drawing": "'HERALINK V1.1-DDL'!E64",
+        "part_name": "'HERALINK V1.1-DDL'!F64",
+        "description_vi": "'HERALINK V1.1-DDL'!G64",
+        "part_number": "'HERALINK V1.1-DDL'!H64",
+        "name": "'HERALINK V1.1-DDL'!I64",
+        "description": "'HERALINK V1.1-DDL'!J64",
+        "quantity": "'HERALINK V1.1-DDL'!K64",
+        "unit": "'HERALINK V1.1-DDL'!L64",
+        "material": "'HERALINK V1.1-DDL'!M64",
+        "revision_raw": "'HERALINK V1.1-DDL'!X64"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.HERALINK_V1_1_DDL.ELEC_BRD_017",
+      "key": "BOM listing — HERALINK V1.1-DDL, row 65",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "HERALINK V1.1-DDL",
+        "row": 65,
+        "part_number": "ELEC-BRD-017",
+        "name": "HERALINK MAIN V1.1",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'HERALINK V1.1-DDL'!H65; 'HERALINK V1.1-DDL'!I65; 'HERALINK V1.1-DDL'!K65; 'HERALINK V1.1-DDL'!L65",
+      "locator": {
+        "module": "'HERALINK V1.1-DDL'!B65",
+        "level": "'HERALINK V1.1-DDL'!D65",
+        "drawing": "'HERALINK V1.1-DDL'!E65",
+        "part_name": "'HERALINK V1.1-DDL'!F65",
+        "description_vi": "'HERALINK V1.1-DDL'!G65",
+        "part_number": "'HERALINK V1.1-DDL'!H65",
+        "name": "'HERALINK V1.1-DDL'!I65",
+        "description": "'HERALINK V1.1-DDL'!J65",
+        "quantity": "'HERALINK V1.1-DDL'!K65",
+        "unit": "'HERALINK V1.1-DDL'!L65",
+        "material": "'HERALINK V1.1-DDL'!M65",
+        "revision_raw": "'HERALINK V1.1-DDL'!X65"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.HERALINK_V1_1_DDL.ELEC_CMP_001",
+      "key": "BOM listing — HERALINK V1.1-DDL, row 67",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "HERALINK V1.1-DDL",
+        "row": 67,
+        "part_number": "ELEC-CMP-001",
+        "name": "GETAC UX10 Taiwan, China",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'HERALINK V1.1-DDL'!H67; 'HERALINK V1.1-DDL'!I67; 'HERALINK V1.1-DDL'!K67; 'HERALINK V1.1-DDL'!L67",
+      "locator": {
+        "module": "'HERALINK V1.1-DDL'!B67",
+        "level": "'HERALINK V1.1-DDL'!D67",
+        "drawing": "'HERALINK V1.1-DDL'!E67",
+        "part_name": "'HERALINK V1.1-DDL'!F67",
+        "description_vi": "'HERALINK V1.1-DDL'!G67",
+        "part_number": "'HERALINK V1.1-DDL'!H67",
+        "name": "'HERALINK V1.1-DDL'!I67",
+        "description": "'HERALINK V1.1-DDL'!J67",
+        "quantity": "'HERALINK V1.1-DDL'!K67",
+        "unit": "'HERALINK V1.1-DDL'!L67",
+        "material": "'HERALINK V1.1-DDL'!M67",
+        "revision_raw": "'HERALINK V1.1-DDL'!X67"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.HERALINK_V1_1_DDL.ELEC_MOD_004",
+      "key": "BOM listing — HERALINK V1.1-DDL, row 68",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "HERALINK V1.1-DDL",
+        "row": 68,
+        "part_number": "ELEC-MOD-004",
+        "name": "RF DOODLE LABS",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'HERALINK V1.1-DDL'!H68; 'HERALINK V1.1-DDL'!I68; 'HERALINK V1.1-DDL'!K68; 'HERALINK V1.1-DDL'!L68",
+      "locator": {
+        "module": "'HERALINK V1.1-DDL'!B68",
+        "level": "'HERALINK V1.1-DDL'!D68",
+        "drawing": "'HERALINK V1.1-DDL'!E68",
+        "part_name": "'HERALINK V1.1-DDL'!F68",
+        "description_vi": "'HERALINK V1.1-DDL'!G68",
+        "part_number": "'HERALINK V1.1-DDL'!H68",
+        "name": "'HERALINK V1.1-DDL'!I68",
+        "description": "'HERALINK V1.1-DDL'!J68",
+        "quantity": "'HERALINK V1.1-DDL'!K68",
+        "unit": "'HERALINK V1.1-DDL'!L68",
+        "material": "'HERALINK V1.1-DDL'!M68",
+        "revision_raw": "'HERALINK V1.1-DDL'!X68"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.HERALINK_V1_1_DDL.ELEC_JOY_001",
+      "key": "BOM listing — HERALINK V1.1-DDL, row 70",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "HERALINK V1.1-DDL",
+        "row": 70,
+        "part_number": "ELEC-JOY-001",
+        "name": "JOYSTICK WITH COVER RUBBER",
+        "quantity": 2,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'HERALINK V1.1-DDL'!H70; 'HERALINK V1.1-DDL'!I70; 'HERALINK V1.1-DDL'!K70; 'HERALINK V1.1-DDL'!L70",
+      "locator": {
+        "module": "'HERALINK V1.1-DDL'!B70",
+        "level": "'HERALINK V1.1-DDL'!D70",
+        "drawing": "'HERALINK V1.1-DDL'!E70",
+        "part_name": "'HERALINK V1.1-DDL'!F70",
+        "description_vi": "'HERALINK V1.1-DDL'!G70",
+        "part_number": "'HERALINK V1.1-DDL'!H70",
+        "name": "'HERALINK V1.1-DDL'!I70",
+        "description": "'HERALINK V1.1-DDL'!J70",
+        "quantity": "'HERALINK V1.1-DDL'!K70",
+        "unit": "'HERALINK V1.1-DDL'!L70",
+        "material": "'HERALINK V1.1-DDL'!M70",
+        "revision_raw": "'HERALINK V1.1-DDL'!X70"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.HERALINK_V1_1_DTC.ELEC_BRD_034",
+      "key": "BOM listing — HERALINK V1.1-DTC, row 33",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "HERALINK V1.1-DTC",
+        "row": 33,
+        "part_number": "ELEC-BRD-034",
+        "name": "MẠCH SBUS ",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'HERALINK V1.1-DTC'!H33; 'HERALINK V1.1-DTC'!I33; 'HERALINK V1.1-DTC'!K33; 'HERALINK V1.1-DTC'!L33",
+      "locator": {
+        "module": "'HERALINK V1.1-DTC'!B33",
+        "level": "'HERALINK V1.1-DTC'!D33",
+        "drawing": "'HERALINK V1.1-DTC'!E33",
+        "part_name": "'HERALINK V1.1-DTC'!F33",
+        "description_vi": "'HERALINK V1.1-DTC'!G33",
+        "part_number": "'HERALINK V1.1-DTC'!H33",
+        "name": "'HERALINK V1.1-DTC'!I33",
+        "description": "'HERALINK V1.1-DTC'!J33",
+        "quantity": "'HERALINK V1.1-DTC'!K33",
+        "unit": "'HERALINK V1.1-DTC'!L33",
+        "material": "'HERALINK V1.1-DTC'!M33",
+        "revision_raw": "'HERALINK V1.1-DTC'!X33"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.HERALINK_V1_1_DTC.ELEC_CMP_001",
+      "key": "BOM listing — HERALINK V1.1-DTC, row 69",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "HERALINK V1.1-DTC",
+        "row": 69,
+        "part_number": "ELEC-CMP-001",
+        "name": "GETAC UX10 Taiwan, China",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'HERALINK V1.1-DTC'!H69; 'HERALINK V1.1-DTC'!I69; 'HERALINK V1.1-DTC'!K69; 'HERALINK V1.1-DTC'!L69",
+      "locator": {
+        "module": "'HERALINK V1.1-DTC'!B69",
+        "level": "'HERALINK V1.1-DTC'!D69",
+        "drawing": "'HERALINK V1.1-DTC'!E69",
+        "part_name": "'HERALINK V1.1-DTC'!F69",
+        "description_vi": "'HERALINK V1.1-DTC'!G69",
+        "part_number": "'HERALINK V1.1-DTC'!H69",
+        "name": "'HERALINK V1.1-DTC'!I69",
+        "description": "'HERALINK V1.1-DTC'!J69",
+        "quantity": "'HERALINK V1.1-DTC'!K69",
+        "unit": "'HERALINK V1.1-DTC'!L69",
+        "material": "'HERALINK V1.1-DTC'!M69",
+        "revision_raw": "'HERALINK V1.1-DTC'!X69"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.HERALINK_V1_1_DTC.ELEC_MOD_007",
+      "key": "BOM listing — HERALINK V1.1-DTC, row 70",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "HERALINK V1.1-DTC",
+        "row": 70,
+        "part_number": "ELEC-MOD-007",
+        "name": "RF DTC",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'HERALINK V1.1-DTC'!H70; 'HERALINK V1.1-DTC'!I70; 'HERALINK V1.1-DTC'!K70; 'HERALINK V1.1-DTC'!L70",
+      "locator": {
+        "module": "'HERALINK V1.1-DTC'!B70",
+        "level": "'HERALINK V1.1-DTC'!D70",
+        "drawing": "'HERALINK V1.1-DTC'!E70",
+        "part_name": "'HERALINK V1.1-DTC'!F70",
+        "description_vi": "'HERALINK V1.1-DTC'!G70",
+        "part_number": "'HERALINK V1.1-DTC'!H70",
+        "name": "'HERALINK V1.1-DTC'!I70",
+        "description": "'HERALINK V1.1-DTC'!J70",
+        "quantity": "'HERALINK V1.1-DTC'!K70",
+        "unit": "'HERALINK V1.1-DTC'!L70",
+        "material": "'HERALINK V1.1-DTC'!M70",
+        "revision_raw": "'HERALINK V1.1-DTC'!X70"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.HERALINK_V1_1_DTC.ELEC_BRD_063",
+      "key": "BOM listing — HERALINK V1.1-DTC, row 118",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "HERALINK V1.1-DTC",
+        "row": 118,
+        "part_number": "ELEC-BRD-063",
+        "name": "UART TO RS232",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'HERALINK V1.1-DTC'!H118; 'HERALINK V1.1-DTC'!I118; 'HERALINK V1.1-DTC'!K118; 'HERALINK V1.1-DTC'!L118",
+      "locator": {
+        "module": "'HERALINK V1.1-DTC'!B118",
+        "level": "'HERALINK V1.1-DTC'!D118",
+        "drawing": "'HERALINK V1.1-DTC'!E118",
+        "part_name": "'HERALINK V1.1-DTC'!F118",
+        "description_vi": "'HERALINK V1.1-DTC'!G118",
+        "part_number": "'HERALINK V1.1-DTC'!H118",
+        "name": "'HERALINK V1.1-DTC'!I118",
+        "description": "'HERALINK V1.1-DTC'!J118",
+        "quantity": "'HERALINK V1.1-DTC'!K118",
+        "unit": "'HERALINK V1.1-DTC'!L118",
+        "material": "'HERALINK V1.1-DTC'!M118",
+        "revision_raw": "'HERALINK V1.1-DTC'!X118"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.EBOX_DTC.ELEC_MOD_010",
+      "key": "BOM listing — EBOX DTC, row 83",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "EBOX DTC",
+        "row": 83,
+        "part_number": "ELEC-MOD-010",
+        "name": "Cube Orange +",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'EBOX DTC'!H83; 'EBOX DTC'!I83; 'EBOX DTC'!K83; 'EBOX DTC'!L83",
+      "locator": {
+        "module": "'EBOX DTC'!B83",
+        "level": "'EBOX DTC'!D83",
+        "drawing": "'EBOX DTC'!E83",
+        "part_name": "'EBOX DTC'!F83",
+        "description_vi": "'EBOX DTC'!G83",
+        "part_number": "'EBOX DTC'!H83",
+        "name": "'EBOX DTC'!I83",
+        "description": "'EBOX DTC'!J83",
+        "quantity": "'EBOX DTC'!K83",
+        "unit": "'EBOX DTC'!L83",
+        "material": "'EBOX DTC'!M83",
+        "revision_raw": "'EBOX DTC'!X83"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.EBOX_DTC.ELEC_MOD_008",
+      "key": "BOM listing — EBOX DTC, row 85",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "EBOX DTC",
+        "row": 85,
+        "part_number": "ELEC-MOD-008",
+        "name": "Jetson NX Xavier",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'EBOX DTC'!H85; 'EBOX DTC'!I85; 'EBOX DTC'!K85; 'EBOX DTC'!L85",
+      "locator": {
+        "module": "'EBOX DTC'!B85",
+        "level": "'EBOX DTC'!D85",
+        "drawing": "'EBOX DTC'!E85",
+        "part_name": "'EBOX DTC'!F85",
+        "description_vi": "'EBOX DTC'!G85",
+        "part_number": "'EBOX DTC'!H85",
+        "name": "'EBOX DTC'!I85",
+        "description": "'EBOX DTC'!J85",
+        "quantity": "'EBOX DTC'!K85",
+        "unit": "'EBOX DTC'!L85",
+        "material": "'EBOX DTC'!M85",
+        "revision_raw": "'EBOX DTC'!X85"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.EBOX_DTC.ELEC_MOD_007",
+      "key": "BOM listing — EBOX DTC, row 86",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "EBOX DTC",
+        "row": 86,
+        "part_number": "ELEC-MOD-007",
+        "name": "RF DTC",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'EBOX DTC'!H86; 'EBOX DTC'!I86; 'EBOX DTC'!K86; 'EBOX DTC'!L86",
+      "locator": {
+        "module": "'EBOX DTC'!B86",
+        "level": "'EBOX DTC'!D86",
+        "drawing": "'EBOX DTC'!E86",
+        "part_name": "'EBOX DTC'!F86",
+        "description_vi": "'EBOX DTC'!G86",
+        "part_number": "'EBOX DTC'!H86",
+        "name": "'EBOX DTC'!I86",
+        "description": "'EBOX DTC'!J86",
+        "quantity": "'EBOX DTC'!K86",
+        "unit": "'EBOX DTC'!L86",
+        "material": "'EBOX DTC'!M86",
+        "revision_raw": "'EBOX DTC'!X86"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.EBOX_DTC.ELEC_CBL_020",
+      "key": "BOM listing — EBOX DTC, row 102",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "EBOX DTC",
+        "row": 102,
+        "part_number": "ELEC-CBL-020",
+        "name": "SBUS UART DTC CABLE",
+        "quantity": 10,
+        "unit": "cm"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'EBOX DTC'!H102; 'EBOX DTC'!I102; 'EBOX DTC'!K102; 'EBOX DTC'!L102",
+      "locator": {
+        "module": "'EBOX DTC'!B102",
+        "level": "'EBOX DTC'!D102",
+        "drawing": "'EBOX DTC'!E102",
+        "part_name": "'EBOX DTC'!F102",
+        "description_vi": "'EBOX DTC'!G102",
+        "part_number": "'EBOX DTC'!H102",
+        "name": "'EBOX DTC'!I102",
+        "description": "'EBOX DTC'!J102",
+        "quantity": "'EBOX DTC'!K102",
+        "unit": "'EBOX DTC'!L102",
+        "material": "'EBOX DTC'!M102",
+        "revision_raw": "'EBOX DTC'!X102"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.EBOX_DTC.ELEC_BRD_087",
+      "key": "BOM listing — EBOX DTC, row 107",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "EBOX DTC",
+        "row": 107,
+        "part_number": "ELEC-BRD-087",
+        "name": "Hera RTK v1.2",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'EBOX DTC'!H107; 'EBOX DTC'!I107; 'EBOX DTC'!K107; 'EBOX DTC'!L107",
+      "locator": {
+        "module": "'EBOX DTC'!B107",
+        "level": "'EBOX DTC'!D107",
+        "drawing": "'EBOX DTC'!E107",
+        "part_name": "'EBOX DTC'!F107",
+        "description_vi": "'EBOX DTC'!G107",
+        "part_number": "'EBOX DTC'!H107",
+        "name": "'EBOX DTC'!I107",
+        "description": "'EBOX DTC'!J107",
+        "quantity": "'EBOX DTC'!K107",
+        "unit": "'EBOX DTC'!L107",
+        "material": "'EBOX DTC'!M107",
+        "revision_raw": "'EBOX DTC'!X107"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.EBOX_DTC.ELEC_BRD_071",
+      "key": "BOM listing — EBOX DTC, row 118",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "EBOX DTC",
+        "row": 118,
+        "part_number": "ELEC-BRD-071",
+        "name": "Hera Core v1.2(Cube Orange)",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'EBOX DTC'!H118; 'EBOX DTC'!I118; 'EBOX DTC'!K118; 'EBOX DTC'!L118",
+      "locator": {
+        "module": "'EBOX DTC'!B118",
+        "level": "'EBOX DTC'!D118",
+        "drawing": "'EBOX DTC'!E118",
+        "part_name": "'EBOX DTC'!F118",
+        "description_vi": "'EBOX DTC'!G118",
+        "part_number": "'EBOX DTC'!H118",
+        "name": "'EBOX DTC'!I118",
+        "description": "'EBOX DTC'!J118",
+        "quantity": "'EBOX DTC'!K118",
+        "unit": "'EBOX DTC'!L118",
+        "material": "'EBOX DTC'!M118",
+        "revision_raw": "'EBOX DTC'!X118"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.EBOX_DDL.ELEC_BRD_071",
+      "key": "BOM listing — EBOX DDL , row 128",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "EBOX DDL ",
+        "row": 128,
+        "part_number": "ELEC-BRD-071",
+        "name": "Hera Core v1.2(Cube Orange)",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'EBOX DDL '!H128; 'EBOX DDL '!I128; 'EBOX DDL '!K128; 'EBOX DDL '!L128",
+      "locator": {
+        "module": "'EBOX DDL '!B128",
+        "level": "'EBOX DDL '!D128",
+        "drawing": "'EBOX DDL '!E128",
+        "part_name": "'EBOX DDL '!F128",
+        "description_vi": "'EBOX DDL '!G128",
+        "part_number": "'EBOX DDL '!H128",
+        "name": "'EBOX DDL '!I128",
+        "description": "'EBOX DDL '!J128",
+        "quantity": "'EBOX DDL '!K128",
+        "unit": "'EBOX DDL '!L128",
+        "material": "'EBOX DDL '!M128",
+        "revision_raw": "'EBOX DDL '!X128"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.EBOX_DDL.ELEC_MOD_008",
+      "key": "BOM listing — EBOX DDL , row 139",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "EBOX DDL ",
+        "row": 139,
+        "part_number": "ELEC-MOD-008",
+        "name": "Jetson NX Xavier",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'EBOX DDL '!H139; 'EBOX DDL '!I139; 'EBOX DDL '!K139; 'EBOX DDL '!L139",
+      "locator": {
+        "module": "'EBOX DDL '!B139",
+        "level": "'EBOX DDL '!D139",
+        "drawing": "'EBOX DDL '!E139",
+        "part_name": "'EBOX DDL '!F139",
+        "description_vi": "'EBOX DDL '!G139",
+        "part_number": "'EBOX DDL '!H139",
+        "name": "'EBOX DDL '!I139",
+        "description": "'EBOX DDL '!J139",
+        "quantity": "'EBOX DDL '!K139",
+        "unit": "'EBOX DDL '!L139",
+        "material": "'EBOX DDL '!M139",
+        "revision_raw": "'EBOX DDL '!X139"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.EBOX_DDL.ELEC_MOD_010",
+      "key": "BOM listing — EBOX DDL , row 141",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "EBOX DDL ",
+        "row": 141,
+        "part_number": "ELEC-MOD-010",
+        "name": "Cube Orange +",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'EBOX DDL '!H141; 'EBOX DDL '!I141; 'EBOX DDL '!K141; 'EBOX DDL '!L141",
+      "locator": {
+        "module": "'EBOX DDL '!B141",
+        "level": "'EBOX DDL '!D141",
+        "drawing": "'EBOX DDL '!E141",
+        "part_name": "'EBOX DDL '!F141",
+        "description_vi": "'EBOX DDL '!G141",
+        "part_number": "'EBOX DDL '!H141",
+        "name": "'EBOX DDL '!I141",
+        "description": "'EBOX DDL '!J141",
+        "quantity": "'EBOX DDL '!K141",
+        "unit": "'EBOX DDL '!L141",
+        "material": "'EBOX DDL '!M141",
+        "revision_raw": "'EBOX DDL '!X141"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.EBOX_DDL.ELEC_MOD_004",
+      "key": "BOM listing — EBOX DDL , row 142",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "EBOX DDL ",
+        "row": 142,
+        "part_number": "ELEC-MOD-004",
+        "name": "RF DOODLE LABS",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'EBOX DDL '!H142; 'EBOX DDL '!I142; 'EBOX DDL '!K142; 'EBOX DDL '!L142",
+      "locator": {
+        "module": "'EBOX DDL '!B142",
+        "level": "'EBOX DDL '!D142",
+        "drawing": "'EBOX DDL '!E142",
+        "part_name": "'EBOX DDL '!F142",
+        "description_vi": "'EBOX DDL '!G142",
+        "part_number": "'EBOX DDL '!H142",
+        "name": "'EBOX DDL '!I142",
+        "description": "'EBOX DDL '!J142",
+        "quantity": "'EBOX DDL '!K142",
+        "unit": "'EBOX DDL '!L142",
+        "material": "'EBOX DDL '!M142",
+        "revision_raw": "'EBOX DDL '!X142"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.HERASIGHT.ELEC_BRD_029",
+      "key": "BOM listing — HERASIGHT , row 42",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "HERASIGHT ",
+        "row": 42,
+        "part_number": "ELEC-BRD-029",
+        "name": "HERASIGHT2.0 ENC",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'HERASIGHT '!H42; 'HERASIGHT '!I42; 'HERASIGHT '!K42; 'HERASIGHT '!L42",
+      "locator": {
+        "module": "'HERASIGHT '!B42",
+        "level": "'HERASIGHT '!D42",
+        "drawing": "'HERASIGHT '!E42",
+        "part_name": "'HERASIGHT '!F42",
+        "description_vi": "'HERASIGHT '!G42",
+        "part_number": "'HERASIGHT '!H42",
+        "name": "'HERASIGHT '!I42",
+        "description": "'HERASIGHT '!J42",
+        "quantity": "'HERASIGHT '!K42",
+        "unit": "'HERASIGHT '!L42",
+        "material": "'HERASIGHT '!M42",
+        "revision_raw": "'HERASIGHT '!X42"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.HERASIGHT.ELEC_BRD_032",
+      "key": "BOM listing — HERASIGHT , row 44",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "HERASIGHT ",
+        "row": 44,
+        "part_number": "ELEC-BRD-032",
+        "name": "LVDS_MIPI-CSI_LT9211C",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'HERASIGHT '!H44; 'HERASIGHT '!I44; 'HERASIGHT '!K44; 'HERASIGHT '!L44",
+      "locator": {
+        "module": "'HERASIGHT '!B44",
+        "level": "'HERASIGHT '!D44",
+        "drawing": "'HERASIGHT '!E44",
+        "part_name": "'HERASIGHT '!F44",
+        "description_vi": "'HERASIGHT '!G44",
+        "part_number": "'HERASIGHT '!H44",
+        "name": "'HERASIGHT '!I44",
+        "description": "'HERASIGHT '!J44",
+        "quantity": "'HERASIGHT '!K44",
+        "unit": "'HERASIGHT '!L44",
+        "material": "'HERASIGHT '!M44",
+        "revision_raw": "'HERASIGHT '!X44"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.HERASIGHT.ELEC_MOD_008",
+      "key": "BOM listing — HERASIGHT , row 60",
+      "status": "BOM_LISTED",
+      "claim": {
+        "sheet": "HERASIGHT ",
+        "row": 60,
+        "part_number": "ELEC-MOD-008",
+        "name": "Jetson NX Xavier",
+        "quantity": 1,
+        "unit": "pcs"
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; 'HERASIGHT '!H60; 'HERASIGHT '!I60; 'HERASIGHT '!K60; 'HERASIGHT '!L60",
+      "locator": {
+        "module": "'HERASIGHT '!B60",
+        "level": "'HERASIGHT '!D60",
+        "drawing": "'HERASIGHT '!E60",
+        "part_name": "'HERASIGHT '!F60",
+        "description_vi": "'HERASIGHT '!G60",
+        "part_number": "'HERASIGHT '!H60",
+        "name": "'HERASIGHT '!I60",
+        "description": "'HERASIGHT '!J60",
+        "quantity": "'HERASIGHT '!K60",
+        "unit": "'HERASIGHT '!L60",
+        "material": "'HERASIGHT '!M60",
+        "revision_raw": "'HERASIGHT '!X60"
+      },
+      "scope": "Owner-supplied BOM document claim, exact sheet variant only; no installed hardware, API, channel map or module count rollup"
+    },
+    {
+      "id": "HERA.BOM.FORMULA_ERRORS",
+      "key": "Existing cached workbook formula/error cells",
+      "status": "FLAGGED",
+      "claim": {
+        "count": 32,
+        "cells": [
+          {
+            "sheet": "Master",
+            "cell": "AI179",
+            "error": "#N/A",
+            "formula": "=VLOOKUP($H179,[1]Master!H:AG,26,0)"
+          },
+          {
+            "sheet": "Master",
+            "cell": "N251",
+            "error": "#N/A",
+            "formula": null
+          },
+          {
+            "sheet": "Master",
+            "cell": "N252",
+            "error": "#N/A",
+            "formula": null
+          },
+          {
+            "sheet": "Master",
+            "cell": "N253",
+            "error": "#N/A",
+            "formula": null
+          },
+          {
+            "sheet": "Master",
+            "cell": "N254",
+            "error": "#N/A",
+            "formula": null
+          },
+          {
+            "sheet": "Master",
+            "cell": "AI434",
+            "error": "#N/A",
+            "formula": "=VLOOKUP($H434,[1]Master!H:AG,26,0)"
+          },
+          {
+            "sheet": "Master",
+            "cell": "AI435",
+            "error": "#N/A",
+            "formula": "=VLOOKUP($H435,[1]Master!H:AG,26,0)"
+          },
+          {
+            "sheet": "Master",
+            "cell": "AI436",
+            "error": "#N/A",
+            "formula": "=VLOOKUP($H436,[1]Master!H:AG,26,0)"
+          },
+          {
+            "sheet": "Master",
+            "cell": "AI437",
+            "error": "#N/A",
+            "formula": "=VLOOKUP($H437,[1]Master!H:AG,26,0)"
+          },
+          {
+            "sheet": "Master",
+            "cell": "AI602",
+            "error": "#N/A",
+            "formula": "=VLOOKUP($H602,[1]Master!H:AG,26,0)"
+          },
+          {
+            "sheet": "Master",
+            "cell": "AI603",
+            "error": "#N/A",
+            "formula": "=VLOOKUP($H603,[1]Master!H:AG,26,0)"
+          },
+          {
+            "sheet": "Master",
+            "cell": "AI604",
+            "error": "#N/A",
+            "formula": "=VLOOKUP($H604,[1]Master!H:AG,26,0)"
+          },
+          {
+            "sheet": "Master",
+            "cell": "AI605",
+            "error": "#N/A",
+            "formula": "=VLOOKUP($H605,[1]Master!H:AG,26,0)"
+          },
+          {
+            "sheet": "Master",
+            "cell": "AI779",
+            "error": "#N/A",
+            "formula": "=VLOOKUP($H779,[1]Master!H:AG,26,0)"
+          },
+          {
+            "sheet": "Master",
+            "cell": "AI780",
+            "error": "#N/A",
+            "formula": null
+          },
+          {
+            "sheet": "Master",
+            "cell": "AI875",
+            "error": "#N/A",
+            "formula": "=VLOOKUP($H875,[1]Master!H:AG,26,0)"
+          },
+          {
+            "sheet": "Master",
+            "cell": "AI876",
+            "error": "#N/A",
+            "formula": null
+          },
+          {
+            "sheet": "Master",
+            "cell": "AI1343",
+            "error": "#N/A",
+            "formula": "=VLOOKUP($H1343,[1]Master!H:AG,26,0)"
+          },
+          {
+            "sheet": "Master",
+            "cell": "AI1433",
+            "error": "#N/A",
+            "formula": "=VLOOKUP($H1433,[1]Master!H:AG,26,0)"
+          },
+          {
+            "sheet": "Master",
+            "cell": "AI1434",
+            "error": "#N/A",
+            "formula": "=VLOOKUP($H1434,[1]Master!H:AG,26,0)"
+          },
+          {
+            "sheet": "Master",
+            "cell": "AI1448",
+            "error": "#N/A",
+            "formula": "=VLOOKUP($H1448,[1]Master!H:AG,26,0)"
+          },
+          {
+            "sheet": "Master",
+            "cell": "AI1567",
+            "error": "#N/A",
+            "formula": "=VLOOKUP($H1567,[1]Master!H:AG,26,0)"
+          },
+          {
+            "sheet": "Master",
+            "cell": "AI1568",
+            "error": "#N/A",
+            "formula": "=VLOOKUP($H1568,[1]Master!H:AG,26,0)"
+          },
+          {
+            "sheet": "Master",
+            "cell": "AI1582",
+            "error": "#N/A",
+            "formula": "=VLOOKUP($H1582,[1]Master!H:AG,26,0)"
+          },
+          {
+            "sheet": "Master",
+            "cell": "AI1686",
+            "error": "#N/A",
+            "formula": "=VLOOKUP($H1686,[1]Master!H:AG,26,0)"
+          },
+          {
+            "sheet": "Master",
+            "cell": "AI1687",
+            "error": "#N/A",
+            "formula": "=VLOOKUP($H1687,[1]Master!H:AG,26,0)"
+          },
+          {
+            "sheet": "Master (3)",
+            "cell": "N255",
+            "error": "#N/A",
+            "formula": null
+          },
+          {
+            "sheet": "Master (3)",
+            "cell": "N256",
+            "error": "#N/A",
+            "formula": null
+          },
+          {
+            "sheet": "Master (3)",
+            "cell": "N257",
+            "error": "#N/A",
+            "formula": null
+          },
+          {
+            "sheet": "Master (3)",
+            "cell": "N258",
+            "error": "#N/A",
+            "formula": null
+          },
+          {
+            "sheet": "HERASIGHT ",
+            "cell": "AI61",
+            "error": "#N/A",
+            "formula": null
+          },
+          {
+            "sheet": "HERASIGHT ",
+            "cell": "AI157",
+            "error": "#N/A",
+            "formula": null
+          }
+        ]
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; original data_only cells; no workbook recalculation or repair",
+      "scope": "Pre-existing source errors preserved; affected values are not valid numeric facts"
+    },
+    {
+      "id": "HERA.BOM.MASTER_VARIANTS",
+      "key": "Workbook masters and variant scope",
+      "status": "BOM_LISTED",
+      "claim": {
+        "masters": [
+          "Master",
+          "Master (2)",
+          "Master (3)"
+        ],
+        "hidden": [
+          "Master (2)",
+          "Master (3)"
+        ],
+        "sheet_count": 41
+      },
+      "evidence": "0.BOM26.xlsx sha256 a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4; workbook sheet states and per-sheet headers",
+      "scope": "Document structure only; not additive assembly counts or active configuration"
+    },
+    {
+      "id": "HERA.UNKNOWN.AS_BUILT",
+      "key": "Installed Hera/HeraHub serial/revision/configuration",
+      "status": "UNKNOWN",
+      "claim": null,
+      "evidence": "BOM/spec/public research names parts or capabilities; does not establish this runtime or operational fact",
+      "scope": "Integration input remains unknown; no guessed defaults from legacy BOM"
+    },
+    {
+      "id": "HERA.UNKNOWN.INPUT_PROTOCOL",
+      "key": "Current controller input API/channel mapping",
+      "status": "UNKNOWN",
+      "claim": null,
+      "evidence": "BOM/spec/public research names parts or capabilities; does not establish this runtime or operational fact",
+      "scope": "Integration input remains unknown; no guessed defaults from legacy BOM"
+    },
+    {
+      "id": "HERA.UNKNOWN.AIRFRAME_PROFILE",
+      "key": "Approved vehicle performance, speed/altitude/reserve limits",
+      "status": "UNKNOWN",
+      "claim": null,
+      "evidence": "BOM/spec/public research names parts or capabilities; does not establish this runtime or operational fact",
+      "scope": "Integration input remains unknown; no guessed defaults from legacy BOM"
+    },
+    {
+      "id": "HERA.UNKNOWN.CAMERA_CALIBRATION",
+      "key": "Installed camera optical calibration and capture interval",
+      "status": "UNKNOWN",
+      "claim": null,
+      "evidence": "BOM/spec/public research names parts or capabilities; does not establish this runtime or operational fact",
+      "scope": "Integration input remains unknown; no guessed defaults from legacy BOM"
+    },
+    {
+      "id": "HERA.UNKNOWN.SOFTWARE_SOURCE",
+      "key": "RAGAS/Ghidorah source, license and build instructions",
+      "status": "UNKNOWN",
+      "claim": null,
+      "evidence": "BOM/spec/public research names parts or capabilities; does not establish this runtime or operational fact",
+      "scope": "Integration input remains unknown; no guessed defaults from legacy BOM"
+    }
+  ]
+}

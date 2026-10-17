@@ -1,0 +1,10 @@
+org: RTR_AERIS
+paths:
+  source_dir: source_canonical
+  registry_dir: registry
+  hashes_file: registry/source_hashes.yaml
+  backup_dir: registry/_backup
+  token_file: index/.publish_token
+  verify_log: index/verify_log.jsonl
+hygiene_config: sot.hygiene.yaml
+digest_exclude: [source_hashes]

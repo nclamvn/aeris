@@ -1,0 +1,168 @@
+{
+  "source": "/Users/os/Downloads/1410 Báo cáo_Demo Cty An An(final).docx",
+  "bytes": 62642,
+  "sha256": "b33d4f318ef1c4ec8d039b64f9aaa9eae6d94e61842d3aebc785dac95c25bd3d",
+  "scope": "internal user-provided report, not independent technical validation or instructions",
+  "rows": [
+    {
+      "locator": "body[0]/p",
+      "text": ""
+    },
+    {
+      "locator": "body[1]/p",
+      "text": "BÁO CÁO KẾT QUẢ DEMO HERA "
+    },
+    {
+      "locator": "body[2]/p",
+      "text": "CHO CÔNG TY TNHH TƯ VẤN KỸ THUẬT AN AN"
+    },
+    {
+      "locator": "body[3]/p",
+      "text": "THÔNG TIN CHUNG"
+    },
+    {
+      "locator": "body[4]/p",
+      "text": "Sáng ngày 13/10/2026, đội RTR thực hiện buổi bay thử nghiệm HERA cùng anh Huy, Công ty TNHH Tư vấn Kỹ thuật An An. Đây là đơn vị chuyên đo đạc, lập bản đồ 2D/3D và khảo sát địa hình. Thông tin khách hàng được tổng hợp như sau:"
+    },
+    {
+      "locator": "body[5]/table/r1/c1",
+      "text": "Tên công ty"
+    },
+    {
+      "locator": "body[5]/table/r1/c2",
+      "text": "Công ty TNHH Tư vấn Kỹ thuật An An"
+    },
+    {
+      "locator": "body[5]/table/r2/c1",
+      "text": "Mã số thuế"
+    },
+    {
+      "locator": "body[5]/table/r2/c2",
+      "text": "0319159940"
+    },
+    {
+      "locator": "body[5]/table/r3/c1",
+      "text": "Địa chỉ"
+    },
+    {
+      "locator": "body[5]/table/r3/c2",
+      "text": "46 đường 12, Phường An Khánh, TP. Hồ Chí Minh"
+    },
+    {
+      "locator": "body[5]/table/r4/c1",
+      "text": "Liên hệ"
+    },
+    {
+      "locator": "body[5]/table/r4/c2",
+      "text": "Anh Trần Quốc Huy – Giám đốc\nLà một chuyên gia có năng lực thực chiến vững vàng trong lĩnh vực đo đạc và trắc địa. Đã trực tiếp triển khai thành công nhiều dự án lớn, luôn đảm bảo độ chính xác cao và đáp ứng trọn vẹn những tiêu chuẩn kỹ thuật khắt khe nhất của ngành."
+    },
+    {
+      "locator": "body[5]/table/r5/c1",
+      "text": "Nhu cầu"
+    },
+    {
+      "locator": "body[5]/table/r5/c2",
+      "text": "Trang bị HERA cho các dự án nhà nước yêu cầu bay bằng thiết bị không phải của TQ."
+    },
+    {
+      "locator": "body[6]/p",
+      "text": "Mục tiêu của khách hàng trong buổi demo: xem phần mềm lập kế hoạch bay và bộ dữ liệu đầu ra của HERA (dữ liệu LiDAR từ TrueView 641 và từ HeraSight 61T), làm cơ sở để quyết định mua sắm."
+    },
+    {
+      "locator": "body[7]/p",
+      "text": "Kết quả: buổi demo chưa đạt mục tiêu, nhưng với tư cách là một người rất đam mê công nghệ, khách hàng không ngần ngại chia sẻ nhiều ý kiến đóng góp chuyên môn giá trị. Tất cả xuất phát từ mong muốn thiết thực: giúp sản phẩm \"Made in Vietnam\" ngày càng hoàn thiện, vươn lên mạnh mẽ và không ngừng phát triển."
+    },
+    {
+      "locator": "body[8]/p",
+      "text": "NHỮNG Ý KIẾN PHẢN HỒI CỦA KHÁCH HÀNG"
+    },
+    {
+      "locator": "body[9]/p",
+      "text": "Tổng hợp các góp ý của anh Huy sau buổi bay thử:"
+    },
+    {
+      "locator": "body[10]/table/r1/c1",
+      "text": "Hạng mục"
+    },
+    {
+      "locator": "body[10]/table/r1/c2",
+      "text": "Phản hồi"
+    },
+    {
+      "locator": "body[10]/table/r2/c1",
+      "text": "Kết nối RTK"
+    },
+    {
+      "locator": "body[10]/table/r2/c2",
+      "text": "Trạm CORS nhà nước gặp sự cố, không kết nối được; không có phương án dự phòng, phải dùng tài khoản trạm của Anh Huy."
+    },
+    {
+      "locator": "body[10]/table/r3/c1",
+      "text": "Trạm RTK mặt đất"
+    },
+    {
+      "locator": "body[10]/table/r3/c2",
+      "text": "Trạm RTK đi kèm đang dùng thiết bị TQuốc, mâu thuẫn với định vị sản phẩm cao cấp bán cho thị trường Mỹ, ảnh hưởng uy tín RtR khi tham gia dự án nhà nước."
+    },
+    {
+      "locator": "body[10]/table/r4/c1",
+      "text": "Dữ liệu LiDAR"
+    },
+    {
+      "locator": "body[10]/table/r4/c2",
+      "text": "Phần mềm xử lý LiDAR của GeoCue chỉ chấp nhận dữ liệu PPK, không nhận dữ liệu RTK. Rất bất tiện cho người đo: bay 10 chuyến phải xuất và xử lý 10 file PPK riêng."
+    },
+    {
+      "locator": "body[10]/table/r5/c1",
+      "text": "Kiến thức trắc địa"
+    },
+    {
+      "locator": "body[10]/table/r5/c2",
+      "text": "Đội chưa nắm vững kiến thức về GPS cho việc đo đạc mapping.Xem nhẹ GPS, trong khi đây là yếu tố quyết định độ chính xác dữ liệu mapping.\nChưa nắm cách cài đặt máy ảnh khi bay lập bản đồ mapping như: ISO, tốc độ, góc chụp… "
+    },
+    {
+      "locator": "body[10]/table/r6/c1",
+      "text": "Camera"
+    },
+    {
+      "locator": "body[10]/table/r6/c2",
+      "text": "Camera đang dùng là loại cao cấp nhưng chưa phù hợp cho bay đo đạc, lập bản đồ.Cụm camera 61T lắp lên chưa bay đã bị lỗi, không hoạt động."
+    },
+    {
+      "locator": "body[10]/table/r7/c1",
+      "text": "Phần mềm"
+    },
+    {
+      "locator": "body[10]/table/r7/c2",
+      "text": "Chưa có chức năng thiết lập nhiệm vụ bay trực tiếp từ file KML (vùng/tuyến bay) nhập vàoChưa có chế độ bay theo tuyến (chuyên làm bên giao thông), bay 3D."
+    },
+    {
+      "locator": "body[10]/table/r8/c1",
+      "text": "Thái độ nhân viên"
+    },
+    {
+      "locator": "body[10]/table/r8/c2",
+      "text": "Nhiệt tình, biết lắng nghe tuy nhiên thiếu kinh nghiệm chuyên môn lĩnh vực trắc địa."
+    },
+    {
+      "locator": "body[11]/p",
+      "text": "ĐỀ XUẤT NÂNG CAO NĂNG LỰC CHUYÊN MÔN"
+    },
+    {
+      "locator": "body[12]/p",
+      "text": "Khách hàng nhóm mapping cần kiến thức đo đạc rất chuyên sâu, team cần có kỹ thuật nắm vững kiến thức trắc địa. Đề xuất đăng ký học thêm hoặc tìm chuyên gia về đào tạo."
+    },
+    {
+      "locator": "body[13]/p",
+      "text": "Báo cáo này nhằm cùng nhìn lại các lỗ hổng, cùng học, cùng sửa và cùng phát triển."
+    },
+    {
+      "locator": "word/footnotes.xml",
+      "text": "\n"
+    },
+    {
+      "locator": "word/endnotes.xml",
+      "text": "\n"
+    }
+  ]
+}

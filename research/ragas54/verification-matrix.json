@@ -1,0 +1,1274 @@
+{
+  "schema": 1,
+  "created_at": "2026-10-15T06:37:22.112557+00:00",
+  "scope": "Proposed comparative acceptance; all RAGAS runtime cases NOT_CHECKED",
+  "count": 25,
+  "global_rules": [
+    "Không có PASS tổng nếu P0 FAIL hoặc NOT_CHECKED.",
+    "Giữ bản gốc, pin binary/firmware/camera/DEM/QGC và mọi transform.",
+    "Unknown không phải0; unsupported không được âm thầm bỏ.",
+    "Một agent có thể làm builder/verify nhưng không gọi là đánh giá độc lập.",
+    "QGC là oracle tương thích; hình học/độ cao dùng oracle độc lập bổ sung, vì hai app có thể cùng sai.",
+    "Ngưỡng numeric/performance là đề xuất engineering, không phải độ chính xác thực địa."
+  ],
+  "cases": [
+    {
+      "id": "RG54-00",
+      "feature": "Định danh phiên bản và gói A/B",
+      "priority": "P0",
+      "publisher_claim_ids": [],
+      "claim_scope": "AERIS_ADDITIONAL_REQUIREMENT",
+      "required_behavior": "Ghim tag, commit, platform, versionName, internal versionCode/build, size, SHA256, signer và manifest; phân biệt release metadata với bytes chạy.",
+      "test_data": "v4.0.10-b111 và v4.0.14-b111; manifest Android hiện112/tên APK111; Linux111; README badge4.",
+      "independent_oracle": "API+checksum chỉ đối chiếu tính nhất quán cùng publisher; sau này dùng apkanalyzer/aapt và apksigner trên APK đã hash, dpkg-deb trên DEB. Không coi hai kênh cùng publisher là kiểm độc lập.",
+      "pass_criterion": "Mọi trường identity đã xác minh khớp; khác biệt được publisher giải thích có chứng cứ và benchmark dùng chính gói đã pin.",
+      "fail_criterion": "Tên/manifest/internal build bất nhất chưa giải thích; binary hash/signer sai hoặc dùng build111 làm khóa duy nhất.",
+      "required_evidence": "release API raw, manifests, checksums, version/signature inspection, environment.json.",
+      "terminal_first": "FULL cho metadata; kiểm binary khi có đúng môi trường. Hiện FAIL_METADATA_IDENTITY_CONSISTENCY, internal APK NOT_CHECKED.",
+      "retained_evidence": "research/ragas-baseline và herahub-software-20261012 snapshots",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [],
+          "status": "ADDITIONAL_REQUIREMENT",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [],
+          "status": "ADDITIONAL_REQUIREMENT",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "ADDITIONAL_REQUIREMENT",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "ADDITIONAL_REQUIREMENT",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "ADDITIONAL_REQUIREMENT",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-01",
+      "feature": "Lệnh camera giữ nguyên qua upload/readback",
+      "priority": "P0",
+      "publisher_claim_ids": [
+        "C01",
+        "C24"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "Giữ camera intent, command, thứ tự, frame, tham số và target từ bản kế hoạch đã duyệt đến mission nhận lại; không thay placeholder hoặc bỏ lệnh.",
+      "test_data": "Camera206 bật/tắt khoảng cách;2000/2001 bắt đầu/dừng ảnh;2500/2501 video; null/0/reserved; unsupported và target sai. Chỉ chạy các lệnh firmware/camera đã quảng bá hỗ trợ.",
+      "independent_oracle": "QGC5.1.5 cùng fixture → raw MAVLink capture → MISSION_REQUEST_LIST/readback ArduPilot pin firmware; decoder độc lập với exporter. Đối chiếu danh sách hỗ trợ từng command.",
+      "pass_criterion": "Command/order/target/frame/flags khớp chính xác; số thực chỉ sai trong lượng tử float32, tọa độ≤1 đơn vị INT; mọi canonicalization có whitelist theo command.",
+      "fail_criterion": "Mất/thay lệnh, silent downgrade, target sai, readback khác mà UI vẫn báo sẵn sàng.",
+      "required_evidence": "original.plan, reviewed.plan, sent/received.tlog, decoded inventory, semantic-diff.json; không chỉ ACK.",
+      "terminal_first": "FULL cho parser, corpus, comparator; SITL cho transport thật; không cần SDK.",
+      "retained_evidence": "QGC03 hai derivative, camera0 và19-item readback; chưa bao video hoặc nhiều camera",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "Camera Commands Reach the Autopilot",
+            "Camera Commands on a Waypoint"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-02",
+      "feature": "Thực thi camera khác ACK và khác file ảnh",
+      "priority": "P0",
+      "publisher_claim_ids": [
+        "C01",
+        "C12"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "Tách planned trigger → mission accepted → execution/camera report → file hiện diện và hash. Chỉ hiển thị tầng đã có chứng cứ.",
+      "test_data": "ACK thành công nhưng không có capture; captured event trùng/late/sai session; phản hồi failure; camera simulator; sau này camera thật với thẻ nhớ.",
+      "independent_oracle": "ArduPilot DataFlash CAM/time/mission progress + camera responder riêng + file inventory/hash độc lập. CMD inventory không phải execution timestamp.",
+      "pass_criterion": "Mỗi chỉ báo có aircraft/camera/session/index/time; simulator ghi simulated; file count chỉ tăng khi file kiểm được. Mất capture được báo thiếu.",
+      "fail_criterion": "ACK hoặc CAM mô phỏng được tính thành ảnh thật; ảnh trùng được tính hai lần; log inventory được gọi execution.",
+      "required_evidence": "wire, DataFlash, event correlation, media manifest, missing/duplicate report.",
+      "terminal_first": "FULL cho replay và SITL event; ảnh thật/calibration cần payload bench/field.",
+      "retained_evidence": "QGC03:30 CAM mô phỏng/2 chuyến, không ảnh vật lý",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "Camera Commands Reach the Autopilot",
+            "Photos Taken vs Planned"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-03",
+      "feature": "Camera nhiều payload và quyền điều khiển",
+      "priority": "P0",
+      "publisher_claim_ids": [
+        "C21"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "Camera theo sysid/compid/device id và session, không theo panel đang chọn; reboot/mất quyền thu hồi pending.",
+      "test_data": "Ba payload, đổi selection khi lệnh pending, ACK sai component, camera ID khác, reboot, timeout, duplicate; endpoint camera giả lập phải có nhãn.",
+      "independent_oracle": "Ba responder độc lập, raw capture ở mỗi endpoint; đối chiếu command log theo flight session/boot và capability.",
+      "pass_criterion": "0 lệnh tới endpoint sai; phản hồi foreign không hoàn tất transaction; authority mất thì dừng, không tự retry/resume.",
+      "fail_criterion": "Gửi broadcast sai, nhận nhầm ACK, phát lại lệnh cũ sau boot hoặc UI chuyển camera đổi target pending.",
+      "required_evidence": "per-endpoint wire, routing-decision log, negative replay, authority timeline.",
+      "terminal_first": "FULL mock/replay; SITL router + responder giả lập; native/hardware tích hợp là gate riêng.",
+      "retained_evidence": "PROTOCOL22/TRANSPORT25/26 và APSTREAM40 chỉ dùng receipt đúng scope khi mở rộng",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "Cameras Found Automatically"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-04",
+      "feature": "TriggerDistance0 và số ảnh chưa biết",
+      "priority": "P0",
+      "publisher_claim_ids": [
+        "C11",
+        "C12"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "0 có nghĩa được định nghĩa rõ: tắt distance trigger hoặc điều khiển bằng cơ chế khác; planned unknown không thành0; actual reported không thành verified files.",
+      "test_data": "Manual camera trigger0; time capture riêng; không footprint; count null; ảnh report7/file0; load lại.",
+      "independent_oracle": "QGC semantic fixture + trạng thái raw camera + independent UI state assertions; JSON null khác numeric0.",
+      "pass_criterion": "Unknown hiển thị—/chưa biết và giữ qua save/load; count7 chỉ ghi reported; không tự sinh distance trigger.",
+      "fail_criterion": "Null biến0, báo nhiệm vụ0 ảnh nhưng vẫn chụp, hoặc báo đã nhận7 file khi chỉ có event.",
+      "required_evidence": "roundtrip JSON, UI screenshots, capture state evidence.",
+      "terminal_first": "FULL mock/replay, UI automation; hardware count gate riêng.",
+      "retained_evidence": "None",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "Photos Taken vs Planned",
+            "Trigger Distance 0 in Manual"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-05",
+      "feature": "Lưới khảo sát tương thích QGC",
+      "priority": "P0",
+      "publisher_claim_ids": [
+        "C02"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "Giữ angle, spacing phase, số transect và hướng bay; sửa lỗi quay90° bằng đối chiếu hình học.",
+      "test_data": "QGC survey-angle35 thực; góc0/35/90/179; rectangle, concave, rotated; entry corner0–3; side overlap và turnaround.",
+      "independent_oracle": "QGC5.1.5 binary pin tái sinh ComplexItem; decoder chỉ đọc SimpleItems; oracle hình học độc lập (clipping/projection) và ảnh overlay.",
+      "pass_criterion": "Line count/order chính xác; angle/spacing phase khớp; nearest matched endpoints≤0,10m sau cùng projection. Sai số này là đề xuất kỹ thuật, không độ chính xác thực địa.",
+      "fail_criterion": "Quarter turn, shift nửa khoảng tuyến, đổi entry, thêm/mất tuyến hoặc chỉ nhìn ảnh rồi báo khớp.",
+      "required_evidence": "QGC input/output, regenerated lines, geometric diff, signed runtime pin.",
+      "terminal_first": "FULL fixture/diff; QGC GUI một lượt tạo oracle thực, sau đó replay headless.",
+      "retained_evidence": "app/fixtures/qgc/desktop/qgc-survey-angle35.plan; QGC03 flatten snapshot chưa chứng minh complex regeneration",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "Surveys Laid Out the Way QGC Lays Them"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [
+            "Surveys Laid Out the Way QGC Lays Them"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-06",
+      "feature": "Nhập xuất giữ ý đồ và thuộc tính",
+      "priority": "P0",
+      "publisher_claim_ids": [
+        "C05",
+        "C06"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "So sánh đồng thời editable ComplexItem và mission đã mở rộng; trường không hỗ trợ phải chặn hoặc bảo tồn opaque có cảnh báo, không lặng lẽ bỏ.",
+      "test_data": "Entry, alternate transects, split-concave, camera flags, fence/rally, DO_JUMP, unsupported version; ba chu kỳ AERIS↔QGC↔AERIS.",
+      "independent_oracle": "QGC serializer thực + schema validator độc lập; canonical semantic graph, không so text JSON hoặc dùng duy nhất importer/exporter cùng thư viện.",
+      "pass_criterion": "Không đổi hành vi/geometry/camera/frame qua3 vòng; key ordering vô nghĩa được bỏ; mọi khác biệt Home/ID/null có báo cáo và cần review riêng.",
+      "fail_criterion": "Chỉ giữ SimpleItems rồi gọi là giữ khả năng sửa Survey; tự bỏ unsupported; normalized Home làm che thay đổi độ cao.",
+      "required_evidence": "three-cycle plans, editable/executable diffs, unknown-field report.",
+      "terminal_first": "FULL semantic harness; cần QGC UI/runtime để xác nhận serialization.",
+      "retained_evidence": "QGC03 vẫn OPEN Home10→7; DO_JUMP không hỗ trợ",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "Each Waypoint Its Own Altitude Mode",
+            "Layout Settings Survive a Round Trip"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [
+            "Layout Settings Survive a Round Trip"
+          ],
+          "status": "PARTIAL_MENTION",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-07",
+      "feature": "Home và nguồn mốc cao độ",
+      "priority": "P0",
+      "publisher_claim_ids": [
+        "C06"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "Tách plannedHomePosition khỏi HOME_POSITION quan sát; thay Home/session làm hết hiệu lực duyệt và yêu cầu quyết định lại ý đồ độ cao.",
+      "test_data": "QGC Home10→7 đã quan sát; simulator Home10,1; relative15m và AMSL25m; reboot; Home mới cách3m; dữ liệu stale.",
+      "independent_oracle": "Raw QGC plans + HOME_POSITION thực + tính tay AMSL=HomeAMSL+relative; không dùng marker UI làm nguồn Home autopilot.",
+      "pass_criterion": "Hiển thị đúng khác biệt và mỗi waypoint absolute/relative; không upload/cho phép thực thi khi Home chưa giải quyết; byte gốc còn tải được.",
+      "fail_criterion": "Tự sửa Home để diff xanh; bỏ3m chênh cao; reuse consent sau reboot/stale.",
+      "required_evidence": "Home timeline, original/reviewed hashes, per-waypoint altitude table, refusal tests.",
+      "terminal_first": "FULL mock, read-only replay; SITL kiểm Home thật sau gate.",
+      "retained_evidence": "QGC03 Home/editor equality OPEN; GEO14 nguồn/Home guard trong mô hình giữ lại",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "Each Waypoint Its Own Altitude Mode"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-08",
+      "feature": "Diện tích và đổi đơn vị",
+      "priority": "P0",
+      "publisher_claim_ids": [
+        "C03"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "Định nghĩa rõ diện tích mặt bằng, bề mặt địa hình và coverage union; không trộn m²/ha/km², không cộng trùng coverage.",
+      "test_data": "Rectangle local100×100m=10.000m²=1ha; triangle5.000m²; hai polygon rời; overlap; đảo winding; lat cao và antimeridian.",
+      "independent_oracle": "Công thức shoelace cho fixture phẳng; GeographicLib geodesic WGS84 độc lập cho geographic fixture, pin phiên bản. Không coi diện tích ENU bằng geodesic ở mọi nơi.",
+      "pass_criterion": "Fixture phẳng sai≤1e-6 tương đối; geodesic so oracle≤max(0,01m²,1e-6 tương đối) trước làm tròn; unit display theo rule đã ghi; không sai100×.",
+      "fail_criterion": "Nhầmha/m², hiện diện tích footprint thay polygon mà không ghi, hoặc geometry không hợp lệ vẫn ra số.",
+      "required_evidence": "analytic vectors, geodesic oracle pin, precision/unit report.",
+      "terminal_first": "FULL terminal; không cần drone hoặc binary RAGAS để dựng oracle.",
+      "retained_evidence": "None",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "Correct Area, Time and Photos"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [
+            "Correct Area, Time and Photos"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-09",
+      "feature": "Thời gian và tổng nhiều pattern",
+      "priority": "P1",
+      "publisher_claim_ids": [
+        "C03",
+        "C23"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "Tính travel, ascent/descent, hover/capture, turn và transit có mô hình rõ; tổng không phụ thuộc pattern đang chọn.",
+      "test_data": "L=1.000m,v=6m/s cho fixture không gia tốc=166,6667s; đổi cruise3/12; hover1/60s; hai survey; takeoff dời100m; khác hover/cruise.",
+      "independent_oracle": "Oracle cộng từng leg và delay độc lập + QGC estimates cùng cấu hình; SITL thực chỉ kiểm sai lệch theo mô hình gia tốc/wind đã công bố.",
+      "pass_criterion": "Fixture analytic≤0,01s, tổng đúng; mô hình/unknown hiển thị. Với SITL phải chốt sai số model trước đo, chưa đặt SLA khi chưa có dữ liệu.",
+      "fail_criterion": "Dùng hoverSpeed ẩn thay cruise, selected-only total, bỏ transit/capture delay; lấy ETA làm thời gian bay bảo đảm.",
+      "required_evidence": "leg budget, selected-item invariance, measured timeline và residuals.",
+      "terminal_first": "FULL toán/replay; SITL sau này cho mô hình thời gian.",
+      "retained_evidence": "None",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "Correct Area, Time and Photos",
+            "Takeoff Placed by Tap Counts"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [
+            "Correct Area, Time and Photos",
+            "Takeoff Placed by Tap Counts"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-10",
+      "feature": "Khoảng chụp và số ảnh",
+      "priority": "P0",
+      "publisher_claim_ids": [
+        "C04",
+        "C13"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "Overlap chỉ áp một lần, làm tròn theo transect và định nghĩa chụp ở entry/exit; cộng tất cả pattern, refly và turnaround theo flags.",
+      "test_data": "Footprint dọc40m, overlap80% → spacing8m; transect32m; hai transect, hai survey; length ngay dưới/trên bội8; footprint0; hover/refly90°.",
+      "independent_oracle": "Oracle optics/interval độc lập + QGC pinned outputs. Expected count cho endpoint policy phải lấy từ fixture QGC đã capture, không tự đoán floor/ceil.",
+      "pass_criterion": "Spacing analytic sai≤1e-6m; integer count khớp oracle cho từng transect và tổng; footprint bất khả dụng trả unknown/no trigger, không chia0.",
+      "fail_criterion": "Overlap áp hai lần; ceil toàn mission khác ceil từng tuyến; UI total theo selection; số vô cực hoặc count giả khi thiếu camera.",
+      "required_evidence": "camera profile, per-transect ledger, QGC output/semantic compare.",
+      "terminal_first": "FULL toán/corpus; QGC regeneration riêng; ảnh thật không được suy từ count.",
+      "retained_evidence": "None",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "More Capture Options",
+            "Photo Counts You Can Trust"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [
+            "Photo Counts You Can Trust"
+          ],
+          "status": "PARTIAL_MENTION",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-11",
+      "feature": "Nhịp chụp và tính khả thi camera",
+      "priority": "P0",
+      "publisher_claim_ids": [
+        "C14"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "So khoảng trigger/vận tốc với chu kỳ camera đã biết; unknown chu kỳ phải hiện chưa xác nhận; không chứng nhận mapping khi chỉ có model.",
+      "test_data": "Spacing8m, v10m/s →0,8s; camera tối thiểu1s; v8m/s bằng ngưỡng; v6m/s hợp lệ; metadata cycle unknown; blur/exposure fixtures.",
+      "independent_oracle": "Tính tay Δt=d/v và ledger camera model; sau này đo timestamp exposure thực với clock calibration.",
+      "pass_criterion": "0,8s<1s bị cảnh báo/chặn theo policy mapping; biên bằng1s tính đúng; thiếu cycle không được báo đạt camera thực.",
+      "fail_criterion": "Chỉ cảnh báo dựa trên số ảnh tổng, sai đơn vịms/s, hoặc profile tự khai được coi là đo thực.",
+      "required_evidence": "cadence calculation, UI state, profile provenance, physical timing when available.",
+      "terminal_first": "FULL mock/replay; đo camera thực là gate bench.",
+      "retained_evidence": "MAPPING51 readiness là mock, actualFiles0",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "Warned Before It Is Too Fast"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-12",
+      "feature": "Tọa độ, thứ tự trục và đơn vị",
+      "priority": "P0",
+      "publisher_claim_ids": [
+        "C19"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "WGS84 lat/lon có hợp đồng rõ; GeoJSON/KML lon/lat và MAVLinkx=lat,y=lon scale1e7 đúng từng định dạng; bất kỳ CRS khác phải khai chuyển đổi.",
+      "test_data": "10,854°N/106,807°E; Tây/Nam; longitude179,999/−179,999; latitude giới hạn; mét/feet; localeVI dấu phẩy; NaN/null.",
+      "independent_oracle": "Decoder MAVLink độc lập; known control coordinates và geodesic distance; KML parser oracle riêng; invalid input rejected trước serialization.",
+      "pass_criterion": "INT sai≤1 đơn vị1e-7° mỗi trục do encoding; đổi đơn vị rồi đổi lại sai≤1e-6m trên fixture; lon/lat không tráo; không coi tolerance encoding là GPS accuracy.",
+      "fail_criterion": "Tráo trục, wrapdate line sai, nhân/chia1e7 sai, foot thànhm, CRS unknown tự nhận WGS84.",
+      "required_evidence": "cross-format vectors, wire coordinate fields, unit/locale report.",
+      "terminal_first": "FULL terminal; numeric UI thêm browser test.",
+      "retained_evidence": "MAPPING51 KML subset; không fullKML/CRS",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "Type the Exact Position"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-13",
+      "feature": "Cao độ từng waypoint và MAV_FRAME",
+      "priority": "P0",
+      "publisher_claim_ids": [
+        "C06"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "Giữ relative/absolute/terrain intent per NAV item; phân biệt UI terrain-to-AMSL bake với autopilot native terrain frame.",
+      "test_data": "HomeAMSL100m; relative50→AMSL150; DEM120+AGL50→AMSL170; waypoint absolute175; export/import mixed frames; đổi Home.",
+      "independent_oracle": "Bảng tính tay + MAVLink common.xml pinned cho frame0/3/10 và biến thể INT5/6/11 theo message thực; AP readback + measured mission item.",
+      "pass_criterion": "Mỗi độ cao chỉ đổi theo contract; frame/id chính xác; sai số serialization z≤max(1e-4m,2float32ULP); relative phụ thuộc observed Home, absolute không đổi.",
+      "fail_criterion": "AGL bị gửi như relative/AMSL mà không convert; toàn mission ép chung frame; frame INT/nonINT bị đổi không có rule.",
+      "required_evidence": "altitude-intent ledger, mission readback, source/DEM/Home hashes.",
+      "terminal_first": "FULL mock/decoder; SITL hỗn hợp theo firmware capability.",
+      "retained_evidence": "QGC03 hai lựa chọn explicit; GEO14 mô hình datum có scope",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "Each Waypoint Its Own Altitude Mode"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-14",
+      "feature": "Datum DEM, geoid và chất lượng nguồn",
+      "priority": "P0",
+      "publisher_claim_ids": [
+        "C07"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "Khai vertical datum/CRS, version/resolution, geoid và no-data; h ellipsoid khác H AMSL; không suy launch datum từ nhãn AMSL.",
+      "test_data": "N=+30m,h150→H120m khi N=h−H cùng điểm; DEM H120+AGL50→170; N âm; mixedEGM96/EGM2008; datum unknown.",
+      "independent_oracle": "Geoid grid nguồn chính thức có SHA + evaluator độc lập + control points cùng datum; dùng fixture analytic trước; không import kết quả chính AERIS làm oracle duy nhất.",
+      "pass_criterion": "Fixture analytic≤1e-6m; chuyển đổi thực khớp oracle trong sai số công bố của grid; thiếu nguồn/datum chặn export terrain-dependent và trình bày unknown.",
+      "fail_criterion": "Ngầm đồng nhất ellipsoid/AMSL, dùng geoid không đúng vị trí/version, hoặc độ phân giải DEM được gọi độ chính xác an toàn.",
+      "required_evidence": "DEM/geoid manifests, references, control residuals, refusal report.",
+      "terminal_first": "FULL contract/replay; field launch tie và checkpoint cần khảo sát thực.",
+      "retained_evidence": "GEO14 tách WGS84/EGM2008; không field datum acceptance",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "Above Terrain, Calculated for You"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-15",
+      "feature": "DEM thiếu, lỗi và thay nguồn",
+      "priority": "P0",
+      "publisher_claim_ids": [
+        "C07",
+        "C10"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "Terrain-dependent export bị chặn khi cần dữ liệu chưa xác minh; cache sai hash/version không cấp phép; clear pending khi network/DEM đổi.",
+      "test_data": "HTTP404/timeout, tilehole/nodata, stale cache, altered tile byte, datums lệch, offline cached đủ/thiếu; sửa waypoint khi fetch đang chạy.",
+      "independent_oracle": "Local deterministic tile server + expected analytic height; request timeline/hash independent; kiểm không phát sinh mission write khi gate fail.",
+      "pass_criterion": "Mọi negative giữ nguyên ý đồ gốc, báo ô/nguồn thiếu, không fallback0/Home. Cache đầy đủ đúng pin có thể dùng offline với provenance.",
+      "fail_criterion": "Xuất altitude0/flat thay terrain; response cũ áp vào waypoint mới; cache chưa xác minh vẫn READY.",
+      "required_evidence": "fault timeline, tilehash ledger, export refusal và zero-write trace.",
+      "terminal_first": "FULL terminal/mock/browser; không cần SDK.",
+      "retained_evidence": "None",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "Above Terrain, Calculated for You",
+            "Quick to Come Back To"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-16",
+      "feature": "Độ hở địa hình toàn đoạn bay",
+      "priority": "P0",
+      "publisher_claim_ids": [
+        "C15"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "Chart dưới drone và kiểm nguy cơ dọc đường dùng cùng nguồn/clock nhưng scope khác; test điểm giữa segment và stale aircraft position.",
+      "test_data": "DEM leg120→180→120m, plannedAMSL150m → clearance−30m ở ridge; endpoints đều+30; no-data cell; stale telemetry; landing/takeoff phases.",
+      "independent_oracle": "Analytic ridge và cell-bound oracle độc lập, không sample riêng endpoints; raw telemetry interpolated với timestamp.",
+      "pass_criterion": "Phát hiện ridge giữa tuyến, no-data là unknown; clearance ở drone đúng theo datum/time; mesh đẹp không được thay route safety evidence.",
+      "fail_criterion": "Chart lấy ground ở Home, bỏ ridge, khẳng định obstacle-safe từ DEM hoặc ground-plane viewer.",
+      "required_evidence": "path/cell intersections, expected clearance, chart screenshot, freshness report.",
+      "terminal_first": "FULL numeric/replay/UI; obstacle/physical trajectory gate riêng.",
+      "retained_evidence": "GEO14 continuous retained-model bounds; không terrain field certification",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "Ground Clearance Chart"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-17",
+      "feature": "Sửa nhiệm vụ trong terrain3D",
+      "priority": "P1",
+      "publisher_claim_ids": [
+        "C09"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "Pick/drag ở góc nghiêng đổi đúng lat/lon/height intent; bản đồ2D, editor3D và compiled mission dùng cùng model; undo atomic.",
+      "test_data": "Flat/ridge analytic tiles; camera tilt0/45/80°; dragwaypoint, altitude handle, survey corner, structure; ray miss, seam, nhanh switch2D↔3D.",
+      "independent_oracle": "Ray-surface intersections analytic + serialized mission diff + 2D geodesic overlays. Screenshot chỉ kiểm hình, không chứng minh mission.",
+      "pass_criterion": "Fixture hit error≤0,10m horizontal/vertical so analytic retained model; đúng handle đổi đúng trục; save/load không drift; miss không tự đặt điểm.",
+      "fail_criterion": "Point visually ở một chỗ nhưng command khác; drag height đổi datum; ray miss tạo0,0; undo sót camera command.",
+      "required_evidence": "input/replay log, model diff, before/after image, compiled mission.",
+      "terminal_first": "PARTIAL terminal: toán/replay tự động; interaction thật trên Android ARM64 cần target phù hợp.",
+      "retained_evidence": "None",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "Plan On the Surface"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [
+            "Plan On the Surface"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-18",
+      "feature": "3D platform và hiệu suất UI",
+      "priority": "P1",
+      "publisher_claim_ids": [
+        "C08"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "Capability UI rõ theo platform; mấtGPU/context phải giữ mission; đo frame time/input latency và memory trên đúng thiết bị, tách GCS terrain khỏi physics simulator.",
+      "test_data": "AndroidARM64 target, Linuxx64; corpus1.000points/10patterns là stress fixture đề xuất; tile cache, video mock, contextlost; màn hình chiếu1080p.",
+      "independent_oracle": "GPU timer/perf trace và event timestamp end-to-end trên máy pin; cùng cảnh/QGC workload nếu hỗ trợ. Không lấy FPS laptop làm HeraHub.",
+      "pass_criterion": "Đúng platform theo công bố. Engineering target demo1080p p95frame≤33,3ms/input-to-render≤100ms; HeraHub budget chưa chốt cho tới có target. Không rơi task khi contextlost.",
+      "fail_criterion": "Suy cóDEB=>có3D, browser screenshot=>AndroidPASS; FPS trung bình che p99stall hoặc mission data mất.",
+      "required_evidence": "capability matrix, device/build/GPU, frametime histogram, latency trace.",
+      "terminal_first": "PARTIAL terminal benchmarking; cần Android/GPU target, không cần SDK để dựng mock.",
+      "retained_evidence": "None",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "Where It Runs"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [
+            "Where It Runs"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-19",
+      "feature": "Cache, restart và nhiệm vụ không trôi",
+      "priority": "P1",
+      "publisher_claim_ids": [
+        "C10",
+        "C05"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "Mission/model/DEM pin và pending edit khôi phục đúng sau restart; view camera được giữ riêng khỏi flight altitude.",
+      "test_data": "Switch2D3D, reload, crash trước/sau commit, offline, cachequota, partial tile, plan export/reimport.",
+      "independent_oracle": "Journal replay + pre/post semantic hashes; independent filesystem manifest; browser fault injection.",
+      "pass_criterion": "Committed plan khớp; pending được hiển thị rõ; không tự chọn source/altitude mới; cache hỏng báo lỗi và không chấp nhận nhiệm vụ terrain-dependent.",
+      "fail_criterion": "Mất edit không báo; camera view altitude ghi vào flight altitude; restart đổi grid/entry/camera silently.",
+      "required_evidence": "journal, semantic before/after, crash receipts, cache inventory.",
+      "terminal_first": "FULL mock/browser; Android lifecycle thật là gate riêng.",
+      "retained_evidence": "JOURNAL08 và HERA workspace receipts chỉ scope từng module",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "Layout Settings Survive a Round Trip",
+            "Quick to Come Back To"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [
+            "Layout Settings Survive a Round Trip"
+          ],
+          "status": "PARTIAL_MENTION",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-20",
+      "feature": "Resume không bỏ sót tuyến",
+      "priority": "P0",
+      "publisher_claim_ids": [
+        "C17"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "Tiếp tục có duyệt từ tiến độ đã kiểm, giữ camera start/stop và state; policy có thể bay lại đoạn nhưng không skip coverage.",
+      "test_data": "Mất link giữa transect; stop sau lastreachedk; reachk+1 trễ; reboot/newmission; camera stop trước recovery; landing.",
+      "independent_oracle": "Raw MISSION_CURRENT/ITEM_REACHED timeline + AP mission readback + coverage/trigger interval oracle; không dùng index UI một mình.",
+      "pass_criterion": "Không thiếu đoạn theo policy coverage; đúng session/plan/mission seq; reboot hoặc nguồn không đủ phải từ chối resume tự động; recording guard khép rõ.",
+      "fail_criterion": "Resume nextpoint bỏ dải, bay tiếp nhầm nhiệm vụ, cameraoff vẫn báo mapping đủ.",
+      "required_evidence": "progress/session timeline, reviewed recovery plan, coverage gaps, camera events.",
+      "terminal_first": "FULL replay; SITL cho execution; ảnh/coverage thật cần field.",
+      "retained_evidence": "None",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "Resume Where It Stopped"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-21",
+      "feature": "Takeoff và thay điểm khởi hành",
+      "priority": "P0",
+      "publisher_claim_ids": [
+        "C18",
+        "C23"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "Hai policy takeoff có đường bay/độ cao minh bạch; di chuyển takeoff làm invalid review, cập nhật transit/time/terrain/fence.",
+      "test_data": "FirstpointAMSL150m, safealt tương đối40m, Home100m; ridge giữa firstpoint và Home; takeoff dời100m; coordinate nhập tay.",
+      "independent_oracle": "Independent command/path decoder và analytic expected phases; SITL telemetry so đường bay đã duyệt.",
+      "pass_criterion": "Mission command và UI path cùng policy, update summaries ngay; terrain/fence nguy hiểm được chặn; không suy SafeTakeoff là obstacleavoidance.",
+      "fail_criterion": "Chỉ thay marker không tính lại, mixeddatum, đường preview khác AP thực thi hoặc default đổi silent.",
+      "required_evidence": "policy/phase diagram, mission readback, recomputation timestamps, negative terrain case.",
+      "terminal_first": "FULL contract/mock; SITL sau gate.",
+      "retained_evidence": "None",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "Choose How It Takes Off",
+            "Takeoff Placed by Tap Counts"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [
+            "Takeoff Placed by Tap Counts"
+          ],
+          "status": "PARTIAL_MENTION",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-22",
+      "feature": "GSD/footprint theo camera của nhiệm vụ",
+      "priority": "P0",
+      "publisher_claim_ids": [
+        "C16",
+        "C12"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "GSD và footprint lấy đúng pattern/camera/height/range, không thay theo selection; predicted khác measured; map footprint khác ảnh đã kiểm.",
+      "test_data": "Hai camera sensor/focal/pixel khác, hai độ cao; selection đổi trước/sau upload; tilt; unknownlens; mission clear nhưng footprinthistory còn.",
+      "independent_oracle": "Pinhole flat-nadir analytic GSD=H*sensorWidth/(focalLength*imageWidth), ray-ground for tilt; calibration thực khi có.",
+      "pass_criterion": "Flat analytic relative error≤1e-6; tổng hợp mixed GSD hiển thị range/perpattern, không số của camera đang chọn; ảnh reported không gọi coverage verified.",
+      "fail_criterion": "GSD selection phụ thuộc, unitmm/m sai, footprint=measuredcoverage, nilprofile được đặt camera mặc định.",
+      "required_evidence": "per-pattern optics ledger, selection invariance, captured-vs-predicted state.",
+      "terminal_first": "FULL math/replay; true optical/GSD validation cần camera/GCP.",
+      "retained_evidence": "MAPPING51 optics mock; GEO14 source-bound quality không field PASS",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "GSD You Can Rely On",
+            "Photos Taken vs Planned"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-23",
+      "feature": "Fence quanh Home, reboot và trạng thái mới",
+      "priority": "P0",
+      "publisher_claim_ids": [
+        "C20",
+        "C22"
+      ],
+      "claim_scope": "PUBLISHER_CLAIM",
+      "required_behavior": "Fence dùng đúng observedHome/altitudes và có mission_type riêng; reboot làm mới boot/session/capabilities và thu hồi duyệt cũ.",
+      "test_data": "Circle radius100m/Home shift3m; FENCE/rally vsmission namespace; reboot ACK nhưng link không về; returned firmware khác; stale cached status.",
+      "independent_oracle": "AP fence readback+status thực, raw heartbeat/boot-time và firmware discovery; mock theo firmware4.7.1 profile. Chỉ thực hiện control trong SITL riêng.",
+      "pass_criterion": "Fence center/radius/units đúng; mismatch chặn; reboot chỉ thành công sau rediscovery đúng identity mới; không rearm/auto/resume từ snapshot cũ.",
+      "fail_criterion": "Ghi nhầm mission namespace, ACKreboot=success, nhầm boot và vẫn dùng fresh state trước reboot.",
+      "required_evidence": "fence readback, boot/discovery timeline, rejected stale transactions.",
+      "terminal_first": "FULL replay; SITL dedicated sau gate.",
+      "retained_evidence": "APSTREAM40/PREFLIGHT43 receipts theo đúng firmware; không proof RAGAS",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [
+            "Circle Fence Around Home",
+            "Reboot the Aircraft From RAGAS"
+          ],
+          "status": "MENTIONED",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "NOT_MENTIONED_IN_MATCHED_BULLETS",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    },
+    {
+      "id": "RG54-24",
+      "feature": "Độ chính xác sản phẩm mapping thực",
+      "priority": "P0",
+      "publisher_claim_ids": [],
+      "claim_scope": "AERIS_ADDITIONAL_REQUIREMENT",
+      "required_behavior": "Nghiệm thu ảnh và dữ liệu theo nhiệm vụ, datum và checkpoint độc lập; camera gimbal/fixed chỉ một phần cấu hình thu nhận.",
+      "test_data": "Camera/lens calibration, shutter/readout, RTK/PPK raw/base, exposuretime, gimbal/nadir stability, overlap thực, independentGCP/checkpoints, client corridorKML.",
+      "independent_oracle": "Photogrammetry pipeline độc lập với GCS; check RMSE trên điểm không dùng căn chỉnh, blur/overlap/coverage/file hashes; khách hàng chốt tiêu chí.",
+      "pass_criterion": "Có ảnh thật/provenance, datum và checkpoint hợp lệ, đạt ngưỡng khách hàng đã chốt trước chuyến; chưa có dữ liệu/ngưỡng=>NOT_CHECKED.",
+      "fail_criterion": "Lấy diện tích đúng/count đủ/GSD dự kiến hoặc fixed camera làm bằng chứng bản đồ đạt; dùng GCP training làm checkpoint độc lập.",
+      "required_evidence": "media/GNSS/time/calibration manifests, processing config, independent accuracy report.",
+      "terminal_first": "PARTIAL terminal processing; thu nhận/đo đạc/hardware bắt buộc.",
+      "retained_evidence": "Demo An An + MAPPING51 readiness chỉ giúp chốt cấu hình và corpus",
+      "ragas_runtime_result": "NOT_CHECKED",
+      "new_aeris_runtime_result": "NOT_CHECKED",
+      "threshold_status": "Proposed engineering gate; not a measurement standard or product certification",
+      "published_note_presence": {
+        "v4.0.14-b111": {
+          "matched_labels": [],
+          "status": "ADDITIONAL_REQUIREMENT",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.10-b111": {
+          "matched_labels": [],
+          "status": "ADDITIONAL_REQUIREMENT",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.8-b110": {
+          "matched_labels": [],
+          "status": "ADDITIONAL_REQUIREMENT",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.5-b109": {
+          "matched_labels": [],
+          "status": "ADDITIONAL_REQUIREMENT",
+          "not_mentioned_does_not_mean_unsupported": true
+        },
+        "v4.0.4-b108": {
+          "matched_labels": [],
+          "status": "ADDITIONAL_REQUIREMENT",
+          "not_mentioned_does_not_mean_unsupported": true
+        }
+      }
+    }
+  ]
+}

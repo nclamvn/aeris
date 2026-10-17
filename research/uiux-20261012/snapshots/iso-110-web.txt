@@ -1,0 +1,160 @@
+ISO 9241-110:2020 - Ergonomics of human-system interaction — Part 110: Interaction principles (https://www.iso.org/standard/75258.html)
+citeturn8view1 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.iso.org/standard/75258.html","lineno":null}); Total lines: 189
+L0: cite0†Just released: the new edition of ISO 9001 L1: 
+L2: cite1†Image L3: 
+L4: Reference number
+L5: ISO 9241-110:2020
+L6: 
+L7: © ISO 2026
+L8: 
+L9: International Standard
+L10: 
+L11: ISO 9241-110:2020
+L12: 
+L13: Ergonomics of human-system interaction — Part 110: Interaction principles
+L14: 
+L15: Edition 2
+L16: 2020-05
+L17: 
+L18: Preview this standard in our Online Browsing Platform (OBP)
+L19: 
+L20: [Button: Read sample]
+L21: 
+L22: cite2†Published (Edition 2, 2020)
+L23: 
+L24: This publication was last reviewed and confirmed in 2025. Therefore this version remains current.
+L25: ### ISO 9241-110:2020
+L26: 
+L27: Language
+L28: 
+L29: [Select]
+L30: 
+L31: Format
+L32: 
+L33: [Input] PDF + ePub
+L34: 
+L35: [Input] Paper
+L36: 
+L37: [Input] PDF + ePub
+L38: 
+L39: [Input] Paper
+L40: 
+L41: CHF (Swiss francs) 159
+L42: 
+L43: [Button: Add to cart]
+L44: 
+L45: Convert Swiss francs (CHF) to cite3†your currency†www.xe.com L46: 
+L47: ### Preview ISO 9241-110:2020
+L48: ## Abstract
+L49: 
+L50: This document describes principles for interaction between a user and a system that are formulated in general terms (i.e. independent of situations of use, application, environment or technology). This document provides a framework for applying those interaction principles and the general design recommendations for interactive systems.
+L51: While this document is applicable to all types of interactive systems, it does not cover the specifics of every application domain (e.g. safety critical systems, collaborative work, artificial intelligence features).
+L52: 
+L53: It is intended for the following audiences:
+L54: 
+L55: — analysts of requirements (including market requirements, user requirements, and system requirements);
+L56: 
+L57: — designers of user interface development tools and style guides to be used by user interface designers and developers;
+L58: — designers of user interfaces who will apply the guidance during the design activities (either directly, based on training, or by using tools and style guides which incorporate the guidance);
+L59: 
+L60: — developers who will apply the guidance during the development process;
+L61: 
+L62: — evaluators who are responsible for ensuring that products meet the general design recommendations contained in this document;
+L63: 
+L64: — buyers who will reference this document in contracts during product procurement.
+L65: This document focuses on interaction principles related to the design of interactions between user and interactive system. ISO 9241-112 provides further guidance on the presentation of information.
+L66: 
+L67: This document does not consider any other aspect of design such as marketing, aesthetics and corporate identity.
+L68: ## General information
+L69: 
+L70:   * Status
+L71: 
+L72:  : Published
+L73: 
+L74: Publication date
+L75: 
+L76:  : 2020-05
+L77: 
+L78: Stage
+L79: 
+L80: : International Standard confirmed [cite2†90.93 ]
+L81: 
+L82:   * Edition
+L83: 
+L84:  : 2
+L85: 
+L86: Number of pages
+L87: 
+L88:  : 32
+L89: 
+L90:   * Technical Committee :
+L91: 
+L92: cite4†ISO/TC 159/SC 4 L93: 
+L94: ICS :
+L95: 
+L96: cite5†13.180 L97: 
+L98:   * cite6†RSS updates
+L99: 
+L100: ## Life cycle
+L101: 
+L102:   * ### Previously
+L103: 
+L104: Withdrawn
+L105: 
+L106: #### cite7†ISO 9241-110:2006 L107: 
+L108:   * ### Now
+L109: 
+L110: Published
+L111: #### ISO 9241-110:2020
+L112: 
+L113: A standard is reviewed every 5 years
+L114: cite8†Stage: 90.93 (Confirmed) L115: 
+L116:     * 00
+L117: 
+L118: Preliminary
+L119: 
+L120:     * 10
+L121: 
+L122: Proposal
+L123: 
+L124:       * cite9†10.99 2018-03-20 New project approved L125:     * 20
+L126: 
+L127: Preparatory
+L128: 
+L129:       * cite10†20.00 2018-03-20 New project registered in TC/SC work programme L130:     * 30
+L131: 
+L132: Committee
+L133:       * cite11†30.00 2018-12-03 Committee draft (CD) registered L134:       * cite12†30.20 2018-12-04 CD consultation initiated L135:       * cite13†30.60 2019-02-27 Close of comment period L136:       * cite14†30.99 2019-05-20 CD approved for registration as DIS L137:     * 40
+L138: 
+L139: Enquiry
+L140: 
+L141:       * cite15†40.00 2019-05-21 DIS registered L142:       * cite16†40.20 2019-07-23 DIS ballot initiated: 12 weeks L143:       * cite17†40.60 2019-10-16 Close of voting L144:       * cite18†40.99 2020-01-27 Full report circulated: DIS approved for registration as FDIS L145:     * 50
+L146: Approval
+L147: 
+L148:       * cite19†50.00 2020-01-29 Final text received or FDIS registered for formal approval L149:       * cite20†50.20 2020-02-26 Proof sent to secretariat or FDIS ballot initiated: 8 weeks L150:       * cite21†50.60 2020-04-23 Close of voting. Proof returned by secretariat L151:     * 60
+L152: 
+L153: Publication
+L154: 
+L155:       * cite22†60.00 2020-04-23 International Standard under publication L156:       * cite23†60.60 2020-05-28 International Standard published L157:     * 90
+L158: 
+L159: Review
+L160:       * cite24†90.20 2025-04-15 International Standard under systematic review L161:       * cite25†90.60 2025-09-03 Close of review L162:       * cite26†90.93 2025-10-30 International Standard confirmed L163:       * cite24†90.20 International Standard under systematic review L164:       * cite25†90.60 Close of review L165:       * cite27†90.99 Withdrawal of International Standard proposed by TC or SC L166:     * 95
+L167: 
+L168: Withdrawal
+L169: 
+L170:       * cite28†95.99 Withdrawal of International Standard L171: #### Got a question?
+L172: 
+L173: Check out our cite29†Help and Support L174: 
+L175: Making lives easier, safer and better.
+L176: 
+L177: cite30†Sign up L178: 
+L179: for email updates
+L180: 
+L181: 
+L182: 
+L183: © All Rights Reserved
+L184: 
+L185: All ISO publications and materials are protected by copyright and are subject to the user’s acceptance of ISO’s conditions of copyright. Any use, including reproduction requires our written permission. All copyright requests should be addressed to copyright@iso.org.
+L186: With the exception of the content available through the cite31†ISO Open data page and subject to the terms contained therein, no ISO content may be used for any machine learning and/or artificial intelligence and/or similar technologies, including but not limited to accessing or using it to (i) train data for large language or similar models, or (ii) prompt or otherwise enable artificial intelligence or similar tools to generate responses.
+L187: We are committed to ensuring that our website is accessible to everyone. If you have any questions or suggestions regarding the accessibility of this site, please contact us (webmaster@iso.org).
+L188: #### Add to cart

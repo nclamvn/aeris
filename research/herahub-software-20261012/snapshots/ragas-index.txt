@@ -1,0 +1,94 @@
+# Real Time Robotics
+
+## EN
+
+- [RAGAS](https://rtrobotics.gitbook.io/real-time-robotics/ragas.md): Ground control station for HERA-family drones and their camera payloads.
+- [Getting Started](https://rtrobotics.gitbook.io/real-time-robotics/getting-started.md): Platforms, installation, the interface and your first flight.
+- [Supported Platforms](https://rtrobotics.gitbook.io/real-time-robotics/getting-started/supported-platforms.md): Operating systems and what differs between them.
+- [Installation](https://rtrobotics.gitbook.io/real-time-robotics/getting-started/installation.md): Installing RAGAS and granting the permissions it needs.
+- [Interface Overview](https://rtrobotics.gitbook.io/real-time-robotics/getting-started/interface-overview.md): The main views RAGAS works in, and what sits on screen at all times.
+- [First Flight](https://rtrobotics.gitbook.io/real-time-robotics/getting-started/first-flight.md): A checklist for your first sortie.
+- [User Guide](https://rtrobotics.gitbook.io/real-time-robotics/user-guide.md): Every RAGAS feature, section by section.
+- [Flight](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/flight.md): Flight modes, status display, notifications, takeoff, return and landing.
+- [Top Bar Status](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/flight/top-bar-status.md): What each top bar indicator shows, and the detail behind it.
+- [Bottom HUD](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/flight/bottom-hud.md): The continuously updated flight data readout.
+- [Flight Mode](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/flight/flight-mode.md): The six flight modes, what each one automates, and what it leaves to you.
+- [Takeoff](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/flight/takeoff.md): The guarded arm and takeoff flow.
+- [RTH and Landing](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/flight/rth-and-landing.md): Landing, the two return routes, Smart RTH and the home position.
+- [Payload](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/payload.md): The payload view, its rails, mini views, settings and per-payload behaviour.
+- [LRF](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/payload/lrf.md): Using the laser range finder and reading its results.
+- [Gimbal](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/payload/gimbal.md): Aiming the payload, the gimbal overlay, modes, Sync and the attitude readout.
+- [Camera Settings](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/payload/camera-settings.md): The six camera tabs — Common, W/B, Exposure, Focus, Quality and Storage.
+- [Thermal Settings](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/payload/thermal-settings.md): The four thermal tabs — Common, Palette, Radiometry and Quality — and how they differ by thermal camera.
+- [FPV](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/payload/fpv.md): The FPV stream and its flight-data overlay.
+- [HeraSight](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/payload/herasight.md): Zoom ranges, LINK stepping, stabilisation and FFC.
+- [HeraSight 61T](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/payload/herasight-61t.md): The 61 MP payload — photo modes, focus, geotagging and storage.
+- [DualSight](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/payload/dualsight.md): Stitching and Independent modes, the rig dial and zoom badges.
+- [OmniSight](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/payload/omnisight.md): Head tree, head swap, direction arrows and the tilt shortcut.
+- [Sub Payload](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/sub-payload.md): Speaker, drop system and spotlight.
+- [Speaker](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/sub-payload/speaker.md): Push-to-talk, text-to-speech, recordings and aiming the speaker.
+- [Drop System](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/sub-payload/drop-system.md): Enabling the drop system, and releasing one or all stations.
+- [Spotlight](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/sub-payload/spotlight.md): Detection, brightness, blink mode and aiming the spotlight.
+- [Mission](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/mission.md): Planning, uploading and running automated missions.
+- [Waypoints and Patterns](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/mission/waypoints-and-patterns.md): Building a route from waypoints and automated survey patterns.
+- [Geofence](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/mission/geofence.md): Task areas, GEO zones, altitude limits and breach behaviour.
+- [Mission Terrain](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/mission/mission-terrain.md): The elevation profile along the route.
+- [Map](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/map.md): Pinpoints, layers and offline map regions.
+- [Pinpoints](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/map/pinpoints.md): Placing, acting on and sharing named map points.
+- [Offline Map](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/map/offline-map.md): Downloading map regions for use without a network.
+- [Gallery](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/gallery.md): Browsing media, alert history and log files.
+- [AI Detection](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/detection.md): Models and their classes, confidence, tracking, alert conditions and how alerts are raised.
+- [Tracking](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/tracking.md): Single- and multi-object tracking, and gimbal follow.
+- [Settings](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/settings.md): Aircraft, payload, controller, link, storage and firmware configuration.
+- [Drone Settings](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/settings/drone-settings.md): Home point, flight limits, RTL behaviour and failsafe.
+- [Obstacle Sensing Settings](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/settings/obstacle-sensing-settings.md): Sensor type, avoidance thresholds and braking distances.
+- [Payload Settings](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/settings/payload-settings.md): Payload types per slot and configuration profiles.
+- [RC Settings](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/settings/rc-settings.md): Mode switch, button mapping and controller calibration.
+- [Battery Settings](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/settings/battery-settings.md): Battery status, thresholds and Smart RTH.
+- [Transmission Settings](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/settings/transmission-settings.md): MAVLink configuration and link statistics.
+- [RTK Settings](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/settings/rtk-settings.md): NTRIP profiles and VIO navigation.
+- [Common Settings](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/settings/common-settings.md): Appearance, language, units, audio and auto-start.
+- [Storage](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/settings/storage.md): Controller storage usage and clearing it.
+- [OTA Update](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/settings/ota-update.md): Installing payload firmware.
+- [Advance Settings](https://rtrobotics.gitbook.io/real-time-robotics/user-guide/settings/advance-settings.md): Parameters, sensor calibration, motor test and restricted pages.
+- [Reference](https://rtrobotics.gitbook.io/real-time-robotics/reference.md): Capability matrix, known limitations and glossary.
+- [Payload Capability Matrix](https://rtrobotics.gitbook.io/real-time-robotics/reference/capability-matrix.md): Which controls each payload offers.
+- [Known Limitations](https://rtrobotics.gitbook.io/real-time-robotics/reference/known-limitations.md): Behaviour that is intentional, and where it is explained.
+- [Glossary](https://rtrobotics.gitbook.io/real-time-robotics/reference/glossary.md): Terms and abbreviations used in this guide.
+- [HeraSight 2](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-2.md)
+- [Setup](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-2/setup.md)
+- [RAGAS App](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-2/ragas-app.md)
+- [App Settings](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-2/ragas-app/app-settings.md)
+- [View Modes](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-2/ragas-app/app-settings/view-modes.md)
+- [Payload Configuration](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-2/ragas-app/app-settings/payload-configuration.md)
+- [Drone and Remote Controller](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-2/ragas-app/app-settings/drone-and-remote-controller.md)
+- [RTK and PPK Positioning](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-2/ragas-app/app-settings/readme.md)
+- [Mobile Streaming](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-2/ragas-app/app-settings/mobile-streaming.md)
+- [OTA Update](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-2/ragas-app/app-settings/ota-update.md): This guide explains how to upgrade firmware for HeraSight 2
+- [Telemetry Information](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-2/ragas-app/telemetry-information.md)
+- [RGB Camera View](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-2/ragas-app/rgb-camera-view.md): The image below shows an overview from the EO camera operating in single-view mode.
+- [Infrared Camera View](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-2/ragas-app/infrared-camera-view.md)
+- [NDAA](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-2/ragas-app/infrared-camera-view/ndaa.md): ‭This‬ ‭section‬ ‭mainly‬ ‭sets‬ ‭out‬ ‭the‬ ‭differences‬ ‭with‬ ‭the‬ ‭RGB‬ ‭camera.‬ ‭Refer‬ ‭to‬ ‭the‬ RGB Camera View section for more details.‬
+- [None-NDAA](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-2/ragas-app/infrared-camera-view/none-ndaa.md): ‭This‬ ‭section‬ ‭mainly‬ ‭sets‬ ‭out‬ ‭the‬ ‭differences‬ ‭with‬ ‭the‬ ‭RGB‬ ‭camera.‬ ‭Refer‬ ‭to‬ ‭the‬ RGB Camera View section for more details.‬
+- [Flight Map View](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-2/ragas-app/flight-map-view.md)
+- [Gallery](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-2/ragas-app/gallery.md): View photos and videos in real time.
+- [Remote Controller Operation](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-2/remote-controller-operation.md): This section mainly focuses on the channels related to controlling the gimbal, EO camera and IR camera.
+- [Releases](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-2/releases.md): Go to App Settings > OTA Update for guidance on how to upgrade the software.
+- [Previous Releases](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-2/releases/previous-releases.md)
+- [Page 1](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-2/page-1.md)
+- [HeraSight LR](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-lr.md)
+- [Setup](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-lr/setup.md)
+- [RAGAS App](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-lr/ragas-app.md)
+- [App Settings](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-lr/ragas-app/app-settings.md)
+- [View Modes](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-lr/ragas-app/app-settings/view-modes.md)
+- [Payload Configuration](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-lr/ragas-app/app-settings/payload-configuration.md)
+- [Drone and Remote Controller](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-lr/ragas-app/app-settings/drone-and-remote-controller.md)
+- [RTK and PPK Positioning](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-lr/ragas-app/app-settings/readme.md)
+- [Telemetry Information](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-lr/ragas-app/telemetry-information.md)
+- [RGB Camera View](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-lr/ragas-app/rgb-camera-view.md)
+- [Infrared Camera View](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-lr/ragas-app/infrared-camera-view.md)
+- [NDAA](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-lr/ragas-app/infrared-camera-view/ndaa.md): ‭This‬ ‭section‬ ‭mainly‬ ‭sets‬ ‭out‬ ‭the‬ ‭differences‬ ‭with‬ ‭the‬ ‭RGB‬ ‭camera.‬ ‭Refer‬ ‭to‬ ‭the‬ RGB Camera View section for more details.‬
+- [None-NDAA](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-lr/ragas-app/infrared-camera-view/none-ndaa.md): ‭This‬ ‭section‬ ‭mainly‬ ‭sets‬ ‭out‬ ‭the‬ ‭differences‬ ‭with‬ ‭the‬ ‭RGB‬ ‭camera.‬ ‭Refer‬ ‭to‬ ‭the‬ RGB Camera View section for more details.‬
+- [Flight Map View](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-lr/ragas-app/flight-map-view.md)
+- [Gallery](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-lr/ragas-app/gallery.md): View photos and videos in real time.
+- [Remote Controller Operation](https://rtrobotics.gitbook.io/real-time-robotics/payloads/herasight-lr/remote-controller-operation.md): This section mainly focuses on the channels related to controlling the gimbal, EO camera and IR camera.

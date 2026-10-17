@@ -1,0 +1,149 @@
+Tie points in photogrammetry project (GCPs, CPs, MTPs, and ATPs) - PIX4Dmapper
+Skip to content
+General Documentation
+Open main navigation
+Close main navigation
+General Documentation
+Contact us
+Contact us
+Welcome to PIX4D Documentation
+There are no suggestions because the search field is empty.
+PIX4D Documentation
+General
+Photogrammetry knowledge
+Tie points in photogrammetry project (GCPs, CPs, MTPs, and ATPs) - PIX4Dmapper
+This article introduces what are automatic tie points (ATPs), ground control points (GCPs), manual tie points (MTPs), and checkpoints (CPs) in a photogrammetry project.
+GCPs and MTPs are used to improve the absolute and relative accuracy of photogrammetry projects while Checkpoints are used for quality assessment. ATPs are automatically extracted from images in the initial processing step.
+Tie points can be used for processing and quality assessment in
+PIX4Dmapper
+,
+PIX4Dmatic
+,
+PIX4Dcloud Advanced
+, and PIX4Dengine.
+Video:
+Watch the instructional video about
+Tie Points:
+IN THIS ARTICLE
+Ground Control Points (GCPs)
+Automatic GCP detection
+Checkpoints (CPs)
+Manual Tie Points (MTPs)
+Automatic Tie Points (ATPs)
+Ground Control Points (GCPs)
+Ground control points (GCPs)
+are used to georeference the model. A minimum of three GCPs is required to scale, rotate and locate the model, but we recommend that each project has between 5 and 10 GCPs distributed throughout the project area. We recommend measuring more GCPs, so some can be used as checkpoints to assess the accuracy of the project. GCPs improve the relative and absolute accuracy of the model.
+Automatic GCP detection
+Automatic GCP detection (AutoGCPs) is available in PIX4Dcloud Advanced, PIX4Dengine, and PIX4Dmatic.
+For the algorithm to detect the targets, the following need to be ensured:
+Good image quality (image geolocation, nadir images, sharp and high contrast).
+Targets that have the size of at least 20 times the average GSD of the project.
+For more information:
+Automatic target detection - AutoGCP algorithm
+Checkpoints (CPs)
+Checkpoints (CPs)
+are used to assess the absolute accuracy of the model. The marks of the checkpoints are used to estimate their 3D position as well as potential errors in the clicks. This way, the relative accuracy of the area of the checkpoints may improve.
+The difference between the checkpoints' initial and computed positions is displayed in the quality report, and it estimates the absolute accuracy of the model in the region.
+Manual Tie Points (MTPs)
+Manual Tie Points (MTPs) are points without known 3D coordinates that are marked (clicked) by the user in the images. They can be used to assess and improve reconstruction accuracy.
+MTPs are also used in PIX4Dmapper to assist
+merging of projects
+.
+Automatic Tie Points (ATPs)
+Automatic Tie Points (ATPs) are 3D points that are automatically detected and matched in the images and used to compute their 3D position. The number of generated ATPs highly depends on the following:
+The image resolution.
+The visual content of images.
+Processing settings.
+Note:
+The Automatic Tie Points are displayed in the rayCloud after the initial processing step is completed. Since only the best points are reconstructed, the generated point cloud is not dense and is also called a
+sparse point cloud
+.
+General
+Account and license
+Organization management
+Pix4D outputs
+Photogrammetry knowledge
+Practical knowledge
+Other resources
+Miscellaneous
+Video tutorials
+Artículos populares
+General
+PIX4Dcloud
+Getting started
+Account, License & Organization
+Features & Tools
+How to... (step-by-step instructions)
+PIX4Dcloud Pro
+PIX4Dcloud Enterprise TAC - API - SSO
+Third-party integrations
+Troubleshooting
+FAQ
+Technical release notes
+PIX4Dmatic
+Product updates and news
+Release notes
+Getting started
+License
+General
+Processing panel
+Processing thermal image
+Surveying panel
+PIX4Dcloud in PIX4Dmatic
+Features and Tools
+How to... (step-by-step instructions)
+FAQ
+Troubleshooting
+PIX4Dfields
+Getting started
+FAQ
+Supported drones and cameras
+License
+Use cases
+How to... (step-by-step instructions)
+Technical release notes
+General
+Targeted Operations
+Troubleshooting
+PIX4Dcatch
+Getting started
+General
+Survey Features
+Troubleshooting
+FAQ
+Scanning kit
+Technical release notes
+RTK devices
+PIX4Dreact
+Getting started
+FAQ
+License
+How to... (step-by-step instructions)
+Technical release notes
+Advanced features
+Troubleshooting
+PIX4Dsurvey
+Product updates and news
+Release notes
+Getting started
+How to... (step-by-step instructions)
+Troubleshooting
+Processes and tools
+FAQ
+License
+Settings & Tips
+PIX4Dengine SDK
+PIX4Dengine SDK
+PIX4Dmapper
+A project from A to Z
+Getting started
+Quick links
+Installation and login
+Hardware and computer setup
+Troubleshooting
+Manual
+How to... (step-by-step instructions)
+Translated content
+ไทย
+Video Tutorials
+Copyright © 2026, PIX4D

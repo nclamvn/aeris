@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "date": "2026-10-15",
+  "supersedesPriorityOnly": "docs/ROADMAP-PRIORITIES-20261013.md",
+  "historicalStatusesUnchanged": true,
+  "items": [
+    {
+      "id": "CY-RM01",
+      "phase": "Now",
+      "priority": "P0",
+      "title": "Chốt requirements/configuration và hồ sơ procurement",
+      "status": "PLANNED_INTAKE_PENDING",
+      "previous": "RM-03 intake; no CyberHawk acceptance slice",
+      "covers": [
+        "CH01",
+        "CH02",
+        "CH07",
+        "CH19",
+        "CH22",
+        "CH29"
+      ],
+      "dependsOn": [],
+      "owner": "RtR product/payload/procurement + CyberHawk equipment lead",
+      "needBy": "Before protocol/hardware baseline and any proposal commitment",
+      "exit": "Formal must/nice list, exact Phase One inventory, target kit/link topology and named approvers; unknowns remain open otherwise"
+    },
+    {
+      "id": "CY-RM02",
+      "phase": "Now",
+      "priority": "P0",
+      "title": "Phase One contract và corpus điều khiển/capture",
+      "status": "NOT_STARTED",
+      "previous": "Generic payload routing before named-camera qualification",
+      "covers": [
+        "CH02",
+        "CH03",
+        "CH04",
+        "CH05",
+        "CH06"
+      ],
+      "dependsOn": [
+        "CY-RM01"
+      ],
+      "owner": "AERIS payload/media + RtR camera/gimbal integrator",
+      "needBy": "Before physical bench demo",
+      "exit": "Model/version capability contract, raw reference vectors, command/result/file distinctions and negative replay; then exact camera bench acceptance"
+    },
+    {
+      "id": "CY-RM03",
+      "phase": "Now",
+      "priority": "P0",
+      "title": "Dual-operator authority, handover và loss contract",
+      "status": "NOT_STARTED",
+      "previous": "RM-13 multi-operator/trainer P2 Later",
+      "covers": [
+        "CH08",
+        "CH09",
+        "CH10",
+        "CH11",
+        "CH21"
+      ],
+      "dependsOn": [
+        "CY-RM01"
+      ],
+      "owner": "AERIS authority/security/native + RtR flight safety/radio",
+      "needBy": "Before two-controller HIL or customer operational demo",
+      "exit": "Approved roles/loss/emergency policy, authenticated endpoint contract, no dual exclusive owner/no stale restoration in replay; then two-station HIL"
+    },
+    {
+      "id": "CY-RM04",
+      "phase": "Now",
+      "priority": "P0",
+      "title": "Tổ hợp payload và routing dùng chung",
+      "status": "FOUNDATION_SCOPED_HARDWARE_OPEN",
+      "previous": "RM-04 generic routing preparation; APROUTE28 scoped SITL achieved",
+      "covers": [
+        "CH12",
+        "CH13",
+        "CH14",
+        "CH15",
+        "CH19"
+      ],
+      "dependsOn": [
+        "CY-RM01"
+      ],
+      "owner": "AERIS routing/profile + RtR systems/payload",
+      "needBy": "Before advertised combination or swap demo",
+      "exit": "Approved combinations, identity/profile budgets, wrong-target/loss/reboot corpus and actual per-bus/physical bench evidence"
+    },
+    {
+      "id": "CY-RM05",
+      "phase": "Next",
+      "priority": "P0",
+      "title": "Native cockpit, input/video và installed journey",
+      "status": "HOST_FOUNDATION_DEVICE_OPEN",
+      "previous": "RM-05/06 native/input/video already P0; prioritize inspection and two stations",
+      "covers": [
+        "CH06",
+        "CH21",
+        "CH25",
+        "CH26",
+        "CH30"
+      ],
+      "dependsOn": [
+        "CY-RM02",
+        "CY-RM03",
+        "CY-RM04"
+      ],
+      "owner": "AERIS native/video/UX + RtR HeraHub/radio",
+      "needBy": "Before hardware customer demo",
+      "exit": "Actual supported HeraHub installation, input/video/authority workflow, measured latency/resource budgets and restart/evidence recovery"
+    },
+    {
+      "id": "CY-RM06",
+      "phase": "Next",
+      "priority": "P0",
+      "title": "Đóng Home/AUTO gate và an toàn theo cấu hình",
+      "status": "PARTIAL_AUTO63_NO_AUTO_ACCEPTANCE",
+      "previous": "AUTO63 mock complete; actual preflight/readback only",
+      "covers": [
+        "CH10",
+        "CH20",
+        "CH25"
+      ],
+      "dependsOn": [
+        "CY-RM01"
+      ],
+      "owner": "AERIS flight adapter + autopilot/flight safety",
+      "needBy": "Before any automatic mission demonstration",
+      "exit": "Corrected v5 mock/UI then fresh bounded SITL/raw acceptance; firmware/profile/dual-link HIL before actual automatic flight"
+    },
+    {
+      "id": "CY-RM07",
+      "phase": "Next",
+      "priority": "P0",
+      "title": "Bench → HIL → demo utility inspection và endurance",
+      "status": "BLOCKED_PHYSICAL_INPUTS",
+      "previous": "RM-07/08/09 general survey qualification; focus first named customer configuration",
+      "covers": [
+        "CH01",
+        "CH04",
+        "CH07",
+        "CH08",
+        "CH09",
+        "CH10",
+        "CH13",
+        "CH15",
+        "CH22",
+        "CH23",
+        "CH25",
+        "CH27",
+        "CH28",
+        "CH30"
+      ],
+      "dependsOn": [
+        "CY-RM02",
+        "CY-RM03",
+        "CY-RM04",
+        "CY-RM05",
+        "CY-RM06"
+      ],
+      "owner": "RtR flight/payload/safety + CyberHawk evaluator",
+      "needBy": "At separately agreed California demo; no date inferred",
+      "exit": "Signed configuration-specific raw results, original images/inspection outputs and recipient verification; unresolved must items prevent operational acceptance"
+    },
+    {
+      "id": "CY-RM08",
+      "phase": "Next",
+      "priority": "P0",
+      "title": "Fleet release, A/B và customer acceptance",
+      "status": "NOT_STARTED",
+      "previous": "RM-10/11 A/B and production release gates retained",
+      "covers": [
+        "CH01",
+        "CH21",
+        "CH26",
+        "CH27",
+        "CH28",
+        "CH29",
+        "CH30"
+      ],
+      "dependsOn": [
+        "CY-RM07"
+      ],
+      "owner": "RtR release/commercial/support + customer approver",
+      "needBy": "Before commercial shipment/replacement claim",
+      "exit": "Official signing/install/update/support/procurement acceptance and same-configuration workflow rubric; no DJI/RAGAS superiority claim without measurement"
+    },
+    {
+      "id": "CY-RM09",
+      "phase": "Later_OR_PROMOTE_IF_FORMAL_MUST",
+      "priority": "P1",
+      "title": "Thermal/corona/LiDAR và môi trường mở rộng",
+      "status": "MODEL_AND_CRITERIA_UNKNOWN",
+      "previous": "RM-12 specialized payloads; remain conditional",
+      "covers": [
+        "CH16",
+        "CH17",
+        "CH18",
+        "CH23"
+      ],
+      "dependsOn": [
+        "CY-RM01",
+        "CY-RM04"
+      ],
+      "owner": "RtR sensor specialists + AERIS payload/media",
+      "needBy": "Before any contract requiring that sensor/environment",
+      "exit": "Model-specific calibration/processing/field data and customer output acceptance; promote to P0 immediately if formal must"
+    },
+    {
+      "id": "CY-RM10",
+      "phase": "Later",
+      "priority": "P2",
+      "title": "Bonus obstacle avoidance, tower automation và AI nâng cao",
+      "status": "NOT_QUALIFIED",
+      "previous": "RM-12/13 specialist patterns/AI; do not displace basic control reliability",
+      "covers": [
+        "CH24"
+      ],
+      "dependsOn": [
+        "CY-RM06",
+        "CY-RM07"
+      ],
+      "owner": "RtR sensing/flight safety + AERIS autonomy",
+      "needBy": "Only after separate scope and safe qualification",
+      "exit": "Approved sensing/standoff model, HIL/field limits and independent safety evidence; AI never receives implicit authority"
+    }
+  ],
+  "namedOwnersAssigned": false,
+  "datesCommitted": false,
+  "tradeoffs": [
+    "Dual-operator promoted from RM-13 Later/P2 to customer P0.",
+    "Named Phase One compatibility before broad generic camera features or new AI.",
+    "Multi-payload safety/target identity/physical configuration budgets remain P0; thermal/corona/LiDAR models conditional on formal must list.",
+    "Extra visual simulator polish, general-purpose infrastructure extensions and broad autonomous patterns move behind customer control/media reliability.",
+    "Survey/KML/Home/readback and evidence integrity retained as shared foundation; unresolved AUTO63 safety is not deferred away.",
+    "No ENDURE restart, interval stitching, signed Fly integration or signature is authorized here; current runtime/endurance status not reassessed. Existing release gates remain mandatory."
+  ],
+  "capacity": "No staffing, effort, commercial date or sprint capacity supplied; use ordered gates/roles, not invented RICE estimates or delivery promises.",
+  "criticalPath": "CY-RM01 → CY-RM02/03/04 → CY-RM05, with CY-RM06 safety closure → CY-RM07 → CY-RM08. Work streams are sequencing options, not authorization for agents or hardware flight."
+}

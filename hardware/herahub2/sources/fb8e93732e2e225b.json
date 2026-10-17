@@ -1,0 +1,344 @@
+{
+  "source": {
+    "relative_path": "RTR Master Specification/Loud Speaker LS1/LoudSpeaker -MASTER-V1.0.xlsx",
+    "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/Loud Speaker LS1/LoudSpeaker -MASTER-V1.0.xlsx",
+    "bytes": 7951,
+    "status": "inventoried_only",
+    "sha256": "fb8e93732e2e225bf765aac03542071892ea7a4cee5be2a18f8d48b1a431c669"
+  },
+  "extraction_scope": "read-only content, not approval or hardware verification",
+  "sheets": [
+    {
+      "sheet": "Spec",
+      "state": "visible",
+      "rows": [
+        [
+          {
+            "cell": "A2",
+            "value": "B",
+            "number_format": "General"
+          },
+          {
+            "cell": "B2",
+            "value": "GENERAL INTRODUCTION ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A4",
+            "value": "C",
+            "number_format": "General"
+          },
+          {
+            "cell": "B4",
+            "value": "FEATURES ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B5",
+            "value": "Open Payload API for integrators",
+            "number_format": "General"
+          },
+          {
+            "cell": "C5",
+            "value": "Remote on/off switching and continuous brightness adjustment (0–100 %) via Ethernet / MAVLink / SBus commands",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B6",
+            "value": "Police-grade Whelen siren-speaker core",
+            "number_format": "General"
+          },
+          {
+            "cell": "C6",
+            "value": "Whelen WSSC Series police-grade siren-speaker, LS1 brings proven emergency warning technology to UAV public safety missions",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B7",
+            "value": "Live Voice and Warning Tone Support",
+            "number_format": "General"
+          },
+          {
+            "cell": "C7",
+            "value": "Supports PA voice, siren tones, air horn, and pre-recorded message playback.",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B8",
+            "value": "Optimized for Public Safety Missions",
+            "number_format": "General"
+          },
+          {
+            "cell": "C8",
+            "value": "Suitable for search and rescue, emergency response, crowd control, and perimeter warning",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B9",
+            "value": "Payload Control Synchronization",
+            "number_format": "General"
+          },
+          {
+            "cell": "C9",
+            "value": "Supports synchronized control with DualSight, HeraSight, HeraSight LR1, Spotlight S1",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A11",
+            "value": "D",
+            "number_format": "General"
+          },
+          {
+            "cell": "B11",
+            "value": "SPECIFICATIONS",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B12",
+            "value": "GENERAL",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B13",
+            "value": "Weight",
+            "number_format": "General"
+          },
+          {
+            "cell": "C13",
+            "value": "1.72 ± 0.02 kg",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B14",
+            "value": "Dimensions",
+            "number_format": "General"
+          },
+          {
+            "cell": "C14",
+            "value": "5.9”x5.5”x9.4” (150mm x 140mm x 240mm) ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B15",
+            "value": "Power",
+            "number_format": "General"
+          },
+          {
+            "cell": "C15",
+            "value": "12V-2.5A",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B16",
+            "value": "Rated Power",
+            "number_format": "General"
+          },
+          {
+            "cell": "C16",
+            "value": "30W",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B17",
+            "value": "Control Method",
+            "number_format": "General"
+          },
+          {
+            "cell": "C17",
+            "value": "Ethernet\nUART-Mavlink\nSbus",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B18",
+            "value": "Storage Temperature",
+            "number_format": "General"
+          },
+          {
+            "cell": "C18",
+            "value": "-40 to 50°C",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B19",
+            "value": "Working Temperature",
+            "number_format": "General"
+          },
+          {
+            "cell": "C19",
+            "value": "-30 to 50°C",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B20",
+            "value": "SDK",
+            "number_format": "General"
+          },
+          {
+            "cell": "C20",
+            "value": "RTR SDK",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B21",
+            "value": "NDAA compliance",
+            "number_format": "General"
+          },
+          {
+            "cell": "C21",
+            "value": "Yes",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B23",
+            "value": "SPEAKER",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B24",
+            "value": "Speaker",
+            "number_format": "General"
+          },
+          {
+            "cell": "C24",
+            "value": "Whelen Speaker, WSSC Series",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B25",
+            "value": "Effective Broadcast Distance",
+            "number_format": "General"
+          },
+          {
+            "cell": "C25",
+            "value": "400m",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B26",
+            "value": "Sound Pressure Level",
+            "number_format": "General"
+          },
+          {
+            "cell": "C26",
+            "value": "~106 dB @ 3 m",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B27",
+            "value": "Siren / Warning Tones",
+            "number_format": "General"
+          },
+          {
+            "cell": "C27",
+            "value": "10 selectable Scan-Lock™ siren tones",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B29",
+            "value": "GIMBAL",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B30",
+            "value": "Stabilization System",
+            "number_format": "General"
+          },
+          {
+            "cell": "C30",
+            "value": "2 Axis",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B31",
+            "value": "Mounting",
+            "number_format": "General"
+          },
+          {
+            "cell": "C31",
+            "value": "Detachable RTR Quick Release",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B32",
+            "value": "Mechanical Range",
+            "number_format": "General"
+          },
+          {
+            "cell": "C32",
+            "value": " Yaw: +-320\n Tilt: +75 --130",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B33",
+            "value": "Control Range",
+            "number_format": "General"
+          },
+          {
+            "cell": "C33",
+            "value": "Yaw: +-180\nTilt: +70 -> -120\n\n",
+            "number_format": "General"
+          }
+        ]
+      ]
+    },
+    {
+      "sheet": "Sheet2",
+      "state": "visible",
+      "rows": []
+    }
+  ]
+}

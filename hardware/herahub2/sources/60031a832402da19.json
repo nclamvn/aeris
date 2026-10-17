@@ -1,0 +1,365 @@
+{
+  "source": {
+    "relative_path": "RTR Variant Specification/Quatest 3/Hera Charger and Battery Specifications_20260730.xlsx",
+    "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Quatest 3/Hera Charger and Battery Specifications_20260730.xlsx",
+    "bytes": 10217,
+    "status": "inventoried_only",
+    "sha256": "60031a832402da19d617469844b5efc1d96eeb38018e47bbcb2a3a5cb80f01f2"
+  },
+  "extraction_scope": "read-only content, not approval or hardware verification",
+  "sheets": [
+    {
+      "sheet": "Hera Charger và Hera Battery",
+      "state": "visible",
+      "rows": [
+        [
+          {
+            "cell": "A2",
+            "value": "A",
+            "number_format": "General"
+          },
+          {
+            "cell": "B2",
+            "value": "Hera Charger",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A3",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B3",
+            "value": "Voltage",
+            "number_format": "General"
+          },
+          {
+            "cell": "C3",
+            "value": "110V-220V",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A4",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B4",
+            "value": "Power Rate",
+            "number_format": "General"
+          },
+          {
+            "cell": "C4",
+            "value": "220V: 3000 W\n110V: 1200 W",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A5",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B5",
+            "value": "Charge Port",
+            "number_format": "General"
+          },
+          {
+            "cell": "C5",
+            "value": 2.0,
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A6",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B6",
+            "value": "Charge Mode",
+            "number_format": "General"
+          },
+          {
+            "cell": "C6",
+            "value": "Fast Charge and Slow Charge",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A7",
+            "value": 5.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B7",
+            "value": "Dimensions",
+            "number_format": "General"
+          },
+          {
+            "cell": "C7",
+            "value": "310x255x260 mm",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A8",
+            "value": 6.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B8",
+            "value": "Weight",
+            "number_format": "General"
+          },
+          {
+            "cell": "C8",
+            "value": "8.3kg",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A9",
+            "value": 7.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B9",
+            "value": "Operating temperature",
+            "number_format": "General"
+          },
+          {
+            "cell": "C9",
+            "value": "-30° to 60°C (23° to 113°F)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A10",
+            "value": "B",
+            "number_format": "General"
+          },
+          {
+            "cell": "B10",
+            "value": "Hera Battery",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A11",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B11",
+            "value": "Nominal Voltage",
+            "number_format": "General"
+          },
+          {
+            "cell": "C11",
+            "value": "43.2V",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A12",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B12",
+            "value": "Capacity ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C12",
+            "value": "35000mAh",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A13",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B13",
+            "value": "Battery Type ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C13",
+            "value": "Lithium-ion Battery 12S7P",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A14",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B14",
+            "value": "Cell Type ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C14",
+            "value": "Samsung INR-21700-50S2 ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A15",
+            "value": 5.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B15",
+            "value": "Operating Temperature Range  ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C15",
+            "value": " -20° to 60°C (23° to 113°F) ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A16",
+            "value": 6.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B16",
+            "value": "Charging Temperature Range ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C16",
+            "value": " -5° to 45°C (32° to 140°F) ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A17",
+            "value": 7.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B17",
+            "value": "Battery Charging Time ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C17",
+            "value": "60 mins ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A18",
+            "value": 8.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B18",
+            "value": "Weight ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C18",
+            "value": "7.2 kg",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A19",
+            "value": 9.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B19",
+            "value": "Cycle",
+            "number_format": "General"
+          },
+          {
+            "cell": "C19",
+            "value": "500 times (~90% capacity) ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A20",
+            "value": 10.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B20",
+            "value": "Cut-off Voltage",
+            "number_format": "General"
+          },
+          {
+            "cell": "C20",
+            "value": "35000mV",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A21",
+            "value": 11.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B21",
+            "value": "DisCharge Continuous Current Max",
+            "number_format": "General"
+          },
+          {
+            "cell": "C21",
+            "value": "100A",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A22",
+            "value": 12.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B22",
+            "value": "DisCharge Rate",
+            "number_format": "General"
+          },
+          {
+            "cell": "C22",
+            "value": "Variable ",
+            "number_format": "General"
+          }
+        ]
+      ]
+    }
+  ]
+}

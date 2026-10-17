@@ -1,0 +1,701 @@
+{
+  "source": {
+    "relative_path": "RTR Variant Specification/Anh Hoàng-HVKTQS/HeraSight Standard/HeraSight Standard-HVKTQS-DS-V1.0.docx",
+    "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/HeraSight Standard/HeraSight Standard-HVKTQS-DS-V1.0.docx",
+    "bytes": 663550,
+    "status": "inventoried_only",
+    "sha256": "0ddb57be1686d81438db810b2fe7cd1e5f8c50fadf818e4c87eca95f62e7c981"
+  },
+  "extraction_scope": "read-only content, not approval or hardware verification",
+  "blocks": [
+    {
+      "location": "body[2]/p",
+      "text": "HeraSight is a high-precision commercial drone payload that combines 240X stable zoom with real-time Edge AI. Its RGB camera delivers 30X optical zoom and 12X digital zoom, paired with a 640×512 thermal camera for day/night inspection and monitoring. With solid stabilization up to 240X zoom, HeraSight helps operators inspect distant assets, identify anomalies, and maintain clear visual detail from safer standoff distances. Powered by embedded Jetson Orin/Xavier computing, HeraSight can classify, recognize, count, and track objects in real time across both RGB and thermal streams, including fast-moving targets. Integrated 2 km/4 km/6 km laser rangefinding enables precise target coordinates and map placement during the mission."
+    },
+    {
+      "location": "body[6]/p",
+      "text": "Key Features"
+    },
+    {
+      "location": "body[7]/p",
+      "text": "HeraSight is a high-precision commercial drone payload that combines 240X stable zoom with real-time Edge AI."
+    },
+    {
+      "location": "body[8]/p",
+      "text": "Object Tracking & AI Recognition – Real-time 30 fps tracking/detection with memory; supports custom AI models. "
+    },
+    {
+      "location": "body[9]/p",
+      "text": "Real-Time Geotagging for both still images and videos, with metadata saved in .SRT files, including camera settings, gimbal orientation, and drone GPS data. "
+    },
+    {
+      "location": "body[10]/p",
+      "text": "Simultaneous EO/IR Capture – Simultaneously records video and captures still images from both EO and IR cameras, enabling up to four concurrent tasks—filming and photographing from each camera "
+    },
+    {
+      "location": "body[11]/p",
+      "text": "Live Mission Assurance – Continuous in-flight preview ensures data quality before landing. "
+    },
+    {
+      "location": "body[12]/p",
+      "text": "Tap to center - The operator can point the HeraSight at the target simply by tapping the target on the screen, "
+    },
+    {
+      "location": "body[13]/p",
+      "text": "Target Positioning – Overlay coordinates on video + map. Zero-in-Target Precision Drop – Computer vision autonomously guides the drone for deliveries or payload drops with <50 cm accuracy at 50 m. "
+    },
+    {
+      "location": "body[14]/p",
+      "text": "SDK + Open Integration – Full HeraSight SDK for custom AI models, seamless streaming via UDP/RTSP/RTMP."
+    },
+    {
+      "location": "body[16]/p",
+      "text": "Specifications"
+    },
+    {
+      "location": "body[17]/table/r1/c1",
+      "text": "Specification"
+    },
+    {
+      "location": "body[17]/table/r1/c2",
+      "text": "Detail"
+    },
+    {
+      "location": "body[17]/table/r2/c1",
+      "text": "Gerneral"
+    },
+    {
+      "location": "body[17]/table/r3/c1",
+      "text": "Weight including EO-IR cameras and gimbal"
+    },
+    {
+      "location": "body[17]/table/r3/c2",
+      "text": "850g (1.87 lbs)"
+    },
+    {
+      "location": "body[17]/table/r4/c1",
+      "text": "Payload Dimensions (DxWxH)"
+    },
+    {
+      "location": "body[17]/table/r4/c2",
+      "text": "6.22\" x 4.25\" x 6.73\"(158mm x 108mm x 171mm)"
+    },
+    {
+      "location": "body[17]/table/r5/c1",
+      "text": "Quick release"
+    },
+    {
+      "location": "body[17]/table/r5/c2",
+      "text": "Yes"
+    },
+    {
+      "location": "body[17]/table/r6/c1",
+      "text": "AI Performance"
+    },
+    {
+      "location": "body[17]/table/r6/c2",
+      "text": "Jetson Xavier NX – 21 TOPS\n(Option: Jetson Orin NX upgrade – 100 TOPS)"
+    },
+    {
+      "location": "body[17]/table/r7/c1",
+      "text": "Damping"
+    },
+    {
+      "location": "body[17]/table/r7/c2",
+      "text": "RTR Damping"
+    },
+    {
+      "location": "body[17]/table/r8/c1",
+      "text": "Input Voltage"
+    },
+    {
+      "location": "body[17]/table/r8/c2",
+      "text": "12V ~ 60V"
+    },
+    {
+      "location": "body[17]/table/r9/c1",
+      "text": "Power Consumption"
+    },
+    {
+      "location": "body[17]/table/r9/c2",
+      "text": "54 W"
+    },
+    {
+      "location": "body[17]/table/r10/c1",
+      "text": "Working Current"
+    },
+    {
+      "location": "body[17]/table/r10/c2",
+      "text": "2.3 A"
+    },
+    {
+      "location": "body[17]/table/r11/c1",
+      "text": "Storage Temperature"
+    },
+    {
+      "location": "body[17]/table/r11/c2",
+      "text": "-20℃ to 50℃"
+    },
+    {
+      "location": "body[17]/table/r12/c1",
+      "text": "Operating Temperature"
+    },
+    {
+      "location": "body[17]/table/r12/c2",
+      "text": "-20℃ to 50℃"
+    },
+    {
+      "location": "body[17]/table/r13/c1",
+      "text": "Payload Control Method"
+    },
+    {
+      "location": "body[17]/table/r13/c2",
+      "text": "UART\nEthernet\nSBUS"
+    },
+    {
+      "location": "body[17]/table/r14/c1",
+      "text": "Supported Drone Platforms"
+    },
+    {
+      "location": "body[17]/table/r14/c2",
+      "text": "Pixhawk / CubePilot / Skynode (Auterion)"
+    },
+    {
+      "location": "body[17]/table/r15/c1",
+      "text": "Supported Autopilot Platforms"
+    },
+    {
+      "location": "body[17]/table/r15/c2",
+      "text": "Ardupilot / PX4"
+    },
+    {
+      "location": "body[17]/table/r16/c1",
+      "text": "Supported Controllers"
+    },
+    {
+      "location": "body[17]/table/r16/c2",
+      "text": "HeraHub or third-party controllers supporting Ethernet and running Linux, Android, or Windows."
+    },
+    {
+      "location": "body[17]/table/r17/c1",
+      "text": "SDK"
+    },
+    {
+      "location": "body[17]/table/r17/c2",
+      "text": "HeraSight SDK"
+    },
+    {
+      "location": "body[17]/table/r18/c1",
+      "text": "NDAA compliance"
+    },
+    {
+      "location": "body[17]/table/r18/c2",
+      "text": "Yes"
+    },
+    {
+      "location": "body[17]/table/r19/c1",
+      "text": "Gimbal"
+    },
+    {
+      "location": "body[17]/table/r20/c1",
+      "text": "Angular Vibration Range"
+    },
+    {
+      "location": "body[17]/table/r20/c2",
+      "text": "±0.005°"
+    },
+    {
+      "location": "body[17]/table/r21/c1",
+      "text": "Gimbal Mount"
+    },
+    {
+      "location": "body[17]/table/r21/c2",
+      "text": "Front, Rear, Middle"
+    },
+    {
+      "location": "body[17]/table/r22/c1",
+      "text": "Gimbal Mode"
+    },
+    {
+      "location": "body[17]/table/r22/c2",
+      "text": "Off | Lock | Follow"
+    },
+    {
+      "location": "body[17]/table/r23/c1",
+      "text": "Controllable Range"
+    },
+    {
+      "location": "body[17]/table/r23/c2",
+      "text": "Tilt: +45°, -135°\nPan: ±300°"
+    },
+    {
+      "location": "body[17]/table/r24/c1",
+      "text": "Mechanical Range"
+    },
+    {
+      "location": "body[17]/table/r24/c2",
+      "text": "Tilt: +75°, -225°\nPan: ±325°\nRoll: ±160°"
+    },
+    {
+      "location": "body[17]/table/r25/c1",
+      "text": "Max Controllable Speed"
+    },
+    {
+      "location": "body[17]/table/r25/c2",
+      "text": "Tilt: 100°/s\nPan: 100°/s\nRoll: 100°/s"
+    },
+    {
+      "location": "body[17]/table/r26/c1",
+      "text": "EO Camera (Sony FCB-EV9520L)"
+    },
+    {
+      "location": "body[17]/table/r27/c1",
+      "text": "Image Sensor"
+    },
+    {
+      "location": "body[17]/table/r27/c2",
+      "text": "1/2.8-type STARVIS 2 CMOS Sensor"
+    },
+    {
+      "location": "body[17]/table/r28/c1",
+      "text": "Effective Pixels"
+    },
+    {
+      "location": "body[17]/table/r28/c2",
+      "text": "2.13 MP"
+    },
+    {
+      "location": "body[17]/table/r29/c1",
+      "text": "Lens"
+    },
+    {
+      "location": "body[17]/table/r29/c2",
+      "text": "f = 4.3 mm to 129 mm, F1.6 to F4.7"
+    },
+    {
+      "location": "body[17]/table/r30/c1",
+      "text": "Zoom"
+    },
+    {
+      "location": "body[17]/table/r30/c2",
+      "text": "Optical: 30x\nDigital: 12x\nSuper Resolution: 30x\nCombine: 360x"
+    },
+    {
+      "location": "body[17]/table/r31/c1",
+      "text": "Resolution"
+    },
+    {
+      "location": "body[17]/table/r31/c2",
+      "text": "Photo: 1920 x 1080 (2.13 MP)\nVideo: 1920 x 1080 (FullHD@60fps)"
+    },
+    {
+      "location": "body[17]/table/r32/c1",
+      "text": "Format"
+    },
+    {
+      "location": "body[17]/table/r32/c2",
+      "text": "Photo: JPEG\nVideo: MP4, H265"
+    },
+    {
+      "location": "body[17]/table/r33/c1",
+      "text": "Minimum Illumination"
+    },
+    {
+      "location": "body[17]/table/r33/c2",
+      "text": "0.009 lx (Shutter Speed: 1/30 sec)"
+    },
+    {
+      "location": "body[17]/table/r34/c1",
+      "text": "Aperture Control"
+    },
+    {
+      "location": "body[17]/table/r34/c2",
+      "text": "16 steps"
+    },
+    {
+      "location": "body[17]/table/r35/c1",
+      "text": "Shutter Speed"
+    },
+    {
+      "location": "body[17]/table/r35/c2",
+      "text": "1/1 to 1/10000 s, 22 steps"
+    },
+    {
+      "location": "body[17]/table/r36/c1",
+      "text": "Exposure mode"
+    },
+    {
+      "location": "body[17]/table/r36/c2",
+      "text": "Full Auto, Manual, Priority mode (shutter/iris), EV compensation, Spot AE, Slow AE"
+    },
+    {
+      "location": "body[17]/table/r37/c1",
+      "text": "Defog mode"
+    },
+    {
+      "location": "body[17]/table/r37/c2",
+      "text": "On/Off (Low, Mid, High)"
+    },
+    {
+      "location": "body[17]/table/r38/c1",
+      "text": "Image Stabilization"
+    },
+    {
+      "location": "body[17]/table/r38/c2",
+      "text": "Super image stabilizer (Super / Super+)"
+    },
+    {
+      "location": "body[17]/table/r39/c1",
+      "text": "IR Camera"
+    },
+    {
+      "location": "body[17]/table/r40/c1",
+      "text": "Array Format"
+    },
+    {
+      "location": "body[17]/table/r40/c2",
+      "text": "640x512"
+    },
+    {
+      "location": "body[17]/table/r41/c1",
+      "text": "Frame Rate"
+    },
+    {
+      "location": "body[17]/table/r41/c2",
+      "text": "60Hz"
+    },
+    {
+      "location": "body[17]/table/r42/c1",
+      "text": "Pixel Size"
+    },
+    {
+      "location": "body[17]/table/r42/c2",
+      "text": "12 µm"
+    },
+    {
+      "location": "body[17]/table/r43/c1",
+      "text": "Thermal Spectral Range"
+    },
+    {
+      "location": "body[17]/table/r43/c2",
+      "text": "8-14 μm"
+    },
+    {
+      "location": "body[17]/table/r44/c1",
+      "text": "Radiometric"
+    },
+    {
+      "location": "body[17]/table/r44/c2",
+      "text": "Supported Options"
+    },
+    {
+      "location": "body[17]/table/r45/c1",
+      "text": "Scene Temperature Range"
+    },
+    {
+      "location": "body[17]/table/r45/c2",
+      "text": "to 140 °C (high gain)"
+    },
+    {
+      "location": "body[17]/table/r46/c1",
+      "text": "Lens Options"
+    },
+    {
+      "location": "body[17]/table/r46/c2",
+      "text": "9.1mm"
+    },
+    {
+      "location": "body[17]/table/r47/c1",
+      "text": "Digital Zoom"
+    },
+    {
+      "location": "body[17]/table/r47/c2",
+      "text": "1x to 8x zoom"
+    },
+    {
+      "location": "body[17]/table/r48/c1",
+      "text": "Color Palette"
+    },
+    {
+      "location": "body[17]/table/r48/c2",
+      "text": "Yes (White Hot, Rainbow, Ironbow, Arctic, Gradedfire, Black Hot, Rainbow HC, Globow, Lava, Hottest)"
+    },
+    {
+      "location": "body[17]/table/r49/c1",
+      "text": "Resolution"
+    },
+    {
+      "location": "body[17]/table/r49/c2",
+      "text": "Photo: 640x512\nVideo: 640x512 @ 30Hz / 60Hz"
+    },
+    {
+      "location": "body[17]/table/r50/c1",
+      "text": "Format"
+    },
+    {
+      "location": "body[17]/table/r50/c2",
+      "text": "Photo: JPEG\nVideo: MP4, H265"
+    },
+    {
+      "location": "body[17]/table/r51/c1",
+      "text": "Thermal Sensitivity (NETD)"
+    },
+    {
+      "location": "body[17]/table/r51/c2",
+      "text": "Professional: ≤40 mK"
+    },
+    {
+      "location": "body[17]/table/r52/c1",
+      "text": "FFC"
+    },
+    {
+      "location": "body[17]/table/r52/c2",
+      "text": "Auto/Manual"
+    },
+    {
+      "location": "body[17]/table/r53/c1",
+      "text": "Laser Range Finder"
+    },
+    {
+      "location": "body[17]/table/r54/c1",
+      "text": "Ranging Capability (m)"
+    },
+    {
+      "location": "body[17]/table/r54/c2",
+      "text": "6000m Typical Large Target, visibility ≥ 16km\n3000m Visibility ≥ 8km, target with 0.3 reflectivity for 2.3m × 2.3m vehicles"
+    },
+    {
+      "location": "body[17]/table/r55/c1",
+      "text": "Performance: Continuous measure mode"
+    },
+    {
+      "location": "body[17]/table/r55/c2",
+      "text": "Single, 1HZ, 5HZ, 10HZ"
+    },
+    {
+      "location": "body[17]/table/r56/c1",
+      "text": "Precision (m)"
+    },
+    {
+      "location": "body[17]/table/r56/c2",
+      "text": "Maximum 1m"
+    },
+    {
+      "location": "body[17]/table/r57/c1",
+      "text": "Laser Safety"
+    },
+    {
+      "location": "body[17]/table/r57/c2",
+      "text": "EN60825 Class 1"
+    },
+    {
+      "location": "body[17]/table/r58/c1",
+      "text": "Storage"
+    },
+    {
+      "location": "body[17]/table/r59/c1",
+      "text": "Detachable SSD Storage"
+    },
+    {
+      "location": "body[17]/table/r59/c2",
+      "text": "Detachable RTR SSD up to 512GB"
+    },
+    {
+      "location": "body[17]/table/r60/c1",
+      "text": "Supported File Systems"
+    },
+    {
+      "location": "body[17]/table/r60/c2",
+      "text": "exFAT"
+    },
+    {
+      "location": "body[20]/p",
+      "text": "\n"
+    },
+    {
+      "location": "body[23]/p",
+      "text": "1. Damper"
+    },
+    {
+      "location": "body[24]/p",
+      "text": "2. Quick Release"
+    },
+    {
+      "location": "body[25]/p",
+      "text": "3. Camera EO"
+    },
+    {
+      "location": "body[26]/p",
+      "text": "4. Laser Range Finder"
+    },
+    {
+      "location": "body[27]/p",
+      "text": "5. Thermal"
+    },
+    {
+      "location": "body[28]/p",
+      "text": "6. SSD Storage"
+    },
+    {
+      "location": "body[29]/p",
+      "text": "7. Power In"
+    },
+    {
+      "location": "body[30]/p",
+      "text": "8. Signal Port\n"
+    },
+    {
+      "location": "body[31]/p",
+      "text": "Mechanical Dimensions and Mount"
+    },
+    {
+      "location": "body[34]/p",
+      "text": "Damper Step: https://drive.google.com/file/d/1nPrSyNJOl-qlYvtfpFvKbpEVuRL4ntI8/view?usp=drive_link"
+    },
+    {
+      "location": "body[36]/p",
+      "text": "\n"
+    },
+    {
+      "location": "body[37]/p",
+      "text": "Interface."
+    },
+    {
+      "location": "body[41]/p",
+      "text": "Power In - J2"
+    },
+    {
+      "location": "body[42]/p",
+      "text": "Mating connector Molex: 2157591002; Crimp terminal: 2064600031  "
+    },
+    {
+      "location": "body[44]/table/r1/c1",
+      "text": "PIN"
+    },
+    {
+      "location": "body[44]/table/r1/c2",
+      "text": "Function"
+    },
+    {
+      "location": "body[44]/table/r2/c1",
+      "text": "1"
+    },
+    {
+      "location": "body[44]/table/r2/c2",
+      "text": "12V"
+    },
+    {
+      "location": "body[44]/table/r3/c1",
+      "text": "2"
+    },
+    {
+      "location": "body[44]/table/r3/c2",
+      "text": "GND"
+    },
+    {
+      "location": "body[48]/p",
+      "text": "\n"
+    },
+    {
+      "location": "body[49]/p",
+      "text": "Signal Control-J2:"
+    },
+    {
+      "location": "body[50]/p",
+      "text": "Mating connector GHR-10V-S; Crimp terminal SSHL-002T-P0.2."
+    },
+    {
+      "location": "body[52]/table/r1/c1",
+      "text": "PIN"
+    },
+    {
+      "location": "body[52]/table/r1/c2",
+      "text": "Function"
+    },
+    {
+      "location": "body[52]/table/r2/c1",
+      "text": "1"
+    },
+    {
+      "location": "body[52]/table/r2/c2",
+      "text": "ETH-TXP"
+    },
+    {
+      "location": "body[52]/table/r3/c1",
+      "text": "2"
+    },
+    {
+      "location": "body[52]/table/r3/c2",
+      "text": "ETH-TXN"
+    },
+    {
+      "location": "body[52]/table/r4/c1",
+      "text": "3"
+    },
+    {
+      "location": "body[52]/table/r4/c2",
+      "text": "ID"
+    },
+    {
+      "location": "body[52]/table/r5/c1",
+      "text": "4"
+    },
+    {
+      "location": "body[52]/table/r5/c2",
+      "text": "ETH-RXP"
+    },
+    {
+      "location": "body[52]/table/r6/c1",
+      "text": "5"
+    },
+    {
+      "location": "body[52]/table/r6/c2",
+      "text": "ETH-RXN"
+    },
+    {
+      "location": "body[52]/table/r7/c1",
+      "text": "6"
+    },
+    {
+      "location": "body[52]/table/r7/c2",
+      "text": "GND"
+    },
+    {
+      "location": "body[52]/table/r8/c1",
+      "text": "7"
+    },
+    {
+      "location": "body[52]/table/r8/c2",
+      "text": "UART-TX"
+    },
+    {
+      "location": "body[52]/table/r9/c1",
+      "text": "8"
+    },
+    {
+      "location": "body[52]/table/r9/c2",
+      "text": "UART-RX"
+    },
+    {
+      "location": "body[52]/table/r10/c1",
+      "text": "9"
+    },
+    {
+      "location": "body[52]/table/r10/c2",
+      "text": "SBUS"
+    },
+    {
+      "location": "body[52]/table/r11/c1",
+      "text": "10"
+    },
+    {
+      "location": "body[52]/table/r11/c2",
+      "text": "GND"
+    }
+  ],
+  "tracked_changes": {
+    "insertions": 0,
+    "deletions": 0,
+    "view": "Inserted text included, deleted runs excluded; no changes accepted in source"
+  }
+}

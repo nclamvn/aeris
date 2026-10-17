@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terrain Following (in Auto, Guided, etc) &mdash; Copter  documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=fa44fd50" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/ardupilot.css?v=ae9666d5" />
+      <link rel="stylesheet" type="text/css" href="../_static/common_theme_override.css?v=01d3cdd0" />
+      <link rel="stylesheet" type="text/css" href="../_static/tabs.css?v=a5c4661c" />
+
+  
+    <link rel="shortcut icon" href="../_static/favicon_copter.ico"/>
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script src="../_static/jquery.js?v=5d32c60e"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+        <script src="../_static/documentation_options.js?v=7f41d439"></script>
+        <script src="../_static/doctools.js?v=888ff710"></script>
+        <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+        <script src="../_static/./useralerts.js?v=3014f84e"></script>
+        <script data-domain="ardupilot.org" defer="defer" src="https://plausible.ardupilot.org/js/script.outbound-links.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Surface Tracking" href="terrain-following-manual-modes.html" />
+    <link rel="prev" title="Object Avoidance using Dijkstra’s with BendyRuler" href="common-oa-dijkstrabendyruler.html" />
+  <link rel="manifest" href="/manifest.json" />
+  <meta name="theme-color" content="#2980b9" />
+  <link rel="apple-touch-icon" href="/apple-icon.png" />
+  <script src="/js/pwa.js" defer="defer"></script> 
+</head>
+
+<body class="wy-body-for-nav">    
+    <div id='cssmenu'>
+        <ul>
+           <li><a href='/ardupilot/index.html'>Home</a>
+              <ul>
+                 <li><a href='/copter/index.html'>Copter</a></li>
+                 <li><a href='/plane/index.html'>Plane</a></li>
+                 <li><a href='/rover/index.html'>Rover</a></li>
+                 <li><a href='/blimp/index.html'>Blimp</a></li>
+                 <li><a href='/sub/index.html'>Sub</a></li>
+                 <li><a href='/antennatracker/index.html'>AntennaTracker</a></li>
+                 <li><a href='/planner/index.html'>Mission Planner</a></li>
+                 <li><a href='/planner2/index.html'>APM Planner 2</a></li>
+                 <li><a href='/mavproxy/index.html'>MAVProxy</a></li>
+                 <li><a href='/dev/docs/companion-computers.html'>Companion Computers</a></li>
+                 <li><a href='/dev/index.html'>Developer</a></li>
+              </ul>
+           </li>
+           
+          
+           
+           <li><a href='https://firmware.ardupilot.org/'>Downloads</a>
+              <ul>
+                <li><a href='https://firmware.ardupilot.org/Tools/MissionPlanner/'>Mission Planner</a></li>
+                <li><a href='https://firmware.ardupilot.org/Tools/APMPlanner/'>APM Planner 2</a></li>
+                   <li><a title="Advanced User Tools" href="common-downloads_advanced_user_tools.html">Advanced User Tools</a></li>
+                   <li><a title="Developer Tools" href="common-downloads_developer_tools.html">Developer Tools</a></li>
+                   <li><a title="Firmware" href="common-downloads_firmware.html">Firmware</a></li>
+                </ul>
+           </li>
+           
+           <li><a href='https://discuss.ardupilot.org' />Community</a>
+              <ul>
+                 <li><a href='https://discuss.ardupilot.org/'>Support Forums</a></li>
+                 <li><a href='https://www.facebook.com/groups/ArduPilot.org'>Facebook</a></li>
+                 <li><a href='https://ardupilot.org/discord'>Developer Chat (Discord)</a></li>
+                 <li><a href='https://ardupilot.org/discord'>Developer Voice (Discord)</a></li>
+				 <li><a href='https://ardupilot.org/dev/docs/common-contact-us.html'>Contact us</a></li>
+				 <li><a href='https://ardupilot.org/dev/index.html#getting-involved'>Getting involved</a></li>
+                   <li><a title="Commercial Support" href="common-commercial-support.html">Commercial Support</a></li>
+                   <li><a title="Dev Team" href="common-team.html">Development Team</a></li>
+                   <li><a title="Training Centers" href="common-training-centers.html">UAS Training Centers</a></li>
+              </ul>
+           </li>
+             <li><a title="Stores" href="common-stores.html">Stores</a></li>
+
+
+           
+                        <li><a title="About" href="../index.html">About</a>
+               <ul>
+                   <li><a title="Project News" href="project-news.html">News</a></li>
+                   <li><a title="History of ArduPilot" href="common-history-of-ardupilot.html">History</a></li>
+                   <li><a href='https://ardupilot.org/dev/docs/license-gplv3.html'>License</a></li>
+                   <li><a href='https://ardupilot.org/dev/docs/trademark.html'>Trademark</a></li>
+                   <li><a title="Acknowledgments" href="common-acknowledgments.html">Acknowledgments</a></li>
+                   <li><a title="Wiki Editing Guide" href="common-wiki_editing_guide.html">Wiki Editing Guide</a></li>
+                   <li><a title="Partners Program" href="common-partners.html">Partners Program</a></li>
+               </ul>
+             </li>
+             <li><a title="Offline" href="common-offline.html">Offline</a></li>
+        </ul>
+        
+
+</div>
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Copter
+              <img src="../_static/ardupilot_logo.png" class="logo" alt="Logo"/>
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="copter-introduction.html">Introduction to Copter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="common-autopilots.html">Choosing an Autopilot</a></li>
+<li class="toctree-l1"><a class="reference internal" href="common-GCS.html">Ground Control Stations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="initial-setup.html">First Time Setup</a></li>
+<li class="toctree-l1"><a class="reference internal" href="flying-arducopter.html">First Flight and Tuning</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="traditional-helicopters.html">Traditional Helicopters</a><ul class="current">
+<li class="toctree-l2 current"><a class="reference internal" href="traditional-helicopter-first-time-setup.html">First Time Setup</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="common-install-gcs.html">Install Ground Station Software</a></li>
+<li class="toctree-l3"><a class="reference internal" href="traditional-helicopter-autopilot-assembly-instructions.html">Autopilot System Assembly</a></li>
+<li class="toctree-l3"><a class="reference internal" href="common-loading-firmware.html">Loading Firmware</a></li>
+<li class="toctree-l3"><a class="reference internal" href="common-connect-mission-planner-autopilot.html">Connect Mission Planner to AutoPilot</a></li>
+<li class="toctree-l3"><a class="reference internal" href="traditional-heli-parts-list.html">Suggested Parts List</a></li>
+<li class="toctree-l3 current"><a class="reference internal" href="traditional-helicopter-configuring-hardware.html">Configuration</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="common-basic-operation.html">Basic System Overview</a></li>
+<li class="toctree-l4"><a class="reference internal" href="frame-type-configuration.html">Frame Type Configuration</a></li>
+<li class="toctree-l4"><a class="reference internal" href="traditional-helicopter-parameter-list.html">Helicopter Parameter List at a Glance</a></li>
+<li class="toctree-l4"><a class="reference internal" href="traditional-helicopter-connecting-apm.html">Configuring Servo, Motor, and RC Connections with the autopilot</a></li>
+<li class="toctree-l4"><a class="reference internal" href="traditional-helicopter-rc-calibration.html">Radio Control Calibration</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-accelerometer-calibration.html">Accelerometer Calibration</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-compass-calibration-in-mission-planner.html">Compass Calibration</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-rc-transmitter-flight-mode-configuration.html">RC Transmitter Mode Setup</a></li>
+<li class="toctree-l4"><a class="reference internal" href="traditional-helicopter-esc-calibration.html">ESC Calibration</a></li>
+<li class="toctree-l4"><a class="reference internal" href="traditional-helicopter-swashplate-setup.html">Swashplate Setup</a></li>
+<li class="toctree-l4"><a class="reference internal" href="traditional-helicopter-tailrotor-setup.html">Tailrotor Setup</a></li>
+<li class="toctree-l4"><a class="reference internal" href="traditional-helicopter-rsc-setup.html">Rotor Speed Control Setup</a></li>
+<li class="toctree-l4"><a class="reference internal" href="traditional-helicopter-internal-rsc-governor.html">Internal Rotor Speed Governor</a></li>
+<li class="toctree-l4 current"><a class="reference internal" href="failsafe-landing-page.html">Failsafe Mechanisms</a></li>
+<li class="toctree-l4"><a class="reference internal" href="flight-modes.html">Flight Modes</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="traditional-helicopter-first-flight.html">First Flights and Tuning</a></li>
+<li class="toctree-l2"><a class="reference internal" href="copter-flight-features.html">Flight Features</a></li>
+<li class="toctree-l2"><a class="reference internal" href="dual-helicopter.html">Dual Helicopters</a></li>
+<li class="toctree-l2"><a class="reference internal" href="heliquads.html">HeliQuads</a></li>
+<li class="toctree-l2"><a class="reference internal" href="traditional-helicopter-tips.html">Tips</a></li>
+<li class="toctree-l2"><a class="reference internal" href="traditional-helicopter-configuration.html">ArduPilot Helicopter Ground School</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="common-mission-planning.html">Mission Planning</a></li>
+<li class="toctree-l1"><a class="reference internal" href="common-when-problems-arise.html">If A Problem Arises</a></li>
+<li class="toctree-l1"><a class="reference internal" href="common-advanced-configuration.html">Advanced Configuration</a></li>
+<li class="toctree-l1"><a class="reference internal" href="common-optional-hardware.html">Peripheral Hardware</a></li>
+<li class="toctree-l1"><a class="reference internal" href="additional-information.html">Additional Information</a></li>
+<li class="toctree-l1"><a class="reference internal" href="common-user-alerts.html">User Alerts</a></li>
+</ul>
+
+          <!-- add paypal and dronecode logos -->        <div style="margin: auto; padding-left:20px; padding-right:20px; width=100%">
+
+        <hr />
+        <form style="margin:auto;" action="https://ardupilot.org/donate">
+        <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif" border="0" name="submit" title="PayPal - The safer, easier way to pay online!" alt="Donate" />
+        </form>
+        <br>
+        <a href="common-donation.html">Individual</a>
+        <a href="common-partners.html">Partners</a>
+        <a href="https://ardupilot.org/shop">SWAG Shop</a>
+
+        <hr />
+        </div>
+          <!-- endadd paypal and dronecode logos -->
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Copter</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="copter-introduction.html">Copter Introduction</a></li>
+          <li class="breadcrumb-item"><a href="copter-flight-features.html">Flight Features</a></li>
+      <li class="breadcrumb-item active">Terrain Following (in Auto, Guided, etc)</li>
+      <li class="wy-breadcrumbs-aside">
+              <a href="https://github.com/ArduPilot/ardupilot_wiki/blob/master/copter/source/docs/terrain-following.rst" class="fa fa-github"> Edit on GitHub</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="terrain-following-in-auto-guided-etc">
+<span id="terrain-following"></span><h1>Terrain Following (in Auto, Guided, etc)<a class="headerlink" href="#terrain-following-in-auto-guided-etc" title="Link to this heading">¶</a></h1>
+<p>Copter supports “terrain following” in nearly all autonomous modes <a class="reference internal" href="auto-mode.html#auto-mode"><span class="std std-ref">AUTO</span></a>, <a class="reference internal" href="ac2_guidedmode.html#ac2-guidedmode"><span class="std std-ref">Guided</span></a>, <a class="reference internal" href="rtl-mode.html#rtl-mode"><span class="std std-ref">RTL</span></a> and <a class="reference internal" href="land-mode.html#land-mode"><span class="std std-ref">Land</span></a>.  This feature allows the vehicle to climb or descend to maintain a specified distance above the terrain using either a <a class="reference internal" href="common-rangefinder-landingpage.html#common-rangefinder-landingpage"><span class="std std-ref">downward facing Lidar or Sonar</span></a> or from <a class="reference external" href="https://en.wikipedia.org/wiki/Shuttle_Radar_Topography_Mission">SRTM</a> data (aka terrain altitude data) provided by the ground station using a mapping service such as Google maps or stored on the autopilot’s SD card in the “Terrain” subdirectory.  Details of how the SRTM data is used and stored can be found on the <a class="reference external" href="https://ardupilot.org/plane/docs/common-terrain-following.html#common-terrain-following" title="(in Plane)"><span class="xref std std-ref">plane terrain following page</span></a></p>
+<div class="video_wrapper" style="padding-bottom: 56.250000%; padding-top: 30px; position: relative; width: 100%">
+<iframe loading="lazy" allowfullscreen="true" src="https://www.youtube.com/embed/mT67QOAxuG8" style="border: 0; height: 100%; left: 0; position: absolute; top: 0; width: 100%">
+</iframe></div><p>See <a class="reference internal" href="common-understanding-altitude.html#common-understanding-altitude"><span class="std std-ref">Understanding Altitude in ArduPilot</span></a> for altitude definitions.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p><a class="reference internal" href="loiter-mode.html#loiter-mode"><span class="std std-ref">Loiter</span></a>, <a class="reference internal" href="poshold-mode.html#poshold-mode"><span class="std std-ref">PosHold</span></a> and <a class="reference internal" href="altholdmode.html#altholdmode"><span class="std std-ref">AltHold</span></a> modes also support low altitude terrain following, called Surface Tracking. Please refer to the <a class="reference internal" href="terrain-following-manual-modes.html#terrain-following-manual-modes"><span class="std std-ref">Surface Tracking</span></a> wiki page.</p>
+</div>
+<section id="setting-up-a-mission-to-use-terrain-data">
+<h2>Setting up a Mission to use Terrain data<a class="headerlink" href="#setting-up-a-mission-to-use-terrain-data" title="Link to this heading">¶</a></h2>
+<ul>
+<li><p>If relying on a <a class="reference internal" href="common-rangefinder-landingpage.html#common-rangefinder-landingpage"><span class="std std-ref">downward facing LIDAR ensure it is setup as described here</span></a></p></li>
+<li><p>If using GCS provided terrain data set the <a class="reference internal" href="parameters.html#terrain-enable"><span class="std std-ref">TERRAIN_ENABLE</span></a> parameter to 1</p></li>
+<li><p>Using a recent version of Mission Planner (or other GCS that supports terrain following) on the Flight Plan screen, set the altitude type to “Terrain”.  Once set all mission commands that include an “Alt” fields will be interpreted as altitudes-above-terrain.</p></li>
+<li><p>Upload the mission to the vehicle and execute the mission as you normally would in <a class="reference internal" href="auto-mode.html#auto-mode"><span class="std std-ref">AUTO</span></a></p>
+<a class="reference external image-reference" href="../_images/terrain_mission.png"><img alt="../_images/terrain_mission.png" src="../_images/terrain_mission.png" style="width: 500px;" /></a>
+</li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Do not set the <a class="reference internal" href="parameters.html#ek3-src1-posz"><span class="std std-ref">EK3_SRC1_POSZ</span></a> to Rangefinder.  This parameter should be left at the default.</p>
+<p>Do not set <a class="reference internal" href="parameters.html#ek3-rng-use-hgt"><span class="std std-ref">EK3_RNG_USE_HGT</span></a> parameter.  This parameter should be left at “-1”.</p>
+</div>
+</section>
+<section id="sources-of-terrain-data">
+<h2>Sources of Terrain Data<a class="headerlink" href="#sources-of-terrain-data" title="Link to this heading">¶</a></h2>
+<p>The ground station is normally responsible for providing the raw terrain data which is sent to the aircraft via MAVLink. Mission Planner, QGroundControl, SiYi UniGCS and MAVProxy support the required TERRAIN_DATA and TERRAIN_REQUEST MAVLink messages needed for terrain following download support. If you are using a different ground station , in order to download terrain data you will need to connect using one of those two ground stations in order to allow ArduPilot to load terrain data onto your board on the ground or in flight.  Once it is loaded, it is saved permanently on the microSD card.</p>
+<p>Both MissionPlanner and MAVProxy support the global SRTM database for terrain data. The ArduPilot SRTM server used by MAVProxy and Mission Planner has 100m grid spacing. Unless the ground control station uses a server with closer spacing, setting the <a class="reference internal" href="parameters.html#terrain-spacing"><span class="std std-ref">TERRAIN_SPACING</span></a> parameter lower than 100m provides no better resolution, and only consumes more space on the SD card.</p>
+<p>Terrain Data is downloaded any time you save or connect with a loaded mission with these ground stations, or, if flying, the autopilot will request data if its flying into an area not already downloaded. Assuming the ground station can provide it. Usually an internet connection is required by the ground station.</p>
+<p>Alternatively, you can download a set of terrain data tiles for any anticipated flight area using this <a class="reference external" href="https://terrain.ardupilot.org/">web utility</a>.</p>
+<img alt="../_images/common-terrain-dl-utility.png" src="../_images/common-terrain-dl-utility.png" />
+<p>It will create tiles for the specified radius around a geographic location. Then you can download them, unzip and write in the APM/TERRAIN folder of the SD card.</p>
+<p>You can also download .zip files for entire continents, or individual tiles from <a class="reference external" href="https://terrain.ardupilot.org/data/">here</a>. Use the “continentsapm41”/”tilesapm41” folders.</p>
+<p>Beginning with the beta version released on 20th September 2024 you can create terrain dat files from Mission Planner and upload them to the SD card.</p>
+<ul class="simple">
+<li><p>Go to FlightPlanner.</p></li>
+<li><p>Select area with ALT+MouseCLICK and drag</p></li>
+<li><p>Open context menu and select Make Terrain DAT</p></li>
+</ul>
+<p>if no area is selected the actual displayed area is used.</p>
+<p>If you loaded Digital Elevation Model files into Mission Planner, then the generated terrain file will use them as source. You can specify the spacing between 5 and 100 meters. (Smaller spacing is not possible due to a bug in Ardupilot code, which does not allow files larger than 2Gbyte)</p>
+<p>A grid spacing of 100 meters is adequate for most uses, especially for fast-flying vehicles. Using a smaller grid spacing often results in unnecessary SD card storage consumption. However, in specific cases where precise terrain following is required—such as when spraying with a copter over uneven terrain—a smaller grid spacing can be beneficial.
+Don’t forget to match the terrain spacing parameter with the grid size you generated and uploaded.</p>
+<p>Terrain data files are always created as one file per one-by-one degree area, the file size depends on the spacing.</p>
+</section>
+<section id="using-terrain-altitude-during-rtl-and-land">
+<h2>Using Terrain Altitude during RTL and Land<a class="headerlink" href="#using-terrain-altitude-during-rtl-and-land" title="Link to this heading">¶</a></h2>
+<p>Be sure <a class="reference internal" href="parameters.html#terrain-enable"><span class="std std-ref">TERRAIN_ENABLE</span></a> is set to “1” to enable use of terrain data and allow the GCS to update the data (if internet connected) for current location and planned missions. Set the <a class="reference internal" href="parameters.html#rtl-alt-type"><span class="std std-ref">RTL_ALT_TYPE</span></a> parameter to 1 to enable using terrain data in the <a class="reference internal" href="rtl-mode.html#rtl-mode"><span class="std std-ref">RTL</span></a> flight mode.  If set the vehicle will interpret the <a class="reference internal" href="parameters.html#rtl-alt-m"><span class="std std-ref">RTL_ALT_M</span></a> as an altitude-above-terrain instead of above home altitude, meaning it will generally climb over hills on its return path to home.  Similarly Land will slow to the <a class="reference internal" href="parameters.html#land-spd-ms"><span class="std std-ref">LAND_SPD_MS</span></a> (normally 50cm/s) when it is 10m above the terrain (instead of 10m above home).
+Currently setting this parameter is not recommended because of the edge case mentioned below involving the somewhat unlikely situation in which the vehicle is unable to retrieve terrain data during the <a class="reference internal" href="rtl-mode.html#rtl-mode"><span class="std std-ref">RTL</span></a>.  In these cases the <a class="reference internal" href="parameters.html#rtl-alt-m"><span class="std std-ref">RTL_ALT_M</span></a> will be interpreted as an alt-above home.</p>
+<p>In addition, if <a class="reference internal" href="parameters.html#wp-rfnd-use"><span class="std std-ref">WP_RFND_USE</span></a> is also set to 1, the rangefinder will be used instead of the terrain database during RTL. Of course the <a class="reference internal" href="parameters.html#rtl-alt-m"><span class="std std-ref">RTL_ALT_M</span></a> must be within the rangefinder’s operating range and it must be healthy.</p>
+</section>
+<section id="failsafe-in-case-of-no-terrain-data">
+<h2>Failsafe in case of no Terrain data<a class="headerlink" href="#failsafe-in-case-of-no-terrain-data" title="Link to this heading">¶</a></h2>
+<p>If the vehicle is executing a mission command that requires terrain data but it is unable to retrieve terrain data for two seconds (normally because the range finder fails, goes out of range or the Ground Station is unable to provide terrain data) the vehicle will switch to RTL mode (if it is flying) or disarm (if it is landed).</p>
+<p>Note that because it does not immediately have access to terrain data in this situation it will perform a normal RTL interpreting the <a class="reference internal" href="parameters.html#rtl-alt-m"><span class="std std-ref">RTL_ALT_M</span></a> as an altitude-above-home regardless of whether <a class="reference internal" href="parameters.html#rtl-alt-type"><span class="std std-ref">RTL_ALT_TYPE</span></a> has been set to “1” or not.</p>
+<p>One common problem reported by users is the vehicle immediately disarms when the user switches to AUTO mode to start a mission while the vehicle is on the ground.  The cause is the altitude reported by the range finder (which can be checked from the MP’s Flight Data screen’s Status tab’s sonar_range field) is shorter than the RNGFNDx_MIN (for example <a class="reference internal" href="parameters.html#rngfnd1-min"><span class="std std-ref">RNGFND1_MIN</span></a>)parameter which means the range finder reports “unhealthy” when on the ground.  The solution is to reduce the RNGFNDx_MIN value (to perhaps “0.05”).</p>
+</section>
+<section id="terrain-spacing-and-accuracy">
+<h2>Terrain Spacing and Accuracy<a class="headerlink" href="#terrain-spacing-and-accuracy" title="Link to this heading">¶</a></h2>
+<p>The <a class="reference internal" href="parameters.html#terrain-spacing"><span class="std std-ref">TERRAIN_SPACING</span></a> parameter controls the size of the grid used when requesting terrain altitude from the Ground Station (it is not used if using a Lidar). This is 100m by default but reducing to 30 may provide better accuracy at the expense of more telemetry traffic between the GCS and autopilot, and 9x more file storage space on the SD card, but only if the ground station uses a server with that resolution. MavProxy and Mission Planner currently do not. Also, if the vehicle is moving very fast, the autopilot may not be able to retrieve and cache the data quickly enough for the increased resolution to be actually used.  It is therefore recommended that you use a <a class="reference internal" href="parameters.html#terrain-spacing"><span class="std std-ref">TERRAIN_SPACING</span></a> of 100 meters.</p>
+<p>For a newer AutoPilot with 1M of RAM, the <a class="reference internal" href="parameters.html#terrain-cache-sz"><span class="std std-ref">TERRAIN_CACHE_SZ</span></a> can be
+increased to make better use of available memory for caching terrain tiles. The default
+is 12 but a good value on an STM32-H7 processor would be 60 or higher.</p>
+<p>If the ground station does not have terrain data available at the resolution requested by the aircraft then the ground station will interpolate as necessary to provide the requested grid size.</p>
+</section>
+<section id="terrain-accuracy">
+<h2>Terrain Accuracy<a class="headerlink" href="#terrain-accuracy" title="Link to this heading">¶</a></h2>
+<p>The accuracy of the SRTM database varies over the surface of the earth.  Typical accuracy is around 10m but one developer noticed an inaccuracy of 35m at the peak of a ski hill.  This makes terrain following suitable for aircraft that are flying at altitudes of 60 meters or more.  For very accurate terrain following at lower altitudes it is recommended to use a <a class="reference internal" href="common-rangefinder-landingpage.html#common-rangefinder-landingpage"><span class="std std-ref">downward facing Lidar or Sonar</span></a>.</p>
+</section>
+<section id="optional-settings-for-high-performance-autopilots">
+<h2>Optional Settings for High-Performance Autopilots<a class="headerlink" href="#optional-settings-for-high-performance-autopilots" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>set <a class="reference internal" href="parameters.html#terrain-enable"><span class="std std-ref">TERRAIN_ENABLE</span></a> to 1</p></li>
+<li><p>set <a class="reference internal" href="parameters.html#terrain-spacing"><span class="std std-ref">TERRAIN_SPACING</span></a> to 30 meters for more precise AGL calculations</p></li>
+<li><p>set <a class="reference internal" href="parameters.html#terrain-cache-sz"><span class="std std-ref">TERRAIN_CACHE_SZ</span></a> to 60 to load more tiles into memory (RAM)</p></li>
+</ul>
+</section>
+<section id="warning">
+<h2>Warning<a class="headerlink" href="#warning" title="Link to this heading">¶</a></h2>
+<p>When planning missions containing commands with different altitudes-above-terrain keep in mind that the vehicle’s altitude-above-terrain will gradually change between the waypoints.  I.e. it will not immediately climb or descend to the new target altitude-above-terrain as it starts towards the next waypoint.</p>
+<p>In practice it is best to set the initial take-off command’s altitude high enough to clear obstacles.</p>
+<blockquote>
+<div><a class="reference external image-reference" href="../_images/terrain-warning-diagram.png"><img alt="../_images/terrain-warning-diagram.png" src="../_images/terrain-warning-diagram.png" style="width: 500px;" /></a>
+</div></blockquote>
+<section id="example-mission-at-2m-using-lidar">
+<h3>Example mission at 2m using Lidar<a class="headerlink" href="#example-mission-at-2m-using-lidar" title="Link to this heading">¶</a></h3>
+<div class="video_wrapper" style="padding-bottom: 56.250000%; padding-top: 30px; position: relative; width: 100%">
+<iframe loading="lazy" allowfullscreen="true" src="https://www.youtube.com/embed/r4RBP0_LQ5Y" style="border: 0; height: 100%; left: 0; position: absolute; top: 0; width: 100%">
+</iframe></div></section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="common-oa-dijkstrabendyruler.html" class="btn btn-neutral float-left" title="Object Avoidance using Dijkstra’s with BendyRuler" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="terrain-following-manual-modes.html" class="btn btn-neutral float-right" title="Surface Tracking" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+    Questions, issues, and suggestions about this page can be raised on the <a href="https://discuss.ardupilot.org">forums</a>. Issues and suggestions may be posted on the forums or the <a href="https://github.com/ArduPilot/ardupilot_wiki/issues/new?title=Terrain Following (in Auto, Guided, etc)&amp;body=[Terrain Following (in Auto, Guided, etc)](https://ardupilot.org/copter/docs/terrain-following.html)%20-%20Describe%20the%20issue/suggestion%20and%20improve%20the%20title.%20Please%20keep%20a%20link%20to%20the%20original%20article%20if%20relevant.&amp;labels=docs">Github Issue Tracker</a>.
+    <hr/>
+
+  <div role="contentinfo">
+    <p><a style="float:right;" rel="license" href="https://creativecommons.org/licenses/by-sa/3.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/3.0/88x31.png" /></a>&#169; Copyright 2024, ArduPilot Dev Team.</p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

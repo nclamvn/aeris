@@ -1,0 +1,201 @@
+{
+  "source": {
+    "relative_path": "RTR Variant Specification/Anh Hoàng-HVKTQS/HeraHub 2.0/HeraHub 2.0-HVKTQS-V1.0.docx",
+    "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/HeraHub 2.0/HeraHub 2.0-HVKTQS-V1.0.docx",
+    "bytes": 971131,
+    "status": "inventoried_only",
+    "sha256": "e5bde3810f805612f08d8cd1b3d973df643f2788e2e4a534a5315b2ae1da343e"
+  },
+  "extraction_scope": "read-only content, not approval or hardware verification",
+  "blocks": [
+    {
+      "location": "body[1]/p",
+      "text": "HeraHub is a universal multi-payload, multi-link ground control station built for drone missions where every job demands a different payload mix and connectivity method. It can stream six video feeds, control six cameras, and actuate payloads such as drop systems, spotlights, loudspeakers, or other mission tools from one operator interface. Its RF-agnostic architecture, built-in cellular connection, and readiness for Starlink, fiber optic, and tethered operations allow teams to match the data link to the environment—remote sites, industrial facilities, emergency zones, or long-duration tethered missions. With unlimited operational time, a 1800-nits screen, -25°C to 45°C operation, and NDAA compliance, HeraHub keeps complex missions under control."
+    },
+    {
+      "location": "body[7]/p",
+      "text": "Key Features"
+    },
+    {
+      "location": "body[8]/p",
+      "text": "Unlimited Power - Dual hot-swappable batteries ensure uninterrupted operation during long missions - no reboots, no downtime."
+    },
+    {
+      "location": "body[9]/p",
+      "text": "Modular RF Link System - Swappable RF modules support Microhard, DoodleLabs, RFD900, Silvus Technologies, DTC, and others - enabling wide compatibility."
+    },
+    {
+      "location": "body[10]/p",
+      "text": "Sunlight-Readable Display – 10.1\", 1800-nits touchscreen delivers crisp visuals in bright outdoor environments."
+    },
+    {
+      "location": "body[11]/p",
+      "text": "Simultaneous Multi-Link Comms –  RF, Cellular, Starlink, Tether, Fiber Optics"
+    },
+    {
+      "location": "body[12]/p",
+      "text": "NDAA Compliant – Built entirely from NDAA-compliant components — trusted for government and critical infrastructure missions."
+    },
+    {
+      "location": "body[13]/p",
+      "text": "Integrated RTK Base Station – Built-in RTK GNSS enables centimeter-level navigation accuracy for precision workflows."
+    },
+    {
+      "location": "body[14]/p",
+      "text": "Dual-Operator Mode – Operate one drone with two HeraHubs: one for flight, one for payload — ideal for complex missions."
+    },
+    {
+      "location": "body[15]/p",
+      "text": "Multi-Stream Video Management – Monitor up to 6 simultaneous video streams to enhance situational awareness in real time."
+    },
+    {
+      "location": "body[16]/p",
+      "text": "Trainer Mode – Trainer override allows instructors to supervise and instantly take control — perfect for team training."
+    },
+    {
+      "location": "body[17]/p",
+      "text": "AI Computing Power – Qualcomm QCS8550 hexa-core CPU: 1× Prime up to 3.2 GHz, 4× Performance up to 2.8 GHz, and 3× Efficiency cores up to 2.0 GHz."
+    },
+    {
+      "location": "body[18]/p",
+      "text": "Fully Customizable Controls – 8 buttons, 4 joysticks, 4 switches, dials, wheels, and tactical buttons — all reconfigurable."
+    },
+    {
+      "location": "body[20]/p",
+      "text": "Specifications"
+    },
+    {
+      "location": "body[22]/table/r1/c1",
+      "text": "Specification"
+    },
+    {
+      "location": "body[22]/table/r1/c2",
+      "text": "Detail"
+    },
+    {
+      "location": "body[22]/table/r2/c1",
+      "text": "Screen"
+    },
+    {
+      "location": "body[22]/table/r2/c2",
+      "text": "10.1\" LCD, 1280*800, 1800 nits, sunlight readable"
+    },
+    {
+      "location": "body[22]/table/r3/c1",
+      "text": "Processor"
+    },
+    {
+      "location": "body[22]/table/r3/c2",
+      "text": "Qualcomm QCS8550\n1x GoldPlus @ 3.2 GHz + 2x Gold @ 2.8 GHz + 3x Silver @ 2.0 GHz\nRAM 16GB"
+    },
+    {
+      "location": "body[22]/table/r4/c1",
+      "text": "GPU"
+    },
+    {
+      "location": "body[22]/table/r4/c2",
+      "text": "Adreno 740 GPU\nRay tracing, OpenGL ES 3.2, Vulkan 1.2,\nOpenCL 3.0 full profile, Adreno NN direct"
+    },
+    {
+      "location": "body[22]/table/r5/c1",
+      "text": "Operation Time"
+    },
+    {
+      "location": "body[22]/table/r5/c2",
+      "text": "Unlimited (with hot-swap batteries); 2.5 hours per battery set"
+    },
+    {
+      "location": "body[22]/table/r6/c1",
+      "text": "Video Streams"
+    },
+    {
+      "location": "body[22]/table/r6/c2",
+      "text": "Supports up to 6 simultaneous 1080p feeds"
+    },
+    {
+      "location": "body[22]/table/r7/c1",
+      "text": "Connectivity"
+    },
+    {
+      "location": "body[22]/table/r7/c2",
+      "text": "Supports multi-link: RF, Cellular, Starlink, Tether.\nIntegrated RTK-GNSS"
+    },
+    {
+      "location": "body[22]/table/r8/c1",
+      "text": "Battery Charging"
+    },
+    {
+      "location": "body[22]/table/r8/c2",
+      "text": "Standard & quick charge modes (charge up to 4 batteries)"
+    },
+    {
+      "location": "body[22]/table/r9/c1",
+      "text": "Programmable Inputs"
+    },
+    {
+      "location": "body[22]/table/r9/c2",
+      "text": "Trim, limit, dead zone, invert, RC channel assessment"
+    },
+    {
+      "location": "body[22]/table/r10/c1",
+      "text": "Interfaces"
+    },
+    {
+      "location": "body[22]/table/r10/c2",
+      "text": "USB-C Display port\nUSB 3.0, Ethernet, 3.5mm Audio, SIM."
+    },
+    {
+      "location": "body[22]/table/r11/c1",
+      "text": "Storage"
+    },
+    {
+      "location": "body[22]/table/r11/c2",
+      "text": "512GB, Upgradeable SSD: 1TB"
+    },
+    {
+      "location": "body[22]/table/r12/c1",
+      "text": "OS"
+    },
+    {
+      "location": "body[22]/table/r12/c2",
+      "text": "Android 13"
+    },
+    {
+      "location": "body[22]/table/r13/c1",
+      "text": "Dimensions"
+    },
+    {
+      "location": "body[22]/table/r13/c2",
+      "text": "13.8\" x 7.9\" x 2.2\" (350mm x 202mm x57mm)"
+    },
+    {
+      "location": "body[22]/table/r14/c1",
+      "text": "Weight"
+    },
+    {
+      "location": "body[22]/table/r14/c2",
+      "text": "6.2 lbs (2.8 kg)"
+    },
+    {
+      "location": "body[22]/table/r15/c1",
+      "text": "Operating Temperature"
+    },
+    {
+      "location": "body[22]/table/r15/c2",
+      "text": "-25° to 45°"
+    },
+    {
+      "location": "body[22]/table/r16/c1",
+      "text": "Hardware and data\nsecurity"
+    },
+    {
+      "location": "body[22]/table/r16/c2",
+      "text": "NDAA compliance"
+    }
+  ],
+  "tracked_changes": {
+    "insertions": 0,
+    "deletions": 0,
+    "view": "Inserted text included, deleted runs excluded; no changes accepted in source"
+  }
+}

@@ -1,0 +1,149 @@
+ISO 9241-210:2019 - Ergonomics of human-system interaction — Part 210: Human-centred design for interactive systems (https://www.iso.org/standard/77520.html)
+citeturn8view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.iso.org/standard/77520.html","lineno":null}); Total lines: 169
+L0: cite0†Just released: the new edition of ISO 9001 L1: 
+L2: cite1†Image L3: 
+L4: Reference number
+L5: ISO 9241-210:2019
+L6: 
+L7: © ISO 2026
+L8: 
+L9: International Standard
+L10: 
+L11: ISO 9241-210:2019
+L12: 
+L13: Ergonomics of human-system interaction — Part 210: Human-centred design for interactive systems
+L14: 
+L15: Edition 2
+L16: 2019-07
+L17: 
+L18: Preview this standard in our Online Browsing Platform (OBP)
+L19: 
+L20: [Button: Read sample]
+L21: 
+L22: cite2†Published (Edition 2, 2019)
+L23: 
+L24: This publication was last reviewed and confirmed in 2025. Therefore this version remains current.
+L25: ### ISO 9241-210:2019
+L26: 
+L27: Language
+L28: 
+L29: [Select]
+L30: 
+L31: Format
+L32: 
+L33: [Input] PDF + ePub
+L34: 
+L35: [Input] Paper
+L36: 
+L37: [Input] PDF + ePub
+L38: 
+L39: [Input] Paper
+L40: 
+L41: CHF (Swiss francs) 179
+L42: 
+L43: [Button: Add to cart]
+L44: 
+L45: Convert Swiss francs (CHF) to cite3†your currency†www.xe.com L46: 
+L47: ### Preview ISO 9241-210:2019
+L48: ## Abstract
+L49: 
+L50: This document provides requirements and recommendations for human-centred design principles and activities throughout the life cycle of computer-based interactive systems. It is intended to be used by those managing design processes, and is concerned with ways in which both hardware and software components of interactive systems can enhance human?system interaction.
+L51: NOTE Computer-based interactive systems vary in scale and complexity. Examples include off-the-shelf (shrink-wrap) software products, custom office systems, process control systems, automated banking systems, Web sites and applications, and consumer products such as vending machines, mobile phones and digital television. Throughout this document, such systems are generally referred to as products, systems or services although, for simplicity, sometimes only one term is used.
+L52: This document provides an overview of human-centred design activities. It does not provide detailed coverage of the methods and techniques required for human-centred design, nor does it address health or safety aspects in detail. Although it addresses the planning and management of human-centred design, it does not address all aspects of project management.
+L53: The information in this document is intended for use by those responsible for planning and managing projects that design and develop interactive systems. It therefore addresses technical human factors and ergonomics issues only to the extent necessary to allow such individuals to understand their relevance and importance in the design process as a whole. It also provides a framework for human factors and usability professionals involved in human-centred design.
+L54: Detailed human factors/ergonomics, usability and accessibility issues are dealt with more fully in a number of standards including other parts of ISO 9241 (see Annex A) and ISO 6385, which sets out the broad principles of ergonomics.
+L55: The requirements and recommendations in this document can benefit all parties involved in human-centred design and development. Annex B provides a checklist that can be used to support claims of conformance with this document.
+L56: ## General information
+L57: 
+L58:   * Status
+L59: 
+L60:  : Published
+L61: 
+L62: Publication date
+L63: 
+L64:  : 2019-07
+L65: 
+L66: Stage
+L67: 
+L68: : International Standard confirmed [cite2†90.93 ]
+L69: 
+L70:   * Edition
+L71: 
+L72:  : 2
+L73: 
+L74: Number of pages
+L75: 
+L76:  : 33
+L77: 
+L78:   * Technical Committee :
+L79: 
+L80: cite4†ISO/TC 159/SC 4 L81: 
+L82: ICS :
+L83: 
+L84: cite5†13.180 cite6†35.180 L85: 
+L86:   * cite7†RSS updates
+L87: 
+L88: ## Life cycle
+L89: 
+L90:   * ### Previously
+L91: 
+L92: Withdrawn
+L93: 
+L94: #### cite8†ISO 9241-210:2010 L95: 
+L96:   * ### Now
+L97: 
+L98: Published
+L99: #### ISO 9241-210:2019
+L100: 
+L101: A standard is reviewed every 5 years
+L102: cite9†Stage: 90.93 (Confirmed) L103: 
+L104:     * 00
+L105: 
+L106: Preliminary
+L107: 
+L108:     * 10
+L109: 
+L110: Proposal
+L111: 
+L112:     * 20
+L113: 
+L114: Preparatory
+L115: 
+L116:     * 30
+L117: 
+L118: Committee
+L119: 
+L120:     * 40
+L121: 
+L122: Enquiry
+L123: 
+L124:       * cite10†40.99 2018-12-12 Full report circulated: DIS approved for registration as FDIS L125:     * 50
+L126: 
+L127: Approval
+L128:       * cite11†50.00 2019-01-21 Final text received or FDIS registered for formal approval L129:       * cite12†50.20 2019-03-08 Proof sent to secretariat or FDIS ballot initiated: 8 weeks L130:       * cite13†50.60 2019-06-01 Close of voting. Proof returned by secretariat L131:     * 60
+L132: 
+L133: Publication
+L134: 
+L135:       * cite14†60.00 2019-06-01 International Standard under publication L136:       * cite15†60.60 2019-07-04 International Standard published L137:     * 90
+L138: 
+L139: Review
+L140:       * cite16†90.20 2024-07-15 International Standard under systematic review L141:       * cite17†90.60 2024-12-03 Close of review L142:       * cite18†90.93 2025-05-22 International Standard confirmed L143:       * cite16†90.20 International Standard under systematic review L144:       * cite17†90.60 Close of review L145:       * cite19†90.99 Withdrawal of International Standard proposed by TC or SC L146:     * 95
+L147: 
+L148: Withdrawal
+L149: 
+L150:       * cite20†95.99 Withdrawal of International Standard L151: #### Got a question?
+L152: 
+L153: Check out our cite21†Help and Support L154: 
+L155: Making lives easier, safer and better.
+L156: 
+L157: cite22†Sign up L158: 
+L159: for email updates
+L160: 
+L161: 
+L162: 
+L163: © All Rights Reserved
+L164: 
+L165: All ISO publications and materials are protected by copyright and are subject to the user’s acceptance of ISO’s conditions of copyright. Any use, including reproduction requires our written permission. All copyright requests should be addressed to copyright@iso.org.
+L166: With the exception of the content available through the cite23†ISO Open data page and subject to the terms contained therein, no ISO content may be used for any machine learning and/or artificial intelligence and/or similar technologies, including but not limited to accessing or using it to (i) train data for large language or similar models, or (ii) prompt or otherwise enable artificial intelligence or similar tools to generate responses.
+L167: We are committed to ensuring that our website is accessible to everyone. If you have any questions or suggestions regarding the accessibility of this site, please contact us (webmaster@iso.org).
+L168: #### Add to cart

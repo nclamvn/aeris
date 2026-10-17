@@ -1,0 +1,761 @@
+{
+  "source": {
+    "relative_path": "RTR Variant Specification/Quatest 3/HERA 2.0-Quatest3-V1.0.1.xlsx",
+    "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Quatest 3/HERA 2.0-Quatest3-V1.0.1.xlsx",
+    "bytes": 34400,
+    "status": "inventoried_only",
+    "sha256": "3115db1920ae887e6b29e290003122af6f4eb3a81f0fc9f6f496abaf6053ae1d"
+  },
+  "extraction_scope": "read-only content, not approval or hardware verification",
+  "sheets": [
+    {
+      "sheet": "Specs",
+      "state": "visible",
+      "rows": [
+        [
+          {
+            "cell": "A2",
+            "value": "A",
+            "number_format": "General"
+          },
+          {
+            "cell": "B2",
+            "value": "HERA 2.0",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A3",
+            "value": 1,
+            "number_format": "General"
+          },
+          {
+            "cell": "B3",
+            "value": "Size - Backpackable",
+            "number_format": "General"
+          },
+          {
+            "cell": "C3",
+            "value": "Folded (with propellers, battery, and camera included):\n22.5” x 14” x 9.5” (57cm x 36cm x 24cm) – backpackable\nUnfolded (with propellers folded): 41” x 45” x 24” (105cm x 114cm x 62cm)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A4",
+            "value": 2,
+            "number_format": "General"
+          },
+          {
+            "cell": "B4",
+            "value": "Payload mounts",
+            "number_format": "General"
+          },
+          {
+            "cell": "C4",
+            "value": "4 simultaneous payloads.\n4 payload ports available, each supporting:\n- Power rate: 120W\n- Connectivity: 100M-Ethernet, USB-C, UART, PWM, SBUS",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A5",
+            "value": 3,
+            "number_format": "General"
+          },
+          {
+            "cell": "B5",
+            "value": "Lift",
+            "number_format": "General"
+          },
+          {
+            "cell": "C5",
+            "value": "Maximum payloads weight: 30 lb(13.6 kg)\nMaximum takeoff weight with payload: 65.2 lb (29.6 kg)\nTakeoff weight without payload: 35.2 lb (16 kg)\n",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A6",
+            "value": 4,
+            "number_format": "General"
+          },
+          {
+            "cell": "B6",
+            "value": "Flight time",
+            "number_format": "General"
+          },
+          {
+            "cell": "C6",
+            "value": "56 minutes (without payload)\n40 minutes carrying a 6 lb (2.7kg) payload",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A7",
+            "value": 5,
+            "number_format": "General"
+          },
+          {
+            "cell": "B7",
+            "value": "Concealed landing gears",
+            "number_format": "General"
+          },
+          {
+            "cell": "C7",
+            "value": "Completely hidden in storage",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A8",
+            "value": 6,
+            "number_format": "General"
+          },
+          {
+            "cell": "B8",
+            "value": "Deployment time",
+            "number_format": "General"
+          },
+          {
+            "cell": "C8",
+            "value": "Under 1 minute",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A9",
+            "value": 7,
+            "number_format": "General"
+          },
+          {
+            "cell": "B9",
+            "value": "Al Unit- Companion Computer\n",
+            "number_format": "General"
+          },
+          {
+            "cell": "C9",
+            "value": "AI Unit built in\nNvidia Xavier NX, 128-bit LPDDR4x\nStorage 512GB",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A10",
+            "value": 8,
+            "number_format": "General"
+          },
+          {
+            "cell": "B10",
+            "value": "Max Horizontal Speed",
+            "number_format": "General"
+          },
+          {
+            "cell": "C10",
+            "value": "20 m/s",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A11",
+            "value": 9,
+            "number_format": "General"
+          },
+          {
+            "cell": "B11",
+            "value": "Max Ascent Speed",
+            "number_format": "General"
+          },
+          {
+            "cell": "C11",
+            "value": "5 m/s",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A12",
+            "value": 10,
+            "number_format": "General"
+          },
+          {
+            "cell": "B12",
+            "value": "Max Descent Speed",
+            "number_format": "General"
+          },
+          {
+            "cell": "C12",
+            "value": "4 m/s",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A13",
+            "value": 11,
+            "number_format": "General"
+          },
+          {
+            "cell": "B13",
+            "value": "Max Takeoff Altitude( Sea Level)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C13",
+            "value": "5000m",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A14",
+            "value": 12,
+            "number_format": "General"
+          },
+          {
+            "cell": "B14",
+            "value": "Max Flight Distance",
+            "number_format": "General"
+          },
+          {
+            "cell": "C14",
+            "value": "35 km",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A15",
+            "value": 13,
+            "number_format": "General"
+          },
+          {
+            "cell": "B15",
+            "value": "Max Wind Speed Resistance",
+            "number_format": "General"
+          },
+          {
+            "cell": "C15",
+            "value": "31mph (13m/s). Force 6 on Beaufort Scale",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A16",
+            "value": 14,
+            "number_format": "General"
+          },
+          {
+            "cell": "B16",
+            "value": "GNSS",
+            "number_format": "General"
+          },
+          {
+            "cell": "C16",
+            "value": "Dual GNSS, 4 concurrent GNSS systems: GPS, Galileo, GLONASS, BEIDOU\nRTK and PPK ready.\nHovering Accuracy Range - RTK fix\nVertical: 0.4 m\nHorizontal: 0.4 m",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A17",
+            "value": 15,
+            "number_format": "General"
+          },
+          {
+            "cell": "B17",
+            "value": "Remote ID",
+            "number_format": "General"
+          },
+          {
+            "cell": "C17",
+            "value": "Built in",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A18",
+            "value": 16,
+            "number_format": "General"
+          },
+          {
+            "cell": "B18",
+            "value": "FPV Camera",
+            "number_format": "General"
+          },
+          {
+            "cell": "C18",
+            "value": "1080p, DFOV:125°-175°, support low-light",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A19",
+            "value": 17,
+            "number_format": "General"
+          },
+          {
+            "cell": "B19",
+            "value": "Obstacle avoidance",
+            "number_format": "General"
+          },
+          {
+            "cell": "C19",
+            "value": "4 direction mmWave radar: front, rear, left, right.",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A20",
+            "value": 18,
+            "number_format": "General"
+          },
+          {
+            "cell": "B20",
+            "value": "Operating Frequency",
+            "number_format": "General"
+          },
+          {
+            "cell": "C20",
+            "value": "ISMs band",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A21",
+            "value": 19,
+            "number_format": "General"
+          },
+          {
+            "cell": "B21",
+            "value": "Control and video transmission range with RF Module",
+            "number_format": "General"
+          },
+          {
+            "cell": "C21",
+            "value": "6.2 miles (10km) with  3dBi antenna",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A22",
+            "value": 20,
+            "number_format": "General"
+          },
+          {
+            "cell": "B22",
+            "value": "Connectivity",
+            "number_format": "General"
+          },
+          {
+            "cell": "C22",
+            "value": "Supports multi-link: RF, Cellular, Starlink, Tether.",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A23",
+            "value": 21,
+            "number_format": "General"
+          },
+          {
+            "cell": "B23",
+            "value": "Battery",
+            "number_format": "General"
+          },
+          {
+            "cell": "C23",
+            "value": "Smart battery.\nNominal Voltage: 43.2V\nCapacity: 35000 mAh",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A24",
+            "value": 22,
+            "number_format": "General"
+          },
+          {
+            "cell": "B24",
+            "value": "Charger",
+            "number_format": "General"
+          },
+          {
+            "cell": "C24",
+            "value": "Port Charger: 2\nPower rate: 3000W@220V, 1200W@110V",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A25",
+            "value": 23,
+            "number_format": "General"
+          },
+          {
+            "cell": "B25",
+            "value": "Tethered System ",
+            "number_format": "General"
+          },
+          {
+            "cell": "C25",
+            "value": "Support Tethered",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A26",
+            "value": 24,
+            "number_format": "General"
+          },
+          {
+            "cell": "B26",
+            "value": "Ingress Protection Rating",
+            "number_format": "General"
+          },
+          {
+            "cell": "C26",
+            "value": "IP 54",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A27",
+            "value": 25,
+            "number_format": "General"
+          },
+          {
+            "cell": "B27",
+            "value": "Operating Temperature",
+            "number_format": "General"
+          },
+          {
+            "cell": "C27",
+            "value": "-25° to 45° ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A28",
+            "value": 26,
+            "number_format": "General"
+          },
+          {
+            "cell": "B28",
+            "value": "Hardware and data\nsecurity",
+            "number_format": "General"
+          },
+          {
+            "cell": "C28",
+            "value": "NDAA compliance",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A29",
+            "value": 27,
+            "number_format": "General"
+          },
+          {
+            "cell": "B29",
+            "value": "Cameras/payloads",
+            "number_format": "General"
+          },
+          {
+            "cell": "C29",
+            "value": "- HeraSight EO-IR camera\n- HeraSight 61T\n- DualSight\n- OmniSight\n- Loudspeaker and spotlight\n- Drop system\n- Phase One P3\n- Lidars\n- Multispectral cameras\n- Corona cameras",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A30",
+            "value": "B",
+            "number_format": "General"
+          },
+          {
+            "cell": "B30",
+            "value": "HERAHub 2.0",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A31",
+            "value": 1,
+            "number_format": "General"
+          },
+          {
+            "cell": "B31",
+            "value": "Screen",
+            "number_format": "General"
+          },
+          {
+            "cell": "C31",
+            "value": "10.1\" LCD, 1280*800, 1800 nits, sunlight readable",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A32",
+            "value": 2,
+            "number_format": "General"
+          },
+          {
+            "cell": "B32",
+            "value": "Processor",
+            "number_format": "General"
+          },
+          {
+            "cell": "C32",
+            "value": "Qualcomm QCS8550\n1x GoldPlus @ 3.2 GHz + 2x Gold @ 2.8 GHz + 3x Silver @ 2.0 GHz\nRAM 16GB",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A33",
+            "value": 3,
+            "number_format": "General"
+          },
+          {
+            "cell": "B33",
+            "value": "GPU",
+            "number_format": "General"
+          },
+          {
+            "cell": "C33",
+            "value": "Adreno 740 GPU\nRay tracing, OpenGL ES 3.2, Vulkan 1.2,\nOpenCL 3.0 full profile, Adreno NN direct",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A34",
+            "value": 4,
+            "number_format": "General"
+          },
+          {
+            "cell": "B34",
+            "value": "Operation Time",
+            "number_format": "General"
+          },
+          {
+            "cell": "C34",
+            "value": "Unlimited (with hot-swap batteries); 2.5 hours per battery set",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A35",
+            "value": 5,
+            "number_format": "General"
+          },
+          {
+            "cell": "B35",
+            "value": "Video Streams",
+            "number_format": "General"
+          },
+          {
+            "cell": "C35",
+            "value": "Supports up to 6 simultaneous 1080p feeds",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A36",
+            "value": 6,
+            "number_format": "General"
+          },
+          {
+            "cell": "B36",
+            "value": "Connectivity",
+            "number_format": "General"
+          },
+          {
+            "cell": "C36",
+            "value": "Supports multi-link: RF, Cellular, Starlink, Tether.\nIntegrated RTK-GNSS",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A37",
+            "value": 7,
+            "number_format": "General"
+          },
+          {
+            "cell": "B37",
+            "value": "Battery Charging",
+            "number_format": "General"
+          },
+          {
+            "cell": "C37",
+            "value": "Standard & quick charge modes (charge up to 4 batteries)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A38",
+            "value": 8,
+            "number_format": "General"
+          },
+          {
+            "cell": "B38",
+            "value": "Programmable Inputs",
+            "number_format": "General"
+          },
+          {
+            "cell": "C38",
+            "value": "Trim, limit, dead zone, invert, RC channel assessment",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A39",
+            "value": 9,
+            "number_format": "General"
+          },
+          {
+            "cell": "B39",
+            "value": "Interfaces",
+            "number_format": "General"
+          },
+          {
+            "cell": "C39",
+            "value": "USB-C Display port\nUSB 3.0, Ethernet, 3.5mm Audio, SIM.",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A40",
+            "value": 10,
+            "number_format": "General"
+          },
+          {
+            "cell": "B40",
+            "value": "Storage",
+            "number_format": "General"
+          },
+          {
+            "cell": "C40",
+            "value": "512GB, Upgradeable SSD: 1TB",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A41",
+            "value": 11,
+            "number_format": "General"
+          },
+          {
+            "cell": "B41",
+            "value": "OS",
+            "number_format": "General"
+          },
+          {
+            "cell": "C41",
+            "value": "Android 13",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A42",
+            "value": 12,
+            "number_format": "General"
+          },
+          {
+            "cell": "B42",
+            "value": "Dimensions",
+            "number_format": "General"
+          },
+          {
+            "cell": "C42",
+            "value": "13.8\" x 7.9\" x 2.2\" (350mm x 202mm x57mm)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A43",
+            "value": 13,
+            "number_format": "General"
+          },
+          {
+            "cell": "B43",
+            "value": "Weight",
+            "number_format": "General"
+          },
+          {
+            "cell": "C43",
+            "value": "6.2 lbs (2.8 kg)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A44",
+            "value": 14,
+            "number_format": "General"
+          },
+          {
+            "cell": "B44",
+            "value": "Operating Temperature",
+            "number_format": "General"
+          },
+          {
+            "cell": "C44",
+            "value": "-25° to 45° ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A45",
+            "value": 15,
+            "number_format": "General"
+          },
+          {
+            "cell": "B45",
+            "value": "Hardware and data\nsecurity",
+            "number_format": "General"
+          },
+          {
+            "cell": "C45",
+            "value": "NDAA compliance",
+            "number_format": "General"
+          }
+        ]
+      ]
+    },
+    {
+      "sheet": "Images",
+      "state": "visible",
+      "rows": []
+    }
+  ]
+}

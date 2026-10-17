@@ -1,0 +1,979 @@
+{
+  "source": {
+    "relative_path": "RTR Master Specification/HeraSight-Standard/HeraSight-Standard-MASTER-V1.0.xlsx",
+    "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/HeraSight-Standard/HeraSight-Standard-MASTER-V1.0.xlsx",
+    "bytes": 14228,
+    "status": "inventoried_only",
+    "sha256": "1b623d7a91f3521638a08d3a7cc4b1afe236dfa856a8ed22e440a5f450c09d33"
+  },
+  "extraction_scope": "read-only content, not approval or hardware verification",
+  "sheets": [
+    {
+      "sheet": "History",
+      "state": "visible",
+      "rows": []
+    },
+    {
+      "sheet": "Specification",
+      "state": "visible",
+      "rows": [
+        [
+          {
+            "cell": "A1",
+            "value": "A",
+            "number_format": "General"
+          },
+          {
+            "cell": "B1",
+            "value": "HeraSight Standard",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A2",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B2",
+            "value": "Weight including EO-IR cameras and gimbal",
+            "number_format": "General"
+          },
+          {
+            "cell": "C2",
+            "value": "850g (1.87 lbs)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A3",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B3",
+            "value": "Payload Dimensions (DxWxH)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C3",
+            "value": "6.22\" x 4.25\" x 6.73\"(158mm x 108mm x 171mm)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A4",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B4",
+            "value": "Quick release",
+            "number_format": "General"
+          },
+          {
+            "cell": "C4",
+            "value": "Yes",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A5",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B5",
+            "value": "AI Performance",
+            "number_format": "General"
+          },
+          {
+            "cell": "C5",
+            "value": "Jetson Xavier NX – 21 TOPS\n(Option: Jetson Orin NX upgrade – 100 TOPS)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A6",
+            "value": 5.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B6",
+            "value": "Damping",
+            "number_format": "General"
+          },
+          {
+            "cell": "C6",
+            "value": "RTR Damping",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A7",
+            "value": 6.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B7",
+            "value": "Input Voltage",
+            "number_format": "General"
+          },
+          {
+            "cell": "C7",
+            "value": "12V ~ 60V",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A8",
+            "value": 7.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B8",
+            "value": "Power Consumption",
+            "number_format": "General"
+          },
+          {
+            "cell": "C8",
+            "value": "54 W",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A9",
+            "value": 8.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B9",
+            "value": "Working Current",
+            "number_format": "General"
+          },
+          {
+            "cell": "C9",
+            "value": "2.3 A",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A10",
+            "value": 9.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B10",
+            "value": "Storage Temperature",
+            "number_format": "General"
+          },
+          {
+            "cell": "C10",
+            "value": "-20℃ to 50℃",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A11",
+            "value": 10.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B11",
+            "value": "Operating Temperature",
+            "number_format": "General"
+          },
+          {
+            "cell": "C11",
+            "value": "-20℃ to 50℃",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A12",
+            "value": 11.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B12",
+            "value": "Payload Control Method",
+            "number_format": "General"
+          },
+          {
+            "cell": "C12",
+            "value": "UART\nEthernet\nSBUS",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A13",
+            "value": 12.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B13",
+            "value": "Supported Drone Platforms",
+            "number_format": "General"
+          },
+          {
+            "cell": "C13",
+            "value": "Pixhawk / CubePilot / Skynode (Auterion)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A14",
+            "value": 13.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B14",
+            "value": "Supported Autopilot Platforms",
+            "number_format": "General"
+          },
+          {
+            "cell": "C14",
+            "value": "Ardupilot / PX4",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A15",
+            "value": 14.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B15",
+            "value": "Supported Controllers",
+            "number_format": "General"
+          },
+          {
+            "cell": "C15",
+            "value": "HeraHub or third-party controllers supporting Ethernet and running Linux, Android, or Windows.",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A16",
+            "value": 15.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B16",
+            "value": "SDK",
+            "number_format": "General"
+          },
+          {
+            "cell": "C16",
+            "value": "HeraSight SDK",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A17",
+            "value": "B",
+            "number_format": "General"
+          },
+          {
+            "cell": "B17",
+            "value": "Gimbal",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A18",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B18",
+            "value": "Angular Vibration Range",
+            "number_format": "General"
+          },
+          {
+            "cell": "C18",
+            "value": "±0.005°",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A19",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B19",
+            "value": "Gimbal Mount",
+            "number_format": "General"
+          },
+          {
+            "cell": "C19",
+            "value": "Front, Rear, Middle",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A20",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B20",
+            "value": "Gimbal Mode",
+            "number_format": "General"
+          },
+          {
+            "cell": "C20",
+            "value": "Off | Lock | Follow",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A21",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B21",
+            "value": "Controllable Range",
+            "number_format": "General"
+          },
+          {
+            "cell": "C21",
+            "value": "Tilt: +45°, -135°\nPan: ±300°",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A22",
+            "value": 5.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B22",
+            "value": "Mechanical Range",
+            "number_format": "General"
+          },
+          {
+            "cell": "C22",
+            "value": "Tilt: +75°, -225°\nPan: ±325°\nRoll: ±160°",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A23",
+            "value": 6.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B23",
+            "value": "Max Controllable Speed",
+            "number_format": "General"
+          },
+          {
+            "cell": "C23",
+            "value": "Tilt: 100°/s\nPan: 100°/s\nRoll: 100°/s",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A24",
+            "value": "C",
+            "number_format": "General"
+          },
+          {
+            "cell": "B24",
+            "value": "EO CAMERA (Sony FCB-EV9520L)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A25",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B25",
+            "value": "Image Sensor",
+            "number_format": "General"
+          },
+          {
+            "cell": "C25",
+            "value": "1/2.8-type STARVIS 2 CMOS Sensor",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A26",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B26",
+            "value": "Effective Pixels",
+            "number_format": "General"
+          },
+          {
+            "cell": "C26",
+            "value": "2.13 MP",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A27",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B27",
+            "value": "Lens",
+            "number_format": "General"
+          },
+          {
+            "cell": "C27",
+            "value": "f = 4.3 mm to 129 mm, F1.6 to F4.7",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A28",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B28",
+            "value": "Zoom",
+            "number_format": "General"
+          },
+          {
+            "cell": "C28",
+            "value": "Optical: 30x\nDigital: 12x\nSuper Resolution: 30x\nCombine: 360x",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A29",
+            "value": 5.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B29",
+            "value": "Resolution",
+            "number_format": "General"
+          },
+          {
+            "cell": "C29",
+            "value": "Photo: 1920 x 1080 (2.13 MP)\nVideo: 1920 x 1080 (FullHD@60fps)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A30",
+            "value": 6.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B30",
+            "value": "Format",
+            "number_format": "General"
+          },
+          {
+            "cell": "C30",
+            "value": "Photo: JPEG\nVideo: MP4, H265",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A31",
+            "value": 7.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B31",
+            "value": "Minimum Illumination",
+            "number_format": "General"
+          },
+          {
+            "cell": "C31",
+            "value": "0.009 lx (Shutter Speed: 1/30 sec)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A32",
+            "value": 9.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B32",
+            "value": "Aperture Control",
+            "number_format": "General"
+          },
+          {
+            "cell": "C32",
+            "value": "16 steps",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A33",
+            "value": 10.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B33",
+            "value": "Shutter Speed",
+            "number_format": "General"
+          },
+          {
+            "cell": "C33",
+            "value": "1/1 to 1/10000 s, 22 steps",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A34",
+            "value": 11.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B34",
+            "value": "Exposure mode",
+            "number_format": "General"
+          },
+          {
+            "cell": "C34",
+            "value": "Full Auto, Manual, Priority mode (shutter/iris), EV compensation, Spot AE, Slow AE",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A35",
+            "value": 12.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B35",
+            "value": "Defog mode",
+            "number_format": "General"
+          },
+          {
+            "cell": "C35",
+            "value": "On/Off (Low, Mid, High)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A36",
+            "value": 13.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B36",
+            "value": "Image Stabilization",
+            "number_format": "General"
+          },
+          {
+            "cell": "C36",
+            "value": "Super image stabilizer (Super / Super+)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A37",
+            "value": "D",
+            "number_format": "General"
+          },
+          {
+            "cell": "B37",
+            "value": "IR CAMERA",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A38",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B38",
+            "value": "Array Format",
+            "number_format": "General"
+          },
+          {
+            "cell": "C38",
+            "value": "640x512",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A39",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B39",
+            "value": "Frame Rate",
+            "number_format": "General"
+          },
+          {
+            "cell": "C39",
+            "value": "30Hz",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A40",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B40",
+            "value": "Pixel Size",
+            "number_format": "General"
+          },
+          {
+            "cell": "C40",
+            "value": "12 µm",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A41",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B41",
+            "value": "Thermal Spectral Range",
+            "number_format": "General"
+          },
+          {
+            "cell": "C41",
+            "value": "8-14 μm",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A42",
+            "value": 5.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B42",
+            "value": "Radiometric",
+            "number_format": "General"
+          },
+          {
+            "cell": "C42",
+            "value": "Supported Options",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A43",
+            "value": 6.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B43",
+            "value": "Scene Temperature Range",
+            "number_format": "General"
+          },
+          {
+            "cell": "C43",
+            "value": "to 140 °C (high gain)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A44",
+            "value": 7.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B44",
+            "value": "Lens Options",
+            "number_format": "General"
+          },
+          {
+            "cell": "C44",
+            "value": "9.1mm",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A45",
+            "value": 8.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B45",
+            "value": "Digital Zoom",
+            "number_format": "General"
+          },
+          {
+            "cell": "C45",
+            "value": "1x to 8x zoom",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A46",
+            "value": 9.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B46",
+            "value": "Color Palette",
+            "number_format": "General"
+          },
+          {
+            "cell": "C46",
+            "value": "Yes (White Hot, Rainbow, Ironbow, Arctic, Gradedfire, Black Hot, Rainbow HC, Globow, Lava, Hottest)",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A47",
+            "value": 10.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B47",
+            "value": "Resolution",
+            "number_format": "General"
+          },
+          {
+            "cell": "C47",
+            "value": "Photo: 640x512\nVideo: 640x512 @ 30Hz",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A48",
+            "value": 11.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B48",
+            "value": "Format",
+            "number_format": "General"
+          },
+          {
+            "cell": "C48",
+            "value": "Photo: JPEG\nVideo: MP4, H265",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A49",
+            "value": 12.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B49",
+            "value": "Thermal Sensitivity (NETD)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C49",
+            "value": "≤40 mK",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A50",
+            "value": 13.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B50",
+            "value": "FFC",
+            "number_format": "General"
+          },
+          {
+            "cell": "C50",
+            "value": "Auto/Manual",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A51",
+            "value": "E",
+            "number_format": "General"
+          },
+          {
+            "cell": "B51",
+            "value": "LASER RANGEFINDER",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A52",
+            "value": 1.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B52",
+            "value": "Ranging Capability (m)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C52",
+            "value": "Max: 6000m Large Target, visibility ≥ 16km\nAvailability: 3000m Visibility ≥ 8km, target with 0.3 reflectivity for 2.3m × 2.3m vehicles",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A53",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B53",
+            "value": "Performance Continuous measure mode",
+            "number_format": "General"
+          },
+          {
+            "cell": "C53",
+            "value": "Single, 1HZ, 5HZ, 10HZ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A54",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B54",
+            "value": "Precision (m)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C54",
+            "value": "Maximum 1m",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A55",
+            "value": 4.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B55",
+            "value": "Laser Safety",
+            "number_format": "General"
+          },
+          {
+            "cell": "C55",
+            "value": "EN60825 Class 1",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A56",
+            "value": "E",
+            "number_format": "General"
+          },
+          {
+            "cell": "B56",
+            "value": "STORAGE",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A57",
+            "value": 2.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B57",
+            "value": "Detachable SSD Storage",
+            "number_format": "General"
+          },
+          {
+            "cell": "C57",
+            "value": "Detachable RTR SSD up to 500GB",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A58",
+            "value": 3.0,
+            "number_format": "General"
+          },
+          {
+            "cell": "B58",
+            "value": "Supported File Systems",
+            "number_format": "General"
+          },
+          {
+            "cell": "C58",
+            "value": "exFAT",
+            "number_format": "General"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,537 @@
+{
+  "source": {
+    "relative_path": "RTR Variant Specification/Anh Hoàng-HVKTQS/RF Module/BluSDR_30-HVKTQS-V1.0-Spec.docx",
+    "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/RF Module/BluSDR_30-HVKTQS-V1.0-Spec.docx",
+    "bytes": 209413,
+    "status": "inventoried_only",
+    "sha256": "af3adfba3b2befad86c35e109097765232755f29770af12c26cc28aa8326189d"
+  },
+  "extraction_scope": "read-only content, not approval or hardware verification",
+  "blocks": [
+    {
+      "location": "body[1]/p",
+      "text": "1. Product Overview"
+    },
+    {
+      "location": "body[5]/p",
+      "text": "Key Features "
+    },
+    {
+      "location": "body[6]/p",
+      "text": "Ideal for medium-range applications up to 10 km with a 3 dBi antenna, over 15 km with an 8 dBi high-gain antenna in-ground."
+    },
+    {
+      "location": "body[7]/p",
+      "text": "Support for SBUS and MAVLink protocols "
+    },
+    {
+      "location": "body[8]/p",
+      "text": "USB-C power option compliant with USB PD (Clamshell and Plain variants) "
+    },
+    {
+      "location": "body[9]/p",
+      "text": "RNDIS support for Ethernet over USB "
+    },
+    {
+      "location": "body[10]/p",
+      "text": "Ethernet and RS-232 data connectivity "
+    },
+    {
+      "location": "body[11]/p",
+      "text": "MeshUltra™ MANET waveforms included to support up to 144 nodes in a self-forming, self-healing Mesh network "
+    },
+    {
+      "location": "body[12]/p",
+      "text": "Optional AES128/256 encryption (accredited to FIPS140-2 for MeshUltra™ waveforms) • USB support for peripherals such as 3G/4G/Wi-Fi dongles "
+    },
+    {
+      "location": "body[13]/p",
+      "text": "128GB built-in storage "
+    },
+    {
+      "location": "body[14]/p",
+      "text": "Compact packaging with EMC screening included "
+    },
+    {
+      "location": "body[15]/p",
+      "text": "Low power consumption, typically 12W IP Mesh "
+    },
+    {
+      "location": "body[18]/p",
+      "text": "Typical Applications:"
+    },
+    {
+      "location": "body[19]/p",
+      "text": "Beyond-visual-line-of-sight (BVLOS) UAV command and control"
+    },
+    {
+      "location": "body[20]/p",
+      "text": "Full HD video downlink from airborne platforms"
+    },
+    {
+      "location": "body[21]/p",
+      "text": "Drone swarm and mesh networking relays\n"
+    },
+    {
+      "location": "body[22]/p",
+      "text": "2. Specification."
+    },
+    {
+      "location": "body[24]/table/r1/c1",
+      "text": "Specification"
+    },
+    {
+      "location": "body[24]/table/r1/c2",
+      "text": "Detail"
+    },
+    {
+      "location": "body[24]/table/r2/c1",
+      "text": "Frequency band"
+    },
+    {
+      "location": "body[24]/table/r2/c2",
+      "text": "1.98-2.7Ghz"
+    },
+    {
+      "location": "body[24]/table/r3/c1",
+      "text": "Communication range"
+    },
+    {
+      "location": "body[24]/table/r3/c2",
+      "text": "Range applications up to 10 km with a 3 dBi antenna, over 15 km with an 8 dBi high-gain antenna in-ground."
+    },
+    {
+      "location": "body[24]/table/r4/c1",
+      "text": "Maximum RF Transmission Power"
+    },
+    {
+      "location": "body[24]/table/r4/c2",
+      "text": "2x1W, COFDM Transceivers"
+    },
+    {
+      "location": "body[24]/table/r5/c1",
+      "text": "Number of RF ports"
+    },
+    {
+      "location": "body[24]/table/r5/c2",
+      "text": "2"
+    },
+    {
+      "location": "body[24]/table/r6/c1",
+      "text": "RF Power Setting"
+    },
+    {
+      "location": "body[24]/table/r6/c2",
+      "text": "Yes"
+    },
+    {
+      "location": "body[24]/table/r7/c1",
+      "text": "Frequency Hoping"
+    },
+    {
+      "location": "body[24]/table/r7/c2",
+      "text": "Yes"
+    },
+    {
+      "location": "body[24]/table/r8/c1",
+      "text": "Channel type"
+    },
+    {
+      "location": "body[24]/table/r8/c2",
+      "text": "Full-duplex"
+    },
+    {
+      "location": "body[24]/table/r9/c1",
+      "text": "Bandwidth"
+    },
+    {
+      "location": "body[24]/table/r9/c2",
+      "text": "6.0/7.0/8.0/10.0/12.0/14.0/16.0/20.0MHz "
+    },
+    {
+      "location": "body[24]/table/r10/c1",
+      "text": "Status monitor"
+    },
+    {
+      "location": "body[24]/table/r10/c2",
+      "text": "Link status, SNR, Bit-rate, Operating\nfrequency"
+    },
+    {
+      "location": "body[24]/table/r11/c1",
+      "text": "Cryptography"
+    },
+    {
+      "location": "body[24]/table/r11/c2",
+      "text": "AES256"
+    },
+    {
+      "location": "body[24]/table/r12/c1",
+      "text": "Operating voltage"
+    },
+    {
+      "location": "body[24]/table/r12/c2",
+      "text": "8-17V overvoltage protected up to 30V"
+    },
+    {
+      "location": "body[24]/table/r13/c1",
+      "text": "Power consumption"
+    },
+    {
+      "location": "body[24]/table/r13/c2",
+      "text": "12W RMS @13V 25% data occupancy 18W RMS @13V 100% data occupancy"
+    },
+    {
+      "location": "body[24]/table/r14/c1",
+      "text": "Interface"
+    },
+    {
+      "location": "body[24]/table/r14/c2",
+      "text": "1*Ethernet Gigabit\n1*RS232\n1*USB\n1*Audio\nGPIO"
+    },
+    {
+      "location": "body[24]/table/r15/c1",
+      "text": "Weight"
+    },
+    {
+      "location": "body[24]/table/r15/c2",
+      "text": "110g"
+    },
+    {
+      "location": "body[24]/table/r16/c1",
+      "text": "Dimensions"
+    },
+    {
+      "location": "body[24]/table/r16/c2",
+      "text": "95mm x 60mm x 15mm"
+    },
+    {
+      "location": "body[24]/table/r17/c1",
+      "text": "Operating Temperature"
+    },
+    {
+      "location": "body[24]/table/r17/c2",
+      "text": "-25° to 45°"
+    },
+    {
+      "location": "body[28]/p",
+      "text": "\n"
+    },
+    {
+      "location": "body[29]/p",
+      "text": "3. Mechanical Dimensions."
+    },
+    {
+      "location": "body[33]/p",
+      "text": "\n"
+    },
+    {
+      "location": "body[34]/p",
+      "text": "4. Interface "
+    },
+    {
+      "location": "body[38]/table/r1/c1",
+      "text": "Item"
+    },
+    {
+      "location": "body[38]/table/r1/c2",
+      "text": "Designator"
+    },
+    {
+      "location": "body[38]/table/r1/c3",
+      "text": "Description"
+    },
+    {
+      "location": "body[38]/table/r2/c1",
+      "text": "1"
+    },
+    {
+      "location": "body[38]/table/r2/c2",
+      "text": "J1"
+    },
+    {
+      "location": "body[38]/table/r2/c3",
+      "text": "RF B"
+    },
+    {
+      "location": "body[38]/table/r3/c1",
+      "text": "2"
+    },
+    {
+      "location": "body[38]/table/r3/c2",
+      "text": "J24"
+    },
+    {
+      "location": "body[38]/table/r3/c3",
+      "text": "RF A"
+    },
+    {
+      "location": "body[38]/table/r4/c1",
+      "text": "3"
+    },
+    {
+      "location": "body[38]/table/r4/c2",
+      "text": "J7"
+    },
+    {
+      "location": "body[38]/table/r4/c3",
+      "text": "USB 1 (power delivery PD)"
+    },
+    {
+      "location": "body[38]/table/r5/c1",
+      "text": "4"
+    },
+    {
+      "location": "body[38]/table/r5/c2",
+      "text": "J13"
+    },
+    {
+      "location": "body[38]/table/r5/c3",
+      "text": "USB 1 (non-PD)"
+    },
+    {
+      "location": "body[38]/table/r6/c1",
+      "text": "5"
+    },
+    {
+      "location": "body[38]/table/r6/c2",
+      "text": "J9"
+    },
+    {
+      "location": "body[38]/table/r6/c3",
+      "text": "Power in"
+    },
+    {
+      "location": "body[38]/table/r7/c1",
+      "text": "6"
+    },
+    {
+      "location": "body[38]/table/r7/c2",
+      "text": "J3"
+    },
+    {
+      "location": "body[38]/table/r7/c3",
+      "text": "GPIO / power out"
+    },
+    {
+      "location": "body[38]/table/r8/c1",
+      "text": "7"
+    },
+    {
+      "location": "body[38]/table/r8/c2",
+      "text": "J5"
+    },
+    {
+      "location": "body[38]/table/r8/c3",
+      "text": "USB 0"
+    },
+    {
+      "location": "body[38]/table/r9/c1",
+      "text": "8"
+    },
+    {
+      "location": "body[38]/table/r9/c2",
+      "text": "J2"
+    },
+    {
+      "location": "body[38]/table/r9/c3",
+      "text": "Gigabit Ethernet"
+    },
+    {
+      "location": "body[38]/table/r10/c1",
+      "text": "9"
+    },
+    {
+      "location": "body[38]/table/r10/c2",
+      "text": "J11"
+    },
+    {
+      "location": "body[38]/table/r10/c3",
+      "text": "Audio input"
+    },
+    {
+      "location": "body[38]/table/r11/c1",
+      "text": "10"
+    },
+    {
+      "location": "body[38]/table/r11/c2",
+      "text": "J12"
+    },
+    {
+      "location": "body[38]/table/r11/c3",
+      "text": "RS-232 data"
+    },
+    {
+      "location": "body[40]/p",
+      "text": "\n"
+    },
+    {
+      "location": "body[41]/p",
+      "text": "J9 (Power In)"
+    },
+    {
+      "location": "body[42]/p",
+      "text": "4-way 2mm JST S4B-PH-SM4-TB"
+    },
+    {
+      "location": "body[43]/p",
+      "text": "Mating connector JST PHR-4; Crimp terminal JST SPH-002T-P0.5S"
+    },
+    {
+      "location": "body[44]/table/r1/c1",
+      "text": "JST-PIN"
+    },
+    {
+      "location": "body[44]/table/r1/c2",
+      "text": "Function"
+    },
+    {
+      "location": "body[44]/table/r2/c1",
+      "text": "1"
+    },
+    {
+      "location": "body[44]/table/r2/c2",
+      "text": "8-17V, 12V Nominal"
+    },
+    {
+      "location": "body[44]/table/r3/c1",
+      "text": "2"
+    },
+    {
+      "location": "body[44]/table/r3/c2",
+      "text": "8-17V, 12V Nominal"
+    },
+    {
+      "location": "body[44]/table/r4/c1",
+      "text": "3"
+    },
+    {
+      "location": "body[44]/table/r4/c2",
+      "text": "GND"
+    },
+    {
+      "location": "body[44]/table/r5/c1",
+      "text": "4"
+    },
+    {
+      "location": "body[44]/table/r5/c2",
+      "text": "GND"
+    },
+    {
+      "location": "body[46]/p",
+      "text": "J2. (Gigabit Ethernet)"
+    },
+    {
+      "location": "body[47]/p",
+      "text": "8-way 1mm JST SM08B-SRSS-TB"
+    },
+    {
+      "location": "body[48]/p",
+      "text": "Mating connector JST SHR-08V-S-B; Crimp terminal JST SSH-003T-P0.2"
+    },
+    {
+      "location": "body[49]/table/r1/c1",
+      "text": "JST-PIN"
+    },
+    {
+      "location": "body[49]/table/r1/c2",
+      "text": "Function"
+    },
+    {
+      "location": "body[49]/table/r2/c1",
+      "text": "1"
+    },
+    {
+      "location": "body[49]/table/r2/c2",
+      "text": "TX+"
+    },
+    {
+      "location": "body[49]/table/r3/c1",
+      "text": "2"
+    },
+    {
+      "location": "body[49]/table/r3/c2",
+      "text": "TX-"
+    },
+    {
+      "location": "body[49]/table/r4/c1",
+      "text": "3"
+    },
+    {
+      "location": "body[49]/table/r4/c2",
+      "text": "RX+"
+    },
+    {
+      "location": "body[49]/table/r5/c1",
+      "text": "4"
+    },
+    {
+      "location": "body[49]/table/r5/c2",
+      "text": "RX-"
+    },
+    {
+      "location": "body[49]/table/r6/c1",
+      "text": "5"
+    },
+    {
+      "location": "body[49]/table/r7/c1",
+      "text": "6"
+    },
+    {
+      "location": "body[49]/table/r8/c1",
+      "text": "7"
+    },
+    {
+      "location": "body[49]/table/r9/c1",
+      "text": "8"
+    },
+    {
+      "location": "body[51]/p",
+      "text": "J12 (RS-232 Data)"
+    },
+    {
+      "location": "body[52]/p",
+      "text": "3-way 1mm JST BM03B-SRSS-TB"
+    },
+    {
+      "location": "body[53]/p",
+      "text": "Mating connector JST SHR-03V-S-B; Crimp terminal JST SSH-003T-P0.2"
+    },
+    {
+      "location": "body[54]/table/r1/c1",
+      "text": "JST-PIN"
+    },
+    {
+      "location": "body[54]/table/r1/c2",
+      "text": "Function"
+    },
+    {
+      "location": "body[54]/table/r2/c1",
+      "text": "1"
+    },
+    {
+      "location": "body[54]/table/r2/c2",
+      "text": "RS232-TX"
+    },
+    {
+      "location": "body[54]/table/r3/c1",
+      "text": "2"
+    },
+    {
+      "location": "body[54]/table/r3/c2",
+      "text": "RS232-RX"
+    },
+    {
+      "location": "body[54]/table/r4/c1",
+      "text": "3"
+    },
+    {
+      "location": "body[54]/table/r4/c2",
+      "text": "GND"
+    }
+  ],
+  "tracked_changes": {
+    "insertions": 0,
+    "deletions": 0,
+    "view": "Inserted text included, deleted runs excluded; no changes accepted in source"
+  }
+}

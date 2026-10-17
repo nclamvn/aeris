@@ -1,0 +1,45 @@
+{
+  "source": {
+    "relative_path": "RTR Variant Specification/Anh Hoàng-HVKTQS/Câu hỏi kỹ thuật về hệ thống máy bay cánh bằng của HVKTQS.docx",
+    "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/Câu hỏi kỹ thuật về hệ thống máy bay cánh bằng của HVKTQS.docx",
+    "bytes": 7101,
+    "status": "inventoried_only",
+    "sha256": "4208edd9715d2ead9523e908139029731741f262639ce29184cabb761f83f576"
+  },
+  "extraction_scope": "read-only content, not approval or hardware verification",
+  "blocks": [
+    {
+      "location": "body[1]/p",
+      "text": "Flight Controller & Telemetry."
+    },
+    {
+      "location": "body[3]/p",
+      "text": "1. Hệ thống FC hiện dùng chuẩn telemetry nào? Có hỗ trợ MAVLink không (nếu có, version 1 hay 2, có custom message set riêng không)? "
+    },
+    {
+      "location": "body[5]/p",
+      "text": "2. Tín hiệu điều khiển của hệ thống là gì - SBUS, SUMD, hay UART? (SUMD/UART sẽ thuận tiện hơn cho RTR, Sbus sẽ cần thêm board chuyển đổi)."
+    },
+    {
+      "location": "body[7]/p",
+      "text": "Hệ thống tải:"
+    },
+    {
+      "location": "body[9]/p",
+      "text": "1. Hệ thống truyền thông trên máy bay của HVKTQS có hỗ trợ Ethernet không? HeraSight đang dùng Etherther cho truyền nhận dữ liệu video và điểu khiển."
+    },
+    {
+      "location": "body[11]/p",
+      "text": "Nguồn điện:"
+    },
+    {
+      "location": "body[13]/p",
+      "text": "1. Yêu cầu của nguồn HeraSight là 12V, 54W. Team có cần RTR hỗ trợ BEC Module không?"
+    }
+  ],
+  "tracked_changes": {
+    "insertions": 0,
+    "deletions": 0,
+    "view": "Inserted text included, deleted runs excluded; no changes accepted in source"
+  }
+}

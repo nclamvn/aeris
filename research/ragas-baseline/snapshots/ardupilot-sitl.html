@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SITL Simulator (Software in the Loop) &mdash; Dev  documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=fa44fd50" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/ardupilot.css?v=ae9666d5" />
+      <link rel="stylesheet" type="text/css" href="../_static/common_theme_override.css?v=01d3cdd0" />
+      <link rel="stylesheet" type="text/css" href="../_static/tabs.css?v=a5c4661c" />
+
+  
+    <link rel="shortcut icon" href="../_static/favicon_default.ico"/>
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script src="../_static/jquery.js?v=5d32c60e"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+        <script src="../_static/documentation_options.js?v=7f41d439"></script>
+        <script src="../_static/doctools.js?v=888ff710"></script>
+        <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+        <script data-domain="ardupilot.org" defer="defer" src="https://plausible.ardupilot.org/js/script.outbound-links.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Setting Up SITL" href="SITL-setup-landingpage.html" />
+    <link rel="prev" title="Simulation" href="simulation-2.html" />
+  <link rel="manifest" href="/manifest.json" />
+  <meta name="theme-color" content="#2980b9" />
+  <link rel="apple-touch-icon" href="/apple-icon.png" />
+  <script src="/js/pwa.js" defer="defer"></script> 
+</head>
+
+<body class="wy-body-for-nav">    
+    <div id='cssmenu'>
+        <ul>
+           <li><a href='/ardupilot/index.html'>Home</a>
+              <ul>
+                 <li><a href='/copter/index.html'>Copter</a></li>
+                 <li><a href='/plane/index.html'>Plane</a></li>
+                 <li><a href='/rover/index.html'>Rover</a></li>
+                 <li><a href='/blimp/index.html'>Blimp</a></li>
+                 <li><a href='/sub/index.html'>Sub</a></li>
+                 <li><a href='/antennatracker/index.html'>AntennaTracker</a></li>
+                 <li><a href='/planner/index.html'>Mission Planner</a></li>
+                 <li><a href='/planner2/index.html'>APM Planner 2</a></li>
+                 <li><a href='/mavproxy/index.html'>MAVProxy</a></li>
+                 <li><a href='/dev/docs/companion-computers.html'>Companion Computers</a></li>
+                 <li><a href='/dev/index.html'>Developer</a></li>
+              </ul>
+           </li>
+           
+          
+           
+           <li><a href='https://firmware.ardupilot.org/'>Downloads</a>
+              <ul>
+                <li><a href='https://firmware.ardupilot.org/Tools/MissionPlanner/'>Mission Planner</a></li>
+                <li><a href='https://firmware.ardupilot.org/Tools/APMPlanner/'>APM Planner 2</a></li>
+                   <li><a title="Advanced User Tools" href="common-downloads_advanced_user_tools.html">Advanced User Tools</a></li>
+                   <li><a title="Developer Tools" href="common-downloads_developer_tools.html">Developer Tools</a></li>
+                   <li><a title="Firmware" href="common-downloads_firmware.html">Firmware</a></li>
+                </ul>
+           </li>
+           
+           <li><a href='https://discuss.ardupilot.org' />Community</a>
+              <ul>
+                 <li><a href='https://discuss.ardupilot.org/'>Support Forums</a></li>
+                 <li><a href='https://www.facebook.com/groups/ArduPilot.org'>Facebook</a></li>
+                 <li><a href='https://ardupilot.org/discord'>Developer Chat (Discord)</a></li>
+                 <li><a href='https://ardupilot.org/discord'>Developer Voice (Discord)</a></li>
+				 <li><a href='https://ardupilot.org/dev/docs/common-contact-us.html'>Contact us</a></li>
+				 <li><a href='https://ardupilot.org/dev/index.html#getting-involved'>Getting involved</a></li>
+                   <li><a title="Commercial Support" href="common-commercial-support.html">Commercial Support</a></li>
+                   <li><a title="Dev Team" href="common-team.html">Development Team</a></li>
+                   <li><a title="Training Centers" href="common-training-centers.html">UAS Training Centers</a></li>
+              </ul>
+           </li>
+             <li><a title="Stores" href="common-stores.html">Stores</a></li>
+
+
+           
+                        <li><a title="About" href="../index.html">About</a>
+               <ul>
+                   <li><a title="History of ArduPilot" href="common-history-of-ardupilot.html">History</a></li>
+                   <li><a href='https://ardupilot.org/dev/docs/license-gplv3.html'>License</a></li>
+                   <li><a href='https://ardupilot.org/dev/docs/trademark.html'>Trademark</a></li>
+                   <li><a title="Acknowledgments" href="common-acknowledgments.html">Acknowledgments</a></li>
+                   <li><a title="Wiki Editing Guide" href="common-wiki_editing_guide.html">Wiki Editing Guide</a></li>
+                   <li><a title="Partners Program" href="common-partners.html">Partners Program</a></li>
+               </ul>
+             </li>
+             <li><a title="Offline" href="common-offline.html">Offline</a></li>
+        </ul>
+        
+
+</div>
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Dev
+              <img src="../_static/ardupilot_logo.png" class="logo" alt="Logo"/>
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="where-to-get-the-code.html"> Downloading the code / Using Git</a></li>
+<li class="toctree-l1"><a class="reference internal" href="building-the-code.html"> Building the code</a></li>
+<li class="toctree-l1"><a class="reference internal" href="code-editing-tools-and-ides.html"> Editors &amp; IDEs</a></li>
+<li class="toctree-l1"><a class="reference internal" href="learning-the-ardupilot-codebase.html"> Learning the code</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="simulation-2.html"> Simulation &amp; Testing</a><ul class="current">
+<li class="toctree-l2 current"><a class="current reference internal" href="#">SITL Simulator</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="SITL-setup-landingpage.html">Setting Up SITL</a></li>
+<li class="toctree-l3"><a class="reference internal" href="sim-on-hardware.html">Running SITL on the Autopilot Itself</a></li>
+<li class="toctree-l3"><a class="reference internal" href="using-sitl-for-ardupilot-testing.html">Using SITL</a></li>
+<li class="toctree-l3"><a class="reference internal" href="sitl-examples.html">Examples of using SITL by Vehicle</a></li>
+<li class="toctree-l3"><a class="reference internal" href="learning-ardupilot-uarts-and-the-console.html">SITL Serial Ports</a></li>
+<li class="toctree-l3"><a class="reference internal" href="sitl-parameters.html">SITL Parameter List</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="mission-planner-sim.html">Mission Planner Simulation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="sitl-with-gazebo.html">Gazebo</a></li>
+<li class="toctree-l2"><a class="reference internal" href="sitl-with-xplane.html">X-Plane</a></li>
+<li class="toctree-l2"><a class="reference internal" href="soaring-sitl-with-xplane.html">XPlane-10 Soaring</a></li>
+<li class="toctree-l2"><a class="reference internal" href="sitl-with-realflight.html">RealFlight</a></li>
+<li class="toctree-l2"><a class="reference internal" href="testing-with-replay.html">Replay</a></li>
+<li class="toctree-l2"><a class="reference internal" href="sitl-with-jsbsim.html">JSBSim</a></li>
+<li class="toctree-l2"><a class="reference internal" href="sitl-with-pterosim.html">PteroSim</a></li>
+<li class="toctree-l2"><a class="reference internal" href="soaring-sitl-with-silentwings.html">Silent Wings Soaring</a></li>
+<li class="toctree-l2"><a class="reference internal" href="using-last_letter-as-an-external-sitl-simulator.html">Last Letter</a></li>
+<li class="toctree-l2"><a class="reference internal" href="simulation-2sitl-simulator-software-in-the-loopusing-using-the-crrcsim-simulator.html">CRRCSim</a></li>
+<li class="toctree-l2"><a class="reference internal" href="hitl-simulators.html">HITL Simulators</a></li>
+<li class="toctree-l2"><a class="reference internal" href="the-ardupilot-autotest-framework.html">Autotest Framework</a></li>
+<li class="toctree-l2"><a class="reference internal" href="autotest-tests.html">Autotest Tests</a></li>
+<li class="toctree-l2"><a class="reference internal" href="unit-tests.html">Unit Tests</a></li>
+<li class="toctree-l2"><a class="reference internal" href="sitl-with-webots.html">Webots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="sitl-with-MATLAB.html">MATLAB and Simulink</a></li>
+<li class="toctree-l2"><a class="reference internal" href="sitl-with-JSON.html">JSON interface</a></li>
+<li class="toctree-l2"><a class="reference internal" href="renode-emulation.html">Renode MCU Emulation</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="debugging.html"> Debugging</a></li>
+<li class="toctree-l1"><a class="reference internal" href="license-gplv3.html"> License (GPLv3)</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Contributing</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="contributing.html"> Contributing Code</a></li>
+<li class="toctree-l1"><a class="reference internal" href="how-the-team-works.html"> How The Team Works</a></li>
+<li class="toctree-l1"><a class="reference internal" href="common-wiki_editing_guide.html"> Wiki Editing Guide</a></li>
+<li class="toctree-l1"><a class="reference internal" href="gsoc.html"> GSoC</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Hardware &amp; Peripherals</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="porting.html"> Porting to a new Flight Controller</a></li>
+<li class="toctree-l1"><a class="reference internal" href="pixhawk-advanced-hardware-info.html"> Advanced Hardware Info</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ap-peripheral-landing-page.html"> AP_Peripheral Devices</a></li>
+<li class="toctree-l1"><a class="reference internal" href="companion-computers.html"> Companion Computers</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ardupilot-on-linux.html"> Linux Support</a></li>
+<li class="toctree-l1"><a class="reference internal" href="common-oem-customizations.html"> OEM Customization</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ready-to-fly-rtf-vehicle-developer-information.html"> RTF Vehicle Developer Information</a></li>
+<li class="toctree-l1"><a class="reference internal" href="USB-IDs.html"> USB IDs</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Protocols &amp; Interfaces</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="mavlink-commands.html"> MAVLink Interface</a></li>
+<li class="toctree-l1"><a class="reference internal" href="mavproxy-developer-gcs.html"> MAVProxy Developer GCS</a></li>
+<li class="toctree-l1"><a class="reference internal" href="gcs-resources.html"> GCS Developer Resources</a></li>
+<li class="toctree-l1"><a class="reference internal" href="can-bus.html"> CAN and DroneCAN/UAVCAN</a></li>
+<li class="toctree-l1"><a class="reference internal" href="common-lua-scripts.html"> Lua Scripts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ros1.html"> ROS1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ros2.html"> ROS2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="opendroneid.html"> RemoteID</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Security &amp; Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="security-landing-page.html"> Security</a></li>
+<li class="toctree-l1"><a class="reference internal" href="support_proxy.html"> Support Proxy</a></li>
+<li class="toctree-l1"><a class="reference internal" href="user-alerts-developer.html"> User Alerts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="wiki-offline-copies.html"> Wiki Offline Copies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="common-appendix.html"> Appendix</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Community &amp; Events</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="dev-conference.html"> Developers Conference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="events.html"> Events</a></li>
+<li class="toctree-l1"><a class="reference internal" href="common-training-centers.html"> Training Centers</a></li>
+<li class="toctree-l1"><a class="reference internal" href="acadamic-works.html"> Academic Works Involving ArduPilot</a></li>
+</ul>
+
+          <!-- add paypal and dronecode logos -->        <div style="margin: auto; padding-left:20px; padding-right:20px; width=100%">
+
+        <hr />
+        <form style="margin:auto;" action="https://ardupilot.org/donate">
+        <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif" border="0" name="submit" title="PayPal - The safer, easier way to pay online!" alt="Donate" />
+        </form>
+        <br>
+        <a href="common-donation.html">Individual</a>
+        <a href="common-partners.html">Partners</a>
+        <a href="https://ardupilot.org/shop">SWAG Shop</a>
+
+        <hr />
+        </div>
+          <!-- endadd paypal and dronecode logos -->
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Dev</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="simulation-2.html">Simulation</a></li>
+      <li class="breadcrumb-item active">SITL Simulator (Software in the Loop)</li>
+      <li class="wy-breadcrumbs-aside">
+              <a href="https://github.com/ArduPilot/ardupilot_wiki/blob/master/dev/source/docs/sitl-simulator-software-in-the-loop.rst" class="fa fa-github"> Edit on GitHub</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="sitl-simulator-software-in-the-loop">
+<span id="id1"></span><h1>SITL Simulator (Software in the Loop)<a class="headerlink" href="#sitl-simulator-software-in-the-loop" title="Link to this heading">¶</a></h1>
+<img alt="../_images/sitl.jpg" src="../_images/sitl.jpg" />
+<p>The SITL (software in the loop) simulator allows you to run Plane,
+Copter or Rover without any hardware. It is a build of the autopilot
+code using an ordinary C++ compiler, giving you a native executable that
+allows you to test the behaviour of the code without hardware.</p>
+<p>This article provides an overview of SITL’s benefits and architecture.</p>
+<section id="overview">
+<h2>Overview<a class="headerlink" href="#overview" title="Link to this heading">¶</a></h2>
+<p>SITL allows you to run ArduPilot on your PC directly, without any
+special hardware. It takes advantage of the fact that ArduPilot is a
+portable autopilot that can run on a very wide variety of platforms.
+Your PC is just another platform that ArduPilot can be built and run on.</p>
+<p>When running in SITL the sensor data comes from a flight dynamics model
+in a flight simulator. ArduPilot has a wide range of vehicle simulators
+built in, and can interface to several external simulators. This allows
+ArduPilot to be tested on a very wide variety of vehicle types. For
+example, SITL can simulate:</p>
+<ul class="simple">
+<li><p>multi-rotor aircraft</p></li>
+<li><p>fixed wing aircraft</p></li>
+<li><p>ground vehicles</p></li>
+<li><p>underwater vehicles</p></li>
+<li><p>camera gimbals</p></li>
+<li><p>antenna trackers</p></li>
+<li><p>a wide variety of optional sensors, such as Lidars and optical flow
+sensors</p></li>
+</ul>
+<p>Adding new simulated vehicle types or sensor types is straightforward.</p>
+<p>A big advantage of ArduPilot on SITL is it gives you access to the full
+range of development tools available to desktop C++ development, such as
+interactive debuggers, static analyzers and dynamic analysis tools. This
+makes developing and testing new features in ArduPilot much simpler.</p>
+</section>
+<section id="running-sitl">
+<h2>Running SITL<a class="headerlink" href="#running-sitl" title="Link to this heading">¶</a></h2>
+<p>The ArduPilot SITL environment has been developed to run natively on both
+Linux and Windows. For setup instructions see <a class="reference internal" href="SITL-setup-landingpage.html#sitl-setup-landingpage"><span class="std std-ref">Setting Up SITL</span></a>
+for more information. Using SITL is explained in <a class="reference internal" href="using-sitl-for-ardupilot-testing.html#using-sitl-for-ardupilot-testing"><span class="std std-ref">Using SITL</span></a>. For examples of starting and using SITL for a particular vehicle see <a class="reference internal" href="sitl-examples.html#sitl-examples"><span class="std std-ref">Examples of using SITL by Vehicle</span></a>.</p>
+<p>Mission Planner (Windows) also provides a simple means of running SITL for the master branch and stable branches of vehicles. See <a class="reference external" href="https://ardupilot.org/planner/docs/mission-planner-simulation.html#mission-planner-simulation" title="(in Mission Planner)"><span>Mission Planner Simulation</span></a>.</p>
+</section>
+<section id="sitl-architecture">
+<h2>SITL Architecture<a class="headerlink" href="#sitl-architecture" title="Link to this heading">¶</a></h2>
+<p>The SITL executable contains a built-in physics model for each vehicle type, so in most cases no separate simulator process is needed. <code class="docutils literal notranslate"><span class="pre">sim_vehicle.py</span></code> starts MAVProxy, which connects to SERIAL0 on TCP port 5760, sends RC input to UDP port 5501 and forwards MAVLink to ground stations on UDP port 14550. SERIAL1 and SERIAL2 listen on TCP ports 5762 and 5763 and can be used for another GCS, a companion computer or a simulated peripheral (see <a class="reference internal" href="learning-ardupilot-uarts-and-the-console.html#learning-ardupilot-uarts-and-the-console"><span class="std std-ref">SITL Serial Ports</span></a>).</p>
+<p>An external simulator such as JSBSim or a JSON simulator (Gazebo, Webots or a custom script) can replace the built-in physics, and FlightGear can be used to display the vehicle.</p>
+<p>The port numbers shown are for the first instance. Each additional instance started with <code class="docutils literal notranslate"><span class="pre">-I</span> <span class="pre">n</span></code> adds 10 × n to every port, and most ports can be changed on the command line.</p>
+<a class="reference external image-reference" href="../_images/sitl-architecture.svg"><img alt="../_images/sitl-architecture.svg" src="../_images/sitl-architecture.svg" /></a>
+<div class="toctree-wrapper compound">
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="SITL-setup-landingpage.html">Setting Up SITL</a></li>
+<li class="toctree-l1"><a class="reference internal" href="sim-on-hardware.html">Running SITL on the Autopilot Itself</a></li>
+<li class="toctree-l1"><a class="reference internal" href="using-sitl-for-ardupilot-testing.html">Using SITL</a></li>
+<li class="toctree-l1"><a class="reference internal" href="sitl-examples.html">Examples of using SITL by Vehicle</a></li>
+<li class="toctree-l1"><a class="reference internal" href="learning-ardupilot-uarts-and-the-console.html">SITL Serial Ports</a></li>
+<li class="toctree-l1"><a class="reference internal" href="sitl-parameters.html">SITL Parameter List</a></li>
+</ul>
+</div>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="simulation-2.html" class="btn btn-neutral float-left" title="Simulation" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="SITL-setup-landingpage.html" class="btn btn-neutral float-right" title="Setting Up SITL" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+    Questions, issues, and suggestions about this page can be raised on the <a href="https://discuss.ardupilot.org">forums</a>. Issues and suggestions may be posted on the forums or the <a href="https://github.com/ArduPilot/ardupilot_wiki/issues/new?title=SITL Simulator (Software in the Loop)&amp;body=[SITL Simulator (Software in the Loop)](https://ardupilot.org/dev/docs/sitl-simulator-software-in-the-loop.html)%20-%20Describe%20the%20issue/suggestion%20and%20improve%20the%20title.%20Please%20keep%20a%20link%20to%20the%20original%20article%20if%20relevant.&amp;labels=docs">Github Issue Tracker</a>.
+    <hr/>
+
+  <div role="contentinfo">
+    <p><a style="float:right;" rel="license" href="https://creativecommons.org/licenses/by-sa/3.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/3.0/88x31.png" /></a>&#169; Copyright 2024, ArduPilot Dev Team.</p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "source": {
+    "relative_path": "RTR Variant Specification/Anh Hoàng-HVKTQS/HeraHub 2.0/HeraHub-Brochure-digital.pdf",
+    "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/HeraHub 2.0/HeraHub-Brochure-digital.pdf",
+    "bytes": 3996023,
+    "status": "inventoried_only",
+    "sha256": "1d527f84c1fe8a0b9bfa9021bff045083046c453c38b9650fc6e7b361905ea89"
+  },
+  "extraction_scope": "read-only content, not approval or hardware verification",
+  "pages": [
+    {
+      "page": 1,
+      "text": "HERAHub\nSix Video Streams Six Cameras Five Links\n6 6 5\nHERAHub is a multi-payload, multi-link GCS built to handle \nany payload combination and any data link demanded by the \nmission. It can stream six video feeds, control six cameras, \nactuate tools, and switch across RF, cellular, Starlink, fiber, and \ntethered connectivity.\nBuilt for multi-mission work\nMULTI-PAYLOAD MULTI-LINK RUGGEDNESS FIELD-PROVEN\n"
+    },
+    {
+      "page": 2,
+      "text": "Built to Outlast\n03 — DURABILITY\nUnlimited operational time.\nAny environment.\nHot-swap batteries. No downtime.\n2000-nit sunlight-readable screen\nOperates from –25 °C to 45 °C\nUp to 6 × 1080p simultaneous feeds\nVIDEO CONNECTIVITY\nCOMPLIANCE\nsales@rtrobotics.com · www.rtrobotics.com\nReal-Time Robotics, Inc. · Patented · NDAA-Compliant\nOPERATING TEMPERATURE\nRF · Cellular · Starlink · Fiber · Tether\n–25 °C to 45 °C NDAA\nMulti-Payload\nMulti-Link\n01 — CAPABILITY\n02 — CONNECTIVITY\nSix feeds. Six cameras. One operator.\nSix simultaneous video streams\nIndependent control of six cameras\nActuates drop systems, spotlights, \nloudspeakers\nMatch the link to the mission.\nRF-agnostic radio\nBuilt-in cellular\nStarlink, fiber, and tether ready\n"
+    }
+  ]
+}

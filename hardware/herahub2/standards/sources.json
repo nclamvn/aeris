@@ -1,0 +1,35 @@
+[
+  {
+    "id": "android-density",
+    "url": "https://developer.android.com/training/multiscreen/screendensities",
+    "origin_id": "android-google",
+    "snapshot": "android-density.web.txt",
+    "sha256": "364a9d8efcf13dc8a66114a53490b6d36a7ac8fcc0a0c92967b92541fedfb5c1",
+    "bytes": 22490,
+    "fetched_at": "2026-10-12T03:28:13.765840+00:00",
+    "capture_format": "web tool extraction, no raw HTTP assertion",
+    "scope": "General Android guidance, not proof of Hera firmware behavior"
+  },
+  {
+    "id": "android-input",
+    "url": "https://developer.android.com/games/sdk/game-controller/controller-input",
+    "origin_id": "android-google",
+    "snapshot": "android-input.web.txt",
+    "sha256": "4673376a8e5e3cdd0bd4f9f02ab0bce0aa3e9a6ae7c4fad7af9372c3ff3c796d",
+    "bytes": 8291,
+    "fetched_at": "2026-10-12T03:28:13.765918+00:00",
+    "capture_format": "web tool extraction, no raw HTTP assertion",
+    "scope": "General Android guidance, not proof of Hera firmware behavior"
+  },
+  {
+    "id": "android-targets",
+    "url": "https://support.google.com/accessibility/android/answer/7101858?hl=en",
+    "origin_id": "android-google",
+    "snapshot": "android-targets.web.txt",
+    "sha256": "b38f7c8a353071a3f89df2ef6d8b0e22cb336a0a72e98f22e6a727fa95396c19",
+    "bytes": 329,
+    "fetched_at": "2026-10-12T03:28:13.765960+00:00",
+    "capture_format": "web tool extraction, no raw HTTP assertion",
+    "scope": "General Android guidance, not proof of Hera firmware behavior"
+  }
+]

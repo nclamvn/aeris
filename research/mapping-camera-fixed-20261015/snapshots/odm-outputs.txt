@@ -1,0 +1,388 @@
+OpenDroneMap Outputs — OpenDroneMap 3.6.0 documentation
+OpenDroneMap
+Installation and Getting Started
+Quickstart
+Hardware Recommendations
+Tutorials
+Creating High Quality Orthophotos
+Creating Digital Elevation Models
+Using Potree 3D viewer module on OpenDroneMap Desktop
+Cameras
+Textured model
+Appearance
+Point budget
+Field of view
+Eye Dome-lighting
+Background
+Other
+Tools
+Measurement
+Clipping
+Navigation
+Scene
+Measuring stockpile volume
+Fieldwork planning
+Flight pattern
+Flight height
+GCPs
+Processing parameters
+Measuring
+Expected accuracy
+Using Docker
+Listing Docker Machines
+Accessing logs on the instance
+Command line access to instances
+Cleaning up after Docker
+Using ODM from low-bandwidth location
+What is this and who is it for?
+Steps
+Install
+Prep data and project
+Resize droplet, pull pin, run away
+After it finishes (assuming you survive that long)
+Advanced
+Calibrating the Camera
+Using Image Masks
+Using Singularity
+Build Singularity image from Docker image
+Using Singularity SIF image
+ClusterODM, NodeODM, SLURM, with Singularity on HPC
+Development and testing of ODM
+Fork and clone repository
+Set up local NodeODM docker instance
+Modify code
+Connect to NodeODM instance
+Install and use changes
+Options and Flags
+3d-tiles
+align
+auto-boundary
+What Is Auto-Boundary?
+When Is Auto-Boundary Helpful?
+Why would one use auto-boundary?
+Example Images
+True:
+--auto-boundary
+False:
+null
+auto-boundary-distance
+bg-removal
+boundary
+What is Boundary [GeoJSON]?
+When is Boundary [GeoJSON] appropriate?
+Why would one use Boundary [GeoJSON]?
+How would one create Boundary [GeoJSON]?
+GeoJSON.io
+QGIS
+Example Images
+True:
+--boundary
+[GeoJSON]
+- Point Cloud
+True:
+--boundary
+[GeoJSON]
+- Orthophoto
+True:
+--boundary
+[GeoJSON]
+- Digital Elevation Model
+True:
+--boundary
+[GeoJSON]
+- 3D Model/Textured Mesh
+False:
+null
+build-overviews
+What Are Overviews?
+When are Overviews appropriate?
+Why would one use Overviews?
+Example Images
+True:
+--build-overviews
+False:
+null
+camera-lens
+What Are Camera Lens Models?
+When are manual selections appropriate?
+Why would one use a particular Camera Lens Model?
+Example Images
+auto
+: Rectilinear Data
+brown
+: Rectilinear Data
+fisheye
+: Rectilinear Data
+perspective
+: Rectilinear Data
+spherical
+: Rectilinear Data
+cameras
+cog
+What Are Cloud Optimized GeoTIFFs (COGs)?
+When are COGs appropriate?
+Why would one use COGs?
+Example Images
+True:
+--cog
+False:
+null
+copy-to
+crop
+dem-decimation
+dem-euclidean-map
+dem-gapfill-steps
+dem-resolution
+dsm
+dtm
+end-with
+fast-orthophoto
+feature-quality
+feature-type
+force-gps
+gcp
+geo
+gltf
+gps-accuracy
+gps-z-offset
+help
+ignore-gsd
+matcher-neighbors
+matcher-order
+matcher-type
+max-concurrency
+merge
+merge-skip-blending
+mesh-octree-depth
+mesh-size
+min-num-features
+name
+no-gpu
+optimize-disk-space
+orthophoto-compression
+orthophoto-cutline
+orthophoto-kmz
+orthophoto-no-tiled
+orthophoto-png
+orthophoto-resolution
+pc-classify
+pc-copc
+pc-csv
+pc-ept
+pc-filter
+pc-las
+pc-quality
+pc-rectify
+pc-sample
+pc-skip-geometric
+primary-band
+project-path
+radiometric-calibration
+rerun
+rerun-all
+rerun-from
+rolling-shutter
+rolling-shutter-readout
+sfm-algorithm
+sfm-no-partial
+skip-3dmodel
+skip-band-alignment
+skip-orthophoto
+skip-report
+sky-removal
+sm-cluster
+sm-no-align
+smrf-scalar
+smrf-slope
+smrf-threshold
+smrf-window
+split
+split-image-groups
+split-overlap
+texturing-keep-unseen-faces
+texturing-single-material
+texturing-skip-global-seam-leveling
+tiles
+use-3dmesh
+use-exif
+use-fixed-camera-params
+use-hybrid-bundle-adjustment
+version
+video-limit
+video-resolution
+Flowchart with options
+OpenDroneMap Outputs
+Point Cloud
+3D Textured Model
+Orthophoto
+DTM/DSM
+Logs
+List of all outputs
+High Precision Workflows
+Map accuracy
+What to expect
+Aspects impacting map accuracy
+References
+Ground Control Points
+Overview
+Recommended practices for GCP setting
+GCP file format
+User Interfaces
+POSM GCPi
+GCP Editor Pro
+References
+Image Geolocation Files
+Improving relative accuracy
+Multi-temporal Datasets
+Plugin Time-SIFT
+Aligning Large  Datasets
+Multispectral and Thermal
+Multispectral Support
+Supported Sensors
+Creating Orthophotos from Multispectral Data
+Workflows for Non-supported Sensors
+Thermal Support
+Hardware
+Usage
+Large Datasets
+Local Split-Merge
+Distributed Split-Merge
+Getting Started with Distributed Split-Merge
+Understanding the Cluster
+Accessing the Logs
+Autoscaling ClusterODM
+Limitations
+Estimating data collection effort
+Data collection effort, full 3D
+Data collection effort, 2D and 2.5D products
+Acknowledgments
+Flying Tips
+Data collection effort, full 3D
+Data collection effort, 2D and 2.5D products
+Other resources on flying
+How to Contribute and Request Features
+How To Request Features
+How To Contribute
+Community Forum
+Reporting Bugs
+Template For Submitting Bug Reports
+Pull Requests
+Frequently Asked Questions and Additional Resources
+Frequently Asked Questions
+Data Processing
+Licensing
+Memory issues
+Additional References
+For Users
+For Developers
+OpenDroneMap
+OpenDroneMap Outputs
+View page source
+OpenDroneMap Outputs
+
+Listed below are some of the useful outputs ODM produces.
+Point Cloud
+
+odm_georeferencing/odm_georeferenced_model.ply/laz/csv
+– The georeferenced point cloud in different file formats
+Point cloud over State University Zanzibar, courtesy of
+Khadija Abdullah Ali
+3D Textured Model
+
+odm_texturing/odm_textured_model.obj
+– The textured surface mesh
+odm_texturing/odm_textured_model_geo.obj
+– The georeferenced and textured surface mesh
+You can access the point cloud and textured meshes using MeshLab. Open MeshLab, and choose
+File:Import
+Mesh
+and choose your textured mesh from a location similar to the following:
+odm_texturing\odm_textured_model.obj
+Textured mesh courtesy of
+OpenDroneMap
+Orthophoto
+
+odm_orthophoto/odm_orthphoto.tif
+– GeoTIFF Orthophoto. You can use it in QGIS as a raster layer.
+odm_orthophoto/odm_orthphoto.original.tif
+– The orthophoto in its original un-cropped state.
+Orthophoto over State University Zanzibar, courtesy of
+Khadija Abdullah Ali
+DTM/DSM
+
+DTM/DSM will only be created if the
+--dtm
+or
+--dsm
+options are used. See
+tutorial on elevation models
+for more options in creating.
+Data will be stored in:
+odm_dem/dtm.tif
+odm_dem/dsm.tif
+Digital surface model over State University Zanzibar, courtesy of
+Khadija Abdullah Ali
+Logs
+
+Logs are output to stdout. On Linux
+ANSI escape color code
+(eg ^[[39m)  is used and could be disabled by setting no_ansiesc environment variable to any value like
+env
+no_ansiesc=1
+List of all outputs
+
+project/
+├── images/
+│   ├── img-1234.jpg
+│   └── ...
+├── opensfm/                            # Tie Points and camera positions here in JSON format
+│   ├── config.yaml
+│   ├── images/
+│   ├── masks/
+│   ├── gcp_list.txt
+│   ├── metadata/
+│   ├── features/
+│   ├── matches/
+│   ├── tracks.csv
+│   ├── reconstruction.json
+│   ├── reconstruction.meshed.json
+│   ├── undistorted/
+│   ├── undistorted_tracks.json
+│   ├── undistorted_reconstruction.json
+│   └── depthmaps/
+│      └── merged.ply                   # Dense Point Cloud
+├── odm_meshing/
+│   ├── odm_mesh.ply                    # A 3D mesh
+│   └── odm_meshing_log.txt             # Output of the meshing task. May point out errors.
+├── odm_texturing/
+│   ├── odm_textured_model.obj          # Textured mesh
+│   ├── odm_textured_model_geo.obj      # Georeferenced textured mesh
+│   └── texture_N.jpg                   # Associated textured images used by the model
+├── odm_georeferencing/
+│   ├── odm_georeferenced_model.ply     # A georeferenced dense point cloud
+│   ├── odm_georeferenced_model.laz # LAZ format point cloud
+│   ├── odm_georeferenced_model.csv     # XYZ format point cloud
+│   ├── odm_georeferencing_log.txt      # Georeferencing log
+│   └── odm_georeferencing_utm_log.txt  # Log for the extract_utm portion
+├── odm_orthophoto/
+│   ├── odm_orthophoto.webp              # Orthophoto image (no coordinates)
+│   ├── odm_orthophoto.tif              # Orthophoto GeoTiff
+│   ├── odm_orthophoto_log.txt          # Log file
+│   └── gdal_translate_log.txt          # Log for georeferencing the png file
+└── odm_dem/
+    ├── dsm.tif                     # Digital Surface Model Geotiff - the tops of everything
+    └── dtm.tif                     # Digital Terrain Model Geotiff - the ground.
+Learn to edit
+and help improve
+this page
+!
+Previous
+Next
+© Copyright 2020, OpenDroneMap.
+Built with
+Sphinx
+using a
+theme
+provided by
+Read the Docs
+.

@@ -1,0 +1,249 @@
+Handle controller actions  |  Android game development  |  Android Developers (https://developer.android.com/games/sdk/game-controller/controller-input)
+citeturn10view1 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://developer.android.com/games/sdk/game-controller/controller-input","lineno":null}); Total lines: 953
+L0: [Button: ]
+L1: 
+L2: cite0†Essentials cite1†Design & Plan cite2†Develop cite3†Google Play cite4†Blog L3: 
+L4: [Input: Search]
+L5: 
+L6: `/`
+L7: 
+L8:   * English
+L9:   * Deutsch
+L10:   * Español – América Latina
+L11:   * Français
+L12:   * Indonesia
+L13:   * Italiano
+L14:   * Polski
+L15:   * Português – Brasil
+L16:   * Tiếng Việt
+L17:   * Türkçe
+L18:   * Русский
+L19:   * עברית
+L20:   * العربيّة
+L21:   * فارسی
+L22:   * हिंदी
+L23:   * বাংলা
+L24:   * ภาษาไทย
+L25:   * 中文 – 简体
+L26:   * 中文 – 繁體
+L27:   * 日本語
+L28:   * 한국어
+L29: cite5†Android Studio Sign in
+L30: 
+L31: cite6†Overview cite7†Downloads cite8†Samples cite9†Guides cite10†Reference cite11†Community L32: 
+L33: [Input: Filter]
+L34: [Button: ]
+L35: 
+L36:   * cite12†Developer previews L37:   * Develop
+L38: 
+L39:     * Use a game engine
+L40: 
+L41:       * Develop with Defold
+L42: 
+L43:       * Develop with Godot
+L44: 
+L45:       * Develop with Cocos
+L46: 
+L47:         * cite13†Publish your game as Google Play Instant app in Cocos Creator L48: 
+L49:       * Develop with Unity
+L50: 
+L51:         * cite14†Get launch-time graphics API recommendations using the vkQuality Unity engine plugin L52:         * cite15†Create an Android App Bundle with Unity†blogs.unity3d.com L53:         * Use Android Performance Tuner
+L54:           * cite16†Define annotations, fidelity parameters, and quality levels L55: 
+L56:         * cite17†Skills for Level Up guidelines L57:         * Memory
+L58: 
+L59:       * Develop with Unreal
+L60: 
+L61:     * Create or extend a game engine
+L62: 
+L63:       * Start with GameActivity
+L64: 
+L65:       * Process input events
+L66: 
+L67:         * cite18†Support sensor input L68: 
+L69:       * Optimize frame pacing
+L70: 
+L71:         * Frame pacing in OpenGL ES
+L72: 
+L73:         * Frame pacing in Vulkan
+L74: 
+L75:         * cite19†Frame Pacing API Reference L76: 
+L77:       * Integrate Android Performance Tuner
+L78:         * cite20†Performance Tuner API Reference L79: 
+L80:       * Develop for multiple form factors
+L81: 
+L82:       * Output audio
+L83: 
+L84:         * cite21†Create an audio stream†github.com L85:         * cite22†See Oboe code samples†github.com L86:         * cite23†See the Oboe developer guide†github.com L87: 
+L88:     * Android Game Development Kit (AGDK)
+L89: 
+L90:     * Android Game Development Extension (AGDE) for Visual Studio
+L91: 
+L92:       * Profile-Guided Optimization (PGO)
+L93: 
+L94:     * Google Play Games Services
+L95: 
+L96:       * Google Play Console setup
+L97: 
+L98:       * Game concepts
+L99:         * Play Games Sidekick
+L100: 
+L101:         * Achievements
+L102: 
+L103:         * Game Stats
+L104: 
+L105:       * Migrate to v2
+L106: 
+L107:       * Use the APIs
+L108: 
+L109:         * Java
+L110: 
+L111:           * Platform authentication and privacy
+L112: 
+L113:           * Add features
+L114: 
+L115:         * Plugin for Unity
+L116: 
+L117:           * Add features
+L118: 
+L119:         * Native SDK
+L120: 
+L121:           * Add features
+L122: 
+L123:         * Publishing API
+L124: 
+L125:       * Review checklists and guidelines
+L126: 
+L127:       * Reference
+L128: 
+L129:     * Google Play Games on PC
+L130: 
+L131:       * Set up
+L132: 
+L133:         * Device input
+L134: 
+L135:           * Input SDK
+L136:             * Migration Guides
+L137: 
+L138:         * Cross-device play
+L139: 
+L140:       * Test
+L141: 
+L142:       * Publish and deploy
+L143: 
+L144:     * Multiplatform
+L145: 
+L146:     * Use game controller
+L147: 
+L148:       * Native Android API (Java/Kotlin)
+L149: 
+L150:       * Game Controller Library (C++)
+L151: 
+L152:     * Vulkan
+L153: 
+L154:     * cite24†Rewards L155: 
+L156:   * Optimize
+L157: 
+L158:     * Android Performance Analyzer (APA)
+L159: 
+L160:       * System Profiler
+L161: 
+L162:         * Trace view
+L163: 
+L164:         * Analyze a system trace
+L165: 
+L166:         * Case studies
+L167: 
+L168:       * Frame Profiler
+L169: 
+L170:     * Android Vitals
+L171: 
+L172:     * Optimize Frame Rates
+L173:     * Optimize memory
+L174: 
+L175:     * Optimize game performance
+L176: 
+L177:     * Optimize rendering
+L178: 
+L179:     * Android GPU Inspector (AGI)
+L180: 
+L181:       * System profiling
+L182: 
+L183:         * Analyze a system profile
+L184: 
+L185:       * Frame profiling
+L186: 
+L187:         * Analyze a frame profile
+L188: 
+L189:         * Frame Profiler UI
+L190: 
+L191:     * Android Dynamic Performance Framework (ADPF)
+L192: 
+L193:       * Game Mode & Game State API
+L194: 
+L195:     * Vulkan best practices on Android
+L196: 
+L197:     * Game Dashboard
+L198: 
+L199:   * Publish
+L200: 
+L201: [Button: Send feedback ]
+L202: # Handle controller actions Stay organized with collections Save and categorize content based on your preferences.
+L203: 
+L204: Controllers have two kinds of actions:
+L205: 
+L206:   * cite25†`KeyEvent` used for any button with a binary state of "on" and "off"
+L207:   * cite26†`MotionEvent` used for any axis that returns a range of values. Such as -1 to 1 for analog sticks or 0 to 1 for analog triggers.
+L208: 
+L209: You can read these inputs from the cite27†`View` that has cite28†`focus` .
+L210:   * cite29†`onGenericMotionEvent` is raised for any cite26†`MotionEvent` .
+L211:   * cite30†`onKeyDown` and cite31†`onKeyUp` are raised for cite25†`KeyEvent` when buttons are pressed and released.
+L212: ### Kotlin
+L213: 
+L214:     `override fun onKeyDown(keyCode: Int, event: KeyEvent): Boolean {
+L215:       if (event.isFromSource(SOURCE_GAMEPAD)
+L216:           && event.repeatCount == 0
+L217:       ) {
+L218:           Log.d("GameView", "Gamepad key pressed: $keyCode")
+L219:           return true
+L220:       }
+L221: 
+L222:       return super.onKeyDown(keyCode, event)
+L223:     }
+L224: 
+L225:     override fun onGenericMotionEvent(event: MotionEvent): Boolean {
+L226:       if (event.isFromSource(SOURCE_JOYSTICK)) {
+L227:           Log.d("GameView", "Gamepad event: $event")
+L228:           return true
+L229:       }
+L230: 
+L231:       return super.onGenericMotionEvent(event)
+L232:     }
+L233:     `
+L234: ### Java
+L235: 
+L236:     `@Override
+L237:     public boolean onKeyDown(int keyCode, KeyEvent event) {
+L238:       if (event.isFromSource(SOURCE_GAMEPAD)
+L239:               && event.getRepeatCount() == 0
+L240:       ) {
+L241:           Log.d("GameView", "Gamepad key pressed: " + keyCode);
+L242:           return true;
+L243:       }
+L244: 
+L245:       return super.onKeyDown(keyCode, event);
+L246:     }
+L247: 
+L248:     @Override
+L249:     public boolean onGenericMotionEvent(MotionEvent event) {
+L250:       if (event.isFromSource(SOURCE_JOYSTICK)) {
+L251:           Log.d("GameView", "Gamepad event: " + event);
+L252:           return true;
+L253:       }
+L254:       return super.onGenericMotionEvent(event);
+L255:     }
+L256:     `
+L257: If needed, you can read events from the cite32†`Activity` directly instead.
+L258:   * cite33†`dispatchGenericMotionEvent` is raised for any cite26†`MotionEvent` L259:   * cite34†`dispatchKeyEvent` . is raised for any cite25†`KeyEvent` .
+L260: Note: Android has compatibility layers to help games and applications by mapping newer or less common input types into more common or legacy input types. When receiving events, avoid marking events as handled (returning true) unless that event is used by gameplay so these layers can help maximize your game's compatibility.
+L261: ## Verify a game controller is connected
+L262: 

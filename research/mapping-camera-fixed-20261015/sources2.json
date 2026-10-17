@@ -1,0 +1,52 @@
+[
+  {
+    "id": "ap-shutter-canonical",
+    "url": "https://ardupilot.org/copter/docs/common-camera-shutter-with-servo.html",
+    "at": "2026-10-15T02:43:05.789585+00:00",
+    "status": 200,
+    "final_url": "https://ardupilot.org/copter/docs/common-camera-shutter-with-servo.html",
+    "bytes": 28042,
+    "sha256": "3d7c8240559d9bec98b648b48f7d2c397ddf85c60d639bd826217c64582aa110",
+    "snapshot": "ap-shutter-canonical.html"
+  },
+  {
+    "id": "sony-terminal",
+    "url": "https://helpguide.sony.net/ilc/2390/v1/en/contents/231h_power_control_terminal.html",
+    "at": "2026-10-15T02:43:06.898829+00:00",
+    "status": 200,
+    "final_url": "https://helpguide.sony.net/ilc/2390/v1/en/contents/231h_power_control_terminal.html",
+    "bytes": 49904,
+    "sha256": "48dfe85e8eb197f9d5a459ed786be4864336ae513005cf6919d5766c23e5a298",
+    "snapshot": "sony-terminal.html"
+  },
+  {
+    "id": "sony-shutter",
+    "url": "https://helpguide.sony.net/ilc/2390/v1/en/contents/0414H_shutter_type.html",
+    "at": "2026-10-15T02:43:07.350665+00:00",
+    "status": 200,
+    "final_url": "https://helpguide.sony.net/ilc/2390/v1/en/contents/0414H_shutter_type.html",
+    "bytes": 46242,
+    "sha256": "776fd92e60272a071437d18ab582508a4bbf023b796160182232d6b6cf9449bc",
+    "snapshot": "sony-shutter.html"
+  },
+  {
+    "id": "pix4d-checkpoints",
+    "url": "https://support.pix4d.com/hc/en-us/articles/115000140963",
+    "at": "2026-10-15T02:43:08.055966+00:00",
+    "status": 200,
+    "final_url": "https://support.pix4d.com/hc/en-us/articles/115000140963",
+    "bytes": 156353,
+    "sha256": "2aee00781d43d836712e1c9efc15682407c4145c5b42ed8507a594b819d56ff8",
+    "snapshot": "pix4d-checkpoints.html"
+  },
+  {
+    "id": "odm-outputs",
+    "url": "https://docs.opendronemap.org/outputs/",
+    "at": "2026-10-15T02:43:08.732984+00:00",
+    "status": 200,
+    "final_url": "https://docs.opendronemap.org/outputs/",
+    "bytes": 43585,
+    "sha256": "64dab1fd395fbd8c90016e4bb88ea0c14a5a1a2e4bfd6c59cdfbb9e7a60f406e",
+    "snapshot": "odm-outputs.html"
+  }
+]

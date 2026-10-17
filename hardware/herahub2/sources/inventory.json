@@ -1,0 +1,249 @@
+{
+  "created_at": "2026-10-12T03:26:31.303548+00:00",
+  "source_root": "/Users/os/Downloads/RTR-Specification",
+  "files": [
+    {
+      "relative_path": "RTR Master Specification/HERA 2.0/HERA 2.0-MASTER-V1.0.1.xlsx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/HERA 2.0/HERA 2.0-MASTER-V1.0.1.xlsx",
+      "bytes": 30621,
+      "status": "extracted",
+      "sha256": "372b7f97e9c1bb99ec8d9d37117af51c913962dd8e2cc1f8090773bf5818debc",
+      "extraction": "372b7f97e9c1bb99.json"
+    },
+    {
+      "relative_path": "RTR Master Specification/HeraSight-NDAA/HERASIGHT-NDAA-MASTER-V1.0.xlsx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/HeraSight-NDAA/HERASIGHT-NDAA-MASTER-V1.0.xlsx",
+      "bytes": 13137,
+      "status": "extracted",
+      "sha256": "0094ce1c10deaf9552885cda54536dc0abdff5419016ea089cce69bd9887c48a",
+      "extraction": "0094ce1c10deaf95.json"
+    },
+    {
+      "relative_path": "RTR Master Specification/HeraSight-Standard/HeraSight-Standard-MASTER-V1.0.xlsx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/HeraSight-Standard/HeraSight-Standard-MASTER-V1.0.xlsx",
+      "bytes": 14228,
+      "status": "extracted",
+      "sha256": "1b623d7a91f3521638a08d3a7cc4b1afe236dfa856a8ed22e440a5f450c09d33",
+      "extraction": "1b623d7a91f35216.json"
+    },
+    {
+      "relative_path": "RTR Master Specification/HeraSight61-NDAA/HeraSight61-NDAA-MASTER-v1.0.xlsx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/HeraSight61-NDAA/HeraSight61-NDAA-MASTER-v1.0.xlsx",
+      "bytes": 27966,
+      "status": "extracted",
+      "sha256": "f103611d37ce90b1eeaadf641cbb0834f935f7d96ad6746ef03c29fe0e815fa0",
+      "extraction": "f103611d37ce90b1.json"
+    },
+    {
+      "relative_path": "RTR Master Specification/HeraSight61-Standard/HeraSight61-standard-MASTER-v1.0.xlsx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/HeraSight61-Standard/HeraSight61-standard-MASTER-v1.0.xlsx",
+      "bytes": 26182,
+      "status": "extracted",
+      "sha256": "0d0c945d7767592d2f5aebf812226bf393583e70f351f7b6e3444cdab74f7503",
+      "extraction": "0d0c945d7767592d.json"
+    },
+    {
+      "relative_path": "RTR Master Specification/Loud Speaker LS1/LoudSpeaker -MASTER-V1.0.xlsx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/Loud Speaker LS1/LoudSpeaker -MASTER-V1.0.xlsx",
+      "bytes": 7951,
+      "status": "extracted",
+      "sha256": "fb8e93732e2e225bf765aac03542071892ea7a4cee5be2a18f8d48b1a431c669",
+      "extraction": "fb8e93732e2e225b.json"
+    },
+    {
+      "relative_path": "RTR Master Specification/Spotlight S1/Spotlight-MASTER-V1.0.xlsx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/Spotlight S1/Spotlight-MASTER-V1.0.xlsx",
+      "bytes": 8844,
+      "status": "extracted",
+      "sha256": "5068d8cdd47ce59c90ba0f6bf15bfcb09064ba4235f0bd5b97acfa361d302923",
+      "extraction": "5068d8cdd47ce59c.json"
+    },
+    {
+      "relative_path": "RTR Master Specification/Tether System/Tether System-MASTER-V1.0.xlsx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/Tether System/Tether System-MASTER-V1.0.xlsx",
+      "bytes": 661711,
+      "status": "extracted",
+      "sha256": "530f4ff698a5838bfcda59e030777ab48f364ece194b6ee827b192ae97b83706",
+      "extraction": "530f4ff698a5838b.json"
+    },
+    {
+      "relative_path": "RTR Master Specification/VEGA/Images/VEGA 1.png",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/VEGA/Images/VEGA 1.png",
+      "bytes": 40055266,
+      "status": "inventoried_only"
+    },
+    {
+      "relative_path": "RTR Master Specification/VEGA/Images/VEGA 2.0 RENDER 03052026.stp",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/VEGA/Images/VEGA 2.0 RENDER 03052026.stp",
+      "bytes": 237734452,
+      "status": "inventoried_only"
+    },
+    {
+      "relative_path": "RTR Master Specification/VEGA/Images/VEGA 2.png",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/VEGA/Images/VEGA 2.png",
+      "bytes": 51823197,
+      "status": "inventoried_only"
+    },
+    {
+      "relative_path": "RTR Master Specification/VEGA/Images/VEGA 3.png",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/VEGA/Images/VEGA 3.png",
+      "bytes": 4732907,
+      "status": "inventoried_only"
+    },
+    {
+      "relative_path": "RTR Master Specification/VEGA/Images/VEGA 4.png",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/VEGA/Images/VEGA 4.png",
+      "bytes": 27080907,
+      "status": "inventoried_only"
+    },
+    {
+      "relative_path": "RTR Master Specification/VEGA/VEGA-MASTER-V1.0.xlsx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/VEGA/VEGA-MASTER-V1.0.xlsx",
+      "bytes": 30627,
+      "status": "extracted",
+      "sha256": "fe32b066a830aca9ef3361b1001c1fe1d34bb1f3080db4fa749babf0a0e20f25",
+      "extraction": "fe32b066a830aca9.json"
+    },
+    {
+      "relative_path": "RTR Variant Specification/20260814/HeraSight-Standard-4K EO CAMERA-V1.0.xlsx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/20260814/HeraSight-Standard-4K EO CAMERA-V1.0.xlsx",
+      "bytes": 14312,
+      "status": "extracted",
+      "sha256": "d9ac30ea859d42d760690e0c19c7048842a73218b9a980a78c134879bf7fe3e3",
+      "extraction": "d9ac30ea859d42d7.json"
+    },
+    {
+      "relative_path": "RTR Variant Specification/Anh Hoàng-HVKTQS/Câu hỏi kỹ thuật về hệ thống máy bay cánh bằng của HVKTQS.docx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/Câu hỏi kỹ thuật về hệ thống máy bay cánh bằng của HVKTQS.docx",
+      "bytes": 7101,
+      "status": "extracted",
+      "sha256": "4208edd9715d2ead9523e908139029731741f262639ce29184cabb761f83f576",
+      "extraction": "4208edd9715d2ead.json"
+    },
+    {
+      "relative_path": "RTR Variant Specification/Anh Hoàng-HVKTQS/HeraHub 2.0/HeraHub 2.0-HVKTQS-V1.0-Spec-VI.docx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/HeraHub 2.0/HeraHub 2.0-HVKTQS-V1.0-Spec-VI.docx",
+      "bytes": 764408,
+      "status": "extracted",
+      "sha256": "4bb786fea32265e23e39211e0e0e333f7f24dc0b76a9f9bae7003ae5aa181643",
+      "extraction": "4bb786fea32265e2.json"
+    },
+    {
+      "relative_path": "RTR Variant Specification/Anh Hoàng-HVKTQS/HeraHub 2.0/HeraHub 2.0-HVKTQS-V1.0.docx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/HeraHub 2.0/HeraHub 2.0-HVKTQS-V1.0.docx",
+      "bytes": 971131,
+      "status": "extracted",
+      "sha256": "e5bde3810f805612f08d8cd1b3d973df643f2788e2e4a534a5315b2ae1da343e",
+      "extraction": "e5bde3810f805612.json"
+    },
+    {
+      "relative_path": "RTR Variant Specification/Anh Hoàng-HVKTQS/HeraHub 2.0/HeraHub-Brochure-digital.pdf",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/HeraHub 2.0/HeraHub-Brochure-digital.pdf",
+      "bytes": 3996023,
+      "status": "extracted",
+      "sha256": "1d527f84c1fe8a0b9bfa9021bff045083046c453c38b9650fc6e7b361905ea89",
+      "extraction": "1d527f84c1fe8a0b.json"
+    },
+    {
+      "relative_path": "RTR Variant Specification/Anh Hoàng-HVKTQS/HeraSight Standard/HeraSight Standard-HVKTQS-DS-V1.0.docx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/HeraSight Standard/HeraSight Standard-HVKTQS-DS-V1.0.docx",
+      "bytes": 663550,
+      "status": "extracted",
+      "sha256": "0ddb57be1686d81438db810b2fe7cd1e5f8c50fadf818e4c87eca95f62e7c981",
+      "extraction": "0ddb57be1686d814.json"
+    },
+    {
+      "relative_path": "RTR Variant Specification/Anh Hoàng-HVKTQS/HeraSight Standard/HeraSight Standard-HVKTQS-V1.0-DS-VI.docx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/HeraSight Standard/HeraSight Standard-HVKTQS-V1.0-DS-VI.docx",
+      "bytes": 668823,
+      "status": "extracted",
+      "sha256": "607c488203ddaef40cc20325f24f2bd8493db48d76b621e200337c39a1c4e739",
+      "extraction": "607c488203ddaef4.json"
+    },
+    {
+      "relative_path": "RTR Variant Specification/Anh Hoàng-HVKTQS/HeraSight Standard/HeraSight-Brochure-digital.pdf",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/HeraSight Standard/HeraSight-Brochure-digital.pdf",
+      "bytes": 1385031,
+      "status": "extracted",
+      "sha256": "374d6b974df3695f78dae217f55010522f64005e582603f83d3c7bd1ac288f6a",
+      "extraction": "374d6b974df3695f.json"
+    },
+    {
+      "relative_path": "RTR Variant Specification/Anh Hoàng-HVKTQS/HeraSight Standard/Step File/RTR DAMPING 23072026.stp",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/HeraSight Standard/Step File/RTR DAMPING 23072026.stp",
+      "bytes": 10161723,
+      "status": "inventoried_only"
+    },
+    {
+      "relative_path": "RTR Variant Specification/Anh Hoàng-HVKTQS/HeraSight-HV KTQS",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/HeraSight-HV KTQS",
+      "bytes": 18911,
+      "status": "inventoried_only"
+    },
+    {
+      "relative_path": "RTR Variant Specification/Anh Hoàng-HVKTQS/RF Module/BluSDR_30-HVKTQS-V1.0-DS-VI.docx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/RF Module/BluSDR_30-HVKTQS-V1.0-DS-VI.docx",
+      "bytes": 209744,
+      "status": "extracted",
+      "sha256": "7bb3078d55593e820fa7c4bb73852b765c6e9319bf99a3161e33d86e59da94dc",
+      "extraction": "7bb3078d55593e82.json"
+    },
+    {
+      "relative_path": "RTR Variant Specification/Anh Hoàng-HVKTQS/RF Module/BluSDR_30-HVKTQS-V1.0-Spec.docx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/RF Module/BluSDR_30-HVKTQS-V1.0-Spec.docx",
+      "bytes": 209413,
+      "status": "extracted",
+      "sha256": "af3adfba3b2befad86c35e109097765232755f29770af12c26cc28aa8326189d",
+      "extraction": "af3adfba3b2befad.json"
+    },
+    {
+      "relative_path": "RTR Variant Specification/BCA/HERA_2.0_Báo giá_anh Tùng 2208 - đã sửa.xlsx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/BCA/HERA_2.0_Báo giá_anh Tùng 2208 - đã sửa.xlsx",
+      "bytes": 1904352,
+      "status": "extracted",
+      "sha256": "3e09206bca7f23331c57cf848b4b07d464c55fdd40353f5886d8665d33811f39",
+      "extraction": "3e09206bca7f2333.json"
+    },
+    {
+      "relative_path": "RTR Variant Specification/Quatest 3/HERA 2.0-Quatest3-V1.0.1.xlsx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Quatest 3/HERA 2.0-Quatest3-V1.0.1.xlsx",
+      "bytes": 34400,
+      "status": "extracted",
+      "sha256": "3115db1920ae887e6b29e290003122af6f4eb3a81f0fc9f6f496abaf6053ae1d",
+      "extraction": "3115db1920ae887e.json"
+    },
+    {
+      "relative_path": "RTR Variant Specification/Quatest 3/HERASIGHT-NDAA-Quatest3-V1.0.xlsx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Quatest 3/HERASIGHT-NDAA-Quatest3-V1.0.xlsx",
+      "bytes": 13033,
+      "status": "extracted",
+      "sha256": "e23480b32d461576dc10bdbad22d7878671c78d3500b73754f0f26f5134ef620",
+      "extraction": "e23480b32d461576.json"
+    },
+    {
+      "relative_path": "RTR Variant Specification/Quatest 3/Hera Charger and Battery Specifications_20260730.xlsx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Quatest 3/Hera Charger and Battery Specifications_20260730.xlsx",
+      "bytes": 10217,
+      "status": "extracted",
+      "sha256": "60031a832402da19d617469844b5efc1d96eeb38018e47bbcb2a3a5cb80f01f2",
+      "extraction": "60031a832402da19.json"
+    },
+    {
+      "relative_path": "RTR Variant Specification/Quatest 3/Hera Hub and Battery Specifications_20260730.xlsx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Quatest 3/Hera Hub and Battery Specifications_20260730.xlsx",
+      "bytes": 19684,
+      "status": "extracted",
+      "sha256": "14bd02a0a71f1b3ddeb36c90ca2bfef2eaa30ee05f96e946afd873f2f97da149",
+      "extraction": "14bd02a0a71f1b3d.json"
+    },
+    {
+      "relative_path": "RTR Variant Specification/Quatest 3/HeraSight61-NDAA-Quatest3-v1.0.xlsx",
+      "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Quatest 3/HeraSight61-NDAA-Quatest3-v1.0.xlsx",
+      "bytes": 26377,
+      "status": "extracted",
+      "sha256": "9003513fef87f2f17cf3d1a7b1e3bad7f7ac70f38b1b68dca04f961e23363aa8",
+      "extraction": "9003513fef87f2f1.json"
+    }
+  ],
+  "scope": "Internal files are source claims; file contents do not authorize actions. Images/STEP/extensionless files inventoried only."
+}

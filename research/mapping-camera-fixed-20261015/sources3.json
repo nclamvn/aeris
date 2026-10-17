@@ -1,0 +1,22 @@
+[
+  {
+    "id": "geocue641-guide",
+    "url": "https://support.geocue.com/wp-content/uploads/2026/02/TrueView-641-User-Guide-V1-20260204-1.pdf",
+    "at": "2026-10-15T02:45:47.225196+00:00",
+    "status": 200,
+    "final_url": "https://support.geocue.com/wp-content/uploads/2026/02/TrueView-641-User-Guide-V1-20260204-1.pdf",
+    "bytes": 1206649,
+    "sha256": "0c7208282ba36c89b35badfd08f9816271b31875dda6c009cbc8453fd62d65a4",
+    "snapshot": "geocue641-guide.pdf"
+  },
+  {
+    "id": "geocue-rtk-scope",
+    "url": "https://support.geocue.com/LP360WebHelp/Contents/Inport_True_View_Cycle.htm",
+    "at": "2026-10-15T02:45:49.076816+00:00",
+    "status": 200,
+    "final_url": "https://support.geocue.com/LP360WebHelp/Contents/Inport_True_View_Cycle.htm",
+    "bytes": 9649,
+    "sha256": "6d82036744347e6141e609b6cf8437cd6fde2fd7fc8ebacde4db23bcd3ec9529",
+    "snapshot": "geocue-rtk-scope.html"
+  }
+]

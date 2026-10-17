@@ -1,0 +1,68 @@
+[
+  {
+    "id": "dji-p1",
+    "url": "https://enterprise.dji.com/zenmuse-p1?from=nav&site=enterprise",
+    "at": "2026-10-15T02:41:47.012835+00:00",
+    "status": 200,
+    "final_url": "https://enterprise.dji.com/zenmuse-p1?from=nav&site=enterprise",
+    "bytes": 655016,
+    "sha256": "491280769c168190949619d3141fd9341561671a4dbe1ef354440f2a40a4c1b1",
+    "snapshot": "dji-p1.html"
+  },
+  {
+    "id": "dji-faq",
+    "url": "https://enterprise.dji.com/zenmuse-p1/faq",
+    "at": "2026-10-15T02:41:49.791806+00:00",
+    "status": 200,
+    "final_url": "https://enterprise.dji.com/zenmuse-p1/faq",
+    "bytes": 434971,
+    "sha256": "0f8f51ed5a317a146a0086d7ef92b3d0b5ab143a022d353148decf5bf6dc4e74",
+    "snapshot": "dji-faq.html"
+  },
+  {
+    "id": "pix4d-plan",
+    "url": "https://support.pix4d.com/hc/en-us/articles/202557459",
+    "at": "2026-10-15T02:41:51.084667+00:00",
+    "status": 200,
+    "final_url": "https://support.pix4d.com/hc/en-us/articles/202557459",
+    "bytes": 188044,
+    "sha256": "e5d72fe140718357c8f60fb3be6e4a3551e0f13ee9520313c10aa2780f5916fe",
+    "snapshot": "pix4d-plan.html"
+  },
+  {
+    "id": "pix4d-rolling",
+    "url": "https://support.pix4d.com/hc/en-us/articles/208460436",
+    "at": "2026-10-15T02:41:52.841122+00:00",
+    "status": 200,
+    "final_url": "https://support.pix4d.com/hc/en-us/articles/208460436",
+    "bytes": 153950,
+    "sha256": "aee8e04ca8d9306ad5cce5b2633965ddef5eca3858340fcd15cb0485761c9107",
+    "snapshot": "pix4d-rolling.html"
+  },
+  {
+    "id": "agisoft-capture",
+    "url": "https://agisoft.freshdesk.com/support/solutions/articles/31000149337-general-image-capture-tips",
+    "at": "2026-10-15T02:41:53.557766+00:00",
+    "status": 200,
+    "final_url": "https://agisoft.freshdesk.com/support/solutions/articles/31000149337-general-image-capture-tips",
+    "bytes": 36662,
+    "sha256": "58bb0ff56b05ef83443822761bb27a20d44a89b2f48011e7c77c147c17344e66",
+    "snapshot": "agisoft-capture.html"
+  },
+  {
+    "id": "ap-shutter",
+    "url": "https://docs.ardupilot.org/copter/docs/common-camera-shutter-with-servo.html",
+    "at": "2026-10-15T02:41:54.873694+00:00",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'docs.ardupilot.org'. (_ssl.c:1082)>"
+  },
+  {
+    "id": "qgc-survey",
+    "url": "https://docs.qgroundcontrol.com/master/en/qgc-user-guide/plan_view/pattern_survey.html",
+    "at": "2026-10-15T02:41:57.082091+00:00",
+    "status": 200,
+    "final_url": "https://docs.qgroundcontrol.com/master/en/qgc-user-guide/plan_view/pattern_survey.html",
+    "bytes": 78895,
+    "sha256": "9ee805841d3f831ec4ee385e7ae8d6568beceea0ff11888ab287b26ff295520a",
+    "snapshot": "qgc-survey.html"
+  }
+]

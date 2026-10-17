@@ -1,0 +1,1 @@
+If ellipsoid heights are established by using a GNSS survey and converted to elevations (orthometric heights) for publication, reference information should include the geoid model used in the conversion in addition to the vertical datum.

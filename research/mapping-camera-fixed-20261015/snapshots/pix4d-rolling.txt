@@ -1,0 +1,139 @@
+How to correct for the Rolling Shutter Effect - PIX4Dmapper
+Skip to content
+General Documentation
+Open main navigation
+Close main navigation
+General Documentation
+Contact us
+Contact us
+Welcome to PIX4D Documentation
+There are no suggestions because the search field is empty.
+PIX4D Documentation
+PIX4Dmapper
+How to... (step-by-step instructions)
+How to correct for the Rolling Shutter Effect - PIX4Dmapper
+In a rolling shutter readout, the sensor is exposed and read line-by-line, instead of the entire sensor being exposed at once. This can lead to distortions when capturing fast-moving objects or when capturing the image while moving at a high rate of speed.
+The rolling shutter effect becomes significant when flying the drone fast or when flying at a low altitude. In these cases, it is recommended to use the rolling shutter algorithm that Pix4D has developed to acquire more accurate results.
+For more information about the rolling shutter and how Pix4D models it:
+Advanced knowledge - Scientific papers
+.
+Tip:
+It is recommended to use the rolling shutter algorithm when the Vertical Pixel Displacement is bigger than 2. To calculate the Vertical Pixel Displacement:
+TOOLS - Vertical pixel displacement calculator
+.
+Important:
+The rolling shutter algorithm will work only if the camera was set in Landscape mode.
+To use the rolling shutter algorithm:
+1. On the Menu bar, click
+Project
+> Image Properties Editor...
+2. In the section
+Selected Camera Model
+, click
+Edit...
+3. In the section
+Camera Model
+, click
+Edit
+.
+4. In the section
+Camera Model Parameters
+, at the
+Shutter Model
+drop-down list, select
+Linear Rolling Shutter
+.
+5. Click
+OK
+.
+6. Run step
+1. Initial Processing.
+General
+Account and license
+Organization management
+Pix4D outputs
+Photogrammetry knowledge
+Practical knowledge
+Other resources
+Miscellaneous
+Video tutorials
+Artículos populares
+General
+PIX4Dcloud
+Getting started
+Account, License & Organization
+Features & Tools
+How to... (step-by-step instructions)
+PIX4Dcloud Pro
+PIX4Dcloud Enterprise TAC - API - SSO
+Third-party integrations
+Troubleshooting
+FAQ
+Technical release notes
+PIX4Dmatic
+Product updates and news
+Release notes
+Getting started
+License
+General
+Processing panel
+Processing thermal image
+Surveying panel
+PIX4Dcloud in PIX4Dmatic
+Features and Tools
+How to... (step-by-step instructions)
+FAQ
+Troubleshooting
+PIX4Dfields
+Getting started
+FAQ
+Supported drones and cameras
+License
+Use cases
+How to... (step-by-step instructions)
+Technical release notes
+General
+Targeted Operations
+Troubleshooting
+PIX4Dcatch
+Getting started
+General
+Survey Features
+Troubleshooting
+FAQ
+Scanning kit
+Technical release notes
+RTK devices
+PIX4Dreact
+Getting started
+FAQ
+License
+How to... (step-by-step instructions)
+Technical release notes
+Advanced features
+Troubleshooting
+PIX4Dsurvey
+Product updates and news
+Release notes
+Getting started
+How to... (step-by-step instructions)
+Troubleshooting
+Processes and tools
+FAQ
+License
+Settings & Tips
+PIX4Dengine SDK
+PIX4Dengine SDK
+PIX4Dmapper
+A project from A to Z
+Getting started
+Quick links
+Installation and login
+Hardware and computer setup
+Troubleshooting
+Manual
+How to... (step-by-step instructions)
+Translated content
+ไทย
+Video Tutorials
+Copyright © 2026, PIX4D

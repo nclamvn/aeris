@@ -1,0 +1,14 @@
+project: RTR_AERIS_HERA
+owner: User — AI Officer RtR
+maintainer: Codex
+started: '2026-10-12'
+goal: 'Source of truth for Hera/HeraHub survey software: owner intent, variant-scoped
+  product/BOM context, implementation decisions, evidence and integration unknowns.'
+source_owners:
+  product_truth.json: User — AI Officer RtR; Codex maintains derived working proposals
+  0.BOM26.xlsx: User — RtR project owner; supplied original workbook in this chat
+  hera_context.json: User — RtR project owner; Codex maintains curated BOM claims
+    and bounded unknowns
+notes: Confirmed intent is owner authorization only. BOM_LISTED means the document
+  lists this part in this variant, not installed/as-built capability. External research
+  remains in Refinery. No external release scheduled.

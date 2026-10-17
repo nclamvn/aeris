@@ -1,0 +1,529 @@
+{
+  "source": {
+    "relative_path": "RTR Variant Specification/Anh Hoàng-HVKTQS/RF Module/BluSDR_30-HVKTQS-V1.0-DS-VI.docx",
+    "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/RF Module/BluSDR_30-HVKTQS-V1.0-DS-VI.docx",
+    "bytes": 209744,
+    "status": "inventoried_only",
+    "sha256": "7bb3078d55593e820fa7c4bb73852b765c6e9319bf99a3161e33d86e59da94dc"
+  },
+  "extraction_scope": "read-only content, not approval or hardware verification",
+  "blocks": [
+    {
+      "location": "body[1]/p",
+      "text": "1. Tổng quan"
+    },
+    {
+      "location": "body[5]/p",
+      "text": "Đặc điểm chính"
+    },
+    {
+      "location": "body[6]/p",
+      "text": "Phù hợp cho ứng dụng cự ly trung bình, đạt tới 10 km với ăng-ten khuếch đại 3 dBi, trên 15 km khi dùng ăng-ten khuếch đại cao 8 dBi đặt tại trạm mặt đất."
+    },
+    {
+      "location": "body[7]/p",
+      "text": " Hỗ trợ giao thức điều khiển SBUS và MAVLink"
+    },
+    {
+      "location": "body[8]/p",
+      "text": "Tùy chọn cấp nguồn qua USB-C, tuân thủ chuẩn USB Power Delivery — USB PD (phiên bản Clamshell và Plain)"
+    },
+    {
+      "location": "body[9]/p",
+      "text": "Hỗ trợ RNDIS cho kết nối Ethernet qua cổng USB"
+    },
+    {
+      "location": "body[10]/p",
+      "text": "Kết nối dữ liệu qua cổng Ethernet và RS-232"
+    },
+    {
+      "location": "body[11]/p",
+      "text": "Tích hợp sẵn dạng sóng MeshUltra™ MANET (mạng vô tuyến tùy biến di động), hỗ trợ tối đa 144 node trong mạng lưới (mesh) tự hình thành, tự phục hồi"
+    },
+    {
+      "location": "body[12]/p",
+      "text": "Mã hóa AES128/256 tùy chọn (đạt chuẩn FIPS140-2 đối với dạng sóng MeshUltra™)"
+    },
+    {
+      "location": "body[13]/p",
+      "text": " Hỗ trợ cổng USB cho thiết bị ngoại vi như dongle 3G/4G/Wi-Fi"
+    },
+    {
+      "location": "body[14]/p",
+      "text": " Bộ nhớ trong 128GB"
+    },
+    {
+      "location": "body[15]/p",
+      "text": "Thiết kế nhỏ gọn, có màn chắn nhiễu điện từ (EMC shielding)"
+    },
+    {
+      "location": "body[16]/p",
+      "text": " Công suất tiêu thụ thấp, điển hình 12W ở chế độ IP Mesh"
+    },
+    {
+      "location": "body[18]/p",
+      "text": "Ứng dụng điển hình"
+    },
+    {
+      "location": "body[20]/p",
+      "text": " Chỉ huy và điều khiển (C2) cho UAV bay ngoài tầm nhìn trực quan (BVLOS – Beyond Visual Line of Sight)"
+    },
+    {
+      "location": "body[21]/p",
+      "text": "Truyền hình ảnh video Full HD "
+    },
+    {
+      "location": "body[22]/p",
+      "text": "Đường truyền chuyển tiếp cho mạng lưới (mesh) và đội hình bầy đàn (swarm) UAV"
+    },
+    {
+      "location": "body[23]/p",
+      "text": "\n"
+    },
+    {
+      "location": "body[24]/p",
+      "text": "2. Thông số kỹ thuật"
+    },
+    {
+      "location": "body[26]/table/r1/c1",
+      "text": "Thông số "
+    },
+    {
+      "location": "body[26]/table/r2/c1",
+      "text": "Dải tần số"
+    },
+    {
+      "location": "body[26]/table/r2/c2",
+      "text": "1.98-2.7GHz"
+    },
+    {
+      "location": "body[26]/table/r3/c1",
+      "text": "Cự ly liên lạc"
+    },
+    {
+      "location": "body[26]/table/r3/c2",
+      "text": "Đạt tới 10 km với ăng-ten khuếch đại 3 dBi, trên 15 km khi dùng ăng-ten khuếch đại cao 8 dBi đặt tại trạm mặt đất."
+    },
+    {
+      "location": "body[26]/table/r4/c1",
+      "text": "Công suất phát RF tối đa"
+    },
+    {
+      "location": "body[26]/table/r4/c2",
+      "text": "2x1W, bộ thu phát COFDM (Coded OFDM)"
+    },
+    {
+      "location": "body[26]/table/r5/c1",
+      "text": "Số cổng RF"
+    },
+    {
+      "location": "body[26]/table/r5/c2",
+      "text": "2"
+    },
+    {
+      "location": "body[26]/table/r6/c1",
+      "text": "Điều chỉnh công suất phát"
+    },
+    {
+      "location": "body[26]/table/r6/c2",
+      "text": "Có"
+    },
+    {
+      "location": "body[26]/table/r7/c1",
+      "text": "Nhảy tần (Frequency Hopping)"
+    },
+    {
+      "location": "body[26]/table/r7/c2",
+      "text": "Có"
+    },
+    {
+      "location": "body[26]/table/r8/c1",
+      "text": "Chế độ truyền dẫn"
+    },
+    {
+      "location": "body[26]/table/r8/c2",
+      "text": "Song công toàn phần (Full-duplex)"
+    },
+    {
+      "location": "body[26]/table/r9/c1",
+      "text": "Độ rộng băng thông kênh"
+    },
+    {
+      "location": "body[26]/table/r9/c2",
+      "text": "6.0/7.0/8.0/10.0/12.0/14.0/16.0/20.0MHz"
+    },
+    {
+      "location": "body[26]/table/r10/c1",
+      "text": "Giám sát trạng thái đường truyền"
+    },
+    {
+      "location": "body[26]/table/r10/c2",
+      "text": "Trạng thái liên kết, SNR, tốc độ bit, tần số hoạt động"
+    },
+    {
+      "location": "body[26]/table/r11/c1",
+      "text": "Mã hóa đường truyền"
+    },
+    {
+      "location": "body[26]/table/r11/c2",
+      "text": "AES256"
+    },
+    {
+      "location": "body[26]/table/r12/c1",
+      "text": "Điện áp hoạt động"
+    },
+    {
+      "location": "body[26]/table/r12/c2",
+      "text": "8-17V, có bảo vệ quá áp đến 30V"
+    },
+    {
+      "location": "body[26]/table/r13/c1",
+      "text": "Công suất tiêu thụ"
+    },
+    {
+      "location": "body[26]/table/r13/c2",
+      "text": "12W RMS @13V với tải dữ liệu 25%\n18W RMS @13V với tải dữ liệu 100%"
+    },
+    {
+      "location": "body[26]/table/r14/c1",
+      "text": "Cổng giao tiếp"
+    },
+    {
+      "location": "body[26]/table/r14/c2",
+      "text": "1× Ethernet Gigabit; 1× RS232; 1× USB; 1× Audio; GPIO"
+    },
+    {
+      "location": "body[26]/table/r15/c1",
+      "text": "Khối lượng"
+    },
+    {
+      "location": "body[26]/table/r15/c2",
+      "text": "110g"
+    },
+    {
+      "location": "body[26]/table/r16/c1",
+      "text": "Kích thước"
+    },
+    {
+      "location": "body[26]/table/r16/c2",
+      "text": "95mm x 60mm x 15mm"
+    },
+    {
+      "location": "body[26]/table/r17/c1",
+      "text": "Nhiệt độ hoạt động"
+    },
+    {
+      "location": "body[26]/table/r17/c2",
+      "text": "-25° đến 45°"
+    },
+    {
+      "location": "body[30]/p",
+      "text": "\n"
+    },
+    {
+      "location": "body[31]/p",
+      "text": "3. Kích thước cơ khí"
+    },
+    {
+      "location": "body[35]/p",
+      "text": "\n"
+    },
+    {
+      "location": "body[36]/p",
+      "text": "4. Giao tiếp"
+    },
+    {
+      "location": "body[40]/table/r1/c1",
+      "text": "#"
+    },
+    {
+      "location": "body[40]/table/r1/c2",
+      "text": "Designator"
+    },
+    {
+      "location": "body[40]/table/r1/c3",
+      "text": "Mô tả"
+    },
+    {
+      "location": "body[40]/table/r2/c1",
+      "text": "1"
+    },
+    {
+      "location": "body[40]/table/r2/c2",
+      "text": "J1"
+    },
+    {
+      "location": "body[40]/table/r2/c3",
+      "text": "RF B"
+    },
+    {
+      "location": "body[40]/table/r3/c1",
+      "text": "2"
+    },
+    {
+      "location": "body[40]/table/r3/c2",
+      "text": "J24"
+    },
+    {
+      "location": "body[40]/table/r3/c3",
+      "text": "RF A"
+    },
+    {
+      "location": "body[40]/table/r4/c1",
+      "text": "3"
+    },
+    {
+      "location": "body[40]/table/r4/c2",
+      "text": "J7"
+    },
+    {
+      "location": "body[40]/table/r4/c3",
+      "text": "USB 1 (power delivery PD)"
+    },
+    {
+      "location": "body[40]/table/r5/c1",
+      "text": "4"
+    },
+    {
+      "location": "body[40]/table/r5/c2",
+      "text": "J13"
+    },
+    {
+      "location": "body[40]/table/r5/c3",
+      "text": "USB 1 (non-PD)"
+    },
+    {
+      "location": "body[40]/table/r6/c1",
+      "text": "5"
+    },
+    {
+      "location": "body[40]/table/r6/c2",
+      "text": "J9"
+    },
+    {
+      "location": "body[40]/table/r6/c3",
+      "text": "Nguồn hệ thống"
+    },
+    {
+      "location": "body[40]/table/r7/c1",
+      "text": "6"
+    },
+    {
+      "location": "body[40]/table/r7/c2",
+      "text": "J3"
+    },
+    {
+      "location": "body[40]/table/r7/c3",
+      "text": "GPIO / power out"
+    },
+    {
+      "location": "body[40]/table/r8/c1",
+      "text": "7"
+    },
+    {
+      "location": "body[40]/table/r8/c2",
+      "text": "J5"
+    },
+    {
+      "location": "body[40]/table/r8/c3",
+      "text": "USB 0"
+    },
+    {
+      "location": "body[40]/table/r9/c1",
+      "text": "8"
+    },
+    {
+      "location": "body[40]/table/r9/c2",
+      "text": "J2"
+    },
+    {
+      "location": "body[40]/table/r9/c3",
+      "text": "Gigabit Ethernet"
+    },
+    {
+      "location": "body[40]/table/r10/c1",
+      "text": "9"
+    },
+    {
+      "location": "body[40]/table/r10/c2",
+      "text": "J11"
+    },
+    {
+      "location": "body[40]/table/r10/c3",
+      "text": "Audio input"
+    },
+    {
+      "location": "body[40]/table/r11/c1",
+      "text": "10"
+    },
+    {
+      "location": "body[40]/table/r11/c2",
+      "text": "J12"
+    },
+    {
+      "location": "body[40]/table/r11/c3",
+      "text": "Dữ liệu RS-232 "
+    },
+    {
+      "location": "body[42]/p",
+      "text": "\n"
+    },
+    {
+      "location": "body[43]/p",
+      "text": "J9 (Nguồn hệ thống)"
+    },
+    {
+      "location": "body[44]/p",
+      "text": "Mating connector JST PHR-4; Crimp terminal JST SPH-002T-P0.5S"
+    },
+    {
+      "location": "body[45]/table/r1/c1",
+      "text": "JST-PIN"
+    },
+    {
+      "location": "body[45]/table/r1/c2",
+      "text": "Chức năng"
+    },
+    {
+      "location": "body[45]/table/r2/c1",
+      "text": "1"
+    },
+    {
+      "location": "body[45]/table/r2/c2",
+      "text": "8-17V, 12V Nominal"
+    },
+    {
+      "location": "body[45]/table/r3/c1",
+      "text": "2"
+    },
+    {
+      "location": "body[45]/table/r3/c2",
+      "text": "8-17V, 12V Nominal"
+    },
+    {
+      "location": "body[45]/table/r4/c1",
+      "text": "3"
+    },
+    {
+      "location": "body[45]/table/r4/c2",
+      "text": "GND"
+    },
+    {
+      "location": "body[45]/table/r5/c1",
+      "text": "4"
+    },
+    {
+      "location": "body[45]/table/r5/c2",
+      "text": "GND"
+    },
+    {
+      "location": "body[47]/p",
+      "text": "J2. (Gigabit Ethernet)"
+    },
+    {
+      "location": "body[48]/p",
+      "text": "Mating connector JST SHR-08V-S-B; Crimp terminal JST SSH-003T-P0.2"
+    },
+    {
+      "location": "body[49]/table/r1/c1",
+      "text": "JST-PIN"
+    },
+    {
+      "location": "body[49]/table/r1/c2",
+      "text": "Chức năng"
+    },
+    {
+      "location": "body[49]/table/r2/c1",
+      "text": "1"
+    },
+    {
+      "location": "body[49]/table/r2/c2",
+      "text": "TX+"
+    },
+    {
+      "location": "body[49]/table/r3/c1",
+      "text": "2"
+    },
+    {
+      "location": "body[49]/table/r3/c2",
+      "text": "TX-"
+    },
+    {
+      "location": "body[49]/table/r4/c1",
+      "text": "3"
+    },
+    {
+      "location": "body[49]/table/r4/c2",
+      "text": "RX+"
+    },
+    {
+      "location": "body[49]/table/r5/c1",
+      "text": "4"
+    },
+    {
+      "location": "body[49]/table/r5/c2",
+      "text": "RX-"
+    },
+    {
+      "location": "body[49]/table/r6/c1",
+      "text": "5"
+    },
+    {
+      "location": "body[49]/table/r7/c1",
+      "text": "6"
+    },
+    {
+      "location": "body[49]/table/r8/c1",
+      "text": "7"
+    },
+    {
+      "location": "body[49]/table/r9/c1",
+      "text": "8"
+    },
+    {
+      "location": "body[51]/p",
+      "text": "J12 (Dữ liệu RS-232)"
+    },
+    {
+      "location": "body[52]/p",
+      "text": "Mating connector JST SHR-03V-S-B; Crimp terminal JST SSH-003T-P0.2"
+    },
+    {
+      "location": "body[53]/table/r1/c1",
+      "text": "JST-PIN"
+    },
+    {
+      "location": "body[53]/table/r1/c2",
+      "text": "Chức năng"
+    },
+    {
+      "location": "body[53]/table/r2/c1",
+      "text": "1"
+    },
+    {
+      "location": "body[53]/table/r2/c2",
+      "text": "RS232-TX"
+    },
+    {
+      "location": "body[53]/table/r3/c1",
+      "text": "2"
+    },
+    {
+      "location": "body[53]/table/r3/c2",
+      "text": "RS232-RX"
+    },
+    {
+      "location": "body[53]/table/r4/c1",
+      "text": "3"
+    },
+    {
+      "location": "body[53]/table/r4/c2",
+      "text": "GND"
+    }
+  ],
+  "tracked_changes": {
+    "insertions": 0,
+    "deletions": 0,
+    "view": "Inserted text included, deleted runs excluded; no changes accepted in source"
+  }
+}

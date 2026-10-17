@@ -1,0 +1,15 @@
+note: accept
+sources:
+  0.BOM26.xlsx:
+    mtime: '2026-10-12T11:11:32'
+    sha256: a575819dfdcdc2eb
+    size: 1571857
+  hera_context.json:
+    mtime: '2026-10-12T11:30:19'
+    sha256: 63273f1673e5c82b
+    size: 41812
+  product_truth.json:
+    mtime: '2026-10-13T12:49:56'
+    sha256: 7738c53395101ab4
+    size: 25065
+updated: '2026-10-13T12:49:56'

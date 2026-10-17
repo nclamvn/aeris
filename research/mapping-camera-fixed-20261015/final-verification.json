@@ -1,0 +1,16 @@
+{
+  "at": "2026-10-15T02:54:15.095633+00:00",
+  "status": "PASS_RESEARCH_ONLY",
+  "protectedCount": 19553,
+  "endureCount": 5051,
+  "sourceDocumentUnchanged": true,
+  "softwareImplementation": false,
+  "freeBytes": 22405120000,
+  "allocatedBytesBeforeManifest": 3403776,
+  "sourceCandidateEndureChanges": false,
+  "requirementCoverage": {
+    "done": 4,
+    "total": 4
+  },
+  "fieldRootCause": "NOT_CHECKED"
+}

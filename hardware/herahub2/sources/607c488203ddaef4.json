@@ -1,0 +1,589 @@
+{
+  "source": {
+    "relative_path": "RTR Variant Specification/Anh Hoàng-HVKTQS/HeraSight Standard/HeraSight Standard-HVKTQS-V1.0-DS-VI.docx",
+    "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/HeraSight Standard/HeraSight Standard-HVKTQS-V1.0-DS-VI.docx",
+    "bytes": 668823,
+    "status": "inventoried_only",
+    "sha256": "607c488203ddaef40cc20325f24f2bd8493db48d76b621e200337c39a1c4e739"
+  },
+  "extraction_scope": "read-only content, not approval or hardware verification",
+  "blocks": [
+    {
+      "location": "body[2]/p",
+      "text": "HeraSight là cụm camera tích hợp cùng hệ thống chống rung 3 trục cho drone thương mại có độ chính xác cao, kết hợp khả năng zoom ổn định 240X với AI tại biên (Edge AI) xử lý thời gian thực. Camera RGB mang lại zoom quang học 30X và zoom số 12X, kết hợp với camera nhiệt 640×512 phục vụ kiểm tra và giám sát ngày/đêm. Với khả năng ổn định hình ảnh vững chắc lên đến zoom 240X, HeraSight giúp người vận hành kiểm tra các tài sản ở xa, phát hiện bất thường và duy trì độ chi tiết hình ảnh rõ nét từ khoảng cách an toàn hơn. Được trang bị nền tảng tính toán nhúng Jetson Orin/Xavier, HeraSight có thể phân loại, nhận diện, đếm và bám bắt đối tượng theo thời gian thực trên cả luồng hình ảnh RGB và nhiệt, kể cả với các mục tiêu di chuyển nhanh. Hệ thống đo khoảng cách bằng laser tích hợp 2 km/4 km/6 km cho phép xác định tọa độ mục tiêu chính xác và định vị trên bản đồ trong suốt quá trình thực hiện nhiệm vụ."
+    },
+    {
+      "location": "body[6]/p",
+      "text": "Đặc điểm chính"
+    },
+    {
+      "location": "body[8]/p",
+      "text": "HeraSight là thiết bị mang tải cho drone thương mại có độ chính xác cao, kết hợp zoom ổn định 240X với AI biên thời gian thực."
+    },
+    {
+      "location": "body[9]/p",
+      "text": "Bám bắt đối tượng & Nhận diện AI – Bám bắt/phát hiện thời gian thực 30 fps có bộ nhớ; hỗ trợ các mô hình AI tùy chỉnh."
+    },
+    {
+      "location": "body[10]/p",
+      "text": "Gắn thẻ định vị thời gian thực (Geotagging) cho cả ảnh tĩnh và video, với siêu dữ liệu được lưu trong tệp .SRT, bao gồm thiết lập camera, hướng gimbal và dữ liệu GPS của drone."
+    },
+    {
+      "location": "body[11]/p",
+      "text": "Chụp ảnh EO/IR đồng thời – Ghi hình và chụp ảnh tĩnh đồng thời từ cả camera EO và IR, cho phép thực hiện tối đa bốn tác vụ cùng lúc — quay phim và chụp ảnh từ mỗi camera."
+    },
+    {
+      "location": "body[12]/p",
+      "text": "Đảm bảo chất lượng nhiệm vụ trực tiếp – Xem trước liên tục trong khi bay giúp đảm bảo chất lượng dữ liệu trước khi hạ cánh."
+    },
+    {
+      "location": "body[13]/p",
+      "text": "Chạm để lấy tâm (Tap to center) – Người vận hành có thể hướng HeraSight vào mục tiêu chỉ bằng cách chạm vào mục tiêu trên màn hình."
+    },
+    {
+      "location": "body[14]/p",
+      "text": "Định vị mục tiêu – Hiển thị tọa độ chồng lên video + bản đồ. Thả chính xác vào mục tiêu (Zero-in-Target Precision Drop) – Thị giác máy tính tự động dẫn đường cho drone để giao hàng hoặc thả tải trọng với độ chính xác <50 cm ở khoảng cách 50 m."
+    },
+    {
+      "location": "body[15]/p",
+      "text": "SDK + Tích hợp mở – Bộ SDK HeraSight đầy đủ cho các mô hình AI tùy chỉnh, truyền phát liền mạch qua UDP/RTSP/RTMP."
+    },
+    {
+      "location": "body[17]/p",
+      "text": "Thông số kỹ thuật"
+    },
+    {
+      "location": "body[19]/table/r1/c1",
+      "text": "Thông số"
+    },
+    {
+      "location": "body[19]/table/r2/c1",
+      "text": "Thông số chung"
+    },
+    {
+      "location": "body[19]/table/r3/c1",
+      "text": "Trọng lượng bao gồm camera EO-IR và gimbal"
+    },
+    {
+      "location": "body[19]/table/r3/c2",
+      "text": "850g (1.87 lbs)"
+    },
+    {
+      "location": "body[19]/table/r4/c1",
+      "text": "Kích thước thiết bị mang tải (Dài x Rộng x Cao)"
+    },
+    {
+      "location": "body[19]/table/r4/c2",
+      "text": "6.22\" x 4.25\" x 6.73\" (158mm x 108mm x 171mm)"
+    },
+    {
+      "location": "body[19]/table/r5/c1",
+      "text": "Tháo lắp nhanh"
+    },
+    {
+      "location": "body[19]/table/r5/c2",
+      "text": "Có"
+    },
+    {
+      "location": "body[19]/table/r6/c1",
+      "text": "Hiệu năng AI"
+    },
+    {
+      "location": "body[19]/table/r6/c2",
+      "text": "Jetson Xavier NX – 21 TOPS (Tùy chọn: nâng cấp Jetson Orin NX – 100 TOPS)"
+    },
+    {
+      "location": "body[19]/table/r7/c1",
+      "text": "Giảm chấn"
+    },
+    {
+      "location": "body[19]/table/r7/c2",
+      "text": "RTR Damping"
+    },
+    {
+      "location": "body[19]/table/r8/c1",
+      "text": "Điện áp đầu vào"
+    },
+    {
+      "location": "body[19]/table/r8/c2",
+      "text": "12V"
+    },
+    {
+      "location": "body[19]/table/r9/c1",
+      "text": "Công suất tiêu thụ"
+    },
+    {
+      "location": "body[19]/table/r9/c2",
+      "text": "54 W"
+    },
+    {
+      "location": "body[19]/table/r10/c1",
+      "text": "Dòng điện hoạt động"
+    },
+    {
+      "location": "body[19]/table/r10/c2",
+      "text": "2.3 A"
+    },
+    {
+      "location": "body[19]/table/r11/c1",
+      "text": "Nhiệt độ bảo quản"
+    },
+    {
+      "location": "body[19]/table/r11/c2",
+      "text": "-20℃ đến 50℃"
+    },
+    {
+      "location": "body[19]/table/r12/c1",
+      "text": "Nhiệt độ hoạt động"
+    },
+    {
+      "location": "body[19]/table/r12/c2",
+      "text": "-20℃ đến 50℃"
+    },
+    {
+      "location": "body[19]/table/r13/c1",
+      "text": "Phương thức điều khiển thiết bị mang tải"
+    },
+    {
+      "location": "body[19]/table/r13/c2",
+      "text": "UART\n Ethernet\n SBUS"
+    },
+    {
+      "location": "body[19]/table/r14/c1",
+      "text": "Nền tảng drone hỗ trợ"
+    },
+    {
+      "location": "body[19]/table/r14/c2",
+      "text": "Pixhawk / CubePilot / Skynode (Auterion)"
+    },
+    {
+      "location": "body[19]/table/r15/c1",
+      "text": "Nền tảng lái tự động hỗ trợ"
+    },
+    {
+      "location": "body[19]/table/r15/c2",
+      "text": "Ardupilot / PX4"
+    },
+    {
+      "location": "body[19]/table/r16/c1",
+      "text": "Bộ điều khiển hỗ trợ"
+    },
+    {
+      "location": "body[19]/table/r16/c2",
+      "text": "HeraHub hoặc bộ điều khiển bên thứ ba hỗ trợ Ethernet, chạy Linux, Android hoặc Windows."
+    },
+    {
+      "location": "body[19]/table/r17/c1",
+      "text": "SDK"
+    },
+    {
+      "location": "body[19]/table/r17/c2",
+      "text": "HeraSight SDK"
+    },
+    {
+      "location": "body[19]/table/r18/c1",
+      "text": "Tuân thủ NDAA"
+    },
+    {
+      "location": "body[19]/table/r18/c2",
+      "text": "Có"
+    },
+    {
+      "location": "body[19]/table/r19/c1",
+      "text": "Gimbal"
+    },
+    {
+      "location": "body[19]/table/r20/c1",
+      "text": "Phạm vi rung góc"
+    },
+    {
+      "location": "body[19]/table/r20/c2",
+      "text": "±0.005°"
+    },
+    {
+      "location": "body[19]/table/r21/c1",
+      "text": "Vị trí lắp gimbal trên Hera"
+    },
+    {
+      "location": "body[19]/table/r21/c2",
+      "text": "Trước, Sau, Giữa"
+    },
+    {
+      "location": "body[19]/table/r22/c1",
+      "text": "Chế độ gimbal"
+    },
+    {
+      "location": "body[19]/table/r22/c2",
+      "text": "Tắt | Khóa | Bám theo"
+    },
+    {
+      "location": "body[19]/table/r23/c1",
+      "text": "Phạm vi điều khiển"
+    },
+    {
+      "location": "body[19]/table/r23/c2",
+      "text": "Tilt: +45°, -135°\nPan: ±300°"
+    },
+    {
+      "location": "body[19]/table/r24/c1",
+      "text": "Phạm vi cơ khí"
+    },
+    {
+      "location": "body[19]/table/r24/c2",
+      "text": "Tilt: +75°, -225° \nPan: ±325°\nRoll: ±160°"
+    },
+    {
+      "location": "body[19]/table/r25/c1",
+      "text": "Tốc độ điều khiển tối đa"
+    },
+    {
+      "location": "body[19]/table/r25/c2",
+      "text": "Tilt: 100°/s\nPan: 100°/s\nRoll: 100°/s"
+    },
+    {
+      "location": "body[19]/table/r26/c1",
+      "text": "EO Camera (Sony FCB-EV9520L)"
+    },
+    {
+      "location": "body[19]/table/r27/c1",
+      "text": "Cảm biến hình ảnh"
+    },
+    {
+      "location": "body[19]/table/r27/c2",
+      "text": "Cảm biến CMOS STARVIS 2 loại 1/2.8-inch"
+    },
+    {
+      "location": "body[19]/table/r28/c1",
+      "text": "Số điểm ảnh hiệu dụng"
+    },
+    {
+      "location": "body[19]/table/r28/c2",
+      "text": "2.13 MP"
+    },
+    {
+      "location": "body[19]/table/r29/c1",
+      "text": "Ống kính"
+    },
+    {
+      "location": "body[19]/table/r29/c2",
+      "text": "f = 4.3 mm đến 129 mm, F1.6 đến F4.7"
+    },
+    {
+      "location": "body[19]/table/r30/c1",
+      "text": "Zoom"
+    },
+    {
+      "location": "body[19]/table/r30/c2",
+      "text": "Quang học: 30x\nSố: 12x\nKết hợp: 360x"
+    },
+    {
+      "location": "body[19]/table/r31/c1",
+      "text": "Độ phân giải"
+    },
+    {
+      "location": "body[19]/table/r31/c2",
+      "text": "Ảnh: 1920 x 1080 (2.13 MP)\nVideo: 1920 x 1080 (FullHD@60fps)"
+    },
+    {
+      "location": "body[19]/table/r32/c1",
+      "text": "Định dạng"
+    },
+    {
+      "location": "body[19]/table/r32/c2",
+      "text": "Ảnh: JPEG Video: MP4, H265"
+    },
+    {
+      "location": "body[19]/table/r33/c1",
+      "text": "Độ chiếu sáng tối thiểu"
+    },
+    {
+      "location": "body[19]/table/r33/c2",
+      "text": "0.009 lx (Tốc độ màn trập: 1/30 giây)"
+    },
+    {
+      "location": "body[19]/table/r34/c1",
+      "text": "Điều khiển khẩu độ"
+    },
+    {
+      "location": "body[19]/table/r34/c2",
+      "text": "16 nấc"
+    },
+    {
+      "location": "body[19]/table/r35/c1",
+      "text": "Tốc độ màn trập"
+    },
+    {
+      "location": "body[19]/table/r35/c2",
+      "text": "1/1 đến 1/10000 giây, 22 nấc"
+    },
+    {
+      "location": "body[19]/table/r36/c1",
+      "text": "Chế độ phơi sáng"
+    },
+    {
+      "location": "body[19]/table/r36/c2",
+      "text": "Tự động hoàn toàn, Thủ công, Chế độ ưu tiên (màn trập/khẩu độ), Bù trừ phơi sáng (EV), Đo sáng điểm, Phơi sáng chậm"
+    },
+    {
+      "location": "body[19]/table/r37/c1",
+      "text": "Chế độ khử sương mù"
+    },
+    {
+      "location": "body[19]/table/r37/c2",
+      "text": "Bật/Tắt (Thấp, Trung bình, Cao)"
+    },
+    {
+      "location": "body[19]/table/r38/c1",
+      "text": "Ổn định hình ảnh"
+    },
+    {
+      "location": "body[19]/table/r38/c2",
+      "text": "Bộ ổn định hình ảnh siêu cấp (Super / Super+)"
+    },
+    {
+      "location": "body[19]/table/r39/c1",
+      "text": "IR Camera"
+    },
+    {
+      "location": "body[19]/table/r40/c1",
+      "text": "Định dạng mảng cảm biến"
+    },
+    {
+      "location": "body[19]/table/r40/c2",
+      "text": "640x512"
+    },
+    {
+      "location": "body[19]/table/r41/c1",
+      "text": "Tốc độ khung hình"
+    },
+    {
+      "location": "body[19]/table/r41/c2",
+      "text": "60Hz"
+    },
+    {
+      "location": "body[19]/table/r42/c1",
+      "text": "Kích thước điểm ảnh"
+    },
+    {
+      "location": "body[19]/table/r42/c2",
+      "text": "12 µm"
+    },
+    {
+      "location": "body[19]/table/r43/c1",
+      "text": "Dải phổ nhiệt"
+    },
+    {
+      "location": "body[19]/table/r43/c2",
+      "text": "8-14 μm"
+    },
+    {
+      "location": "body[19]/table/r44/c1",
+      "text": "Đo bức xạ nhiệt"
+    },
+    {
+      "location": "body[19]/table/r44/c2",
+      "text": "Có hỗ trợ tùy chọn"
+    },
+    {
+      "location": "body[19]/table/r45/c1",
+      "text": "Dải nhiệt độ cảnh"
+    },
+    {
+      "location": "body[19]/table/r45/c2",
+      "text": "đến 140°C (độ khuếch đại cao)"
+    },
+    {
+      "location": "body[19]/table/r46/c1",
+      "text": "Tùy chọn ống kính"
+    },
+    {
+      "location": "body[19]/table/r46/c2",
+      "text": "9.1mm"
+    },
+    {
+      "location": "body[19]/table/r47/c1",
+      "text": "Zoom số"
+    },
+    {
+      "location": "body[19]/table/r47/c2",
+      "text": "1x đến 8x"
+    },
+    {
+      "location": "body[19]/table/r48/c1",
+      "text": "Bảng màu"
+    },
+    {
+      "location": "body[19]/table/r48/c2",
+      "text": "Có (White Hot, Rainbow, Ironbow, Arctic, Gradedfire, Black Hot, Rainbow HC, Globow, Lava, Hottest)"
+    },
+    {
+      "location": "body[19]/table/r49/c1",
+      "text": "Độ phân giải"
+    },
+    {
+      "location": "body[19]/table/r49/c2",
+      "text": "Ảnh: 640x512\nVideo: 640x512 @ 30H60Hz"
+    },
+    {
+      "location": "body[19]/table/r50/c1",
+      "text": "Định dạng"
+    },
+    {
+      "location": "body[19]/table/r50/c2",
+      "text": "Ảnh: JPEG\nVideo: MP4, H265"
+    },
+    {
+      "location": "body[19]/table/r51/c1",
+      "text": "Độ nhạy nhiệt (NETD)"
+    },
+    {
+      "location": "body[19]/table/r51/c2",
+      "text": "Chuyên nghiệp: ≤40 mK"
+    },
+    {
+      "location": "body[19]/table/r52/c1",
+      "text": "Hiệu chỉnh phẳng trường (FFC)"
+    },
+    {
+      "location": "body[19]/table/r52/c2",
+      "text": "Tự động/Thủ công"
+    },
+    {
+      "location": "body[19]/table/r53/c1",
+      "text": "Laser đo khoảng cách"
+    },
+    {
+      "location": "body[19]/table/r54/c1",
+      "text": "Khả năng đo khoảng cách (m)"
+    },
+    {
+      "location": "body[19]/table/r54/c2",
+      "text": "6000m với mục tiêu lớn điển hình, tầm nhìn ≥ 16km\n3000m, tầm nhìn ≥ 8km, mục tiêu có độ phản xạ 0.3 cho phương tiện 2.3m × 2.3m"
+    },
+    {
+      "location": "body[19]/table/r55/c1",
+      "text": "Hiệu năng: chế độ đo liên tục"
+    },
+    {
+      "location": "body[19]/table/r55/c2",
+      "text": "Đơn lẻ, 1Hz, 5Hz, 10Hz"
+    },
+    {
+      "location": "body[19]/table/r56/c1",
+      "text": "Độ chính xác (m)"
+    },
+    {
+      "location": "body[19]/table/r56/c2",
+      "text": "Tối đa 1m"
+    },
+    {
+      "location": "body[19]/table/r57/c1",
+      "text": "An toàn laser"
+    },
+    {
+      "location": "body[19]/table/r57/c2",
+      "text": "EN60825 Class 1"
+    },
+    {
+      "location": "body[19]/table/r58/c1",
+      "text": "Lưu trữ"
+    },
+    {
+      "location": "body[19]/table/r59/c1",
+      "text": "Ổ SSD tháo rời"
+    },
+    {
+      "location": "body[19]/table/r59/c2",
+      "text": "Ổ SSD RTR tháo rời dung lượng tối đa 500GB"
+    },
+    {
+      "location": "body[19]/table/r60/c1",
+      "text": "Hỗ trợ"
+    },
+    {
+      "location": "body[19]/table/r60/c2",
+      "text": "exFAT"
+    },
+    {
+      "location": "body[22]/p",
+      "text": "\n"
+    },
+    {
+      "location": "body[25]/p",
+      "text": "1. Damper"
+    },
+    {
+      "location": "body[26]/p",
+      "text": "2. Quick Release"
+    },
+    {
+      "location": "body[27]/p",
+      "text": "3. Camera EO"
+    },
+    {
+      "location": "body[28]/p",
+      "text": "4. Laser đo khoảng cách"
+    },
+    {
+      "location": "body[29]/p",
+      "text": "5. Camera nhiệt"
+    },
+    {
+      "location": "body[30]/p",
+      "text": "6. SSD Storage-bộ lưu trữ có thế tháo rời"
+    },
+    {
+      "location": "body[31]/p",
+      "text": "7. Nguồn hệ thống"
+    },
+    {
+      "location": "body[32]/p",
+      "text": "8. Tín hiệu điều khiển\n"
+    },
+    {
+      "location": "body[33]/p",
+      "text": "Kích thước cơ khí và gá"
+    },
+    {
+      "location": "body[36]/p",
+      "text": "Damper Step:"
+    },
+    {
+      "location": "body[37]/p",
+      "text": "https://drive.google.com/file/d/1nPrSyNJOl-qlYvtfpFvKbpEVuRL4ntI8/view?usp=drive_link"
+    },
+    {
+      "location": "body[39]/p",
+      "text": "\n"
+    },
+    {
+      "location": "body[40]/p",
+      "text": "Kết nối"
+    },
+    {
+      "location": "body[44]/p",
+      "text": "Nguồn hệ thống - (1)"
+    },
+    {
+      "location": "body[45]/p",
+      "text": "Mating connector Molex: 2157591002; Crimp terminal: 2064600031  "
+    },
+    {
+      "location": "body[51]/p",
+      "text": "\n"
+    },
+    {
+      "location": "body[52]/p",
+      "text": "Tín hiệu điều khiển-(2)"
+    },
+    {
+      "location": "body[53]/p",
+      "text": "Mating connector GHR-10V-S; Crimp terminal SSHL-002T-P0.2."
+    }
+  ],
+  "tracked_changes": {
+    "insertions": 0,
+    "deletions": 0,
+    "view": "Inserted text included, deleted runs excluded; no changes accepted in source"
+  }
+}

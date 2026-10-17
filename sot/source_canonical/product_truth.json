@@ -1,0 +1,344 @@
+{
+  "version": 1,
+  "owner": "User — AI Officer RtR",
+  "scope": "Authorized intent and project working assumptions, not deployed capability",
+  "facts": [
+    {
+      "id": "INTENT.PRODUCT",
+      "key": "Product ambition",
+      "value": "Commercial drone software competitive by workflow with DJI",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User-supplied paste, project discussion and instruction to start on 2026-10-12",
+      "scope": "user intent"
+    },
+    {
+      "id": "INTENT.FIRST_WORKFLOW",
+      "key": "First commercial workflow",
+      "value": "Survey and mission planning",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User reply on 2026-10-12: Khảo sát và lập nhiệm vụ bay",
+      "scope": "user-selected priority"
+    },
+    {
+      "id": "INTENT.SOURCE_SEARCH",
+      "key": "Source discovery location",
+      "value": "https://github.com/Real-Time-Robotics",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User reply on 2026-10-12 provided this organization URL",
+      "scope": "user-authorized public documentation and comparison discovery; source reuse superseded by INTENT.INDEPENDENT_BUILD"
+    },
+    {
+      "id": "PROPOSAL.NAME",
+      "key": "Working project name",
+      "claim": "AERIS",
+      "status": "PROPOSED",
+      "evidence": "Inherited proposal; working name only"
+    },
+    {
+      "id": "PROPOSAL.WORKBENCH",
+      "key": "M0 executable specification",
+      "claim": "Local dependency-free Plan/Fly rehearsal workbench",
+      "status": "PROPOSED",
+      "evidence": "Blueprint ADR-001; reversible increment within kickoff scope"
+    },
+    {
+      "id": "PROPOSAL.PRODUCTION_STACK",
+      "key": "Production GCS stack",
+      "claim": "Independent new GCS architecture: deterministic mission/flight core, versioned transport/device/payload adapters, controller UI and executable AI development evaluations; final Android packaging follows hardware validation",
+      "status": "PROPOSED",
+      "evidence": "User 2026-10-12 excludes RAGAS source; ADR-008 replaces prior source-reuse proposal"
+    },
+    {
+      "id": "UNKNOWN.HARDWARE",
+      "key": "First supported hardware configuration",
+      "claim": null,
+      "status": "UNKNOWN",
+      "evidence": "Hera target confirmed by user; specifications indexed in hardware/herahub2. Exact device/BOM revision, density, input mapping, installed RF/payload/firmware still unknown."
+    },
+    {
+      "id": "UNKNOWN.SOURCE",
+      "key": "Historical RAGAS/Ghidorah source access",
+      "claim": null,
+      "status": "UNKNOWN",
+      "evidence": "No application source obtained. User 2026-10-12 excludes RAGAS source reuse; this historical unknown is not an implementation dependency or release gate."
+    },
+    {
+      "id": "UNKNOWN.BUDGET",
+      "key": "Approved commercial budget",
+      "claim": null,
+      "status": "UNKNOWN",
+      "evidence": "Numbers in inherited paste are estimates, no approval recorded"
+    },
+    {
+      "id": "UNKNOWN.DEADLINE",
+      "key": "Committed commercial deadline",
+      "claim": null,
+      "status": "UNKNOWN",
+      "evidence": "Inherited roadmap is a proposal, not a delivery commitment"
+    },
+    {
+      "id": "INTENT.BRAND",
+      "key": "Brand palette and hierarchy",
+      "value": "White and black primary; yellow restrained as secondary accent",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User instruction on 2026-10-12: màu branding của RtR chủ đạo là trắng đen và vàng nhưng tỉ lệ vàng nhở hơn là màu phụ",
+      "scope": "user-specified branding"
+    },
+    {
+      "id": "INTENT.UI_REDESIGN",
+      "key": "Visual quality decision",
+      "value": "M0 visual design rejected; research and redesign required",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User rejected initial UI as coarse and generic in this chat on 2026-10-12",
+      "scope": "user visual acceptance decision"
+    },
+    {
+      "id": "INTENT.CONTROLLER",
+      "key": "Installation target",
+      "value": "Hera handheld controller",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User on 2026-10-12: phần mềm này cài trên tay cầm điểu khiển Hera; provided /Users/os/Downloads/RTR-Specification",
+      "scope": "user-specified installation target; not evidence of APK installed or device capability"
+    },
+    {
+      "id": "INTENT.CONTROLLER_ALIAS",
+      "key": "Controller naming",
+      "value": "HeraLink is the old RtR controller name; use HeraHub as the current name",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User on 2026-10-12: tên cũ là heralink giờ là herahub",
+      "scope": "user-provided RtR product identity; not a claim of binary/platform compatibility"
+    },
+    {
+      "id": "INTENT.BRIGHTNESS_PRIORITY",
+      "key": "Brightness development dependency",
+      "value": "Treat display brightness as adequate for project use; numeric brightness discrepancies do not block software development",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User on 2026-10-12: thông số lệch như độ sáng không quan trọng vì mình đang phát triển phần mềm; độ sáng có thể đảm bảo tốt trong mọi tình huống",
+      "scope": "user-approved working constraint and research priority, not a measured luminance or readability result"
+    },
+    {
+      "id": "INTENT.HERA_PRODUCT",
+      "key": "Primary vehicle product context",
+      "value": "Hera is a flagship RtR product served by this software",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User on 2026-10-12 supplied 0.BOM26.xlsx and identified Hera as một trong các sản phẩm chủ lực của RtR mà phần mềm phục vụ",
+      "scope": "user-provided product identity and project context; not installed configuration"
+    },
+    {
+      "id": "INTENT.SURVEY01",
+      "key": "Survey implementation and SOT authorization",
+      "value": "Implement the proposed HeraHub survey workflow now and establish project SOT with supplied Hera BOM",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User on 2026-10-12: triển khai ngay ... thêm vào file bom list ... sau đó tạo SOT cho dự án quan trọng này",
+      "scope": "user-authorized local implementation and internal SOT; no flight or external release authorization"
+    },
+    {
+      "id": "INTENT.INDEPENDENT_BUILD",
+      "key": "Independent architecture and RAGAS source exclusion",
+      "value": "RtR develops a new architecture without RAGAS application source; RAGAS is the A/B comparator",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User 2026-10-12: chúng ta không dùng mã nguồn Ragas ... RtR phát triển để test A/B với Ragas trên kiến trúc build mới",
+      "scope": "user product/architecture decision; supersedes RAGAS source-reuse prerequisite"
+    },
+    {
+      "id": "INTENT.AI_NATIVE_DEV",
+      "key": "AI-native development support",
+      "value": "Use AI-native support for developing the independent product",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User 2026-10-12: kiến trúc build mới với AI native hỗ trợ phát triển",
+      "scope": "user development-method intent; not deployed autonomous flight or LLM capability"
+    },
+    {
+      "id": "INTENT.FLIGHT01",
+      "key": "Next integration increment authorization",
+      "value": "Implement the next plan increment: independent GCS and local ArduPilot SITL control/mission integration",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User 2026-10-12: Bây giờ triển khai bước tiếp theo trong kế hoạch; preceding proposal specifies local MAVLink/SITL end-to-end workflow",
+      "scope": "user-authorized local development and simulator tests; not physical aircraft operations or external release"
+    },
+    {
+      "id": "INTENT.SURVEY02",
+      "key": "Unified geographic workflow increment authorization",
+      "value": "Implement SURVEY02: unified Plan/Fly/Review, source-bound geographic/offline data, local SITL fault/recovery and reproducible A/B scenario",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User 2026-10-12: triển khai ngay, accepting preceding SURVEY02 proposal",
+      "scope": "user-authorized local development and simulator evaluation; no physical aircraft operation or external release"
+    },
+    {
+      "id": "INTENT.HERA03",
+      "key": "Next native diagnostic increment authorization",
+      "value": "Implement the most reasonable complete next step: native diagnostic foundation and source-bound report intake before hardware integration",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User 2026-10-12: triển khai bước tiếp theo hợp lý và đầu đủ nhất; this follows SURVEY02 native-intake roadmap",
+      "scope": "user-authorized local development, APK compilation and evidence review; no connected-device installation or physical flight authorization"
+    },
+    {
+      "id": "INTENT.HERA03_INPUTS",
+      "key": "Owner reports missing native inputs",
+      "value": "No RtR integration SDK or connected HeraHub device currently supplied",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User reply 2026-10-12: Chưa có SDK hoặc thiết bị kết nối",
+      "scope": "user-reported current project inputs; not proof hardware lacks capabilities"
+    },
+    {
+      "id": "INTENT.QGC01",
+      "key": "SDK-independent QGC and SITL priority",
+      "value": "Continue implementation without SDK/HeraHub hardware, prioritize QGC mission compatibility and roadmap SITL validation",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User 2026-10-12: Tiếp tục triển khai phần không cần SDK hay thiết bị HeraHub, ưu tiên tương thích nhiệm vụ QGC và kiểm thử SITL theo roadmap.",
+      "scope": "User-authorized local implementation, public schema research and simulator tests; no physical-flight or external release authorization"
+    },
+    {
+      "id": "INTENT.QGC02",
+      "key": "Actual QGC corpus and airborne failsafe authorization",
+      "value": "Implement actual QGC exported corpus/open-save semantic checks and in-flight SITL failsafe without SDK or HeraHub device; owner permits AppleScript/System Events and JXA/CGEvent only for QGC UI tests",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User2026-10-12: bổ sung corpus nhiệm vụ xuất từ QGC, kiểm mở/lưu tương thích và thử failsafe khi SITL đang bay, chưa cần SDK hay thiết bị HeraHub; explicit subsequent approvals of AppleScript/System Events and JXA/CGEvent for QGC",
+      "scope": "User-authorized local development, QGC editor/test files and simulated flight only; no hardware flight, permission/security changes, external publication or messaging"
+    },
+    {
+      "id": "INTENT.QGC03",
+      "key": "Camera export and Home/height review authorization",
+      "value": "Implement camera command export and explicit Home/height review based on actual QGC corpus; repeat desktop open-save and SITL without SDK/HeraHub device",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User2026-10-12: Triển khai tiếp bước xử lý xuất lệnh camera và xác nhận Home/độ cao dựa trên corpus QGC thực, kiểm lại mở/lưu và SITL, chưa cần SDK hay thiết bị HeraHub.",
+      "scope": "User-authorized local implementation, public research, QGC editor and simulated flight; QGC-only UI fallback permissions persist. No physical flight, security changes or external release."
+    },
+    {
+      "id": "INTENT.REVIEW04",
+      "key": "Durable execution records and post-flight review authorization",
+      "value": "Implement durable execution evidence, historical post-flight review and roadmap SITL testing without SDK or HeraHub hardware",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User2026-10-12: Triển khai tiếp bước hợp lý nhất theo roadmap: lưu hồ sơ thực thi, hoàn thiện review sau nhiệm vụ bay và kiểm thử SITL, chưa cần SDK hay thiết bị HeraHub.",
+      "scope": "User-authorized local implementation and simulator validation only; no physical flight, parameter writes, security changes or external release."
+    },
+    {
+      "id": "INTENT.PROFILE05",
+      "key": "Versioned profile and read-only configuration preflight authorization",
+      "value": "Implement versioned configuration profile, read-only parameter comparison in preflight, frozen execution snapshot and SITL validation without SDK/HeraHub device",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User2026-10-12: Triển khai ngay PROFILE05 theo roadmap: profile cấu hình có phiên bản, đối chiếu tham số chỉ đọc trong preflight, gắn snapshot vào hồ sơ thực thi và kiểm thử SITL, chưa cần SDK hay thiết bị HeraHub.",
+      "scope": "User-authorized local implementation and simulator tests only; no parameter writes, hardware flight, security changes or external release."
+    },
+    {
+      "id": "INTENT.BENCH06",
+      "key": "Roadmap continuation authorization",
+      "value": "Continue implementation according to the established roadmap",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User2026-10-12: tiếp tục kế hoạch. Current roadmap follows PROFILE05 with mission-pattern validation and reproducible A/B preparation.",
+      "scope": "User-authorized local roadmap continuation. Contractor selects bounded BENCH06 corpus/compiler/profile/SITL and black-box A/B preparation with B unmeasured; current SDK/device absence persists. No aircraft flight, parameter writer, RAGAS application source or external release."
+    },
+    {
+      "id": "INTENT.RECOVERY07",
+      "key": "Mission matrix loss/reboot/recovery authorization",
+      "value": "Implement connection loss, disarmed reboot and mission recovery on BENCH06 corpus without SDK or HeraHub device",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User2026-10-12: Triển khai tiếp kiểm mất kết nối, reboot và khôi phục nhiệm vụ trên corpus BENCH06, chưa cần SDK hay thiết bị HeraHub.",
+      "scope": "User-authorized local implementation and dedicated loopback simulator tests only; no physical flight, parameter writes, installed-controller claims or external release."
+    },
+    {
+      "id": "INTENT.JOURNAL08",
+      "key": "Durable long-duration archive/storage/restart authorization",
+      "value": "Implement long-duration execution recording, bounded storage and restart recovery without losing acknowledged evidence or overstating outcomes, no SDK or HeraHub device required",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User2026-10-12: Triển khai tiếp theo roadmap: kiểm ghi hồ sơ dài hạn, giới hạn lưu trữ và khôi phục sau restart, bảo đảm không mất hoặc kết luận sai bằng chứng; chưa cần SDK hay thiết bị HeraHub.",
+      "scope": "User-authorized local implementation, host filesystem/process failure tests and dedicated loopback SITL only; no hardware capability, parameter writer, physical flight or external release."
+    },
+    {
+      "id": "INTENT.HANDOFF09",
+      "key": "Survey results/media/handoff authorization",
+      "value": "Link survey results and media to immutable mission execution record, export verified handoff and distinguish imported images from simulator camera commands; without SDK/HeraHub",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User2026-10-12: Triển khai tiếp theo roadmap: liên kết kết quả khảo sát và media với hồ sơ nhiệm vụ, hoàn thiện xuất gói bàn giao, phân biệt ảnh thực với lệnh camera mô phỏng; chưa cần SDK hay thiết bị HeraHub.",
+      "scope": "User-authorized local implementation, byte-integrity/fault/browser tests and dedicated loopback SITL only; no verified physical capture, hardware capability, parameter writer, external messaging or release."
+    },
+    {
+      "id": "INTENT.STREAM10",
+      "key": "Large survey dataset/stream handoff/recipient integrity authorization",
+      "value": "Implement large survey datasets, streaming handoff and independent recipient re-import verification without SDK/HeraHub",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User2026-10-12: Triển khai tiếp theo roadmap: hỗ trợ bộ dữ liệu khảo sát lớn, xuất gói bàn giao theo luồng và kiểm nhập lại ở bên nhận, bảo đảm tính toàn vẹn; chưa cần SDK hay thiết bị HeraHub.",
+      "scope": "User-authorized local implementation, large synthetic byte/memory/fault/browser tests and independent recipient stores only; closed actual simulator record reused read-only. No verified physical capture, parameter writer, SDK/device capability, external messaging or release."
+    },
+    {
+      "id": "INTENT.RESUME11",
+      "key": "Durable transfer checkpoint/resume and recipient integrity authorization",
+      "value": "Implement explicit continuation of large survey handoff from durable checkpoints after connection loss or restart; verify recipient integrity and refuse incomplete/corrupt package publication without SDK/HeraHub",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User2026-10-12: Triển khai tiếp theo roadmap: hỗ trợ tiếp tục truyền dữ liệu lớn từ checkpoint sau mất kết nối hoặc restart, kiểm toàn vẹn ở bên nhận và không công bố gói thiếu/hỏng; chưa cần SDK hay thiết bị HeraHub.",
+      "scope": "User-authorized local implementation, synthetic large-byte transport/process-restart/integrity/browser tests only. Historical closed SITL record reused read-only. No physical capture, hardware capability, flight commands, external messaging or release."
+    },
+    {
+      "id": "INTENT.LIFECYCLE12",
+      "key": "Dataset/checkpoint lifecycle, controlled reclamation and export reserve authorization",
+      "value": "Implement versioned dataset/checkpoint lifecycle, controlled storage cleanup, evidence protection and reserved room for handoff export without SDK/HeraHub",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User request in current conversation: Triển khai tiếp theo roadmap: quản lý vòng đời dataset và checkpoint, chính sách lưu trữ/dọn dẹp có kiểm soát, bảo vệ bằng chứng và dung lượng dự phòng xuất gói; chưa cần SDK hay thiết bị HeraHub.",
+      "scope": "User-authorized local implementation and synthetic lifecycle/capacity/cleanup/kill-restart/browser verification. Historical actual closed QGC/SITL record reused read-only. No actual preview deletion without a concrete operator-confirmed proven-copy plan; no SDK/device, physical capture or flight capability promotion, external messaging or release."
+    },
+    {
+      "id": "INTENT.ACCEPT13",
+      "key": "Receiver acceptance and broader survey-to-SITL-to-handoff authorization",
+      "value": "Implement explicit recipient acceptance and end-to-end broader survey/SITL/handoff corpus without SDK/HeraHub",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User request in current conversation: Triển khai tiếp theo roadmap: hoàn thiện nghiệm thu ở bên nhận, kiểm thử đầu-cuối từ khảo sát và bay SITL đến bàn giao trên corpus nhiệm vụ rộng hơn; chưa cần SDK hay thiết bị HeraHub.",
+      "scope": "User-authorized local implementation, simulator flight/evidence/result/stream/receiver tests and unsigned engineering acceptance only. No physical capture, field quality, SDK/device capability, external messaging or commercial release promotion."
+    },
+    {
+      "id": "INTENT.GEO14",
+      "key": "Geographical/Home/datum and survey-quality review authorization",
+      "value": "Complete geographical comparison, explicit Home/height datum and survey quality criteria, corpus and dedicated SITL verification without SDK/HeraHub",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User request in current conversation: Triển khai tiếp theo roadmap: hoàn thiện đối chiếu địa lý, Home/chuẩn độ cao và tiêu chí chất lượng khảo sát, kiểm thử trên corpus và SITL; chưa cần SDK hay thiết bị HeraHub.",
+      "scope": "User-authorized local engineering policies, deterministic geodata/datum/quality review, explicit simulator Home/source approval and dedicated loopback tests only. No actual geoid/launch/camera calibration/capture/field quality or SDK/device capability promotion, external messaging or commercial release."
+    },
+    {
+      "id": "INTENT.PACK15",
+      "key": "Deployment software packaging and capacity review",
+      "value": "Prepare deployment profiles, conservative storage sizing and software integrity/signature checks without SDK or HeraHub device",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User request on 2026-10-13: Triển khai tiếp theo roadmap: chuẩn hóa đóng gói cho môi trường triển khai, dự toán dung lượng lưu trữ và kiểm toàn vẹn/chữ ký gói phần mềm; chưa cần SDK hay thiết bị HeraHub.",
+      "scope": "user-authorized host-local engineering work; not production signer authority, external publication, installed device capability or field acceptance"
+    },
+    {
+      "id": "INTENT.TRUST16",
+      "key": "Secure bootstrap/key lifecycle/release continuation",
+      "value": "Implement independent host-local secure bootstrap, versioned root/key rotation, durable release verification and rollback protection; no SDK or HeraHub device required",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User 2026-10-13: Triển khai tiếp theo roadmap: hoàn thiện secure bootstrap, quản lý và luân chuyển khóa ký, kiểm quy trình phát hành phần mềm và chống rollback; chưa cần SDK hay thiết bị HeraHub.",
+      "scope": "user-authorized engineering increment; not production identity or observed device capability"
+    },
+    {
+      "id": "INTENT.UPDATE17",
+      "key": "Staged software update/data migration/recovery continuation",
+      "value": "Implement staged host software updates, evidence-preserving data-schema migration and recovery when upgrades fail; no HeraHub SDK/device required",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User 2026-10-13: Triển khai tiếp theo roadmap: cập nhật phần mềm theo giai đoạn, chuyển đổi schema dữ liệu và kiểm khôi phục khi nâng cấp lỗi, bảo toàn hồ sơ nhiệm vụ; chưa cần SDK hay thiết bị HeraHub.",
+      "scope": "user-authorized host engineering increment; not installed native capability or official release authority"
+    },
+    {
+      "id": "INTENT.RESOURCE18",
+      "key": "Runtime resource budgets/isolation/recovery continuation",
+      "value": "Implement host-local measured resource budgets and runtime isolation, bounded insufficient RAM/storage and failed-process tests with mission evidence preserved; no SDK or HeraHub device required",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User 2026-10-13: Triển khai tiếp theo roadmap: kiểm giới hạn tài nguyên và cô lập môi trường chạy, thử thiếu RAM/dung lượng và tiến trình lỗi, bảo toàn hồ sơ nhiệm vụ; chưa cần SDK hay thiết bị HeraHub.",
+      "scope": "user-authorized host engineering work; not observed HeraHub capability, hard process-tree containment, official signer identity or independent security acceptance"
+    },
+    {
+      "id": "INTENT.LOAD19",
+      "key": "Service latency/concurrency/long-running workload continuation",
+      "value": "Implement host-local latency/concurrency and measured long-running workload tests with overload admission/backpressure preserving mission evidence; no SDK or HeraHub device required",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "User 2026-10-13: Triển khai tiếp theo roadmap: kiểm độ trễ, tải đồng thời và vận hành dài hạn, kiểm soát quá tải để bảo toàn hồ sơ nhiệm vụ; chưa cần SDK hay thiết bị HeraHub.",
+      "scope": "user-authorized host engineering increment; not device or multi-day operational SLA, independent security review or official signer identity"
+    },
+    {
+      "id": "INTENT.ENDURE20",
+      "key": "Progress-bound large transfers and continuous24h host acceptance",
+      "value": "Triển khai timeout theo tiến độ cho truyền gói lớn và kiểm vận hành24 giờ, bảo toàn hồ sơ khi quá tải hoặc mất kết nối; chưa cần SDK hay thiết bị HeraHub.",
+      "status": "CONFIRMED_INTENT",
+      "evidence": "Owner request in current conversation2026-10-13; docs/ENDURE20-CONTRACT.md. Intent only; RUNNING_NOT_FINAL is not24h acceptance.",
+      "scope": "user-authorized host engineering increment; not device or multi-day operational SLA, independent security review or official signer identity"
+    }
+  ]
+}

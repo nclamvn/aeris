@@ -1,0 +1,285 @@
+{
+  "id": "herahub2-source-baseline",
+  "version": 1,
+  "target_intent": "User states software is installed on the Hera handheld controller",
+  "model_candidate": "HeraHub 2.0 as identified in supplied specification set; exact delivered revision unknown",
+  "status": "DOCUMENT_BASELINE_NOT_DEVICE_VERIFICATION",
+  "created_at": "2026-10-12T03:28:13.764511+00:00",
+  "fields": {
+    "display_diagonal_in": {
+      "claim": 10.1,
+      "status": "SOURCE_CLAIM",
+      "measured_value": null,
+      "evidence": [
+        {
+          "file": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/HERA 2.0/HERA 2.0-MASTER-V1.0.1.xlsx",
+          "sha256": "372b7f97e9c1bb99ec8d9d37117af51c913962dd8e2cc1f8090773bf5818debc",
+          "extraction": "372b7f97e9c1bb99.json",
+          "location": "Specs!C31"
+        }
+      ]
+    },
+    "display_resolution_px": {
+      "claim": [
+        1280,
+        800
+      ],
+      "status": "SOURCE_CLAIM",
+      "measured_value": null,
+      "evidence": [
+        {
+          "file": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/HERA 2.0/HERA 2.0-MASTER-V1.0.1.xlsx",
+          "sha256": "372b7f97e9c1bb99ec8d9d37117af51c913962dd8e2cc1f8090773bf5818debc",
+          "extraction": "372b7f97e9c1bb99.json",
+          "location": "Specs!C31"
+        }
+      ]
+    },
+    "display_brightness_nits": {
+      "claim": null,
+      "status": "CONFLICT",
+      "measured_value": null,
+      "candidates": [
+        {
+          "claim": 1800,
+          "evidence": {
+            "file": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/HERA 2.0/HERA 2.0-MASTER-V1.0.1.xlsx",
+            "sha256": "372b7f97e9c1bb99ec8d9d37117af51c913962dd8e2cc1f8090773bf5818debc",
+            "extraction": "372b7f97e9c1bb99.json",
+            "location": "Specs!C31"
+          }
+        },
+        {
+          "claim": 2000,
+          "evidence": {
+            "file": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/HeraHub 2.0/HeraHub-Brochure-digital.pdf",
+            "sha256": "1d527f84c1fe8a0b9bfa9021bff045083046c453c38b9650fc6e7b361905ea89",
+            "extraction": "1d527f84c1fe8a0b.json",
+            "location": "page 2"
+          }
+        }
+      ],
+      "development_blocker": false,
+      "priority": "out_of_software_blocking_path",
+      "owner_decision": "User accepts brightness adequacy; retain source candidates for lineage only"
+    },
+    "soc": {
+      "claim": "Qualcomm QCS8550",
+      "status": "SOURCE_CLAIM",
+      "measured_value": null,
+      "evidence": [
+        {
+          "file": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/HERA 2.0/HERA 2.0-MASTER-V1.0.1.xlsx",
+          "sha256": "372b7f97e9c1bb99ec8d9d37117af51c913962dd8e2cc1f8090773bf5818debc",
+          "extraction": "372b7f97e9c1bb99.json",
+          "location": "Specs!C32"
+        }
+      ]
+    },
+    "cpu_core_topology": {
+      "claim": null,
+      "status": "CONFLICT",
+      "measured_value": null,
+      "candidates": [
+        {
+          "claim": "1+2+3 (6 cores)",
+          "evidence": {
+            "file": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/HERA 2.0/HERA 2.0-MASTER-V1.0.1.xlsx",
+            "sha256": "372b7f97e9c1bb99ec8d9d37117af51c913962dd8e2cc1f8090773bf5818debc",
+            "extraction": "372b7f97e9c1bb99.json",
+            "location": "Specs!C32"
+          }
+        },
+        {
+          "claim": "Called hexa-core but enumerates 1+4+3 (8 cores)",
+          "evidence": {
+            "file": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/HeraHub 2.0/HeraHub 2.0-HVKTQS-V1.0.docx",
+            "sha256": "e5bde3810f805612f08d8cd1b3d973df643f2788e2e4a534a5315b2ae1da343e",
+            "extraction": "e5bde3810f805612.json",
+            "location": "body[17]/p"
+          }
+        }
+      ]
+    },
+    "ram_gb": {
+      "claim": 16,
+      "status": "SOURCE_CLAIM",
+      "measured_value": null,
+      "evidence": [
+        {
+          "file": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/HERA 2.0/HERA 2.0-MASTER-V1.0.1.xlsx",
+          "sha256": "372b7f97e9c1bb99ec8d9d37117af51c913962dd8e2cc1f8090773bf5818debc",
+          "extraction": "372b7f97e9c1bb99.json",
+          "location": "Specs!C32"
+        }
+      ]
+    },
+    "gpu": {
+      "claim": "Adreno 740",
+      "status": "SOURCE_CLAIM",
+      "measured_value": null,
+      "evidence": [
+        {
+          "file": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/HERA 2.0/HERA 2.0-MASTER-V1.0.1.xlsx",
+          "sha256": "372b7f97e9c1bb99ec8d9d37117af51c913962dd8e2cc1f8090773bf5818debc",
+          "extraction": "372b7f97e9c1bb99.json",
+          "location": "Specs!C33"
+        }
+      ]
+    },
+    "storage_gb": {
+      "claim": 512,
+      "status": "SOURCE_CLAIM",
+      "measured_value": null,
+      "evidence": [
+        {
+          "file": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/HERA 2.0/HERA 2.0-MASTER-V1.0.1.xlsx",
+          "sha256": "372b7f97e9c1bb99ec8d9d37117af51c913962dd8e2cc1f8090773bf5818debc",
+          "extraction": "372b7f97e9c1bb99.json",
+          "location": "Specs!C40"
+        }
+      ]
+    },
+    "os": {
+      "claim": "Android 13",
+      "status": "SOURCE_CLAIM",
+      "measured_value": null,
+      "evidence": [
+        {
+          "file": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/HERA 2.0/HERA 2.0-MASTER-V1.0.1.xlsx",
+          "sha256": "372b7f97e9c1bb99ec8d9d37117af51c913962dd8e2cc1f8090773bf5818debc",
+          "extraction": "372b7f97e9c1bb99.json",
+          "location": "Specs!C41"
+        }
+      ]
+    },
+    "video": {
+      "claim": "Up to six simultaneous 1080p feeds; not benchmarked here",
+      "status": "SOURCE_CLAIM",
+      "measured_value": null,
+      "evidence": [
+        {
+          "file": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/HERA 2.0/HERA 2.0-MASTER-V1.0.1.xlsx",
+          "sha256": "372b7f97e9c1bb99ec8d9d37117af51c913962dd8e2cc1f8090773bf5818debc",
+          "extraction": "372b7f97e9c1bb99.json",
+          "location": "Specs!C35"
+        }
+      ]
+    },
+    "link_options": {
+      "claim": "RF, Cellular, Starlink, Tether; RTK-GNSS support",
+      "status": "SOURCE_CLAIM",
+      "measured_value": null,
+      "evidence": [
+        {
+          "file": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/HERA 2.0/HERA 2.0-MASTER-V1.0.1.xlsx",
+          "sha256": "372b7f97e9c1bb99ec8d9d37117af51c913962dd8e2cc1f8090773bf5818debc",
+          "extraction": "372b7f97e9c1bb99.json",
+          "location": "Specs!C36"
+        }
+      ]
+    },
+    "interfaces": {
+      "claim": "USB-C display, USB 3.0, Ethernet, 3.5mm audio, SIM",
+      "status": "SOURCE_CLAIM",
+      "measured_value": null,
+      "evidence": [
+        {
+          "file": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/HERA 2.0/HERA 2.0-MASTER-V1.0.1.xlsx",
+          "sha256": "372b7f97e9c1bb99ec8d9d37117af51c913962dd8e2cc1f8090773bf5818debc",
+          "extraction": "372b7f97e9c1bb99.json",
+          "location": "Specs!C39"
+        }
+      ]
+    },
+    "input_features": {
+      "claim": "Trim, limit, dead zone, invert, RC channel assessment",
+      "status": "SOURCE_CLAIM",
+      "measured_value": null,
+      "evidence": [
+        {
+          "file": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/HERA 2.0/HERA 2.0-MASTER-V1.0.1.xlsx",
+          "sha256": "372b7f97e9c1bb99ec8d9d37117af51c913962dd8e2cc1f8090773bf5818debc",
+          "extraction": "372b7f97e9c1bb99.json",
+          "location": "Specs!C38"
+        }
+      ]
+    },
+    "physical_controls": {
+      "claim": "8 buttons, 4 joysticks, 4 switches, dials and wheels",
+      "status": "SOURCE_CLAIM",
+      "measured_value": null,
+      "evidence": [
+        {
+          "file": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/HeraHub 2.0/HeraHub 2.0-HVKTQS-V1.0.docx",
+          "sha256": "e5bde3810f805612f08d8cd1b3d973df643f2788e2e4a534a5315b2ae1da343e",
+          "extraction": "e5bde3810f805612.json",
+          "location": "body[18]/p"
+        }
+      ]
+    },
+    "power": {
+      "claim": "Dual hot-swappable batteries; quoted 2.5 hours per set",
+      "status": "SOURCE_CLAIM",
+      "measured_value": null,
+      "evidence": [
+        {
+          "file": "/Users/os/Downloads/RTR-Specification/RTR Variant Specification/Anh Hoàng-HVKTQS/HeraHub 2.0/HeraHub 2.0-HVKTQS-V1.0.docx",
+          "sha256": "e5bde3810f805612f08d8cd1b3d973df643f2788e2e4a534a5315b2ae1da343e",
+          "extraction": "e5bde3810f805612.json",
+          "location": "body[8]/p"
+        },
+        {
+          "file": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/HERA 2.0/HERA 2.0-MASTER-V1.0.1.xlsx",
+          "sha256": "372b7f97e9c1bb99ec8d9d37117af51c913962dd8e2cc1f8090773bf5818debc",
+          "extraction": "372b7f97e9c1bb99.json",
+          "location": "Specs!C34"
+        }
+      ]
+    },
+    "android_density_dpi": {
+      "claim": null,
+      "status": "UNKNOWN"
+    },
+    "app_window_dp": {
+      "claim": null,
+      "status": "UNKNOWN"
+    },
+    "android_build_fingerprint": {
+      "claim": null,
+      "status": "UNKNOWN"
+    },
+    "input_transport_and_mapping": {
+      "claim": null,
+      "status": "UNKNOWN"
+    },
+    "rf_module_installed": {
+      "claim": null,
+      "status": "UNKNOWN"
+    },
+    "decoder_limits_and_latency": {
+      "claim": null,
+      "status": "UNKNOWN"
+    },
+    "component_bom_revision": {
+      "claim": null,
+      "status": "UNKNOWN",
+      "scope": "Component BOM supplied in 0.BOM26.xlsx; exact installed HeraHub v2 configuration/revision not established"
+    }
+  },
+  "source_policy": "Master and variant documents are claims. Conflict is retained; variants and marketing capability are not measured hardware facts. Older screen entry in master History!D3 is a recorded change, not the current profile.",
+  "naming": {
+    "current": "HeraHub",
+    "legacy_aliases": [
+      "HeraLink"
+    ],
+    "basis": "User confirmation 2026-10-12; names alone do not determine generation"
+  },
+  "additional_context_sources": [
+    {
+      "path": "sot/source_canonical/0.BOM26.xlsx",
+      "sha256": "a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4",
+      "scope": "Hera/HeraLink V1.1 variant BOM; not proof of HeraHub v2 as-built"
+    }
+  ]
+}

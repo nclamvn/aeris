@@ -1,0 +1,555 @@
+ILX-LR1 | Help Guide | Power & Control terminal specifications
+Interchangeable Lens Digital Camera
+ILX-LR1
+Help Guide
+Table of Contents
+Top
+Notes on using your camera
+Precautions
+Lending, transferring or discarding the camera and/or memory card to others (Notes on protecting private information)
+Notes on memory card
+Cleaning the image sensor
+On cleaning
+Overview
+Examples of using this product
+System Configuration
+Example of using this product with a drone
+Example of connecting individual devices
+Checking the camera and the supplied items
+Identifying parts
+List of icons on the monitor
+List of icons on the screen for shooting still images
+List of icons on the screen for shooting movies
+List of icons on the playback screen
+Basic operations
+Control wheel
+Still/Movie/S&Q switch
+MENU button
+Main menu (shooting setting list)
+C (custom) button
+DISP (Display Setting) button
+Delete button
+LOCK switch
+Keyboard screen
+In-Camera Guide
+Functions for accessibility
+Preparing the camera/Basic shooting operations
+Memory cards that can be used
+Inserting/removing a memory card
+Attaching/removing a lens
+Connecting to a power source
+Connecting an external monitor
+Performing initial setup for the camera
+Basic shooting operations
+Confirmation before shooting
+Shooting still images (
+Intelligent Auto
+)
+Shooting movies
+Shooting
+Selecting a shooting mode
+Shoot Mode (still image)/Shoot Mode (movie)/Shoot Mode (S&Q/time-lapse)
+Shoot Mode
+:
+Intelligent Auto
+Shoot Mode
+:
+Scene Selection
+Shoot Mode
+:
+Program Auto
+Shoot Mode
+:
+Aperture Priority
+Shoot Mode
+:
+Shutter Priority
+Shoot Mode
+:
+Manual Exposure
+Bulb shooting
+BULB Timer Settings
+Focusing
+Selecting the focus method (
+Focus Mode
+)
+Selecting the focus area (
+Focus Area
+)
+Tracking subject (Tracking function)
+Manual Focus
+Direct manual focus (
+DMF
+)
+Subject Recognition
+Focusing using subject recognition functions
+Subject Recog in AF
+(still image/movie)
+Recognition Target
+(still image/movie)
+Recog Trgt Select Set
+(still image/movie)
+Right/Left Eye Select
+(still image/movie)
+Sbj Recog Frm Disp.
+(still image)
+Sbj Recog Frm Disp.
+(movie)
+Face Memory
+(still image/movie)
+Regist. Face Priority
+(still image/movie)
+Selecting a person to track (
+Select Face to Track
+)
+Using focusing functions
+Focus Standard
+Adjusting the focus area settings to the camera’s orientation (horizontal/vertical) (Switch V/H AF Area)
+Focus Area Limit
+(still image/movie)
+Circ. of Focus Point
+(still image/movie)
+AF Frame Move Amt
+(still image/movie)
+Focus Area Color
+(still image/movie)
+AF Area Auto Clear
+Area Disp. dur Tracking
+AF-C Area Display
+Phase Detect. Area
+AF Tracking Sensitivity
+AF Transition Speed
+AF Subj. Shift Sensitivity
+AF Assist
+AF/MF Selector
+Full Time DMF
+AF w/ Shutter
+AF On
+Focus Hold
+Pre-AF
+Priority Set in AF-S
+Priority Set in AF-C
+Aperture Drive in AF
+AF in Focus Mag.
+Auto Magnifier in MF
+Focus Magnifier
+Focus Magnif. Time
+(still image/movie)
+Initial Focus Mag.
+(still image)
+Initial Focus Mag.
+(movie)
+Focus Map
+Peaking Display
+Adjusting the exposure/metering modes
+Exposure Comp.
+(still image/movie)
+Histogram display
+Exposure step
+(still image/movie)
+Exposure Std. Adjust
+(still image/movie)
+D-Range Optimizer
+(still image/movie)
+Metering Mode
+(still image/movie)
+Face Priority in Multi Metering
+(still image/movie)
+Spot Metering Point
+(still image/movie)
+AE lock
+AEL w/ Shutter
+Auto Slow Shutter
+Zebra Display
+Selecting the ISO sensitivity
+ISO
+(still image/movie)
+ISO Range Limit
+(still image/movie)
+ISO AUTO Min. SS
+White balance
+White Balance
+(still image/movie)
+Capturing a standard white color to set the white balance (custom white balance)
+Priority Set in AWB
+(still image/movie)
+Shutter AWB Lock
+Shockless WB
+Log shooting settings
+Log shooting
+Log Shooting Setting
+Select LUT
+Manage User LUTs
+Display LUT
+Adding effects to images
+Creative Look
+(still image/movie)
+Picture Profile
+(still image/movie)
+Soft Skin Effect
+(still image/movie)
+Shooting with drive modes (continuous shooting/self-timer)
+Drive Mode
+Cont. Shooting
+Self-timer(Single)
+Self-timer(Cont)
+Cont. Bracket
+Single Bracket
+Indicator during bracket shooting
+Focus Bracket
+WB bracket
+DRO Bracket
+Bracket Settings
+Self-timer
+(movie)
+Interval Shoot Func.
+Setting the image quality and recording format
+File Format (still image)
+RAW File Type
+JPEG/HEIF Switch
+JPEG Quality
+/
+HEIF Quality
+JPEG Image Size
+/
+HEIF Image Size
+Aspect Ratio
+HLG Still Image
+Color Space
+File Format (movie)
+Movie Settings
+(movie)
+S&Q Settings
+Time-lapse Settings
+Proxy Settings
+APS-C S35 (Super 35mm) Shooting (still image/movie)
+Angle of view
+Shutter settings
+Silent Mode Settings
+(still image/movie)
+Shutter Type
+Release w/o Lens
+(still image/movie)
+Release w/o Card
+Anti-flicker Set.
+Differences between the
+[Anti-flicker Shoot.]
+and
+[Var. Shutter]
+functions
+Using the zoom
+The zoom features available with this product
+Clear Image Zoom/Digital Zoom (Zoom)
+Zoom Range
+(still image/movie)
+Custom Key Z. Speed
+(still image/movie)
+Remote Zoom Speed
+(still image/movie)
+About zoom scale
+Zoom Ring Rotate
+Reducing blur
+SteadyShot (still image)
+SteadyShot (movie)
+Lens Compensation
+(still image/movie)
+Noise reduction
+Long Exposure NR
+High ISO NR
+Setting the monitor display during shooting
+Shoot Mode Sel. Screen
+Auto Review
+(still image)
+Remain Shoot Display
+(still image)
+Live View Display Set.
+Aperture Preview
+Shot. Result Preview
+Bright Monitoring
+Emphasized REC Display
+Marker Display
+(movie)
+TC/UB settings
+TC/UB
+TC/UB Disp. Setting
+Livestreaming video
+USB Streaming
+(movie)
+Playback
+Viewing images
+Playing back still images
+Enlarging an image being played back (
+Enlarge Image
+)
+Enlarge Initial Mag.
+Enlarge Initial Position
+Rotating recorded images automatically (
+Display Rotation
+)
+Playing back movies
+Playing back images using slideshow (
+Slide Show
+)
+Cont. Play for Interval
+Play Speed for Interval
+Changing how images are displayed
+Playing back images on the image index screen (
+Image Index
+)
+Switching between still images and movies (
+View Mode
+)
+Display as Group
+Disp Specified Time Img.
+Protecting recorded images (
+Protect
+)
+Adding information to images
+Rating
+Rotating an image (
+Rotate
+)
+Extracting still images from a movie
+Photo Capture
+JPEG/HEIF Switch
+(
+Photo Capture
+)
+Deleting images
+Deleting multiple selected images (Delete)
+Delete pressing twice
+Delete confirm.
+Changing camera settings
+Registering shooting settings
+Camera Set. Memory
+Recalling registered shooting settings (
+Cam.Set
+)
+Registering shooting settings to a custom key (
+Reg. Custom Shoot Set
+)
+My Menu settings
+Add Item
+Sort Item
+Delete Item
+Delete Page
+Delete All
+Display From My Menu
+Settings to customize operation
+Assigning frequently used functions to buttons (Custom Key Setting)
+Different Set for Still/Mv
+Av/Tv Rotate
+Function Ring(Lens)
+DISP (Screen Disp) Set
+Memory card settings
+Format
+Recover Image DB
+(still image/movie)
+Display Media Info.
+(still image/movie)
+File settings
+File/Folder Settings
+Select REC Folder
+Create New Folder
+File Settings
+IPTC Information
+Copyright Info
+Write Serial Number
+(still image/movie)
+Network settings
+Wi-Fi Connect
+WPS Push
+Access Point Set.
+Wi-Fi Frequency Band
+(models supporting 5 GHz)
+Display Wi-Fi Info.
+SSID/PW Reset
+Bluetooth Settings
+Bluetooth Rmt Ctrl
+Wired LAN
+(USB-LAN)
+USB-LAN/Tethering
+Airplane Mode
+Edit Device Name
+Importing root certification to the camera (Import Root Certificate)
+Access Authen. Settings
+Access Authen. Info
+Wi-Fi Direct Settings
+Reset Network Set.
+FTP Transfer Func.
+Power settings
+Power Save Start Time
+USB settings
+USB Connection Mode
+USB LUN Setting
+External output settings
+CTRL FOR HDMI
+General settings
+Language
+Area/Date/Time Setting
+NTSC/PAL Selector
+REC Lamp
+Auto Pixel Mapping
+Pixel Mapping
+Version
+Display Serial Number
+Privacy Notice
+Screen Reader
+(For some models only)
+Enlarge Screen
+Save/Load Settings
+Setting Reset
+Connecting devices
+Using the Camera Remote SDK
+Functions available with a smartphone
+Functions available with a smartphone (Creators' App)
+Pairing the camera with a smartphone (
+Smartphone Connection
+)
+Using a smartphone as a remote commander
+Remote Shoot Setting
+Select on Cam & Send
+(transferring to a smartphone)
+Reset Transfer Status (transferring to a smartphone)
+Cnct. while Power OFF
+(smartphone)
+Reading location information from a smartphone
+Using a computer
+Recommended computer environment
+Connecting the camera to a computer
+Disconnecting the camera from the computer
+Introduction to computer software (Imaging Edge Desktop/Catalyst)
+Importing images to the computer
+Operating the camera from a computer (
+PC Remote Function
+)
+Remote Shoot Setting
+Remote shooting via a USB-LAN connection
+USB Streaming
+(movie)
+Appendix
+MENU list
+List of default setting values
+List of default setting values (
+Shooting
+)
+List of default setting values (
+Exposure/Color
+)
+List of default setting values (
+Focus
+)
+List of default setting values (
+Playback
+)
+List of default setting values (
+Network
+)
+List of default setting values (
+Setup
+)
+List of default setting values (
+My Menu
+)
+Power & Control terminal specifications
+Constructing a Power & Control Cable by hand
+Mount Adaptor
+Mount Adaptor
+LA-EA3/LA-EA5 Mount Adaptor
+LA-EA4 Mount Adaptor
+Number of recordable images
+Recordable movie times
+Specifications
+Trademarks
+License
+If you have problems
+Troubleshooting
+Warning messages
+Power & Control terminal specifications
+Connector specifications
+Molex Micro-Fit 3.0 6 pin (430450622)
+Pin number
+Input/output
+Name
+Function
+1
+―
+―
+This is a non-functional terminal.
+2
+GND
+DC 10-18 V IN -
+This is connected to the GND.
+3
+Power source
+DC 10-18 V IN +
+This is connected to the power source.
+4
+Input
+FOCUS
+This locks the camera focus with “Low” input.
+5
+Input
+TRIGGER
+This performs shooting with “Low” input when the input for the FOCUS terminal is “Low.”
+6
+Output
+EXPOSURE
+This outputs “Low” from when the front curtain is fully opened until the exposure is complete (1 msec or longer).
+DC IN terminal
+Input voltage: 10 V – 18 V
+EXPOSURE terminal (Output)
+Exposure ON: Open drain ON
+Exposure OFF: Open drain OFF
+Open drain output requires a pull-up resistor for the external circuit. Configure the circuit so that it satisfies the following formula.
+C ≥ A × 1/(B+1)
+A: PU power supply voltage (V)
+B: PU resistance (kΩ)
+C: VIL of the external circuit (V)
+FOCUS terminal/TRIGGER terminal (Input)
+Focus ON: 0 V
+Focus OFF: Open
+Trigger ON: 0 V
+Trigger OFF: Open
+Connect this pin to a switch that can toggle between the open (unconnected) and GND (0 V), or an open drain/open collector circuit.
+Recommended timing diagram
+When shooting with Focus and Trigger, Focus must be turned on before Trigger is turned on.
+Notes on connections
+When connecting the FOCUS/TRIGGER/EXPOSURE terminal to a device other than the power supply source, connect the GND (0 V) of the connected device to the DC IN - terminal of this product.
+Note
+When using a cable other than the supplied Power & Control Cable, be sure to connect to the power (+)/GND (-)/FOCUS/TRIGGER/EXPOSURE terminal correctly. If you connect to the wrong terminal, there is a risk of malfunction, smoking or fire, etc.
+If you set
+[Priority Set in AF-S]
+or
+[Priority Set in AF-C]
+to
+[AF]
+or
+[Balanced Emphasis]
+, and the time from turning on Focus to turning on Trigger is short, you may not be able to achieve focus in time and shoot. In this case, increase the time until Trigger turns on, or set
+[Priority Set in AF-S]
+or
+[Priority Set in AF-C]
+to
+[Release]
+. (When
+[Release]
+is set, shooting will be performed even if the subject is out of focus.)
+Even when
+[Drive Mode]
+is set to
+[Single Shooting]
+, continuous shooting is possible by continuously turning on/off Focus/Trigger. However, the maximum continuous shooting speed is limited as follows. In addition, the shooting speed may become slower depending on the shooting conditions.
+When Trigger is turned on/off while Focus is kept on: Up to about 5 frames per second
+When Focus and Trigger are turned off/on : Up to about 2.5 frames per second
+Print This Page
+Related Topic
+Example of using this product with a drone
+Example of connecting individual devices
+Connecting to a power source
+Previous
+Next
+TP1001273583
+Language Selection Page
+5-055-988-14(2)
+Copyright 2023 Sony Corporation

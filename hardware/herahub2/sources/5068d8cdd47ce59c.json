@@ -1,0 +1,352 @@
+{
+  "source": {
+    "relative_path": "RTR Master Specification/Spotlight S1/Spotlight-MASTER-V1.0.xlsx",
+    "absolute_path": "/Users/os/Downloads/RTR-Specification/RTR Master Specification/Spotlight S1/Spotlight-MASTER-V1.0.xlsx",
+    "bytes": 8844,
+    "status": "inventoried_only",
+    "sha256": "5068d8cdd47ce59c90ba0f6bf15bfcb09064ba4235f0bd5b97acfa361d302923"
+  },
+  "extraction_scope": "read-only content, not approval or hardware verification",
+  "sheets": [
+    {
+      "sheet": "Spec",
+      "state": "visible",
+      "rows": [
+        [
+          {
+            "cell": "A3",
+            "value": "B",
+            "number_format": "General"
+          },
+          {
+            "cell": "B3",
+            "value": "GENERAL INTRODUCTION ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A5",
+            "value": "C",
+            "number_format": "General"
+          },
+          {
+            "cell": "B5",
+            "value": "FEATURES ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B6",
+            "value": "Open Payload API for integrators",
+            "number_format": "General"
+          },
+          {
+            "cell": "C6",
+            "value": "Remote on/off switching and continuous brightness adjustment (0–100 %) via Ethernet / MAVLink / SBus commands",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B7",
+            "value": "3-axis Stabilized spotlight gimbal",
+            "number_format": "General"
+          },
+          {
+            "cell": "C7",
+            "value": "3-axis stabilized gimbal maintains controlled beam direction during hover, flight maneuvers, and target tracking.",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B8",
+            "value": "Payload Control Synchronization",
+            "number_format": "General"
+          },
+          {
+            "cell": "C8",
+            "value": "Supports synchronized control with DualSight, HeraSight, HeraSight LR1, LoudSpeaker LS1",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B9",
+            "value": "Long-Range Illuminance",
+            "number_format": "General"
+          },
+          {
+            "cell": "C9",
+            "value": "Delivers 50 lux at 50 m and 13 lux at 100 m - effective for SAR, law-enforcement scene lighting, and perimeter security in complete darkness.",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B10",
+            "value": "Strobe Mode",
+            "number_format": "General"
+          },
+          {
+            "cell": "C10",
+            "value": "Strobe at 5 Hz for crowd warning, airspace deconfliction signaling, or disorientation of hostile subjects during law-enforcement operations.",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "A12",
+            "value": "D",
+            "number_format": "General"
+          },
+          {
+            "cell": "B12",
+            "value": "SPECIFICATIONS",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B13",
+            "value": "GENERAL",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B14",
+            "value": "Weight",
+            "number_format": "General"
+          },
+          {
+            "cell": "C14",
+            "value": "0.98 ± 0.02 kg",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B15",
+            "value": "Dimensions",
+            "number_format": "General"
+          },
+          {
+            "cell": "C15",
+            "value": "6.2”x5.7”x7” (160mm x 145mm x 180mm ) ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B16",
+            "value": "Power",
+            "number_format": "General"
+          },
+          {
+            "cell": "C16",
+            "value": "12V-6.7A",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B17",
+            "value": "Rated Power",
+            "number_format": "General"
+          },
+          {
+            "cell": "C17",
+            "value": "80W",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B18",
+            "value": "Control Method",
+            "number_format": "General"
+          },
+          {
+            "cell": "C18",
+            "value": "Ethernet\nUART-MAVlink\nSbus",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B19",
+            "value": "Eye Safety Class\n",
+            "number_format": "General"
+          },
+          {
+            "cell": "C19",
+            "value": "IEC 62471: Risk Group 1",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B20",
+            "value": "Storage Temperature",
+            "number_format": "General"
+          },
+          {
+            "cell": "C20",
+            "value": "-40 to 50°C",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B21",
+            "value": "Working Temperature",
+            "number_format": "General"
+          },
+          {
+            "cell": "C21",
+            "value": "-30 to 50°C",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B22",
+            "value": "SDK",
+            "number_format": "General"
+          },
+          {
+            "cell": "C22",
+            "value": "RTR SDK",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B23",
+            "value": "NDAA compliance",
+            "number_format": "General"
+          },
+          {
+            "cell": "C23",
+            "value": "Yes",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B25",
+            "value": "ILLUMINANCE",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B26",
+            "value": "Maximum Central Illuminance",
+            "number_format": "General"
+          },
+          {
+            "cell": "C26",
+            "value": "50 lux at 50m\n13 lux at 100m",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B27",
+            "value": "Beam Angle (FOV)",
+            "number_format": "General"
+          },
+          {
+            "cell": "C27",
+            "value": "15°",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B28",
+            "value": "Typical Color Temperature",
+            "number_format": "General"
+          },
+          {
+            "cell": "C28",
+            "value": "6500K ",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B30",
+            "value": "GIMBAL",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B31",
+            "value": "Stabilization System",
+            "number_format": "General"
+          },
+          {
+            "cell": "C31",
+            "value": "3 Axis",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B32",
+            "value": "Mounting",
+            "number_format": "General"
+          },
+          {
+            "cell": "C32",
+            "value": "Detachable RTR Quick Release",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B33",
+            "value": "Mechanical Range",
+            "number_format": "General"
+          },
+          {
+            "cell": "C33",
+            "value": " Yaw: +-320\n Roll: +-50 \n Tilt: +75 --130",
+            "number_format": "General"
+          }
+        ],
+        [
+          {
+            "cell": "B34",
+            "value": "Control Range",
+            "number_format": "General"
+          },
+          {
+            "cell": "C34",
+            "value": "Yaw: +-180\nTilt: +70 -> -120\n\n",
+            "number_format": "General"
+          }
+        ]
+      ]
+    },
+    {
+      "sheet": "Link hình ảnh",
+      "state": "visible",
+      "rows": [
+        [
+          {
+            "cell": "B2",
+            "value": "Hình ảnh Render",
+            "number_format": "General"
+          }
+        ]
+      ]
+    }
+  ]
+}

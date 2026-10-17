@@ -1,0 +1,245 @@
+{
+  "at": "2026-10-15T02:49:38.158508+00:00",
+  "status": "PASS_RESEARCH_SCOPE",
+  "checks": [
+    {
+      "name": "eighteen selected sourced claims",
+      "pass": true
+    },
+    {
+      "name": "demo applicability not invented",
+      "pass": true
+    },
+    {
+      "name": "13 full successful raw captures",
+      "pass": true
+    },
+    {
+      "name": "raw SHA dji-p1",
+      "pass": true
+    },
+    {
+      "name": "raw SHA dji-faq",
+      "pass": true
+    },
+    {
+      "name": "raw SHA pix4d-plan",
+      "pass": true
+    },
+    {
+      "name": "raw SHA pix4d-rolling",
+      "pass": true
+    },
+    {
+      "name": "raw SHA agisoft-capture",
+      "pass": true
+    },
+    {
+      "name": "raw SHA qgc-survey",
+      "pass": true
+    },
+    {
+      "name": "raw SHA ap-shutter-canonical",
+      "pass": true
+    },
+    {
+      "name": "raw SHA sony-terminal",
+      "pass": true
+    },
+    {
+      "name": "raw SHA sony-shutter",
+      "pass": true
+    },
+    {
+      "name": "raw SHA pix4d-checkpoints",
+      "pass": true
+    },
+    {
+      "name": "raw SHA odm-outputs",
+      "pass": true
+    },
+    {
+      "name": "raw SHA geocue641-guide",
+      "pass": true
+    },
+    {
+      "name": "raw SHA geocue-rtk-scope",
+      "pass": true
+    },
+    {
+      "name": "derived snapshot SHA Mapping on stabilized gimbal",
+      "pass": true
+    },
+    {
+      "name": "derived snapshot SHA Focal length policy",
+      "pass": true
+    },
+    {
+      "name": "derived snapshot SHA Focus distinct from focal length",
+      "pass": true
+    },
+    {
+      "name": "derived snapshot SHA Variable angle acquisition",
+      "pass": true
+    },
+    {
+      "name": "derived snapshot SHA Exposure synchronization",
+      "pass": true
+    },
+    {
+      "name": "derived snapshot SHA Overlap general planning",
+      "pass": true
+    },
+    {
+      "name": "derived snapshot SHA Image capture quality",
+      "pass": true
+    },
+    {
+      "name": "derived snapshot SHA Rolling readout",
+      "pass": true
+    },
+    {
+      "name": "derived snapshot SHA Trigger versus exposure feedback",
+      "pass": true
+    },
+    {
+      "name": "derived snapshot SHA ILX LR1 exposure port",
+      "pass": true
+    },
+    {
+      "name": "derived snapshot SHA ILX LR1 shutter selection",
+      "pass": true
+    },
+    {
+      "name": "derived snapshot SHA Terrain changes overlap",
+      "pass": true
+    },
+    {
+      "name": "derived snapshot SHA Independent accuracy checks",
+      "pass": true
+    },
+    {
+      "name": "derived snapshot SHA Photogrammetry deliverables",
+      "pass": true
+    },
+    {
+      "name": "derived snapshot SHA TrueView641 PPK workflow",
+      "pass": true
+    },
+    {
+      "name": "derived snapshot SHA TrueView641 alignment workflow",
+      "pass": true
+    },
+    {
+      "name": "derived snapshot SHA TrueView641 data flush",
+      "pass": true
+    },
+    {
+      "name": "derived snapshot SHA LP360 RTK scope",
+      "pass": true
+    },
+    {
+      "name": "user report source unchanged",
+      "pass": true
+    },
+    {
+      "name": "fixed not explicit in report",
+      "pass": true
+    },
+    {
+      "name": "bite CAPTURE_MISSING",
+      "pass": true
+    },
+    {
+      "name": "bite SPAN_NOT_FOUND",
+      "pass": true
+    },
+    {
+      "name": "bite SOURCED_ATTR",
+      "pass": true
+    },
+    {
+      "name": "bite AMBIGUOUS_MERGE_UNFLAGGED",
+      "pass": true
+    },
+    {
+      "name": "bite IDEMPOTENT",
+      "pass": true
+    },
+    {
+      "name": "bite NO_INFERRED",
+      "pass": true
+    },
+    {
+      "name": "own scratch removed",
+      "pass": true
+    },
+    {
+      "name": "frozen cumulative bytes unchanged",
+      "pass": true
+    },
+    {
+      "name": "ENDURE inventory unchanged",
+      "pass": true
+    },
+    {
+      "name": "host floor20GiB",
+      "pass": true
+    },
+    {
+      "name": "research budget8MiB",
+      "pass": true
+    }
+  ],
+  "checkCount": 47,
+  "claims": 18,
+  "sources": 13,
+  "independentReview": false,
+  "registryMeaning": "Sourced publisher claims only; demo applicability honest-null; deterministic auditor is not an independent human review",
+  "bites": [
+    {
+      "gate": "CAPTURE_MISSING",
+      "pass": true,
+      "observed": "GATE BITES · build dừng · [CAPTURE_MISSING] claim#0 entity='Mapping on stabilized gimbal' field='finding': snapshot 'dji-p1.txt' không tồn tại"
+    },
+    {
+      "gate": "SPAN_NOT_FOUND",
+      "pass": true,
+      "observed": "GATE BITES · build dừng · [SPAN_NOT_FOUND] claim#0 entity='Mapping on stabilized gimbal' field='finding': evidence_span không thấy verbatim trong snapshot"
+    },
+    {
+      "gate": "SOURCED_ATTR",
+      "pass": true,
+      "observed": "GATE BITES · build dừng · [SOURCED_ATTR] claim#0 entity='Mapping on stabilized gimbal' field='finding': tier không hợp lệ 'Z'"
+    },
+    {
+      "gate": "AMBIGUOUS_MERGE_UNFLAGGED",
+      "pass": true,
+      "observed": "GATE BITES · build dừng · [AMBIGUOUS_MERGE_UNFLAGGED] alias_map gộp âm thầm cụm mơ hồ: 'Focal length policy' → 'Mapping on stabilized gimbal' (phải flag cho người)"
+    },
+    {
+      "gate": "IDEMPOTENT",
+      "pass": true,
+      "observed": "GATE BITES · build dừng · [IDEMPOTENT] build hai lần ra byte khác nhau"
+    },
+    {
+      "gate": "NO_INFERRED",
+      "pass": true,
+      "observed": "GATE BITES · build dừng · [NO_INFERRED] claim#0 field='finding': giá-trị này không được suy-diễn (inferred) — chỉ verbatim/normalized từ nguồn công-bố"
+    }
+  ],
+  "notApplicable": [
+    "DISTRIBUTION_NO_DENOMINATOR: no rollup or distribution",
+    "required-field/origin-language/stratum/scope/incident gates: not configured in this definition registry"
+  ],
+  "protectedCount": 19553,
+  "endureCount": 5051,
+  "sourceDocSha256": "b33d4f318ef1c4ec8d039b64f9aaa9eae6d94e61842d3aebc785dac95c25bd3d",
+  "freeBytes": 22446080000,
+  "allocatedBytes": 3375104,
+  "cleanupRemoved": [
+    ".local/codex-tmp-mapping-camera-fixed-20261015"
+  ],
+  "sourceCandidateEndureWrites": false,
+  "fieldRootCause": "NOT_CHECKED"
+}

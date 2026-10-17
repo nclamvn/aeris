@@ -1,0 +1,22 @@
+{
+  "incidents": [
+    {
+      "step": "initial extraction",
+      "error": "Expected Sony text containing Mechanical Shutter: but extracted HTML separates punctuation",
+      "resolution": "Use exact retained phrase mechanical shutter or an electronic shutter; no source modification"
+    },
+    {
+      "step": "verification attempt1",
+      "error": "Checker expected cell.status=honest-null; engine schema actually cell.state=null",
+      "resolution": "Align checker with engine cell schema, retain this incident; no claim/source changes"
+    },
+    {
+      "step": "verification attempt2",
+      "error": "Generic capture bite removes first .html but claims deliberately reference derived .txt snapshots; it did not bite",
+      "resolution": "Applicable bite removes the exact snapshot referenced by first claim, then requires original engine exit2/CAPTURE_MISSING; raw SHA checked separately; generic helper/engine unchanged"
+    }
+  ],
+  "applicationChange": false,
+  "sourceCandidateEndureChange": false,
+  "recordScope": "Summary of observed tool failures; not a retained full stderr transcript"
+}

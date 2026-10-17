@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Camera Shutter Configuration &mdash; Copter  documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=fa44fd50" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/ardupilot.css?v=ae9666d5" />
+      <link rel="stylesheet" type="text/css" href="../_static/common_theme_override.css?v=01d3cdd0" />
+      <link rel="stylesheet" type="text/css" href="../_static/tabs.css?v=a5c4661c" />
+
+  
+    <link rel="shortcut icon" href="../_static/favicon_copter.ico"/>
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script src="../_static/jquery.js?v=5d32c60e"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+        <script src="../_static/documentation_options.js?v=7f41d439"></script>
+        <script src="../_static/doctools.js?v=888ff710"></script>
+        <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+        <script src="../_static/./useralerts.js?v=3014f84e"></script>
+        <script data-domain="ardupilot.org" defer="defer" src="https://plausible.ardupilot.org/js/script.outbound-links.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Gimbal / Mount Controls" href="common-mount-targeting.html" />
+    <link rel="prev" title="DIY Camera Trigger using Relay" href="common-pixhawk-camera-trigger-setup.html" />
+  <link rel="manifest" href="/manifest.json" />
+  <meta name="theme-color" content="#2980b9" />
+  <link rel="apple-touch-icon" href="/apple-icon.png" />
+  <script src="/js/pwa.js" defer="defer"></script> 
+</head>
+
+<body class="wy-body-for-nav">    
+    <div id='cssmenu'>
+        <ul>
+           <li><a href='/ardupilot/index.html'>Home</a>
+              <ul>
+                 <li><a href='/copter/index.html'>Copter</a></li>
+                 <li><a href='/plane/index.html'>Plane</a></li>
+                 <li><a href='/rover/index.html'>Rover</a></li>
+                 <li><a href='/blimp/index.html'>Blimp</a></li>
+                 <li><a href='/sub/index.html'>Sub</a></li>
+                 <li><a href='/antennatracker/index.html'>AntennaTracker</a></li>
+                 <li><a href='/planner/index.html'>Mission Planner</a></li>
+                 <li><a href='/planner2/index.html'>APM Planner 2</a></li>
+                 <li><a href='/mavproxy/index.html'>MAVProxy</a></li>
+                 <li><a href='/dev/docs/companion-computers.html'>Companion Computers</a></li>
+                 <li><a href='/dev/index.html'>Developer</a></li>
+              </ul>
+           </li>
+           
+          
+           
+           <li><a href='https://firmware.ardupilot.org/'>Downloads</a>
+              <ul>
+                <li><a href='https://firmware.ardupilot.org/Tools/MissionPlanner/'>Mission Planner</a></li>
+                <li><a href='https://firmware.ardupilot.org/Tools/APMPlanner/'>APM Planner 2</a></li>
+                   <li><a title="Advanced User Tools" href="common-downloads_advanced_user_tools.html">Advanced User Tools</a></li>
+                   <li><a title="Developer Tools" href="common-downloads_developer_tools.html">Developer Tools</a></li>
+                   <li><a title="Firmware" href="common-downloads_firmware.html">Firmware</a></li>
+                </ul>
+           </li>
+           
+           <li><a href='https://discuss.ardupilot.org' />Community</a>
+              <ul>
+                 <li><a href='https://discuss.ardupilot.org/'>Support Forums</a></li>
+                 <li><a href='https://www.facebook.com/groups/ArduPilot.org'>Facebook</a></li>
+                 <li><a href='https://ardupilot.org/discord'>Developer Chat (Discord)</a></li>
+                 <li><a href='https://ardupilot.org/discord'>Developer Voice (Discord)</a></li>
+				 <li><a href='https://ardupilot.org/dev/docs/common-contact-us.html'>Contact us</a></li>
+				 <li><a href='https://ardupilot.org/dev/index.html#getting-involved'>Getting involved</a></li>
+                   <li><a title="Commercial Support" href="common-commercial-support.html">Commercial Support</a></li>
+                   <li><a title="Dev Team" href="common-team.html">Development Team</a></li>
+                   <li><a title="Training Centers" href="common-training-centers.html">UAS Training Centers</a></li>
+              </ul>
+           </li>
+             <li><a title="Stores" href="common-stores.html">Stores</a></li>
+
+
+           
+                        <li><a title="About" href="../index.html">About</a>
+               <ul>
+                   <li><a title="Project News" href="project-news.html">News</a></li>
+                   <li><a title="History of ArduPilot" href="common-history-of-ardupilot.html">History</a></li>
+                   <li><a href='https://ardupilot.org/dev/docs/license-gplv3.html'>License</a></li>
+                   <li><a href='https://ardupilot.org/dev/docs/trademark.html'>Trademark</a></li>
+                   <li><a title="Acknowledgments" href="common-acknowledgments.html">Acknowledgments</a></li>
+                   <li><a title="Wiki Editing Guide" href="common-wiki_editing_guide.html">Wiki Editing Guide</a></li>
+                   <li><a title="Partners Program" href="common-partners.html">Partners Program</a></li>
+               </ul>
+             </li>
+             <li><a title="Offline" href="common-offline.html">Offline</a></li>
+        </ul>
+        
+
+</div>
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Copter
+              <img src="../_static/ardupilot_logo.png" class="logo" alt="Logo"/>
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="copter-introduction.html">Introduction to Copter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="common-autopilots.html">Choosing an Autopilot</a></li>
+<li class="toctree-l1"><a class="reference internal" href="common-GCS.html">Ground Control Stations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="initial-setup.html">First Time Setup</a></li>
+<li class="toctree-l1"><a class="reference internal" href="flying-arducopter.html">First Flight and Tuning</a></li>
+<li class="toctree-l1"><a class="reference internal" href="traditional-helicopters.html">Traditional Helicopters</a></li>
+<li class="toctree-l1"><a class="reference internal" href="common-mission-planning.html">Mission Planning</a></li>
+<li class="toctree-l1"><a class="reference internal" href="common-when-problems-arise.html">If A Problem Arises</a></li>
+<li class="toctree-l1"><a class="reference internal" href="common-advanced-configuration.html">Advanced Configuration</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="common-optional-hardware.html">Peripheral Hardware</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="common-ads-b-receiver.html">ADS-B Receiver</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-airspeed-sensor.html">Airspeed Sensor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-ais.html">AIS (Automatic Identification System)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-baro-external.html">Barometer (external)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-blackboxlogger.html">BlackBox Logger using an AutoPilot</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-buttons.html">Button Inputs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-buzzer.html">Buzzer</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="common-cameras-and-gimbals.html">Cameras &amp; Gimbals</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="common-cameras-and-gimbals.html#gimbals">Gimbals</a></li>
+<li class="toctree-l3"><a class="reference internal" href="common-cameras-and-gimbals.html#cameras">Cameras</a></li>
+<li class="toctree-l3 current"><a class="reference internal" href="common-cameras-and-gimbals.html#common-fixes-for-poor-video-quality">Common fixes for poor video quality</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="common-adti-cameras-and-gimbals.html">ADTi Cameras and Gimbals</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-avt-gimbal.html">AVT Gimbals</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-brushless-pwm-gimbal.html">Brushless PWM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-caddx-gimbal.html">CADDXFPV GM1, GM2, GM3 gimbals</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-djirs2-gimbal.html">DJI RS2 and RS3-Pro gimbals</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-gremsy-pixyu-gimbal.html">Gremsy Pixy U Gimbal</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-camera-gimbal.html">Servo Gimbal</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-simplebgc-gimbal.html">SimpleBGC Gimbal Controller</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-siyi-zr10-gimbal.html">Siyi ZR10, ZR30 and A8</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-storm32-gimbal.html">SToRM32 Gimbal Controller</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-viewpro-gimbal.html">ViewPro gimbals</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-xacti-gimbal.html">Xacti gimbals</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-xfrobot-gimbal.html">XFRobot gimbals</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-flir-vue-pro.html">FLIR Vue Pro Thermal Camera</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-geotagging-airpixel-entire.html">Airpixel ENTIRE Geotagger</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-geotagging-airpixel-tag-e.html">Airpixel TAG-E Geotagger</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-camera-trigger-seagull-ir.html">Seagull IR Camera Trigger</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-camera-trigger-seagull-map2.html">Seagull MAP2 Camera Trigger</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-camera-trigger-seagull-mapx2.html">Seagull MAP-X2 Camera Trigger and Logger</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-camera-trigger-seagull-rec.html">Seagull REC Camera Trigger</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-camera-trigger-stratosnapperv2.html">StratosnapperV2 Camera Trigger</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-pixhawk-camera-trigger-setup.html">DIY Camera Trigger using Relay</a></li>
+<li class="toctree-l4 current"><a class="current reference internal" href="#">Camera Triggering Configuration</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-camera-runcam.html">RunCam Camera Control</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-mount-targeting.html">Gimbal / Mount Controls</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-camera-controls.html">Camera Controls</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common-topotek-gimbal.html">Topotek Gimbal</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="common-companion-computers.html">Companion Computers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-sprayer.html">Crop Sprayer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-display-onboard.html">Display (Onboard)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-uavcan-adapter-node.html">DroneCAN Adapter Node</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-uavcan-peripherals.html">DroneCAN Peripherals</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-escs-and-motors.html">ESCs and Motors</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-ethernet-adapters.html">Ethernet Adapters and Switches</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-external-ahrs.html">External AHRS Systems</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-fpv-first-person-view.html">First Person View Video</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-fuel-sensors.html">Fuel Flow and Level Sensors</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-generators.html">Generators</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-positioning-landing-page.html">GPS/Compass</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-gripper-landingpage.html">Grippers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-joystick.html">Joystick or Gamepad</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-landing-gear.html">Landing Gear/ Retractable Camera Mount</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-external-leds.html">LEDs (external)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-non-gps-navigation-landing-page.html">Non-GPS navigation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-osd-boards-on-screen-display.html">On-Screen Display (OSD)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-optical-flow-sensors-landingpage.html">Optical Flow Sensor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-parachute.html">Parachute</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-powermodule-landingpage.html">Power Modules</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-power-tether.html">Power Tether</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-ppm-encoders-new.html">PPM Encoder</a></li>
+<li class="toctree-l2"><a class="reference internal" href="precision-landing-and-loiter.html">Precision Landing and Loiter</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-rc-systems.html">Radio Control Systems</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-rangefinder-landingpage.html">Rangefinders (Sonar, Lidar, Depth Cameras)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-relay.html">Relay Switch</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-remoteid.html">Remote Id (aka Drone Id)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-rpm.html">RPM Sensor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-safety-switch-pixhawk.html">Safety Switch</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-servo-landingpage.html">Servos and Actuators</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-smart-battery-landingpage.html">Smart Batteries</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-telemetry-landingpage.html">Telemetry Radio</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-temperature-sensor.html">Temperature Sensors</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-video-landingpage.html">Video (High Definition)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="common-daiwa-winch.html">Winch</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="additional-information.html">Additional Information</a></li>
+<li class="toctree-l1"><a class="reference internal" href="common-user-alerts.html">User Alerts</a></li>
+</ul>
+
+          <!-- add paypal and dronecode logos -->        <div style="margin: auto; padding-left:20px; padding-right:20px; width=100%">
+
+        <hr />
+        <form style="margin:auto;" action="https://ardupilot.org/donate">
+        <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif" border="0" name="submit" title="PayPal - The safer, easier way to pay online!" alt="Donate" />
+        </form>
+        <br>
+        <a href="common-donation.html">Individual</a>
+        <a href="common-partners.html">Partners</a>
+        <a href="https://ardupilot.org/shop">SWAG Shop</a>
+
+        <hr />
+        </div>
+          <!-- endadd paypal and dronecode logos -->
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Copter</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="common-optional-hardware.html">Peripheral Hardware</a></li>
+          <li class="breadcrumb-item"><a href="common-cameras-and-gimbals.html">Cameras and Gimbals</a></li>
+      <li class="breadcrumb-item active">Camera Shutter Configuration</li>
+      <li class="wy-breadcrumbs-aside">
+              <a href="https://github.com/ArduPilot/ardupilot_wiki/blob/master/common/source/docs/common-camera-shutter-with-servo.rst" class="fa fa-github"> Edit on GitHub</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="camera-shutter-configuration">
+<span id="common-camera-shutter-with-servo"></span><h1>Camera Shutter Configuration<a class="headerlink" href="#camera-shutter-configuration" title="Link to this heading">¶</a></h1>
+<p>ArduPilot allows you to configure a <a class="reference internal" href="common-servo.html#common-servo"><span class="std std-ref">servo output</span></a> or <a class="reference internal" href="common-relay.html#common-relay"><span class="std std-ref">relay</span></a> to control a camera trigger from <a class="reference internal" href="common-camera-controls.html#common-camera-controls"><span class="std std-ref">an RC transmitter, a ground station or during a mission</span></a>.</p>
+<p>This article explains in general what connections and settings are required but in most cases the autopilot’s servo output or relay voltage will be converted into a format understood by the particular camera used and the setup details will depend upon what hardware is used (infrared, cable, etc).  These two pages may provide more details</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="common-pixhawk-camera-trigger-setup.html#common-pixhawk-camera-trigger-setup"><span class="std std-ref">DIY article for a Pixhawk using a relay based trigger</span></a></p></li>
+</ul>
+<section id="servo-control-connection-and-configuration">
+<h2>Servo control connection and configuration<a class="headerlink" href="#servo-control-connection-and-configuration" title="Link to this heading">¶</a></h2>
+<p>Connect one of the autopilot’s PWM output (aka servo outputs) to the camera or the camera control cable that accepts PWM input.
+As mentioned on the <a class="reference internal" href="common-servo.html#common-servo"><span class="std std-ref">servos wiki page</span></a> there are some autopilot specific limitations on which PWM outputs may be used:</p>
+<ul class="simple">
+<li><p>For autopilots with IOMCU (e.g. label outputs as MAIN OUT and AUX OUT), it is easiest to use AUX OUT 1 to 6.</p></li>
+<li><p>For autopilots without an IOMCU any output may be used</p></li>
+</ul>
+<p>Configure the autopilot by setting these parameters:</p>
+<ul class="simple">
+<li><p>Set <cite>SERVOx_FUNCTION</cite> = 10 (CameraTrigger) where “x” is the PWM output connected to the camera</p></li>
+<li><p>Set <a class="reference internal" href="parameters.html#cam1-type"><span class="std std-ref">CAM1_TYPE</span></a> = 1 (Servo) and reboot the autopilot</p></li>
+<li><p>Set <a class="reference internal" href="parameters.html#cam1-servo-on"><span class="std std-ref">CAM1_SERVO_ON</span></a> to the pwm value to output to trigger taking a picture (e.g. 1300)</p></li>
+<li><p>Set <a class="reference internal" href="parameters.html#cam1-servo-off"><span class="std std-ref">CAM1_SERVO_OFF</span></a> to the pwm value to output when <em>not</em> taking a picture (e.g. 1100)</p></li>
+<li><p>Set <a class="reference internal" href="parameters.html#cam1-duration"><span class="std std-ref">CAM1_DURATION</span></a> to the time (in seconds) that the pwm value should remain high (e.g 0.1)</p></li>
+</ul>
+</section>
+<section id="relay-control-connection-and-configuration">
+<h2>Relay control connection and configuration<a class="headerlink" href="#relay-control-connection-and-configuration" title="Link to this heading">¶</a></h2>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p><a class="reference internal" href="common-gpios.html#gpio-warning"><span class="std std-ref">This function is a GPIO and has limited current capabilities.</span></a></p>
+</div>
+<p>Connect one of the autopilot’s GPIO pins to the camera or the camera control cable that accepts high/low voltage input.  As mentioned on the <a class="reference internal" href="common-relay.html#common-relay"><span class="std std-ref">relay wiki page</span></a> the autopilot’s servo/motor outputs can normally be used but, in addition, some autopilots have dedicated pins purely for use as relays/GPIOs.</p>
+<p>Configure the autopilot by setting these parameters:</p>
+<ul class="simple">
+<li><p>If using 4.5 (or earlier) only the 1st relay can be used so set <code class="docutils literal notranslate"><span class="pre">RELAY_PIN</span></code> to the GPIO pin used</p></li>
+<li><p>If using 4.6 (or higher) any relay can be used.  Below are settings if the first relay is used.</p>
+<ul>
+<li><p>Set <a class="reference internal" href="parameters.html#relay1-function"><span class="std std-ref">RELAY1_FUNCTION</span></a> = 4 (Camera)</p></li>
+<li><p>Set <a class="reference internal" href="parameters.html#relay1-pin"><span class="std std-ref">RELAY1_PIN</span></a> to the GPIO pin used</p></li>
+</ul>
+</li>
+<li><p>Set <code class="docutils literal notranslate"><span class="pre">SERVOx_FUNCTION</span></code> = -1 (GPIO) where “x” is the servo output channel used.  This is not required in the rare case where an autopilot’s dedicated GPIO pins are used.</p></li>
+<li><p>Set <a class="reference internal" href="parameters.html#cam1-duration"><span class="std std-ref">CAM1_DURATION</span></a> to the time (in seconds) that the relay is held high</p></li>
+<li><p>Set <a class="reference internal" href="parameters.html#cam1-relay-on"><span class="std std-ref">CAM1_RELAY_ON</span></a> = 0 to swap the relay voltage.  E.g. GPIO output would now be normally high by default, and then low to trigger the camera shutter</p></li>
+</ul>
+</section>
+<section id="camera-shutter-feedback-logging">
+<span id="common-camera-shutter-with-servo-enhanced-camera-trigger-logging"></span><h2>Camera shutter feedback logging<a class="headerlink" href="#camera-shutter-feedback-logging" title="Link to this heading">¶</a></h2>
+<p>ArduPilot logs TRIG messages when it <em>triggers</em> the camera.  If the camera provides a GPIO output (e.g. camera flash hotshoe) then this can be used to also log CAM messages at the exact moment that pictures are taken.</p>
+<p>Connect the camera’s GPIO output  to one of the autopilot’s <a class="reference internal" href="common-gpios.html#common-gpios"><span class="std std-ref">GPIO pins</span></a> (e.g. AUX OUT).  As mentioned above there are restrictions on which pins may be used.</p>
+<p>Set the following parameters:</p>
+<ul class="simple">
+<li><p>Set <cite>SERVOx_FUNCTION</cite> = -1 (GPIO) where “x” is the servo output channel used.  This is not required in the rare case where the autopilot’s dedicated GPIO pins are useds</p></li>
+<li><p>Set <a class="reference internal" href="parameters.html#cam1-feedbak-pin"><span class="std std-ref">CAM1_FEEDBAK_PIN</span></a> to the pin number connected to the hotshoe</p></li>
+<li><p>Set <a class="reference internal" href="parameters.html#cam1-feedbak-pol"><span class="std std-ref">CAM1_FEEDBAK_POL</span></a> = 0 if the hotshoe voltage goes low when a picture is taken or 1 if the voltage goes high</p></li>
+</ul>
+<p>See <a class="reference internal" href="common-pixhawk-overview.html#common-pixhawk-overview-pixhawk-digital-outputs-and-inputs-virtual-pins-50-55"><span class="std std-ref">digital input pin</span></a> for more details.</p>
+<p>Consider using the <a class="reference external" href="https://www.seagulluav.com/product/seagull-sync2/">Seagulls SYNC2 Shoe Horn Adapter</a></p>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="common-pixhawk-camera-trigger-setup.html" class="btn btn-neutral float-left" title="DIY Camera Trigger using Relay" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="common-mount-targeting.html" class="btn btn-neutral float-right" title="Gimbal / Mount Controls" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+    Questions, issues, and suggestions about this page can be raised on the <a href="https://discuss.ardupilot.org">forums</a>. Issues and suggestions may be posted on the forums or the <a href="https://github.com/ArduPilot/ardupilot_wiki/issues/new?title=Camera Shutter Configuration&amp;body=[Camera Shutter Configuration](https://ardupilot.org/copter/docs/common-camera-shutter-with-servo.html)%20-%20Describe%20the%20issue/suggestion%20and%20improve%20the%20title.%20Please%20keep%20a%20link%20to%20the%20original%20article%20if%20relevant.&amp;labels=docs">Github Issue Tracker</a>.
+    <hr/>
+
+  <div role="contentinfo">
+    <p><a style="float:right;" rel="license" href="https://creativecommons.org/licenses/by-sa/3.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/3.0/88x31.png" /></a>&#169; Copyright 2024, ArduPilot Dev Team.</p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

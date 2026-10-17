@@ -1,0 +1,393 @@
+{
+  "aggregates": {
+    "cells_by_state": {
+      "null": 18,
+      "sourced": 18
+    },
+    "coverage_pct": null,
+    "n_entities": 18,
+    "rollup": {},
+    "rollup_field": null,
+    "universe_estimate": null
+  },
+  "registry": {
+    "Exposure synchronization": {
+      "entity_type": null,
+      "fields": {
+        "demoApplicability": {
+          "state": "null",
+          "value": null
+        },
+        "finding": {
+          "claims": [
+            {
+              "extraction": "normalized",
+              "source": "dji-faq",
+              "tier": "A",
+              "value": "P1 đồng bộ camera/gimbal/flightcontrol/RTK và bù vị trí/orientation."
+            }
+          ],
+          "state": "sourced",
+          "value": "P1 đồng bộ camera/gimbal/flightcontrol/RTK và bù vị trí/orientation."
+        }
+      }
+    },
+    "Focal length policy": {
+      "entity_type": null,
+      "fields": {
+        "demoApplicability": {
+          "state": "null",
+          "value": null
+        },
+        "finding": {
+          "claims": [
+            {
+              "extraction": "normalized",
+              "source": "agisoft-capture",
+              "tier": "A",
+              "value": "Agisoft ưu tiên lens fixed; zoomlens cần giữ tiêu cự và nhóm calibration phù hợp."
+            }
+          ],
+          "state": "sourced",
+          "value": "Agisoft ưu tiên lens fixed; zoomlens cần giữ tiêu cự và nhóm calibration phù hợp."
+        }
+      }
+    },
+    "Focus distinct from focal length": {
+      "entity_type": null,
+      "fields": {
+        "demoApplicability": {
+          "state": "null",
+          "value": null
+        },
+        "finding": {
+          "claims": [
+            {
+              "extraction": "normalized",
+              "source": "dji-faq",
+              "tier": "A",
+              "value": "P1 hỗ trợ autofocus waypoint đầu hoặc calibrated infinity trongRoute; fixed lens không cấm lấy nét."
+            }
+          ],
+          "state": "sourced",
+          "value": "P1 hỗ trợ autofocus waypoint đầu hoặc calibrated infinity trongRoute; fixed lens không cấm lấy nét."
+        }
+      }
+    },
+    "ILX LR1 exposure port": {
+      "entity_type": null,
+      "fields": {
+        "demoApplicability": {
+          "state": "null",
+          "value": null
+        },
+        "finding": {
+          "claims": [
+            {
+              "extraction": "normalized",
+              "source": "sony-terminal",
+              "tier": "A",
+              "value": "ILX-LR1 có EXPOSUREoutput cùngFOCUS/TRIGGER; chưa biết61T đã nối/ghi tín hiệu này."
+            }
+          ],
+          "state": "sourced",
+          "value": "ILX-LR1 có EXPOSUREoutput cùngFOCUS/TRIGGER; chưa biết61T đã nối/ghi tín hiệu này."
+        }
+      }
+    },
+    "ILX LR1 shutter selection": {
+      "entity_type": null,
+      "fields": {
+        "demoApplicability": {
+          "state": "null",
+          "value": null
+        },
+        "finding": {
+          "claims": [
+            {
+              "extraction": "normalized",
+              "source": "sony-shutter",
+              "tier": "A",
+              "value": "ILX-LR1 cho chọn shutter cơ/điện tử; không suy ra shutter cơ này giống globalleaf P1."
+            }
+          ],
+          "state": "sourced",
+          "value": "ILX-LR1 cho chọn shutter cơ/điện tử; không suy ra shutter cơ này giống globalleaf P1."
+        }
+      }
+    },
+    "Image capture quality": {
+      "entity_type": null,
+      "fields": {
+        "demoApplicability": {
+          "state": "null",
+          "value": null
+        },
+        "finding": {
+          "claims": [
+            {
+              "extraction": "normalized",
+              "source": "agisoft-capture",
+              "tier": "A",
+              "value": "Phơi sáng cần chống nhòe; ảnh gốc và calibration quan trọng."
+            }
+          ],
+          "state": "sourced",
+          "value": "Phơi sáng cần chống nhòe; ảnh gốc và calibration quan trọng."
+        }
+      }
+    },
+    "Independent accuracy checks": {
+      "entity_type": null,
+      "fields": {
+        "demoApplicability": {
+          "state": "null",
+          "value": null
+        },
+        "finding": {
+          "claims": [
+            {
+              "extraction": "normalized",
+              "source": "pix4d-checkpoints",
+              "tier": "A",
+              "value": "Checkpoint dùng đánh giá, tách khỏiGCP dùng hiệu chỉnh."
+            }
+          ],
+          "state": "sourced",
+          "value": "Checkpoint dùng đánh giá, tách khỏiGCP dùng hiệu chỉnh."
+        }
+      }
+    },
+    "LP360 RTK scope": {
+      "entity_type": null,
+      "fields": {
+        "demoApplicability": {
+          "state": "null",
+          "value": null
+        },
+        "finding": {
+          "claims": [
+            {
+              "extraction": "normalized",
+              "source": "geocue-rtk-scope",
+              "tier": "A",
+              "value": "LP360 có workflowguestRTK; không mở rộng giới hạnTrueView641 thành mọiLP360 không hỗ trợRTK."
+            }
+          ],
+          "state": "sourced",
+          "value": "LP360 có workflowguestRTK; không mở rộng giới hạnTrueView641 thành mọiLP360 không hỗ trợRTK."
+        }
+      }
+    },
+    "Mapping on stabilized gimbal": {
+      "entity_type": null,
+      "fields": {
+        "demoApplicability": {
+          "state": "null",
+          "value": null
+        },
+        "finding": {
+          "claims": [
+            {
+              "extraction": "normalized",
+              "source": "dji-p1",
+              "tier": "A",
+              "value": "P1 photogrammetry dùng gimbal3trục; camera gắn cứng không phải yêu cầu chung."
+            }
+          ],
+          "state": "sourced",
+          "value": "P1 photogrammetry dùng gimbal3trục; camera gắn cứng không phải yêu cầu chung."
+        }
+      }
+    },
+    "Overlap general planning": {
+      "entity_type": null,
+      "fields": {
+        "demoApplicability": {
+          "state": "null",
+          "value": null
+        },
+        "finding": {
+          "claims": [
+            {
+              "extraction": "normalized",
+              "source": "pix4d-plan",
+              "tier": "A",
+              "value": "Pix4D khuyến nghị chung75%dọc/60%ngang; không phải chuẩn nghiệm thu mọi địa hình."
+            }
+          ],
+          "state": "sourced",
+          "value": "Pix4D khuyến nghị chung75%dọc/60%ngang; không phải chuẩn nghiệm thu mọi địa hình."
+        }
+      }
+    },
+    "Photogrammetry deliverables": {
+      "entity_type": null,
+      "fields": {
+        "demoApplicability": {
+          "state": "null",
+          "value": null
+        },
+        "finding": {
+          "claims": [
+            {
+              "extraction": "normalized",
+              "source": "odm-outputs",
+              "tier": "A",
+              "value": "ODM có orthophotoGeoTIFF vàpointcloud/DSM/DTM theo cấu hình; chưa tích hợpAERIS."
+            }
+          ],
+          "state": "sourced",
+          "value": "ODM có orthophotoGeoTIFF vàpointcloud/DSM/DTM theo cấu hình; chưa tích hợpAERIS."
+        }
+      }
+    },
+    "Rolling readout": {
+      "entity_type": null,
+      "fields": {
+        "demoApplicability": {
+          "state": "null",
+          "value": null
+        },
+        "finding": {
+          "claims": [
+            {
+              "extraction": "normalized",
+              "source": "pix4d-rolling",
+              "tier": "A",
+              "value": "Rollingreadout có thể gây biến dạng khi chuyển động; khác với blur do phơi sáng."
+            }
+          ],
+          "state": "sourced",
+          "value": "Rollingreadout có thể gây biến dạng khi chuyển động; khác với blur do phơi sáng."
+        }
+      }
+    },
+    "Terrain changes overlap": {
+      "entity_type": null,
+      "fields": {
+        "demoApplicability": {
+          "state": "null",
+          "value": null
+        },
+        "finding": {
+          "claims": [
+            {
+              "extraction": "normalized",
+              "source": "qgc-survey",
+              "tier": "A",
+              "value": "Địa hình khácHome làm overlap thực khác tính phẳng; terrainfollowing cần dữ liệu phù hợp."
+            }
+          ],
+          "state": "sourced",
+          "value": "Địa hình khácHome làm overlap thực khác tính phẳng; terrainfollowing cần dữ liệu phù hợp."
+        }
+      }
+    },
+    "Trigger versus exposure feedback": {
+      "entity_type": null,
+      "fields": {
+        "demoApplicability": {
+          "state": "null",
+          "value": null
+        },
+        "finding": {
+          "claims": [
+            {
+              "extraction": "normalized",
+              "source": "ap-shutter-canonical",
+              "tier": "A",
+              "value": "ArduPilot phân biệt trigger vàGPIOfeedback có thể ghiCAM tại thời điểm chụp; phải kiểm đấu nối/firmware."
+            }
+          ],
+          "state": "sourced",
+          "value": "ArduPilot phân biệt trigger vàGPIOfeedback có thể ghiCAM tại thời điểm chụp; phải kiểm đấu nối/firmware."
+        }
+      }
+    },
+    "TrueView641 PPK workflow": {
+      "entity_type": null,
+      "fields": {
+        "demoApplicability": {
+          "state": "null",
+          "value": null
+        },
+        "finding": {
+          "claims": [
+            {
+              "extraction": "normalized",
+              "source": "geocue641-guide",
+              "tier": "A",
+              "value": "TrueView641 ghiGNSSraw để hiệu chỉnh hậu kỳLP360; cần chọnbaseworkflow trước thu thập."
+            }
+          ],
+          "state": "sourced",
+          "value": "TrueView641 ghiGNSSraw để hiệu chỉnh hậu kỳLP360; cần chọnbaseworkflow trước thu thập."
+        }
+      }
+    },
+    "TrueView641 alignment workflow": {
+      "entity_type": null,
+      "fields": {
+        "demoApplicability": {
+          "state": "null",
+          "value": null
+        },
+        "finding": {
+          "claims": [
+            {
+              "extraction": "normalized",
+              "source": "geocue641-guide",
+              "tier": "A",
+              "value": "TrueView641 yêu cầu headingalignment trước/sau nhiệm vụ mỗi chuyến; demo chưa xác nhận."
+            }
+          ],
+          "state": "sourced",
+          "value": "TrueView641 yêu cầu headingalignment trước/sau nhiệm vụ mỗi chuyến; demo chưa xác nhận."
+        }
+      }
+    },
+    "TrueView641 data flush": {
+      "entity_type": null,
+      "fields": {
+        "demoApplicability": {
+          "state": "null",
+          "value": null
+        },
+        "finding": {
+          "claims": [
+            {
+              "extraction": "normalized",
+              "source": "geocue641-guide",
+              "tier": "A",
+              "value": "Cần hoàn tất ghi/chuyển dữ liệu rồi mới tắtpayload; chưa xác nhận demo."
+            }
+          ],
+          "state": "sourced",
+          "value": "Cần hoàn tất ghi/chuyển dữ liệu rồi mới tắtpayload; chưa xác nhận demo."
+        }
+      }
+    },
+    "Variable angle acquisition": {
+      "entity_type": null,
+      "fields": {
+        "demoApplicability": {
+          "state": "null",
+          "value": null
+        },
+        "finding": {
+          "claims": [
+            {
+              "extraction": "normalized",
+              "source": "dji-faq",
+              "tier": "A",
+              "value": "P1 SmartOblique dùng khoảng tilt riêng; mapping3D không luôn khóa nadir."
+            }
+          ],
+          "state": "sourced",
+          "value": "P1 SmartOblique dùng khoảng tilt riêng; mapping3D không luôn khóa nadir."
+        }
+      }
+    }
+  }
+}
