@@ -58,5 +58,14 @@ runtime/test-executions/
 *.qcow2
 *.img
 
+# Generated staging and engineering archives stay on the evidence host.
+# Do not delete these paths: pinned runs may still reference them.
+**/.stage/
+**/.pytest_cache/
+**/.mypy_cache/
+/delivery/**/*.zip
+/delivery/**/*.tar.gz
+/planning/**/*.log
+
 # Retained web capture contains a credential-like signed download reference.
 /research/mapping-camera-fixed-20261015/snapshots/agisoft-capture.html

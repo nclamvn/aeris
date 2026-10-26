@@ -1,0 +1,2148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="csrf-token" content="ngEopNYBtY9UfNyteY5Fd1fBMAWJvvZV4Y8ZAw8q">
+
+    
+    <script>
+    (function () {
+        var KEY = 'gremsy-com-theme', root = document.documentElement;
+        function apply(m) { root.classList.toggle('dark', m === 'dark'); root.style.colorScheme = m; }
+        // Solar sunrise/sunset (NOAA) - self-contained, không xin quyền.
+        function solarMode(d, lat, lng) {
+            var rad = Math.PI / 180, start = Date.UTC(d.getUTCFullYear(), 0, 0);
+            var N = Math.floor((Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()) - start) / 864e5);
+            var g = (2 * Math.PI / 365) * (N - 1 + (d.getUTCHours() - 12) / 24);
+            var eq = 229.18 * (0.000075 + 0.001868 * Math.cos(g) - 0.032077 * Math.sin(g) - 0.014615 * Math.cos(2 * g) - 0.040849 * Math.sin(2 * g));
+            var decl = 0.006918 - 0.399912 * Math.cos(g) + 0.070257 * Math.sin(g) - 0.006758 * Math.cos(2 * g) + 0.000907 * Math.sin(2 * g) - 0.002697 * Math.cos(3 * g) + 0.00148 * Math.sin(3 * g);
+            var cosH = (Math.cos(90.833 * rad) - Math.sin(lat * rad) * Math.sin(decl)) / (Math.cos(lat * rad) * Math.cos(decl));
+            if (cosH > 1) return 'dark';   // polar night
+            if (cosH < -1) return 'light'; // polar day
+            var ha = Math.acos(cosH) / rad, sr = 720 - 4 * (lng + ha) - eq, ss = 720 - 4 * (lng - ha) - eq;
+            var now = d.getUTCHours() * 60 + d.getUTCMinutes() + d.getUTCSeconds() / 60;
+            return (now > sr && now < ss) ? 'light' : 'dark';
+        }
+        // Kinh độ chính xác từ UTC offset; vĩ độ xấp xỉ từ timezone (fallback lat 30°).
+        var TZ = {
+            'Asia/Ho_Chi_Minh': [10.8, 106.7], 'Asia/Bangkok': [13.7, 100.5], 'Asia/Singapore': [1.3, 103.8],
+            'Asia/Tokyo': [35.7, 139.7], 'Asia/Shanghai': [31.2, 121.5], 'Asia/Kolkata': [19.1, 72.9], 'Asia/Dubai': [25.2, 55.3],
+            'Europe/London': [51.5, -0.1], 'Europe/Paris': [48.9, 2.4], 'Europe/Berlin': [52.5, 13.4], 'Europe/Moscow': [55.8, 37.6],
+            'America/New_York': [40.7, -74.0], 'America/Chicago': [41.9, -87.6], 'America/Denver': [39.7, -105.0],
+            'America/Los_Angeles': [34.1, -118.2], 'America/Sao_Paulo': [-23.5, -46.6], 'Australia/Sydney': [-33.9, 151.2], 'Africa/Johannesburg': [-26.2, 28.0]
+        };
+        function coords() { try { var tz = Intl.DateTimeFormat().resolvedOptions().timeZone; if (TZ[tz]) return TZ[tz]; } catch (e) {} return [30, -new Date().getTimezoneOffset() / 4]; }
+        function autoMode() {
+            var mm = window.matchMedia;
+            if (mm && mm('(prefers-color-scheme: dark)').matches) return 'dark';   // OS ưu tiên hơn solar
+            if (mm && mm('(prefers-color-scheme: light)').matches) return 'light';
+            var c = coords(); return solarMode(new Date(), c[0], c[1]);            // OS no-preference -> solar
+        }
+        function saved() { try { var s = localStorage.getItem(KEY); return (s === 'light' || s === 'dark') ? s : null; } catch (e) { return null; } }
+        function resolve() { return saved() || 'dark'; }
+        apply(resolve());
+        window.__gremsyTheme = { KEY: KEY, apply: apply, resolve: resolve, autoMode: autoMode, saved: saved };
+
+        // Live watcher: re-resolve CHỈ khi đang auto (chưa lưu lựa chọn tay).
+        function refresh() { if (!saved()) apply(autoMode()); }
+        window.__gremsyThemeRefresh = refresh;
+        var mq = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)');
+        if (mq) { mq.addEventListener ? mq.addEventListener('change', refresh) : mq.addListener(refresh); }
+        setInterval(refresh, 60000);
+        document.addEventListener('visibilitychange', function () { if (!document.hidden) refresh(); });
+        window.addEventListener('focus', refresh);
+    })();
+    </script>
+
+    
+    <meta name="google-site-verification" content="YQVsqMBpu0l8d4diYKBCGss8XeLPdJRJKby_R00AKvw" />
+<meta name="facebook-domain-verification" content="n5xbl9mprcifrjg8mr4mtbwao79ho8" />
+
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KL3DMLR');</script>
+
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FYY07975JD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FYY07975JD');
+  gtag('config', 'AW-979932262');
+</script>
+
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '643533196205512');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=643533196205512&ev=PageView&noscript=1" /></noscript>
+
+
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "8gq9hkibia");
+</script>
+
+        <title>Pixy LR - Gremsy Light Gimbal</title>
+
+    
+    <meta name="description" content="Designed for the Sony ILX-LR1, Pixy LR provides professionals with a specialized payload for high-quality imaging and seamless aerial operat">
+<link rel="canonical" href="https://gremsy.com/products/pixy-lr">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+
+<meta property="og:site_name" content="Gremsy">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pixy LR - Gremsy Light Gimbal">
+<meta property="og:description" content="Designed for the Sony ILX-LR1, Pixy LR provides professionals with a specialized payload for high-quality imaging and seamless aerial operat">
+<meta property="og:url" content="https://gremsy.com/products/pixy-lr">
+<meta property="og:image" content="https://gremsy.com/storage/storage/products/cards/01KZAYGA2C92KQFQ5QSDJV73DF.png">
+<meta property="og:image:alt" content="Pixy LR - Gremsy Light Gimbal">
+<meta property="og:locale" content="en_US">
+
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pixy LR - Gremsy Light Gimbal">
+<meta name="twitter:description" content="Designed for the Sony ILX-LR1, Pixy LR provides professionals with a specialized payload for high-quality imaging and seamless aerial operat">
+<meta name="twitter:image" content="https://gremsy.com/storage/storage/products/cards/01KZAYGA2C92KQFQ5QSDJV73DF.png">
+<meta name="twitter:site" content="@GremsyOfficial">
+<meta name="twitter:creator" content="@GremsyOfficial">
+
+    
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://gremsy.com/#organization","name":"Gremsy","legalName":"Gremsy JSC","url":"https://gremsy.com","logo":"https://gremsy.com/assets/shared/images/gremsy-primacy-logo-blue.png","foundingDate":"2011","sameAs":["https://www.facebook.com/Gremsy/","https://www.youtube.com/@gremsy","https://www.linkedin.com/company/gremsy/","https://www.instagram.com/gremsytech/"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://gremsy.com/#website","name":"Gremsy","url":"https://gremsy.com","inLanguage":"en","publisher":{"@id":"https://gremsy.com/#organization"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Pixy LR","description":"Designed for the Sony ILX-LR1, Pixy LR provides professionals with a specialized payload for high-quality imaging and seamless aerial operat","image":"/storage/products/cards/01KZAYGA2C92KQFQ5QSDJV73DF.png","category":"Light Gimbal","url":"https://gremsy.com/products/pixy-lr","brand":{"@type":"Brand","name":"Gremsy"},"manufacturer":{"@id":"https://gremsy.com/#organization"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Products","item":"https://gremsy.com/products"},{"@type":"ListItem","position":2,"name":"Pixy LR","item":"https://gremsy.com/products/pixy-lr"}]}</script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    
+    <style>
+        @font-face {
+            font-family: 'Speedy';
+            src: url('/fonts/speedy/Speedy-Regular.woff2') format('woff2'),
+                 url('/fonts/speedy/Speedy-Regular.woff') format('woff');
+            font-weight: 400 900;
+            font-style: normal;
+            font-display: swap;
+        }
+    </style>
+
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <link rel="icon" href="https://gremsy.com/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="192x192" href="https://gremsy.com/assets/shared/images/favicon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://gremsy.com/assets/shared/images/favicon-32x32.png">
+    <link rel="apple-touch-icon" href="https://gremsy.com/assets/shared/images/apple-touch-icon.png">
+
+    
+        <link rel="preload" as="style" href="https://gremsy.com/build/assets/site-com-LC_3Kqyg.css" /><link rel="modulepreload" as="script" href="https://gremsy.com/build/assets/app-DYOtb3AG.js" /><link rel="modulepreload" as="script" href="https://gremsy.com/build/assets/module.esm-CcphsccA.js" /><link rel="stylesheet" href="https://gremsy.com/build/assets/site-com-LC_3Kqyg.css" data-navigate-track="reload" /><script type="module" src="https://gremsy.com/build/assets/app-DYOtb3AG.js" data-navigate-track="reload"></script>        
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@300;400;600;700;800&family=Poppins:wght@300;400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap">
+    
+    <link rel="stylesheet" href="https://gremsy.com/assets/com/onepages/_shared/fonts/speedy/stylesheet.css">
+    <link rel="stylesheet" href="https://gremsy.com/assets/com/onepages/_shared/fonts/blackpast/stylesheet.css">
+    <link rel="stylesheet" href="https://gremsy.com/assets/com/onepages/_shared/vendor/swiper.min.css">
+    <link rel="stylesheet" href="https://gremsy.com/assets/com/onepages/_shared/vendor/jquery.fancybox.css">
+    <link rel="stylesheet" href="https://gremsy.com/assets/com/onepages/_shared/legacy-grid.css">
+    
+    </head>
+<body class="bg-bg text-body font-sans antialiased selection:bg-primary selection:text-white">
+    
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KL3DMLR"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+    
+    
+    <header
+    x-data="{ open: false, scrolled: false, panel: false }"
+    x-init="window.addEventListener('scroll', () => scrolled = window.scrollY > 20)"
+    class="site-header fixed top-0 inset-x-0 z-50 transition-all duration-500"
+    :class="scrolled ? 'bg-bg/90 backdrop-blur-md shadow-lg shadow-black/30 is-scrolled' : 'bg-transparent'"
+>
+    <div class="container max-w-[1600px] mx-auto px-6 lg:px-12">
+        <div class="relative flex items-center justify-between h-20">
+
+            
+            <div class="flex items-center gap-3 shrink-0">
+                
+                <a href="https://gremsy.com" class="flex items-center" aria-label="Gremsy - Home">
+                    <img src="https://gremsy.com/assets/shared/images/gremsy-primacy-logo-blue.png" alt="Gremsy"
+                         class="h-11 w-auto select-none" width="223" height="70">
+                </a>
+            </div>
+
+            
+            <nav class="hidden lg:flex items-center gap-1 absolute left-1/2 -translate-x-1/2 font-outfit uppercase tracking-widest text-[11px] font-bold">
+                
+                <div class="relative" x-data="{ mega: false, timer: null }" @keydown.escape.window="mega = false" @mouseenter="clearTimeout(timer); mega = true" @mouseleave="timer = setTimeout(() => mega = false, 150)">
+                    <a href="https://gremsy.com/products"
+                            class="inline-flex items-center gap-1.5 px-4 py-2 uppercase rounded-full transition-colors bg-chip text-primary"
+                            :class="mega && '!bg-chip !text-primary'">
+                        PRODUCTS
+                        <i class="ph-bold ph-caret-down text-[9px] transition-transform" :class="mega && 'rotate-180'"></i>
+                    </a>
+
+                    
+                    <template x-teleport="body"><div>
+                    
+                    <div x-show="mega" x-cloak
+                         x-transition:enter="transition-opacity ease-out duration-200" x-transition:enter-start="opacity-0" x-transition:enter-end="opacity-100"
+                         x-transition:leave="transition-opacity ease-in duration-150" x-transition:leave-start="opacity-100" x-transition:leave-end="opacity-0"
+                         @click="mega = false" class="fixed inset-x-0 bottom-0 top-20 bg-black/40 backdrop-blur-sm z-40"></div>
+
+                    
+                    <div x-show="mega" x-cloak
+                         @mouseenter="clearTimeout(timer); mega = true" @mouseleave="timer = setTimeout(() => mega = false, 150)"
+                         x-transition:enter="transition ease-out duration-250" x-transition:enter-start="opacity-0 -translate-y-3" x-transition:enter-end="opacity-100 translate-y-0"
+                         x-transition:leave="transition ease-in duration-150" x-transition:leave-start="opacity-100 translate-y-0" x-transition:leave-end="opacity-0 -translate-y-3"
+                         class="fixed inset-x-0 top-[4.75rem] z-50 normal-case">
+                        <div class="bg-bg shadow-2xl shadow-black/50 rounded-b-3xl overflow-hidden">
+                            <div class="container max-w-[1600px] mx-auto px-6 lg:px-12 py-10 lg:py-12">
+                                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
+
+                                    
+                                    <div class="lg:col-span-7 flex flex-col">
+                                        
+                                        <div class="flex items-center gap-2.5 mb-5">
+                                            <span class="h-4 w-[3px] rounded-full bg-primary"></span>
+                                            <span class="text-primary font-bold tracking-[0.2em] text-xs uppercase data-mono">Payloads</span>
+                                            <span class="inline-flex items-center rounded-md bg-primary/10 text-primary text-[9px] font-bold uppercase tracking-[0.15em] data-mono px-2 py-0.5">Flagship</span>
+                                        </div>
+                                        
+                                        <a href="https://gremsy.com/products/kestrel" @click="mega=false" class="group relative block rounded-2xl overflow-hidden flex-1 min-h-[15rem] lg:min-h-[17rem] mb-6">
+                                            <img src="https://gremsy.com/assets/com/images/kestrel_studio_hero.jpg?v=2" alt="Gremsy Kestrel EO/IR" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700">
+                                            <div class="absolute inset-0 bg-gradient-to-t from-gremsy-dark via-gremsy-dark/40 to-transparent"></div>
+                                            <span class="absolute top-4 left-4 inline-flex items-center gap-1.5 rounded-md bg-primary px-2.5 py-1 text-gremsy-dark text-[9px] font-bold uppercase tracking-widest data-mono">
+                                                <i class="ph-fill ph-star text-[11px]"></i> Flagship
+                                            </span>
+                                            <div class="absolute inset-x-0 bottom-0 p-6">
+                                                <span class="text-primary text-[9px] font-bold uppercase tracking-widest data-mono">Ultra compact EO/IR payload</span>
+                                                <h3 class="mt-1 font-display text-2xl lg:text-3xl text-white uppercase tracking-tight leading-none">Kestrel</h3>
+                                                <span class="mt-3 inline-flex items-center gap-1.5 text-white text-[10px] font-bold font-outfit uppercase tracking-widest">Discover <i class="ph-bold ph-arrow-right group-hover:translate-x-1 transition-transform"></i></span>
+                                            </div>
+                                        </a>
+                                        
+                                        <div class="grid grid-cols-3 gap-x-6 gap-y-6">
+                                                                                            <div>
+                                                    <div class="flex items-center gap-1.5 mb-3">
+                                                        <span class="size-1.5 rounded-full bg-primary shrink-0"></span>
+                                                        <span class="text-fg font-display text-sm uppercase tracking-tight">Zoom</span>
+                                                    </div>
+                                                    <ul class="space-y-2.5">
+                                                                                                                    <li><a href="https://gremsy.com/products/zio" @click="mega=false" class="text-body text-[15px] font-medium hover:text-primary transition-colors">ZIO</a></li>
+                                                                                                            </ul>
+                                                </div>
+                                                                                            <div>
+                                                    <div class="flex items-center gap-1.5 mb-3">
+                                                        <span class="size-1.5 rounded-full bg-primary shrink-0"></span>
+                                                        <span class="text-fg font-display text-sm uppercase tracking-tight">Dual Use</span>
+                                                    </div>
+                                                    <ul class="space-y-2.5">
+                                                                                                                    <li><a href="https://gremsy.com/products/vio" @click="mega=false" class="text-body text-[15px] font-medium hover:text-primary transition-colors">VIO</a></li>
+                                                                                                                    <li><a href="https://gremsy.com/products/orus-l" @click="mega=false" class="text-body text-[15px] font-medium hover:text-primary transition-colors">ORUS L</a></li>
+                                                                                                                    <li><a href="https://gremsy.com/products/lynx" @click="mega=false" class="text-body text-[15px] font-medium hover:text-primary transition-colors">LYNX</a></li>
+                                                                                                            </ul>
+                                                </div>
+                                                                                            <div>
+                                                    <div class="flex items-center gap-1.5 mb-3">
+                                                        <span class="size-1.5 rounded-full bg-primary shrink-0"></span>
+                                                        <span class="text-fg font-display text-sm uppercase tracking-tight">ISR Missions</span>
+                                                    </div>
+                                                    <ul class="space-y-2.5">
+                                                                                                                    <li><a href="https://gremsy.com/products/kestrel" @click="mega=false" class="text-body text-[15px] font-medium hover:text-primary transition-colors">KESTREL</a></li>
+                                                                                                                    <li><a href="https://gremsy.com/products" @click="mega=false" class="text-body text-[15px] font-medium hover:text-primary transition-colors">N1 (Coming soon)</a></li>
+                                                                                                                    <li><a href="https://gremsy.com/products" @click="mega=false" class="text-body text-[15px] font-medium hover:text-primary transition-colors">N2 (Coming soon)</a></li>
+                                                                                                            </ul>
+                                                </div>
+                                                                                    </div>
+                                        <a href="https://gremsy.com/products" @click="mega=false" class="mt-6 inline-flex items-center gap-1.5 text-faint text-[10px] uppercase tracking-widest data-mono font-bold hover:text-primary transition-colors">All payloads <i class="ph-bold ph-arrow-right"></i></a>
+                                    </div>
+
+                                    
+                                    <div class="lg:col-span-5 flex flex-col">
+                                        <div class="flex items-center justify-between mb-5">
+                                            <div class="flex items-center gap-2.5">
+                                                <span class="h-4 w-[3px] rounded-full bg-muted/40"></span>
+                                                <span class="text-muted font-bold tracking-[0.2em] text-[10px] uppercase data-mono">Gimbals</span>
+                                            </div>
+                                            <a href="https://gremsy.com/products" @click="mega=false" class="inline-flex items-center gap-1.5 text-faint text-[10px] uppercase tracking-widest data-mono font-bold hover:text-primary transition-colors">View all <i class="ph-bold ph-arrow-right"></i></a>
+                                        </div>
+                                        
+                                        <a href="https://gremsy.com/products" @click="mega=false" class="group relative block rounded-xl overflow-hidden flex-1 min-h-[6rem] lg:min-h-[7rem] mb-7">
+                                            <img src="https://gremsy.com/assets/com/images/applications/public.jpg" alt="Gremsy gimbals" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                            <div class="absolute inset-0 bg-gradient-to-r from-gremsy-dark via-gremsy-dark/45 to-transparent"></div>
+                                            <div class="relative h-full flex flex-col justify-center px-7">
+                                                <span class="text-white/60 text-[9px] font-bold uppercase tracking-widest data-mono mb-1">Aerial Gimbals</span>
+                                                <span class="font-display text-lg text-white uppercase tracking-tight leading-none">Stabilization for every platform</span>
+                                                <span class="mt-2 inline-flex items-center gap-1.5 text-white/90 text-[10px] font-bold font-outfit uppercase tracking-widest">Explore <i class="ph-bold ph-arrow-right"></i></span>
+                                            </div>
+                                        </a>
+                                        
+                                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-x-6 gap-y-7">
+                                                                                            <div>
+                                                    <div class="text-fg font-display text-sm uppercase tracking-tight mb-3">Tiny</div>
+                                                    <ul class="space-y-2.5">
+                                                                                                                    <li><a href="https://gremsy.com/products/g-hadron" @click="mega=false" class="text-body text-sm hover:text-primary transition-colors">G-Hadron</a></li>
+                                                                                                            </ul>
+                                                </div>
+                                                                                            <div>
+                                                    <div class="text-fg font-display text-sm uppercase tracking-tight mb-3">Light</div>
+                                                    <ul class="space-y-2.5">
+                                                                                                                    <li><a href="https://gremsy.com/products/pixy-mr" @click="mega=false" class="text-body text-sm hover:text-primary transition-colors">Pixy MR</a></li>
+                                                                                                                    <li><a href="https://gremsy.com/products/pixy-lr" @click="mega=false" class="text-body text-sm hover:text-primary transition-colors">Pixy LR</a></li>
+                                                                                                                    <li><a href="https://gremsy.com/products/pixy-lr-s-port" @click="mega=false" class="text-body text-sm hover:text-primary transition-colors">Pixy LR S-Port</a></li>
+                                                                                                                    <li><a href="https://gremsy.com/products/pixy-lr-s-port-v2" @click="mega=false" class="text-body text-sm hover:text-primary transition-colors">Pixy LR S-Port V2</a></li>
+                                                                                                                    <li><a href="https://gremsy.com/products/pixy-u" @click="mega=false" class="text-body text-sm hover:text-primary transition-colors">Pixy U</a></li>
+                                                                                                                    <li><a href="https://gremsy.com/products/mio" @click="mega=false" class="text-body text-sm hover:text-primary transition-colors">Mio</a></li>
+                                                                                                            </ul>
+                                                </div>
+                                                                                            <div>
+                                                    <div class="text-fg font-display text-sm uppercase tracking-tight mb-3">Mid-size</div>
+                                                    <ul class="space-y-2.5">
+                                                                                                                    <li><a href="https://gremsy.com/products/gremsy-t3v3" @click="mega=false" class="text-body text-sm hover:text-primary transition-colors">Gremsy T3V3</a></li>
+                                                                                                                    <li><a href="https://gremsy.com/products/gremsy-t7" @click="mega=false" class="text-body text-sm hover:text-primary transition-colors">Gremsy T7</a></li>
+                                                                                                            </ul>
+                                                </div>
+                                                                                            <div>
+                                                    <div class="text-fg font-display text-sm uppercase tracking-tight mb-3">Heavy</div>
+                                                    <ul class="space-y-2.5">
+                                                                                                                    <li><a href="https://gremsy.com/products/aevo-gimbal" @click="mega=false" class="text-body text-sm hover:text-primary transition-colors">AEVO</a></li>
+                                                                                                            </ul>
+                                                </div>
+                                                                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div></template>
+                </div>
+
+                
+                                    <a href="https://gremsy.com/applications"
+                       class="px-4 py-2 rounded-full transition-colors text-[var(--hdr-fg)] hover:text-primary">Applications</a>
+                                    <a href="https://gremsy.com/distributors"
+                       class="px-4 py-2 rounded-full transition-colors text-[var(--hdr-fg)] hover:text-primary">Distributors</a>
+                                    <a href="https://gremsy.com/news"
+                       class="px-4 py-2 rounded-full transition-colors text-[var(--hdr-fg)] hover:text-primary">News</a>
+                                    <a href="https://gremsy.com/contact"
+                       class="px-4 py-2 rounded-full transition-colors text-[var(--hdr-fg)] hover:text-primary">Contact</a>
+                            </nav>
+
+            
+            <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+                
+                
+                <button type="button"
+                    x-data="{
+                        mode: (() => { try { return localStorage.getItem('gremsy-com-theme') || 'dark'; } catch (e) { return 'dark'; } })(),
+                        cycle() {
+                            this.mode = this.mode === 'dark' ? 'light' : 'dark';
+                            try {
+                                localStorage.setItem('gremsy-com-theme', this.mode);
+                            } catch (e) {}
+                            window.__gremsyTheme && window.__gremsyTheme.apply(this.mode);
+                        }
+                    }"
+                    @click="cycle()"
+                    class="size-11 rounded-lg flex items-center justify-center text-[var(--hdr-strong)] hover:bg-chip transition-colors"
+                    :aria-label="'Theme: ' + mode + ' (activate to change)'"
+                    :title="'Theme: ' + mode">
+                    <i class="ph-bold text-xl" :class="mode === 'light' ? 'ph-sun' : 'ph-moon'" aria-hidden="true"></i>
+                </button>
+
+                
+                <button type="button" @click="$dispatch('open-sales-request')"
+                   data-track="CTA:TalkToSales" data-track-label="header"
+                   class="hidden sm:inline-flex items-center gap-2 rounded-full px-6 py-2.5 font-outfit uppercase tracking-widest text-[11px] font-bold text-white bg-primary hover:brightness-110 transition-all duration-300 active:scale-95">
+                    Get in Touch
+                </button>
+
+                <button @click="open = !open" class="lg:hidden size-11 rounded-lg flex items-center justify-center text-[var(--hdr-strong)] hover:bg-chip transition-colors" aria-label="Menu">
+                    <i class="ph-bold text-2xl" :class="open ? 'ph-x' : 'ph-list'"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    
+    <div x-show="open" x-cloak x-transition
+         class="lg:hidden bg-bg shadow-2xl shadow-black/40">
+        <nav class="container max-w-[1600px] mx-auto px-6 py-6 flex flex-col gap-1 font-outfit uppercase tracking-widest text-xs font-bold text-body">
+                            <a href="https://gremsy.com/products" @click="open = false"
+                   class="py-3 px-4 rounded-lg hover:text-primary transition-colors bg-chip text-primary">Products</a>
+                            <a href="https://gremsy.com/applications" @click="open = false"
+                   class="py-3 px-4 rounded-lg hover:text-primary transition-colors ">Applications</a>
+                            <a href="https://gremsy.com/distributors" @click="open = false"
+                   class="py-3 px-4 rounded-lg hover:text-primary transition-colors ">Distributors</a>
+                            <a href="https://gremsy.com/news" @click="open = false"
+                   class="py-3 px-4 rounded-lg hover:text-primary transition-colors ">News</a>
+                            <a href="https://gremsy.com/contact" @click="open = false"
+                   class="py-3 px-4 rounded-lg hover:text-primary transition-colors ">Contact</a>
+            
+            <button type="button" @click="open = false; $dispatch('open-sales-request')" data-track="CTA:TalkToSales" data-track-label="header-mobile" class="mt-4 bg-gradient-to-r from-primary to-blue-500 text-white text-center py-4 rounded-lg font-outfit uppercase tracking-widest text-xs font-bold">Get in Touch</button>
+        </nav>
+    </div>
+
+    
+    <div x-show="panel" x-cloak class="fixed inset-0 z-[70]" @keydown.escape.window="panel = false">
+        
+        <div x-show="panel"
+             x-transition:enter="transition-opacity ease-out duration-300" x-transition:enter-start="opacity-0" x-transition:enter-end="opacity-100"
+             x-transition:leave="transition-opacity ease-in duration-200" x-transition:leave-start="opacity-100" x-transition:leave-end="opacity-0"
+             @click="panel = false" class="absolute inset-0 bg-black/70 backdrop-blur-sm"></div>
+
+        
+        <aside x-show="panel"
+               x-transition:enter="transition ease-out duration-400" x-transition:enter-start="-translate-x-full" x-transition:enter-end="translate-x-0"
+               x-transition:leave="transition ease-in duration-300" x-transition:leave-start="translate-x-0" x-transition:leave-end="-translate-x-full"
+               class="absolute inset-y-0 left-0 w-full max-w-md bg-bg shadow-2xl shadow-black/60 flex flex-col p-10 lg:p-14 overflow-y-auto normal-case">
+            
+            <button type="button" @click="panel = false" aria-label="Close"
+                    class="absolute top-6 right-6 inline-flex items-center gap-2 text-muted hover:text-primary transition-colors font-outfit uppercase tracking-widest text-[10px] font-bold">
+                <i class="ph-bold ph-x text-lg"></i> Close
+            </button>
+
+            
+            <div class="mb-12">
+                <img src="https://gremsy.com/assets/shared/images/gremsy-primacy-logo-blue.png" alt="Gremsy" class="h-8 w-auto select-none" width="223" height="70">
+            </div>
+
+            
+            <div class="mt-auto">
+                <div class="text-primary font-bold tracking-[0.2em] text-[10px] uppercase data-mono mb-6">Contacts</div>
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                        <div class="size-10 shrink-0 rounded-lg bg-chip flex items-center justify-center text-primary"><i class="ph-fill ph-map-pin text-lg"></i></div>
+                        <div>
+                            <p class="text-fg font-bold text-sm">Gremsy JSC</p>
+                            <p class="text-body text-sm leading-relaxed">Ho Chi Minh City, Vietnam</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="size-10 shrink-0 rounded-lg bg-chip flex items-center justify-center text-primary"><i class="ph-fill ph-envelope-simple text-lg"></i></div>
+                        <div>
+                            <p class="text-fg font-bold text-sm">Email</p>
+                            <a href="/cdn-cgi/l/email-protection#c7b4a6aba2b487a0b5a2aab4bee9a4a8aa" class="text-primary text-sm hover:underline data-mono"><span class="__cf_email__" data-cfemail="e49785888197a483968189979dca878b89">[email&#160;protected]</span></a>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="size-10 shrink-0 rounded-lg bg-chip flex items-center justify-center text-primary"><i class="ph-fill ph-globe text-lg"></i></div>
+                        <div>
+                            <p class="text-fg font-bold text-sm">Global support</p>
+                            <p class="text-body text-sm leading-relaxed">Authorized distributors worldwide</p>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <button type="button" @click="panel = false; $dispatch('open-sales-request')"
+                   data-track="CTA:TalkToSales" data-track-label="header-panel"
+                   class="mt-10 inline-flex items-center gap-2 rounded-full px-8 py-3.5 bg-primary text-white font-bold hover:bg-fg hover:text-bg shadow-lg shadow-primary/25 transition-all duration-300 active:scale-95 font-outfit uppercase tracking-widest text-[11px]">
+                    Get in Touch <i class="ph-bold ph-arrow-right"></i>
+                </button>
+
+                
+                <div class="mt-10 flex items-center gap-3">
+                                            <a href="#" class="size-11 rounded-lg bg-chip flex items-center justify-center text-muted hover:text-white hover:bg-primary transition-all duration-300">
+                            <i class="ph-fill ph-youtube-logo text-lg"></i>
+                        </a>
+                                            <a href="#" class="size-11 rounded-lg bg-chip flex items-center justify-center text-muted hover:text-white hover:bg-primary transition-all duration-300">
+                            <i class="ph-fill ph-linkedin-logo text-lg"></i>
+                        </a>
+                                            <a href="#" class="size-11 rounded-lg bg-chip flex items-center justify-center text-muted hover:text-white hover:bg-primary transition-all duration-300">
+                            <i class="ph-fill ph-facebook-logo text-lg"></i>
+                        </a>
+                                            <a href="#" class="size-11 rounded-lg bg-chip flex items-center justify-center text-muted hover:text-white hover:bg-primary transition-all duration-300">
+                            <i class="ph-fill ph-instagram-logo text-lg"></i>
+                        </a>
+                                    </div>
+            </div>
+        </aside>
+    </div>
+</header>
+
+    <main>
+        
+<style>
+    /* Onepage CONTENT khong theo dark/light cua site — luon render nhu thiet ke goc.
+       color-scheme: light + re-assert token sang -> du <html>.dark, vung content van
+       "sang" (native default bg / control / khe ho / bat ky element dung token). Header
+       + footer nam NGOAI .legacy-onepage nen van doi theo theme binh thuong. */
+    .legacy-onepage {
+        display: flow-root;
+        color-scheme: light;
+        --color-bg: #f8fafc; --color-bg-alt: #ffffff;
+        --color-surface: #ffffff; --color-surface-2: #f1f5f9;
+        --color-fg: #0f172a; --color-body: #475569; --color-muted: #64748b; --color-faint: #94a3b8;
+        --color-chip: rgba(15,23,42,.04); --color-chip-2: rgba(15,23,42,.08);
+        --color-grid-dot: rgba(15,23,42,.06);
+    }
+    .legacy-onepage > *:first-child,
+    .legacy-onepage > *:first-child > *:first-child { margin-top: 0 !important; }
+</style>
+
+
+<div class="bg-gremsy-dark pt-20">
+    <div class="border-b border-white/10">
+        <div class="container max-w-[1600px] mx-auto px-6 lg:px-12 py-3 flex items-center justify-between gap-4">
+            <span class="hidden sm:inline-flex items-center gap-2 text-slate-400 text-[11px] font-bold uppercase tracking-widest font-outfit truncate">
+                <i class="ph-fill ph-cube text-primary"></i>
+                Pixy LR
+            </span>
+                                    <div class="flex items-center gap-3 ml-auto">
+                
+                <button type="button"
+                        onclick="window.dispatchEvent(new CustomEvent('open-product-request',{detail:{kind:'quote'}}))"
+                        data-track="CTA:RequestQuote" data-track-label="Pixy LR · top-bar"
+                        class="inline-flex items-center gap-2 bg-primary text-white font-bold px-6 sm:px-8 py-2.5 rounded-lg hover:brightness-110 transition-all active:scale-95 shadow-lg shadow-primary/25 font-outfit uppercase tracking-widest text-[11px]">
+                    Order Now <i class="ph-bold ph-arrow-right"></i>
+                </button>
+                
+                                    <a href="https://gremsy.com/products/pixy-lr/specs"
+                       data-track="CTA:ViewSpecs" data-track-label="Pixy LR · top-bar"
+                       class="inline-flex items-center gap-2 border border-white/25 text-white font-bold px-6 sm:px-8 py-2.5 rounded-lg hover:bg-white hover:text-gremsy-dark transition-colors font-outfit uppercase tracking-widest text-[11px]">
+                        View Specs <i class="ph-bold ph-arrow-up-right"></i>
+                    </a>
+                            </div>
+                    </div>
+    </div>
+</div>
+
+
+<div x-data="{ show: false }"
+     x-init="const upd = () => show = window.scrollY > 500; upd(); window.addEventListener('scroll', upd, { passive: true })"
+     x-show="show" x-cloak
+     x-transition:enter="transition ease-out duration-300" x-transition:enter-start="opacity-0 translate-y-2" x-transition:enter-end="opacity-100 translate-y-0"
+     x-transition:leave="transition ease-in duration-200" x-transition:leave-start="opacity-100 translate-y-0" x-transition:leave-end="opacity-0 translate-y-2"
+     class="fixed right-6 bottom-[144px] z-30 flex flex-col gap-3">
+    
+    <button type="button" aria-label="Order Now" title="Order Now"
+            onclick="window.dispatchEvent(new CustomEvent('open-product-request',{detail:{kind:'quote'}}))"
+            data-track="CTA:RequestQuote" data-track-label="Pixy LR · sticky"
+            class="group relative size-12 rounded-full bg-primary text-white flex items-center justify-center shadow-lg shadow-primary/30 hover:brightness-110 hover:-translate-y-0.5 transition-all active:scale-95">
+        <i class="ph-fill ph-shopping-cart-simple text-xl"></i>
+        <span class="absolute right-full mr-3 top-1/2 -translate-y-1/2 whitespace-nowrap rounded-md bg-gremsy-dark/95 px-3 py-1.5 text-[10px] font-bold uppercase tracking-widest text-white ring-1 ring-white/10 shadow-lg opacity-0 group-hover:opacity-100 pointer-events-none transition-opacity duration-200">Order Now</span>
+    </button>
+    
+            <a href="https://gremsy.com/products/pixy-lr/specs" aria-label="View Specs" title="View Specs"
+           data-track="CTA:ViewSpecs" data-track-label="Pixy LR · sticky"
+           class="group relative size-12 rounded-full bg-gremsy-dark/95 backdrop-blur-md text-white ring-1 ring-white/20 flex items-center justify-center shadow-lg shadow-black/40 hover:bg-white hover:text-gremsy-dark hover:-translate-y-0.5 transition-all">
+            <i class="ph-fill ph-file-text text-xl"></i>
+            <span class="absolute right-full mr-3 top-1/2 -translate-y-1/2 whitespace-nowrap rounded-md bg-gremsy-dark/95 px-3 py-1.5 text-[10px] font-bold uppercase tracking-widest text-white ring-1 ring-white/10 shadow-lg opacity-0 group-hover:opacity-100 pointer-events-none transition-opacity duration-200">View Specs</span>
+        </a>
+    </div>
+
+
+<div class="legacy-onepage bg-gremsy-dark"><div id="PIXYLR" class="w-full overflow-hidden text-white leading-normal bg-[#000000] font-sans">
+    
+    <!-- Hero Section -->
+    <section class="relative w-full h-[600px] lg:h-[800px] xl:h-[900px] overflow-hidden bg-[#1c1c1c] flex flex-col items-center justify-between py-[40px] lg:py-[60px]">
+        <!-- Background Image -->
+        <div class="absolute inset-0 w-full h-full">
+            <img alt="" src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/slider.webp" class="w-full h-full object-cover object-center" />
+            <div class="absolute inset-0 bg-black/20"></div>
+        </div>
+        
+        <!-- Top Content (Logo & Text) -->
+        <div class="relative z-10 w-full px-4 flex flex-col items-center text-center mt-[40px] lg:mt-[100px]">
+            <img alt="Pixy LR" src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/logo.webp" class="mb-8 w-full mx-auto" style="max-width: 480px;" />
+            <p class="text-white text-[16px] lg:text-[18px] font-light max-w-[800px] leading-[1.6]">Designed for the Sony ILX-LR1, Pixy LR provides professionals with a specialized payload for high-quality imaging and seamless aerial operations in industrial applications.</p>
+        </div>
+        
+        <!-- Bottom Content (CTA & Links) -->
+        <div class="relative z-10 w-full px-4 flex flex-col items-center text-center mb-[20px] lg:mb-[40px]">
+            <ul class="flex flex-wrap justify-center items-center divide-x divide-white/50 text-[14px] lg:text-[16px] font-medium text-white/80">
+                <li class="px-3 lg:px-5"><a href="https://gremsy.com/products/pixy-lr/specs" class="hover:text-[#009EDB] transition-colors">SPECS</a></li>
+                <li class="px-3 lg:px-5"><a href="https://docs.gremsy.com/gimbals/pixy-lr/faq" target="_blank" class="hover:text-[#009EDB] transition-colors">FAQ</a></li>
+                <li class="px-3 lg:px-5"><a href="https://docs.gremsy.com/gimbals/pixy-lr" target="_blank" class="hover:text-[#009EDB] transition-colors">MANUAL</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Compact Design Section -->
+    <section class="bg-[#000000] py-[60px] lg:py-[90px] w-full text-center">
+        <div class="max-w-[1600px] mx-auto w-full px-4">
+            <h2 class="text-[28px] lg:text-[40px] font-bold text-[#009EDB] uppercase mb-[30px] leading-[1.2]">Optimized Compact Design <br class="hidden lg:block" />for SONY ILX-LR1</h2>
+            <p class="text-gray-300 text-[16px] lg:text-[18px] leading-[1.6] max-w-[900px] mx-auto mb-[60px]">Pixy LR is purpose-built for a Sony ILX-LR1 camera with only 495g, intended to provide professionals with a specialized payload solution for industrial applications that demand superior imaging quality and smooth aerial operations.</p>
+            
+            <div class="w-full relative rounded overflow-hidden shadow-2xl">
+                <video class="w-full h-auto" autoplay loop muted playsinline>
+                    <source src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/compact.mp4" type="video/mp4">
+                    Your browser does not support HTML5 video.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Connectivity Section -->
+    <section class="bg-[#000000] pt-[30px] pb-[60px] lg:pb-[90px] w-full">
+        <div class="max-w-[1600px] mx-auto w-full px-4">
+            <h2 class="text-[28px] lg:text-[40px] font-bold text-[#009EDB] uppercase mb-[60px] text-center">Enhanced Connectivity</h2>
+            
+            <div class="flex flex-col lg:flex-row items-center gap-[45px] mb-[90px]">
+                <div class="w-full lg:w-5/12">
+                    <video class="w-full h-auto rounded" autoplay loop muted playsinline>
+                        <source src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/enhanced.mp4" type="video/mp4">
+                        Your browser does not support HTML5 video.
+                    </video>
+                </div>
+                <div class="w-full lg:w-7/12 lg:pl-[30px]">
+                    <h3 class="text-[22px] lg:text-[28px] font-bold text-white uppercase mb-[20px]">Extend Functionality</h3>
+                    <p class="text-gray-300 text-[16px] lg:text-[18px] leading-[1.6]">I/O ports located on the new <span class="text-[#009EDB] font-bold">Hyper Quick Release 3.0</span> streamline connections to your flight controller, remote, and accessories. The <span class="text-[#009EDB] font-bold">4-signal AUX</span> port enables seamless integration of third-party devices like LiDAR, laser range finders, and thermal cameras, enhancing functionality for various applications.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- High-Speed Data Transfer Section -->
+    <section class="w-full relative bg-[#000000] py-[60px] lg:py-[120px]">
+        <div class="absolute inset-0 w-full h-full bg-cover bg-center" style="background-image: url('https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/high-speed.webp');"></div>
+        <div class="max-w-[1600px] mx-auto w-full px-4 relative z-10">
+            <div class="flex flex-col-reverse lg:flex-row items-center gap-[45px]">
+                <div class="w-full lg:w-7/12 lg:pr-[30px]">
+                    <h3 class="text-[22px] lg:text-[28px] font-bold text-white uppercase mb-[20px]">High-Speed Data Transfer</h3>
+                    <p class="text-gray-300 text-[16px] lg:text-[18px] leading-[1.6]">Pixy LR is the first Gremsy gimbal that incorporates USB 3.0 compatibility, making <span class="text-[#009EDB] font-bold">transferring, storing, and manipulating</span> your images or videos easier and faster.</p>
+                </div>
+                <div class="w-full lg:w-5/12 flex justify-center lg:justify-end">
+                    <img alt="USB-C" src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/usb-c.webp" class="w-full h-auto drop-shadow-2xl" style="max-width: 300px;" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Lenses Section -->
+    <section class="bg-[#000000] py-[60px] lg:py-[90px] w-full text-center">
+        <div class="max-w-[1600px] mx-auto w-full px-4">
+            <h2 class="text-[28px] lg:text-[40px] font-bold text-[#009EDB] uppercase mb-[30px]">SUPPORT LENSES UP TO 85MM</h2>
+            <p class="text-gray-300 text-[16px] lg:text-[18px] leading-[1.6] max-w-[900px] mx-auto mb-[60px]">Transcending the boundaries by broadening the range of lenses supported, Pixy LR provides outstanding image stabilization for the ILX-LR1 camera, catering to a wide spectrum of user needs and preferences.</p>
+            
+            <div class="flex flex-wrap justify-center gap-[20px] lg:gap-[30px]">
+                <div class="w-[45%] lg:w-[22%] max-w-[280px] group">
+                    <div class="text-[#009EDB] font-bold text-[18px] mb-[15px] group-hover:text-white transition-colors">Lens 28mm</div>
+                    <img alt="Lens 28mm" src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/28mm.webp" class="w-full h-auto rounded transition-transform duration-300 group-hover:scale-105" />
+                </div>
+                <div class="w-[45%] lg:w-[22%] max-w-[280px] group">
+                    <div class="text-[#009EDB] font-bold text-[18px] mb-[15px] group-hover:text-white transition-colors">Lens 35mm</div>
+                    <img alt="Lens 35mm" src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/35mm.webp" class="w-full h-auto rounded transition-transform duration-300 group-hover:scale-105" />
+                </div>
+                <div class="w-[45%] lg:w-[22%] max-w-[280px] group">
+                    <div class="text-[#009EDB] font-bold text-[18px] mb-[15px] group-hover:text-white transition-colors">Lens 55mm</div>
+                    <img alt="Lens 55mm" src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/55mm.webp" class="w-full h-auto rounded transition-transform duration-300 group-hover:scale-105" />
+                </div>
+                <div class="w-[45%] lg:w-[22%] max-w-[280px] group">
+                    <div class="text-[#009EDB] font-bold text-[18px] mb-[15px] group-hover:text-white transition-colors">Lens 85mm</div>
+                    <img alt="Lens 85mm" src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/85mm.webp" class="w-full h-auto rounded transition-transform duration-300 group-hover:scale-105" />
+                </div>
+            </div>
+            
+
+        </div>
+    </section>
+
+    <!-- Versatile Drone Platform Support Section -->
+    <section class="relative w-full bg-[#000000] py-[90px] lg:py-[150px] overflow-hidden">
+        <!-- Full-width background image with fixed attachment (parallax) -->
+        <div class="absolute inset-0 w-full h-full bg-cover bg-center bg-fixed" style="background-image: url('https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/dronebg.webp');"></div>
+        <div class="absolute inset-0 bg-black/40"></div>
+        
+        <div class="max-w-[1600px] mx-auto w-full px-4 relative z-10 text-center">
+            <h2 class="text-[28px] lg:text-[40px] font-bold text-[#009EDB] uppercase mb-[30px] drop-shadow-md">VERSATILE DRONE PLATFORM SUPPORT</h2>
+            <p class="text-white text-[16px] lg:text-[18px] leading-[1.6] max-w-[800px] mx-auto mb-[60px] drop-shadow-md">Pixy LR features broad compatibility with key drone platforms like Pixhawk, CubePilot, Skynode, Airpeak and M600, providing users with a wide range of options for their missions.</p>
+            
+            <ul class="flex flex-wrap justify-center items-center gap-[20px] lg:gap-[40px] list-none p-0 mt-[40px]">
+                <li class="w-[45%] lg:w-auto p-2 bg-white/10 rounded backdrop-blur-sm transition-transform duration-300 hover:scale-105"><img alt="" src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/drone01.webp" class="h-[40px] lg:h-[60px] object-contain w-full" /></li>
+                <li class="w-[45%] lg:w-auto p-2 bg-white/10 rounded backdrop-blur-sm transition-transform duration-300 hover:scale-105"><img alt="" src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/drone02.webp" class="h-[40px] lg:h-[60px] object-contain w-full" /></li>
+                <li class="w-[45%] lg:w-auto p-2 bg-white/10 rounded backdrop-blur-sm transition-transform duration-300 hover:scale-105"><img alt="" src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/drone03.webp" class="h-[40px] lg:h-[60px] object-contain w-full" /></li>
+                <li class="w-[45%] lg:w-auto p-2 bg-white/10 rounded backdrop-blur-sm transition-transform duration-300 hover:scale-105"><img alt="" src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/drone04.webp" class="h-[40px] lg:h-[60px] object-contain w-full" /></li>
+                <li class="w-[45%] lg:w-auto p-2 bg-white/10 rounded backdrop-blur-sm transition-transform duration-300 hover:scale-105"><img alt="" src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/drone05.webp" class="h-[40px] lg:h-[60px] object-contain w-full" /></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Open SDK Development Section -->
+    <section class="bg-[#000000] py-[60px] lg:py-[90px] w-full text-center">
+        <div class="max-w-[1600px] mx-auto w-full px-4 flex flex-col items-center">
+            <h2 class="text-[28px] lg:text-[40px] font-bold text-[#009EDB] uppercase mb-[30px]">OPEN SDK DEVELOPMENT</h2>
+            <p class="text-gray-300 text-[16px] lg:text-[18px] leading-[1.6] max-w-[900px] mx-auto mb-[60px]">Pixy LR supports Gremsy Payload SDK through UART interfaces, offering developers the tools to create customized applications for their unique needs.</p>
+            
+            <div class="w-full max-w-[800px] mx-auto mb-[60px]">
+                <img alt="SDK" src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/sdk.webp" class="w-full h-auto" />
+            </div>
+            
+            <a href="https://github.com/Gremsy/gSDK" target="_blank" class="inline-flex items-center gap-2 border border-white text-white font-bold text-[16px] px-[40px] py-[12px] rounded-[30px] uppercase hover:bg-white hover:text-[#000] transition-colors">VIEW MORE <i class="fa fa-caret-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Empowering Industrial Missions Section -->
+    <section class="bg-[#000000] py-[60px] lg:py-[90px] w-full text-center">
+        <div class="max-w-[1600px] mx-auto w-full px-4">
+            <h2 class="text-[28px] lg:text-[40px] font-bold text-[#009EDB] uppercase mb-[30px]">EMPOWERING INDUSTRIAL MISSIONS</h2>
+            <p class="text-gray-300 text-[16px] lg:text-[18px] leading-[1.6] max-w-[900px] mx-auto mb-[60px]">Pixy LR and Sony ILX-LR1 duo excels in a variety of drone industrial applications, offering exceptional versatility and reliability in mapping, surveying and inspection missions.</p>
+            
+            <div class="flex flex-wrap justify-center gap-[15px] lg:gap-[20px]">
+                <div class="w-[45%] lg:w-[38%] overflow-hidden rounded group">
+                    <img alt="" src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/missions_01.webp" class="w-full h-auto transition-transform duration-500 group-hover:scale-110" />
+                </div>
+                <div class="w-[45%] lg:w-[18%] overflow-hidden rounded group">
+                    <img alt="" src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/missions_02.webp" class="w-full h-auto transition-transform duration-500 group-hover:scale-110" />
+                </div>
+                <div class="w-[90%] lg:w-[38%] overflow-hidden rounded group">
+                    <img alt="" src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/missions_03.webp" class="w-full h-auto transition-transform duration-500 group-hover:scale-110" />
+                </div>
+                
+                <div class="w-[90%] lg:w-[38%] overflow-hidden rounded group">
+                    <img alt="" src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/missions_04.webp" class="w-full h-auto transition-transform duration-500 group-hover:scale-110" />
+                </div>
+                <div class="w-[45%] lg:w-[18%] overflow-hidden rounded group">
+                    <img alt="" src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/missions_05.webp" class="w-full h-auto transition-transform duration-500 group-hover:scale-110" />
+                </div>
+                <div class="w-[45%] lg:w-[38%] overflow-hidden rounded group">
+                    <img alt="" src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/missions_06.webp" class="w-full h-auto transition-transform duration-500 group-hover:scale-110" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ TWO-AXIS PIXY LR (same platform, 2-axis configuration) ============ -->
+    <section id="two-axis-pixy-lr" class="bg-[#000000] py-[60px] lg:py-[90px] w-full">
+        <div class="max-w-[1600px] mx-auto w-full px-4">
+
+            <!-- Heading -->
+            <div class="text-center mb-[60px]">
+                <div class="text-white/50 text-[12px] font-bold uppercase tracking-widest mb-[15px]">Same platform &middot; Two-axis configuration</div>
+                <h2 class="text-[28px] lg:text-[40px] font-bold text-[#009EDB] uppercase leading-[1.2]">TWO-AXIS PIXY LR</h2>
+            </div>
+
+            <!-- Product introduction: text (left) + product image (right) -->
+            <div class="flex flex-col-reverse lg:flex-row items-center gap-[45px] mb-[90px]">
+                <div class="w-full lg:w-1/2">
+                    <h3 class="text-[22px] lg:text-[28px] font-bold text-white uppercase mb-[20px]">Product Introduction</h3>
+                    <p class="text-gray-300 text-[16px] lg:text-[18px] leading-[1.6]">Two-Axis Pixy LR gimbal is designed for integration with front-mounted drone systems with the <span class="text-[#009EDB] font-bold">Sony ILX-LR1</span> camera, reducing overall flight system weight. Ideal for inspection, mapping and other industrial applications, it ensures precise performance and enhanced efficiency.</p>
+                </div>
+                <div class="w-full lg:w-1/2 flex justify-center">
+                    <img src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/two-axis-product.webp" alt="Two-axis Pixy LR gimbal for the Sony ILX-LR1" class="w-full h-auto max-w-xl drop-shadow-2xl" loading="lazy" />
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-[1600px] mx-auto w-full px-4">
+            <!-- Application: hero image + 4 inspection types -->
+            <div>
+                <h3 class="text-[22px] lg:text-[28px] font-bold text-white uppercase mb-[40px] text-center">Application</h3>
+                <div class="rounded-2xl overflow-hidden shadow-2xl mb-[40px]">
+                    <img src="https://gremsy.com/assets/com/onepages/pixy-lr/assets/images/pixylr/two-axis-drone-app.webp" alt="Two-axis Pixy LR mounted on an industrial drone carrying a Sony ILX-LR1 camera" class="w-full h-auto" loading="lazy" />
+                </div>
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-[15px] lg:gap-[20px]">
+                    <div class="bg-[#111111] rounded-2xl p-[24px] lg:p-[30px] text-center hover:bg-[#161616] transition-colors">
+                        <div class="text-[#009EDB] text-[34px] mb-[14px]"><i class="ph-bold ph-magnifying-glass"></i></div>
+                        <div class="text-white text-[13px] lg:text-[14px] font-bold uppercase tracking-wide leading-snug">Detailed Bridge Inspections</div>
+                    </div>
+                    <div class="bg-[#111111] rounded-2xl p-[24px] lg:p-[30px] text-center hover:bg-[#161616] transition-colors">
+                        <div class="text-[#009EDB] text-[34px] mb-[14px]"><i class="ph-bold ph-wind"></i></div>
+                        <div class="text-white text-[13px] lg:text-[14px] font-bold uppercase tracking-wide leading-snug">Wind Turbine Inspections</div>
+                    </div>
+                    <div class="bg-[#111111] rounded-2xl p-[24px] lg:p-[30px] text-center hover:bg-[#161616] transition-colors">
+                        <div class="text-[#009EDB] text-[34px] mb-[14px]"><i class="ph-bold ph-buildings"></i></div>
+                        <div class="text-white text-[13px] lg:text-[14px] font-bold uppercase tracking-wide leading-snug">Infrastructure Inspections</div>
+                    </div>
+                    <div class="bg-[#111111] rounded-2xl p-[24px] lg:p-[30px] text-center hover:bg-[#161616] transition-colors">
+                        <div class="text-[#009EDB] text-[34px] mb-[14px]"><i class="ph-bold ph-map-trifold"></i></div>
+                        <div class="text-white text-[13px] lg:text-[14px] font-bold uppercase tracking-wide leading-snug">Mapping</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<div class="max-w-[1600px] mx-auto px-6 lg:px-12 my-14 lg:my-20">
+    <div class="text-center mb-8">
+        <span class="inline-flex items-center gap-2 text-primary font-bold tracking-[0.2em] text-[10px] uppercase data-mono">
+            <i class="ph-fill ph-rows"></i> Pixy Series Comparison
+        </span>
+        <h2 class="mt-3 font-outfit text-2xl lg:text-4xl font-black uppercase tracking-tight text-white">Pixy Line for Sony Cameras</h2>
+    </div>
+
+    <div class="overflow-x-auto rounded-2xl ring-1 ring-white/10 bg-gremsy-dark shadow-2xl shadow-black/40">
+        <table class="w-full min-w-[960px] border-collapse text-left align-middle">
+            <thead>
+                <tr class="bg-white/5">
+                    <th class="p-4 lg:p-5 w-[16%]"></th>
+                                            <th class="p-4 lg:p-5 text-center border-l border-white/10" style="width: 21%;">
+                            <img src="https://gremsy.com/assets/com/onepages/pixy-lr-s-port/assets/images/pixylrsp02.png" alt="Pixy LR S-Port V2" class="h-14 lg:h-16 w-auto mx-auto mb-2 object-contain" onerror="this.style.display='none'">
+                            <span class="font-outfit font-black uppercase tracking-wide text-white text-sm lg:text-base">Pixy LR S-Port V2</span>
+                        </th>
+                                            <th class="p-4 lg:p-5 text-center border-l border-white/10" style="width: 21%;">
+                            <img src="https://gremsy.com/assets/com/onepages/pixy-lr-s-port/assets/images/pixylrsp02.png" alt="Pixy LR S-Port" class="h-14 lg:h-16 w-auto mx-auto mb-2 object-contain" onerror="this.style.display='none'">
+                            <span class="font-outfit font-black uppercase tracking-wide text-white text-sm lg:text-base">Pixy LR S-Port</span>
+                        </th>
+                                            <th class="p-4 lg:p-5 text-center border-l border-white/10" style="width: 21%;">
+                            <img src="/assets/com/onepages/pixy-lr/assets/images/pixylr/pixylr.webp" alt="Pixy LR" class="h-14 lg:h-16 w-auto mx-auto mb-2 object-contain" onerror="this.style.display='none'">
+                            <span class="font-outfit font-black uppercase tracking-wide text-white text-sm lg:text-base">Pixy LR</span>
+                        </th>
+                                            <th class="p-4 lg:p-5 text-center border-l border-white/10" style="width: 21%;">
+                            <img src="/assets/com/onepages/pixy-lr/assets/images/pixylr/two-axis-clean.webp" alt="Two-axis Pixy LR" class="h-14 lg:h-16 w-auto mx-auto mb-2 object-contain" onerror="this.style.display='none'">
+                            <span class="font-outfit font-black uppercase tracking-wide text-white text-sm lg:text-base">Two-axis Pixy LR</span>
+                        </th>
+                                    </tr>
+            </thead>
+            <tbody>
+                                                            <tr class="border-t border-white/10">
+                            <td class="p-4 lg:p-5 font-bold text-slate-400 text-xs lg:text-sm uppercase tracking-wide">Supported Camera</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">Sony ILX-LR1</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">Sony ILX-LR1</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">Sony ILX-LR1</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">Sony ILX-LR1</td>
+                                                    </tr>
+                                                                                <tr class="border-t border-white/10">
+                            <td class="p-4 lg:p-5 font-bold text-slate-400 text-xs lg:text-sm uppercase tracking-wide">Weight</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">462g (1lb)</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">462g (1lb)</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">495g (1 lbs)</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">333g</td>
+                                                    </tr>
+                                                                                <tr class="border-t border-white/10">
+                            <td class="p-4 lg:p-5 font-bold text-slate-400 text-xs lg:text-sm uppercase tracking-wide">Dimension (D×W×H)</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">140 × 115 × 183 (mm)</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">140 × 115 × 183 (mm)</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">140 × 115 × 200 (mm)</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">145 × 140 × 76 (mm)</td>
+                                                    </tr>
+                                                                                <tr class="border-t border-white/10">
+                            <td class="p-4 lg:p-5 font-bold text-slate-400 text-xs lg:text-sm uppercase tracking-wide">Supported Lenses</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">SEL35F28Z, SEL35F18F, SELP1635G, SEL28F20, SEL55F18Z, SEL85F18, SEL24F28G, SEL50F25G, SEL40F25G</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">SEL35F28Z, SEL35F18F, SELP1635G, SEL28F20, SEL55F18Z, SEL85F18*, SEL24F28G, SEL50F25G, SEL40F25G</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">SEL35F28Z, SEL35F18F, SELP1635G, SEL28F20, SEL55F18Z, SEL85F18*, SEL24F28G, SEL50F25G, SEL40F25G</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">SEL35F28Z, SEL35F18F, SELP1635G, SEL28F20, SEL55F18Z, SEL85F18*, SEL24F28G, SEL50F25G, SEL40F25G</td>
+                                                    </tr>
+                                                                                <tr class="border-t border-white/10">
+                            <td class="p-4 lg:p-5 font-bold text-slate-400 text-xs lg:text-sm uppercase tracking-wide">Drone Platforms</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">Pixhawk / CubePilot</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">Pixhawk / CubePilot</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">Pixhawk / CubePilot / Skynode / M600 / Airpeak</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">Pixhawk / CubePilot / Skynode</td>
+                                                    </tr>
+                                                                                <tr>
+                            <td colspan="5" class="px-4 lg:px-5 pt-6 pb-2 font-outfit uppercase tracking-widest text-[11px] font-bold text-primary">Connections</td>
+                        </tr>
+                                                                                <tr class="border-t border-white/10">
+                            <td class="p-4 lg:p-5 font-bold text-slate-400 text-xs lg:text-sm uppercase tracking-wide">USB</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">N/A (integrated with Airpixel’s Tag-E)</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">N/A (integrated with Entire)</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">3.0</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">3.0</td>
+                                                    </tr>
+                                                                                <tr class="border-t border-white/10">
+                            <td class="p-4 lg:p-5 font-bold text-slate-400 text-xs lg:text-sm uppercase tracking-wide">CAN</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed"><i class="ph-bold ph-x text-slate-600 text-lg"></i></td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed"><i class="ph-bold ph-x text-slate-600 text-lg"></i></td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed"><i class="ph-bold ph-check text-primary text-lg"></i></td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed"><i class="ph-bold ph-check text-primary text-lg"></i></td>
+                                                    </tr>
+                                                                                <tr class="border-t border-white/10">
+                            <td class="p-4 lg:p-5 font-bold text-slate-400 text-xs lg:text-sm uppercase tracking-wide">AUX</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">4 signals</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">4 signals</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">4 signals</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">4 signals</td>
+                                                    </tr>
+                                                                                <tr class="border-t border-white/10">
+                            <td class="p-4 lg:p-5 font-bold text-slate-400 text-xs lg:text-sm uppercase tracking-wide">UART</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed"><i class="ph-bold ph-check text-primary text-lg"></i></td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed"><i class="ph-bold ph-check text-primary text-lg"></i></td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed"><i class="ph-bold ph-check text-primary text-lg"></i></td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed"><i class="ph-bold ph-check text-primary text-lg"></i></td>
+                                                    </tr>
+                                                                                <tr class="border-t border-white/10">
+                            <td class="p-4 lg:p-5 font-bold text-slate-400 text-xs lg:text-sm uppercase tracking-wide">HDMI</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed"><i class="ph-bold ph-check text-primary text-lg"></i></td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed"><i class="ph-bold ph-check text-primary text-lg"></i></td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed"><i class="ph-bold ph-check text-primary text-lg"></i></td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed"><i class="ph-bold ph-check text-primary text-lg"></i></td>
+                                                    </tr>
+                                                                                <tr class="border-t border-white/10">
+                            <td class="p-4 lg:p-5 font-bold text-slate-400 text-xs lg:text-sm uppercase tracking-wide">SBUS / PPM</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">N/A</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">N/A</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed"><i class="ph-bold ph-check text-primary text-lg"></i></td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed"><i class="ph-bold ph-check text-primary text-lg"></i></td>
+                                                    </tr>
+                                                                                <tr class="border-t border-white/10">
+                            <td class="p-4 lg:p-5 font-bold text-slate-400 text-xs lg:text-sm uppercase tracking-wide">Damping</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">Pixy S/LR Damping</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">Pixy S / LR - Damping</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">Pixy S / LR - Damping</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">Pixy S / LR - Damping</td>
+                                                    </tr>
+                                                                                <tr class="border-t border-white/10">
+                            <td class="p-4 lg:p-5 font-bold text-slate-400 text-xs lg:text-sm uppercase tracking-wide">Quick Release</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">S-Port (Mio Quick Release)</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">S-Port (Mio Quick Release)</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">Hyper Quick Release 3.0</td>
+                                                            <td class="p-4 lg:p-5 text-center border-l border-white/10 text-slate-200 text-xs lg:text-sm leading-relaxed">Hyper Quick Release 3.0</td>
+                                                    </tr>
+                                                </tbody>
+        </table>
+    </div>
+    <p class="mt-4 text-center text-slate-500 text-xs">*Photography only&nbsp;&nbsp;|&nbsp;&nbsp;**Video stream via DJI Skyport V2</p>
+</div>
+
+<section class="relative bg-gremsy-dark hud-grid overflow-hidden py-20 lg:py-28" data-closing-cta>
+            <div class="absolute inset-0 bg-gradient-to-r from-primary/10 via-transparent to-blue-600/10 pointer-events-none"></div>
+            <div class="max-w-[1600px] w-full mx-auto px-6 lg:px-12 text-center relative z-10">
+                <span class="inline-flex items-center gap-2 mb-6 text-primary font-bold tracking-[0.2em] text-[11px] uppercase data-mono">
+                    <i class="ph-fill ph-rocket-launch text-sm"></i> Next step
+                </span>
+                
+                <h2 class="font-outfit text-3xl sm:text-5xl font-black uppercase tracking-tight !text-white mb-6">
+                                            Ready to build with <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary via-sky-400 to-blue-500 pr-2">Pixy LR</span>?
+                                    </h2>
+                <p class="text-slate-300 text-base sm:text-lg leading-relaxed font-medium max-w-2xl mx-auto mb-10">
+                    Choose Pixy LR or Two-axis Pixy LR in the request form, or review the full technical specifications.
+                </p>
+                                <div class="flex flex-wrap justify-center items-center gap-4">
+                    <button type="button" onclick="window.dispatchEvent(new CustomEvent(&#039;open-product-request&#039;,{detail:{&quot;kind&quot;:&quot;quote&quot;}}))" data-track="CTA:RequestQuote" data-track-label="Pixy LR · closing"
+                            class="inline-flex items-center gap-3 bg-primary text-white font-bold px-9 py-5 rounded-lg hover:bg-white hover:text-gremsy-dark transition-all duration-500 active:scale-95 shadow-lg shadow-primary/25 font-outfit uppercase tracking-widest text-xs">
+                        Order Now <i class="ph-bold ph-arrow-right"></i>
+                    </button>
+                                            <a href="https://gremsy.com/products/pixy-lr/specs" data-track="CTA:ViewSpecs" data-track-label="Pixy LR · closing"
+                           class="inline-flex items-center gap-3 bg-white/5 text-white font-bold px-9 py-5 rounded-lg hover:bg-white/10 hover:text-primary transition-all duration-500 active:scale-95 font-outfit uppercase tracking-widest text-xs">
+                            View Specs <i class="ph-bold ph-arrow-up-right"></i>
+                        </a>
+                                    </div>
+            </div>
+        </section></div>
+
+
+
+
+<div x-data="comProductRequest({
+        slug: 'pixy-lr',
+        product: 'Pixy LR',
+        endpoint: 'https:\/\/gremsy.com\/products\/pixy-lr\/request',
+        csrf: 'ngEopNYBtY9UfNyteY5Fd1fBMAWJvvZV4Y8ZAw8q',
+        titles: null,
+        intros: null,
+        submitLabels: null,
+        defaultProductLine: 'PIXY-LR',
+        lineChoice: true,
+     })"
+     @open-product-request.window="openModal($event.detail || {})"
+     @keydown.escape.window="show && close()">
+    <template x-teleport="body">
+        <div x-show="show" x-cloak class="fixed inset-0 dark" style="z-index: 9990" role="dialog" aria-modal="true" aria-label="Product request">
+            
+            <div x-show="show" x-transition.opacity.duration.200ms
+                 @click="close()" class="absolute inset-0 bg-gremsy-dark/85 backdrop-blur-sm"></div>
+
+            
+            <div class="absolute inset-0 overflow-y-auto p-4 sm:p-8">
+                <div x-show="show"
+                     x-transition:enter="transition ease-out duration-250" x-transition:enter-start="opacity-0 translate-y-4" x-transition:enter-end="opacity-100 translate-y-0"
+                     x-transition:leave="transition ease-in duration-150" x-transition:leave-start="opacity-100 translate-y-0" x-transition:leave-end="opacity-0 translate-y-4"
+                     @click.stop
+                     class="relative mx-auto w-full max-w-2xl my-4 rounded-2xl bg-gremsy-dark ring-1 ring-white/10 shadow-2xl shadow-black/60 overflow-hidden">
+
+                    
+                    <button type="button" @click="close()" aria-label="Close"
+                            class="absolute top-4 right-4 z-10 size-9 rounded-lg flex items-center justify-center text-slate-400 hover:text-white hover:bg-white/10 transition-colors">
+                        <i class="ph-bold ph-x text-lg"></i>
+                    </button>
+
+                    
+                    <div x-show="sent" class="p-8 lg:p-12 text-center">
+                        <div class="mx-auto size-16 rounded-full bg-primary/15 flex items-center justify-center text-primary mb-6">
+                            <i class="ph-fill ph-check-circle text-4xl"></i>
+                        </div>
+                        <h3 class="font-outfit text-2xl font-black uppercase tracking-tight text-white mb-3">Request received</h3>
+                        <p class="text-slate-300 leading-relaxed font-medium max-w-md mx-auto">Thank you. Our team will review your request and get back to you shortly.</p>
+                        <button type="button" @click="close()" class="mt-8 inline-flex items-center gap-2 rounded-lg bg-white/5 hover:bg-white/10 text-white px-6 py-3 font-outfit uppercase tracking-widest text-[11px] font-bold transition-colors">Close</button>
+                    </div>
+
+                    
+                    <form x-show="!sent" @submit.prevent="submit($event.target)" class="max-h-[calc(100vh-6rem)] overflow-y-auto">
+                        
+                        <div style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true" tabindex="-1">
+    <label for="sg-website-08s4yc">Leave this field empty</label>
+    <input type="text" id="sg-website-08s4yc" name="website" tabindex="-1" autocomplete="off">
+</div>
+
+<input type="hidden" name="_ft" value="eyJpdiI6IkFFRVNibThvQ1NhdnYxRlAzRzBTL3c9PSIsInZhbHVlIjoiWmZBU3hETlZ5KzlKMkpkdHdPWmdJVFJyR015TmR3TDRXdHZsNHZyb2Vtdz0iLCJtYWMiOiIwZWFjMmVjOWEzMTFkZTVlMGYzYzMzOTkwMzE1ZDE4MzI3ZGZhYzM2ZGJlZjRkZTMzMWMwNzJiZGU2OWY0Y2FkIiwidGFnIjoiIn0=">
+
+    
+    <div class="cf-turnstile-holder" style="grid-column: 1 / -1" data-turnstile-sitekey="0x4AAAAAAFIrYjFqy8tgAMdA"></div>
+
+                                        
+                        <div class="px-6 lg:px-8 pt-8 pb-5 border-b border-white/10">
+                            <span class="text-primary font-bold tracking-[0.2em] text-[10px] uppercase data-mono" x-text="product + ' · ' + eyebrow"></span>
+                            <h3 class="mt-2 font-outfit text-2xl lg:text-3xl font-black uppercase tracking-tight text-white" x-text="title"></h3>
+                            <p class="mt-2 text-slate-400 text-sm leading-relaxed" x-text="intro"></p>
+                        </div>
+
+                        <div class="px-6 lg:px-8 py-6 space-y-4">
+                            
+                            <input type="text" x-model="form.website" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                                                                                    <div>
+                                        <label class="block text-slate-400 text-[10px] font-bold uppercase tracking-widest mb-1.5 data-mono">Full name<span class="text-primary">*</span></label>
+                                        <input type="text" x-model="form.name"  required                                                class="w-full bg-white/5 rounded-lg px-4 py-2.5 text-white placeholder:text-slate-500 ring-1 ring-white/10 focus:outline-none focus:ring-2 focus:ring-primary/60 transition">
+                                        <p class="text-red-400 text-xs mt-1" x-show="errors.name" x-text="errors.name"></p>
+                                    </div>
+                                                                    <div>
+                                        <label class="block text-slate-400 text-[10px] font-bold uppercase tracking-widest mb-1.5 data-mono">Job title</label>
+                                        <input type="text" x-model="form.job_title"                                                class="w-full bg-white/5 rounded-lg px-4 py-2.5 text-white placeholder:text-slate-500 ring-1 ring-white/10 focus:outline-none focus:ring-2 focus:ring-primary/60 transition">
+                                        <p class="text-red-400 text-xs mt-1" x-show="errors.job_title" x-text="errors.job_title"></p>
+                                    </div>
+                                                                    <div>
+                                        <label class="block text-slate-400 text-[10px] font-bold uppercase tracking-widest mb-1.5 data-mono">Work email<span class="text-primary">*</span></label>
+                                        <input type="email" x-model="form.email"  required                                                class="w-full bg-white/5 rounded-lg px-4 py-2.5 text-white placeholder:text-slate-500 ring-1 ring-white/10 focus:outline-none focus:ring-2 focus:ring-primary/60 transition">
+                                        <p class="text-red-400 text-xs mt-1" x-show="errors.email" x-text="errors.email"></p>
+                                    </div>
+                                                                    <div>
+                                        <label class="block text-slate-400 text-[10px] font-bold uppercase tracking-widest mb-1.5 data-mono">Company<span class="text-primary">*</span></label>
+                                        <input type="text" x-model="form.company"  required                                                class="w-full bg-white/5 rounded-lg px-4 py-2.5 text-white placeholder:text-slate-500 ring-1 ring-white/10 focus:outline-none focus:ring-2 focus:ring-primary/60 transition">
+                                        <p class="text-red-400 text-xs mt-1" x-show="errors.company" x-text="errors.company"></p>
+                                    </div>
+                                                                    <div>
+                                        <label class="block text-slate-400 text-[10px] font-bold uppercase tracking-widest mb-1.5 data-mono">Phone</label>
+                                        <input type="text" x-model="form.phone"                                                class="w-full bg-white/5 rounded-lg px-4 py-2.5 text-white placeholder:text-slate-500 ring-1 ring-white/10 focus:outline-none focus:ring-2 focus:ring-primary/60 transition">
+                                        <p class="text-red-400 text-xs mt-1" x-show="errors.phone" x-text="errors.phone"></p>
+                                    </div>
+                                                                    <div>
+                                        <label class="block text-slate-400 text-[10px] font-bold uppercase tracking-widest mb-1.5 data-mono">Your address</label>
+                                        <input type="text" x-model="form.address"                                                class="w-full bg-white/5 rounded-lg px-4 py-2.5 text-white placeholder:text-slate-500 ring-1 ring-white/10 focus:outline-none focus:ring-2 focus:ring-primary/60 transition">
+                                        <p class="text-red-400 text-xs mt-1" x-show="errors.address" x-text="errors.address"></p>
+                                    </div>
+                                
+                                
+                                <div>
+                                    <label class="block text-slate-400 text-[10px] font-bold uppercase tracking-widest mb-1.5 data-mono">Country / Region<span class="text-primary" x-show="kind==='quote'">*</span></label>
+                                    <select x-model="form.country" :required="kind==='quote'" class="w-full bg-white/5 rounded-lg px-4 py-2.5 text-white ring-1 ring-white/10 focus:outline-none focus:ring-2 focus:ring-primary/60 transition">
+                                        <option value="" class="bg-gremsy-dark">Please select</option>
+                                                                                    <option value="United States" class="bg-gremsy-dark">United States</option>
+                                                                                    <option value="Europe" class="bg-gremsy-dark">Europe</option>
+                                                                                    <option value="Asia-Pacific" class="bg-gremsy-dark">Asia-Pacific</option>
+                                                                                    <option value="India" class="bg-gremsy-dark">India</option>
+                                                                                    <option value="Others" class="bg-gremsy-dark">Others</option>
+                                                                            </select>
+                                    <p class="text-red-400 text-xs mt-1" x-show="errors.country" x-text="errors.country"></p>
+                                </div>
+
+                                
+                                <div>
+                                    <label class="block text-slate-400 text-[10px] font-bold uppercase tracking-widest mb-1.5 data-mono">Your business<span class="text-primary" x-show="kind==='quote'">*</span></label>
+                                    <select x-model="form.business" :required="kind==='quote'" class="w-full bg-white/5 rounded-lg px-4 py-2.5 text-white ring-1 ring-white/10 focus:outline-none focus:ring-2 focus:ring-primary/60 transition">
+                                        <option value="" class="bg-gremsy-dark">Please select</option>
+                                                                                    <option value="Integrators / Developers" class="bg-gremsy-dark">Integrators / Developers</option>
+                                                                                    <option value="Drone Manufacturers" class="bg-gremsy-dark">Drone Manufacturers</option>
+                                                                                    <option value="Solution &amp; Service Providers" class="bg-gremsy-dark">Solution &amp; Service Providers</option>
+                                                                                    <option value="Resellers" class="bg-gremsy-dark">Resellers</option>
+                                                                                    <option value="Others" class="bg-gremsy-dark">Others</option>
+                                                                            </select>
+                                    <p class="text-red-400 text-xs mt-1" x-show="errors.business" x-text="errors.business"></p>
+                                </div>
+
+                                
+                                <div>
+                                    <label class="flex items-center gap-1.5 text-slate-400 text-[10px] font-bold uppercase tracking-widest mb-1.5 data-mono">
+                                        <span>Product line<span class="text-primary" x-show="kind==='quote'">*</span></span>
+                                        <i class="ph-fill ph-lock-simple text-primary/70" x-show="productLineLocked" x-cloak></i>
+                                    </label>
+                                    <select x-model="form.product_line" :disabled="productLineLocked" :required="kind==='quote'"
+                                            :class="productLineLocked ? 'opacity-70 cursor-not-allowed' : ''"
+                                            class="w-full bg-white/5 rounded-lg px-4 py-2.5 text-white ring-1 ring-white/10 focus:outline-none focus:ring-2 focus:ring-primary/60 transition disabled:cursor-not-allowed">
+                                        <option value="" class="bg-gremsy-dark">Please select</option>
+                                                                                    <option value="PIXY-LR" class="bg-gremsy-dark">PIXY-LR</option>
+                                                                                    <option value="Two-axis Pixy LR" class="bg-gremsy-dark">Two-axis Pixy LR</option>
+                                                                            </select>
+                                    <p class="text-red-400 text-xs mt-1" x-show="errors.product_line" x-text="errors.product_line"></p>
+                                </div>
+
+                                
+                                <div>
+                                    <label class="block text-slate-400 text-[10px] font-bold uppercase tracking-widest mb-1.5 data-mono">Order quantity<span class="text-primary" x-show="kind==='quote'">*</span></label>
+                                    <input type="text" x-model="form.quantity" :required="kind==='quote'" placeholder="e.g. 5 units"
+                                           class="w-full bg-white/5 rounded-lg px-4 py-2.5 text-white placeholder:text-slate-500 ring-1 ring-white/10 focus:outline-none focus:ring-2 focus:ring-primary/60 transition">
+                                    <p class="text-red-400 text-xs mt-1" x-show="errors.quantity" x-text="errors.quantity"></p>
+                                </div>
+                            </div>
+
+                            
+                            <div>
+                                <label class="block text-slate-400 text-[10px] font-bold uppercase tracking-widest mb-1.5 data-mono">Additional comments</label>
+                                <textarea x-model="form.message" rows="3" placeholder="Platform, mission, timeline, integration needs..."
+                                          class="w-full bg-white/5 rounded-lg px-4 py-2.5 text-white placeholder:text-slate-500 ring-1 ring-white/10 focus:outline-none focus:ring-2 focus:ring-primary/60 transition resize-none"></textarea>
+                            </div>
+
+                            
+                            <div>
+                                <label class="block text-slate-400 text-[10px] font-bold uppercase tracking-widest mb-2 data-mono">How did you hear about Gremsy?<span class="text-primary" x-show="kind==='quote'">*</span></label>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2">
+                                                                            <label class="flex items-center gap-2.5 text-slate-300 text-sm cursor-pointer">
+                                            <input type="checkbox" value="Search Engine" x-model="form.heard_about"
+                                                   class="size-4 rounded bg-white/5 border-white/20 text-primary focus:ring-primary/60 focus:ring-offset-0">
+                                            Search Engine
+                                        </label>
+                                                                            <label class="flex items-center gap-2.5 text-slate-300 text-sm cursor-pointer">
+                                            <input type="checkbox" value="Social Media" x-model="form.heard_about"
+                                                   class="size-4 rounded bg-white/5 border-white/20 text-primary focus:ring-primary/60 focus:ring-offset-0">
+                                            Social Media
+                                        </label>
+                                                                            <label class="flex items-center gap-2.5 text-slate-300 text-sm cursor-pointer">
+                                            <input type="checkbox" value="Email Marketing" x-model="form.heard_about"
+                                                   class="size-4 rounded bg-white/5 border-white/20 text-primary focus:ring-primary/60 focus:ring-offset-0">
+                                            Email Marketing
+                                        </label>
+                                                                            <label class="flex items-center gap-2.5 text-slate-300 text-sm cursor-pointer">
+                                            <input type="checkbox" value="Event / Trade Show" x-model="form.heard_about"
+                                                   class="size-4 rounded bg-white/5 border-white/20 text-primary focus:ring-primary/60 focus:ring-offset-0">
+                                            Event / Trade Show
+                                        </label>
+                                                                            <label class="flex items-center gap-2.5 text-slate-300 text-sm cursor-pointer">
+                                            <input type="checkbox" value="Unmanned Systems Technology" x-model="form.heard_about"
+                                                   class="size-4 rounded bg-white/5 border-white/20 text-primary focus:ring-primary/60 focus:ring-offset-0">
+                                            Unmanned Systems Technology
+                                        </label>
+                                                                            <label class="flex items-center gap-2.5 text-slate-300 text-sm cursor-pointer">
+                                            <input type="checkbox" value="Technology Partner" x-model="form.heard_about"
+                                                   class="size-4 rounded bg-white/5 border-white/20 text-primary focus:ring-primary/60 focus:ring-offset-0">
+                                            Technology Partner
+                                        </label>
+                                                                            <label class="flex items-center gap-2.5 text-slate-300 text-sm cursor-pointer">
+                                            <input type="checkbox" value="Referral" x-model="form.heard_about"
+                                                   class="size-4 rounded bg-white/5 border-white/20 text-primary focus:ring-primary/60 focus:ring-offset-0">
+                                            Referral
+                                        </label>
+                                                                            <label class="flex items-center gap-2.5 text-slate-300 text-sm cursor-pointer">
+                                            <input type="checkbox" value="Others" x-model="form.heard_about"
+                                                   class="size-4 rounded bg-white/5 border-white/20 text-primary focus:ring-primary/60 focus:ring-offset-0">
+                                            Others
+                                        </label>
+                                                                    </div>
+                                <p class="text-red-400 text-xs mt-1.5" x-show="errors.heard_about" x-text="errors.heard_about"></p>
+                            </div>
+
+                            
+                            
+                            <label class="flex items-start gap-3 text-xs leading-relaxed cursor-pointer select-none text-slate-300" data-marketing-consent>
+    <input type="checkbox" name="marketing_consent" value="1"
+            x-model="form.marketing_consent"            class="mt-1 h-4 w-4 shrink-0 accent-primary">
+    <span>I agree to receive product news, event invitations and marketing updates from Gremsy by email. I can unsubscribe at any time.</span>
+</label>
+
+                            <p class="text-red-400 text-sm" x-show="formError" x-text="formError"></p>
+                        </div>
+
+                        
+                        <div class="px-6 lg:px-8 py-5 border-t border-white/10 flex items-center justify-between gap-4">
+                            <button type="button" @click="close()" class="text-slate-400 hover:text-white text-[11px] font-bold uppercase tracking-widest font-outfit transition-colors">Cancel</button>
+                            <button type="submit" :disabled="submitting"
+                                    class="inline-flex items-center gap-2.5 bg-primary text-white font-bold px-8 py-3 rounded-lg hover:brightness-110 disabled:opacity-60 disabled:cursor-not-allowed transition-all active:scale-95 shadow-lg shadow-primary/25 font-outfit uppercase tracking-widest text-[11px]">
+                                <span x-text="submitting ? 'Sending...' : submitLabel"></span>
+                                <i class="ph-bold ph-arrow-right" x-show="!submitting"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </template>
+</div>
+
+        </main>
+
+    <footer class="relative bg-bg-alt hud-grid text-muted overflow-hidden">
+    
+    <div class="absolute inset-0 pointer-events-none">
+        <div class="absolute -top-24 left-1/4 size-[34rem] rounded-full bg-primary/10 blur-[160px]"></div>
+        <div class="absolute bottom-0 right-0 size-[26rem] rounded-full bg-primary/5 blur-[130px]"></div>
+    </div>
+
+    <div class="container max-w-[1600px] mx-auto px-6 lg:px-12 relative z-10">
+        
+        <div class="py-8 lg:py-10 flex flex-col lg:flex-row lg:items-center gap-5 lg:gap-10">
+            <span class="text-primary font-bold tracking-[0.2em] text-[10px] uppercase data-mono shrink-0">// Trusted
+                &amp; Certified</span>
+            <div class="flex flex-wrap items-center gap-x-8 gap-y-3">
+                                    <span class="flex items-center gap-2 text-body data-mono text-xs tracking-wider">
+                        <i class="ph-fill ph-seal-check text-primary text-sm"></i>NDAA
+                    </span>
+                                    <span class="flex items-center gap-2 text-body data-mono text-xs tracking-wider">
+                        <i class="ph-fill ph-seal-check text-primary text-sm"></i>Blue UAS
+                    </span>
+                                    <span class="flex items-center gap-2 text-body data-mono text-xs tracking-wider">
+                        <i class="ph-fill ph-seal-check text-primary text-sm"></i>RoHS
+                    </span>
+                                    <span class="flex items-center gap-2 text-body data-mono text-xs tracking-wider">
+                        <i class="ph-fill ph-seal-check text-primary text-sm"></i>CE
+                    </span>
+                                    <span class="flex items-center gap-2 text-body data-mono text-xs tracking-wider">
+                        <i class="ph-fill ph-seal-check text-primary text-sm"></i>FCC
+                    </span>
+                                    <span class="flex items-center gap-2 text-body data-mono text-xs tracking-wider">
+                        <i class="ph-fill ph-seal-check text-primary text-sm"></i>Sony Green Partner
+                    </span>
+                            </div>
+        </div>
+
+        
+        <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-12 lg:gap-10 pt-12 lg:pt-16 pb-16 lg:pb-24">
+            
+            <div class="lg:max-w-[340px] lg:shrink-0">
+                
+                <img src="https://gremsy.com/assets/shared/images/gremsy-primacy-logo-light.png" alt="Gremsy"
+                    class="h-11 w-auto select-none hidden dark:block" width="287" height="90">
+                <img src="https://gremsy.com/assets/shared/images/gremsy-primacy-logo-dark.png" alt="Gremsy"
+                    class="h-11 w-auto select-none block dark:hidden" width="287" height="90">
+                <p class="mt-6 max-w-sm text-sm lg:text-base leading-relaxed font-medium text-body">
+                    Gremsy manufactures high-precision gimbals and camera payloads for unmanned systems and robotics. Engineered for dual-use versatility and reliability, our technology powers industrial, public safety, and government missions worldwide.
+                </p>
+                
+                <div class="mt-8 flex items-start gap-3">
+                    <i class="ph-fill ph-map-pin text-primary text-lg mt-0.5"></i>
+                    <div class="text-sm">
+                        <div class="text-fg font-bold">Gremsy JSC · Headquarters</div>
+                        <div class="text-muted data-mono text-xs mt-1">7th Floor, SCS Building, D1 St., Saigon Hi-Tech Park, Tang Nhon Phu Ward, Ho Chi Minh City, Viet Nam</div>
+                    </div>
+                </div>
+                
+                                <div class="mt-8 flex items-center gap-3">
+                                            <a href="https://www.linkedin.com/company/gremsy/" target="_blank" rel="noopener" aria-label="Gremsy Official LinkedIn"
+                            class="size-10 rounded-lg bg-chip flex items-center justify-center text-muted hover:text-white hover:bg-primary transition-all duration-300">
+                            <i class="ph-fill ph-linkedin-logo text-lg"></i>
+                        </a>
+                                            <a href="https://www.facebook.com/Gremsy" target="_blank" rel="noopener" aria-label="Gremsy Global Facebook"
+                            class="size-10 rounded-lg bg-chip flex items-center justify-center text-muted hover:text-white hover:bg-primary transition-all duration-300">
+                            <i class="ph-fill ph-facebook-logo text-lg"></i>
+                        </a>
+                                            <a href="https://www.youtube.com/c/GremsygStabi" target="_blank" rel="noopener" aria-label="Gremsy YouTube Channel"
+                            class="size-10 rounded-lg bg-chip flex items-center justify-center text-muted hover:text-white hover:bg-primary transition-all duration-300">
+                            <i class="ph-fill ph-youtube-logo text-lg"></i>
+                        </a>
+                                            <a href="https://x.com/GremsyTech" target="_blank" rel="noopener" aria-label="Gremsy Tech on X"
+                            class="size-10 rounded-lg bg-chip flex items-center justify-center text-muted hover:text-white hover:bg-primary transition-all duration-300">
+                            <i class="ph-fill ph-x-logo text-lg"></i>
+                        </a>
+                                            <a href="https://www.instagram.com/gremsytech/" target="_blank" rel="noopener" aria-label="Gremsy Instagram"
+                            class="size-10 rounded-lg bg-chip flex items-center justify-center text-muted hover:text-white hover:bg-primary transition-all duration-300">
+                            <i class="ph-fill ph-instagram-logo text-lg"></i>
+                        </a>
+                                    </div>
+            </div>
+
+            
+            
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-x-10 gap-y-10 lg:flex lg:items-start lg:gap-x-16">
+            
+                            <div class="lg:w-[168px]">
+                    <h4 class="text-fg font-outfit font-bold uppercase tracking-widest text-xs mb-6">Products</h4>
+                    <ul class="space-y-3 text-sm font-medium">
+                                                    <li><a href="https://gremsy.com/products" class="hover:text-primary transition-colors">Payloads</a></li>
+                                                    <li><a href="https://gremsy.com/products" class="hover:text-primary transition-colors">Gimbals</a></li>
+                                                    <li><a href="https://gremsy.com/applications" class="hover:text-primary transition-colors">Applications</a></li>
+                                            </ul>
+                </div>
+            
+            
+                            <div class="lg:w-[168px]">
+                    <h4 class="text-fg font-outfit font-bold uppercase tracking-widest text-xs mb-6">Company</h4>
+                    <ul class="space-y-3 text-sm font-medium">
+                                                    <li><a href="https://gremsy.com/news" class="hover:text-primary transition-colors">News</a></li>
+                                                    <li><a href="https://gremsy.com/distributors" class="hover:text-primary transition-colors">Distributors</a></li>
+                                                    <li><a href="https://gremsy.com/contact" class="hover:text-primary transition-colors">Contact</a></li>
+                                            </ul>
+                </div>
+            
+            
+            <div class="lg:w-[168px]">
+                <h4 class="text-fg font-outfit font-bold uppercase tracking-widest text-xs mb-6">Support</h4>
+                <ul class="space-y-3 text-sm font-medium">
+                                            <li><a href="https://gremsy.com/support"  class="hover:text-primary transition-colors">Support Center</a></li>
+                                            <li><a href="https://gremsy.com/support/repair-center"  class="hover:text-primary transition-colors">Repair Center</a></li>
+                                            <li><a href="https://support.gremsy.com/support/home"  target="_blank" rel="noopener"  class="hover:text-primary transition-colors">Helpdesk</a></li>
+                                            <li><a href="https://docs.gremsy.com"  target="_blank" rel="noopener"  class="hover:text-primary transition-colors">Product Support</a></li>
+                                            <li><a href="https://gremsy.com/support/terms-and-conditions"  class="hover:text-primary transition-colors">Terms &amp; Conditions</a></li>
+                                            <li><a href="https://gremsy.com/legal/privacy"  class="hover:text-primary transition-colors">Privacy Policy</a></li>
+                                    </ul>
+            </div>
+
+            </div>
+
+            
+            <div class="lg:w-[320px] lg:shrink-0 flex flex-col gap-8">
+                <div>
+                    <h4 class="text-fg font-outfit font-bold uppercase tracking-widest text-xs mb-4">Stay in the loop
+                    </h4>
+                    <p class="text-muted text-sm font-medium mb-4">Product releases, field stories and press - straight
+                        to your inbox.</p>
+                    <div data-soft-region="newsletter">
+                                            <form data-soft-form="com-newsletter" method="POST" action="https://gremsy.com/newsletter" class="flex flex-col gap-2">
+                            <input type="hidden" name="_token" value="ngEopNYBtY9UfNyteY5Fd1fBMAWJvvZV4Y8ZAw8q" autocomplete="off">                            <input type="text" name="website" tabindex="-1" autocomplete="off" class="hidden"
+                                aria-hidden="true">
+                            <div style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true" tabindex="-1">
+    <label for="sg-website-7hi22H">Leave this field empty</label>
+    <input type="text" id="sg-website-7hi22H" name="website" tabindex="-1" autocomplete="off">
+</div>
+
+<input type="hidden" name="_ft" value="eyJpdiI6ImJvWU5vKzc5QTZPbk1KYnFQalZ1VVE9PSIsInZhbHVlIjoiRE1reFhmaGpJRlNBTFdGVXFrRHlEeFRNaTBHRHV1V1d2NXY4c2Q1bXA5VT0iLCJtYWMiOiI4YmQ2NmQwNjFmNjFmOGM0ZTdlNjRmZDNkMzljMmQ5OGRlMmVlNmY3OTNhZWMwMTk4MjljYTc0ZjJhZWJiMzk2IiwidGFnIjoiIn0=">
+
+    
+    <div class="cf-turnstile-holder" style="grid-column: 1 / -1" data-turnstile-sitekey="0x4AAAAAAFIrYjFqy8tgAMdA"></div>
+
+                                <input type="email" name="email" value="" required placeholder="Work email"
+                                class="w-full bg-surface-2 rounded-lg px-4 py-2.5 text-sm text-fg placeholder:text-muted focus:outline-none focus:ring-2 focus:ring-primary/40 focus:bg-chip-2 transition">
+                            <button type="submit"
+                                data-track="CTA:Newsletter" data-track-label="footer"
+                                class="w-full bg-primary text-white font-bold px-5 py-2.5 rounded-lg hover:bg-fg hover:text-bg shadow-lg shadow-primary/25 transition-all duration-300 active:scale-95 font-outfit uppercase tracking-widest text-[10px]">Subscribe</button>
+                                                    </form>
+                                        </div>
+                </div>
+                <div>
+                    <h4 class="text-fg font-outfit font-bold uppercase tracking-widest text-xs mb-4">Get in touch</h4>
+                    <button type="button" x-data @click="$dispatch('open-sales-request')"
+                        data-track="CTA:RequestQuote" data-track-label="footer"
+                        class="inline-flex items-center gap-2 bg-chip text-fg font-bold px-6 py-3.5 rounded-lg hover:bg-primary hover:text-white transition-all duration-300 active:scale-95 font-outfit uppercase tracking-widest text-[11px] group">
+                        Request a Quote
+                        <i class="ph-bold ph-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                    </button>
+                    <a href="/cdn-cgi/l/email-protection#01626e6f75606275416673646c72782f626e6c" class="block mt-4 text-sm data-mono text-body hover:text-primary transition-colors"><span class="__cf_email__" data-cfemail="5d3e3233293c3e291d3a2f38302e24733e3230">[email&#160;protected]</span></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="relative">
+        <div
+            class="container max-w-[1600px] mx-auto px-6 lg:px-12 relative z-10 pt-8 pb-10 lg:pb-12 flex flex-col md:flex-row items-center justify-between gap-4 text-xs font-medium text-faint">
+            <p class="data-mono uppercase tracking-wider text-center md:text-left">&copy; 2026 Gremsy JSC ·
+                All rights reserved</p>
+            <p class="data-mono uppercase tracking-wider text-center md:text-right text-faint">CAMERA PAYLOADS FOR
+                UNMANNED SYSTEMS</p>
+        </div>
+    </div>
+</footer>
+    
+    <div x-data="comSalesRequest({ endpoint: 'https:\/\/gremsy.com\/talk-to-sales', csrf: 'ngEopNYBtY9UfNyteY5Fd1fBMAWJvvZV4Y8ZAw8q' })"
+     @open-sales-request.window="open()"
+     @keydown.escape.window="show && close()">
+    <template x-teleport="body">
+        <div x-show="show" x-cloak class="fixed inset-0 dark" style="z-index: 9990" role="dialog" aria-modal="true" aria-label="Talk to our sales team">
+            
+            <div x-show="show" x-transition.opacity.duration.200ms
+                 @click="close()" class="absolute inset-0 bg-gremsy-dark/85 backdrop-blur-sm"></div>
+
+            
+            <div class="absolute inset-0 overflow-y-auto">
+                <div @click.self="close()" class="flex min-h-full items-center justify-center p-4 sm:p-8">
+                <div x-show="show"
+                     x-transition:enter="transition ease-out duration-250" x-transition:enter-start="opacity-0 translate-y-4" x-transition:enter-end="opacity-100 translate-y-0"
+                     x-transition:leave="transition ease-in duration-150" x-transition:leave-start="opacity-100 translate-y-0" x-transition:leave-end="opacity-0 translate-y-4"
+                     @click.stop
+                     class="relative w-full max-w-2xl rounded-2xl bg-gremsy-dark ring-1 ring-white/10 shadow-2xl shadow-black/60 overflow-hidden">
+
+                    
+                    <button type="button" @click="close()" aria-label="Close"
+                            class="absolute top-4 right-4 z-10 size-9 rounded-lg flex items-center justify-center text-slate-400 hover:text-white hover:bg-white/10 transition-colors">
+                        <i class="ph-bold ph-x text-lg"></i>
+                    </button>
+
+                    
+                    <div x-show="sent" class="p-8 lg:p-12 text-center">
+                        <div class="mx-auto size-16 rounded-full bg-primary/15 flex items-center justify-center text-primary mb-6">
+                            <i class="ph-fill ph-check-circle text-4xl"></i>
+                        </div>
+                        <h3 class="font-outfit text-2xl font-black uppercase tracking-tight text-white mb-3">Request received</h3>
+                        <p class="text-slate-300 leading-relaxed font-medium max-w-md mx-auto">Thank you. Our sales team will review your request and get back to you shortly.</p>
+                        <button type="button" @click="close()" class="mt-8 inline-flex items-center gap-2 rounded-lg bg-white/5 hover:bg-white/10 text-white px-6 py-3 font-outfit uppercase tracking-widest text-[11px] font-bold transition-colors">Close</button>
+                    </div>
+
+                    
+                    <form x-show="!sent" @submit.prevent="submit($event.target)" class="max-h-[calc(100vh-6rem)] overflow-y-auto">
+                        
+                        <div style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true" tabindex="-1">
+    <label for="sg-website-CVzSiq">Leave this field empty</label>
+    <input type="text" id="sg-website-CVzSiq" name="website" tabindex="-1" autocomplete="off">
+</div>
+
+<input type="hidden" name="_ft" value="eyJpdiI6IjFoT3FHczhVV2M5N3VQZHdQQm1tRnc9PSIsInZhbHVlIjoiUHdpR2hZMmN1aWRhOWZXcktqa0hxOWhETFUydklSdjhiRGtUcTBXanNQWT0iLCJtYWMiOiI0NTE3MzIxOTU5NjRlNDQ3NDgwMGVjNDQ2NDViYzFjZjIzMjNlYzc4Yjk2OGMxMWQyZDI1NDQ0ZGE2NDUyNzUxIiwidGFnIjoiIn0=">
+
+    
+    <div class="cf-turnstile-holder" style="grid-column: 1 / -1" data-turnstile-sitekey="0x4AAAAAAFIrYjFqy8tgAMdA"></div>
+
+                            
+                        <div class="px-6 lg:px-8 pt-9 pb-5">
+                            <h3 class="font-outfit text-2xl lg:text-3xl font-black uppercase tracking-tight text-white">Talk to our sales team</h3>
+                            <p class="mt-2 text-slate-400 text-sm leading-relaxed">Our experts are here to help you explore the best Gremsy solutions for your application.</p>
+                        </div>
+
+                        <div class="px-6 lg:px-8 pb-2 space-y-5">
+                            
+                            <input type="text" x-model="form.website" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                
+                                <div>
+                                    <label class="block text-slate-300 text-[11px] font-bold uppercase tracking-widest mb-2 data-mono">Full Name <span class="text-primary">*</span></label>
+                                    <input type="text" x-model="form.name" required
+                                           class="w-full bg-white rounded-lg px-4 py-3 text-gremsy-dark placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-primary/60 transition">
+                                    <p class="text-red-400 text-xs mt-1" x-show="errors.name" x-text="errors.name"></p>
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-slate-300 text-[11px] font-bold uppercase tracking-widest mb-2 data-mono">Work Email <span class="text-primary">*</span></label>
+                                    <input type="email" x-model="form.email" required
+                                           class="w-full bg-white rounded-lg px-4 py-3 text-gremsy-dark placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-primary/60 transition">
+                                    <p class="text-red-400 text-xs mt-1" x-show="errors.email" x-text="errors.email"></p>
+                                </div>
+
+                                
+                                <div>
+                                    <label class="block text-slate-300 text-[11px] font-bold uppercase tracking-widest mb-2 data-mono">Country/Region <span class="text-primary">*</span></label>
+                                    <select x-model="form.country" required
+                                            class="w-full bg-white rounded-lg px-4 py-3 text-gremsy-dark focus:outline-none focus:ring-2 focus:ring-primary/60 transition">
+                                        <option value="">Select Country/Region</option>
+                                                                                    <option value="United States">United States</option>
+                                                                                    <option value="Europe">Europe</option>
+                                                                                    <option value="Asia-Pacific">Asia-Pacific</option>
+                                                                                    <option value="India">India</option>
+                                                                                    <option value="Other">Other</option>
+                                                                            </select>
+                                    <p class="text-red-400 text-xs mt-1" x-show="errors.country" x-text="errors.country"></p>
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-slate-300 text-[11px] font-bold uppercase tracking-widest mb-2 data-mono">Your Industry <span class="text-primary">*</span></label>
+                                    <select x-model="form.industry" required
+                                            class="w-full bg-white rounded-lg px-4 py-3 text-gremsy-dark focus:outline-none focus:ring-2 focus:ring-primary/60 transition">
+                                        <option value="">Select your industry</option>
+                                                                                    <option value="Search &amp; Rescue">Search &amp; Rescue</option>
+                                                                                    <option value="Inspection">Inspection</option>
+                                                                                    <option value="Mapping &amp; Surveying">Mapping &amp; Surveying</option>
+                                                                                    <option value="Public Safety &amp; Surveillance">Public Safety &amp; Surveillance</option>
+                                                                                    <option value="Defense &amp; Government">Defense &amp; Government</option>
+                                                                                    <option value="Agriculture">Agriculture</option>
+                                                                                    <option value="Wildfire Management">Wildfire Management</option>
+                                                                                    <option value="Law Enforcement">Law Enforcement</option>
+                                                                                    <option value="Other">Other</option>
+                                                                            </select>
+                                    <p class="text-red-400 text-xs mt-1" x-show="errors.industry" x-text="errors.industry"></p>
+                                </div>
+                            </div>
+
+                            
+                            <div x-data="{ pOpen: false }" @click.outside="pOpen = false" class="relative">
+                                <label class="block text-slate-300 text-[11px] font-bold uppercase tracking-widest mb-2 data-mono">Product of Interest</label>
+                                <button type="button" @click="pOpen = !pOpen"
+                                        class="w-full flex items-center justify-between gap-3 bg-white rounded-lg px-4 py-3 text-left focus:outline-none focus:ring-2 focus:ring-primary/60 transition">
+                                    <span class="truncate" :class="form.products.length ? 'text-gremsy-dark' : 'text-slate-400'"
+                                          x-text="form.products.length ? form.products.join(', ') : 'Select product(s)'"></span>
+                                    <i class="ph-bold ph-caret-down text-slate-500 text-sm shrink-0 transition-transform" :class="pOpen && 'rotate-180'"></i>
+                                </button>
+                                <div x-show="pOpen" x-cloak x-transition.opacity.duration.150ms
+                                     class="absolute z-20 mt-2 w-full rounded-lg bg-white shadow-2xl shadow-black/40 ring-1 ring-black/5 overflow-hidden py-1">
+                                                                            <label class="flex items-center gap-3 px-4 py-2.5 cursor-pointer hover:bg-slate-100 transition-colors">
+                                            <input type="checkbox" value="VIO" x-model="form.products"
+                                                   class="size-4 rounded border-slate-300 text-primary focus:ring-primary/50 focus:ring-offset-0">
+                                            <span class="text-gremsy-dark text-sm font-medium">VIO</span>
+                                        </label>
+                                                                            <label class="flex items-center gap-3 px-4 py-2.5 cursor-pointer hover:bg-slate-100 transition-colors">
+                                            <input type="checkbox" value="ORUS L" x-model="form.products"
+                                                   class="size-4 rounded border-slate-300 text-primary focus:ring-primary/50 focus:ring-offset-0">
+                                            <span class="text-gremsy-dark text-sm font-medium">ORUS L</span>
+                                        </label>
+                                                                            <label class="flex items-center gap-3 px-4 py-2.5 cursor-pointer hover:bg-slate-100 transition-colors">
+                                            <input type="checkbox" value="LYNX" x-model="form.products"
+                                                   class="size-4 rounded border-slate-300 text-primary focus:ring-primary/50 focus:ring-offset-0">
+                                            <span class="text-gremsy-dark text-sm font-medium">LYNX</span>
+                                        </label>
+                                                                            <label class="flex items-center gap-3 px-4 py-2.5 cursor-pointer hover:bg-slate-100 transition-colors">
+                                            <input type="checkbox" value="KESTREL" x-model="form.products"
+                                                   class="size-4 rounded border-slate-300 text-primary focus:ring-primary/50 focus:ring-offset-0">
+                                            <span class="text-gremsy-dark text-sm font-medium">KESTREL</span>
+                                        </label>
+                                                                            <label class="flex items-center gap-3 px-4 py-2.5 cursor-pointer hover:bg-slate-100 transition-colors">
+                                            <input type="checkbox" value="Gimbals" x-model="form.products"
+                                                   class="size-4 rounded border-slate-300 text-primary focus:ring-primary/50 focus:ring-offset-0">
+                                            <span class="text-gremsy-dark text-sm font-medium">Gimbals</span>
+                                        </label>
+                                                                            <label class="flex items-center gap-3 px-4 py-2.5 cursor-pointer hover:bg-slate-100 transition-colors">
+                                            <input type="checkbox" value="Others" x-model="form.products"
+                                                   class="size-4 rounded border-slate-300 text-primary focus:ring-primary/50 focus:ring-offset-0">
+                                            <span class="text-gremsy-dark text-sm font-medium">Others</span>
+                                        </label>
+                                                                    </div>
+                            </div>
+
+                            
+                            <div>
+                                <label class="block text-slate-300 text-[11px] font-bold uppercase tracking-widest mb-2 data-mono">Please briefly describe your needs</label>
+                                <textarea x-model="form.message" rows="3"
+                                          class="w-full bg-white rounded-lg px-4 py-3 text-gremsy-dark placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-primary/60 transition resize-none"></textarea>
+                            </div>
+
+                            <label class="flex items-start gap-3 text-xs leading-relaxed cursor-pointer select-none text-slate-300" data-marketing-consent>
+    <input type="checkbox" name="marketing_consent" value="1"
+            x-model="form.marketing_consent"            class="mt-1 h-4 w-4 shrink-0 accent-primary">
+    <span>I agree to receive product news, event invitations and marketing updates from Gremsy by email. I can unsubscribe at any time.</span>
+</label>
+
+                            <p class="text-red-400 text-sm" x-show="formError" x-text="formError"></p>
+                        </div>
+
+                        
+                        <div class="px-6 lg:px-8 py-6">
+                            <button type="submit" :disabled="submitting"
+                                    class="w-full inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-primary to-blue-500 text-white font-bold px-8 py-4 rounded-full hover:brightness-110 disabled:opacity-60 disabled:cursor-not-allowed transition-all active:scale-[0.99] shadow-lg shadow-primary/25 font-outfit uppercase tracking-widest text-xs">
+                                <span x-text="submitting ? 'Sending...' : 'Submit'"></span>
+                                <i class="ph-bold ph-arrow-right" x-show="!submitting"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                </div>
+            </div>
+        </div>
+    </template>
+</div>
+
+    
+    
+    <div x-data="comPartnershipRequest({ endpoint: 'https:\/\/gremsy.com\/partnership', csrf: 'ngEopNYBtY9UfNyteY5Fd1fBMAWJvvZV4Y8ZAw8q' })"
+     @open-partnership-request.window="open()"
+     @keydown.escape.window="show && close()">
+    <template x-teleport="body">
+        <div x-show="show" x-cloak class="fixed inset-0 dark" style="z-index: 9990" role="dialog" aria-modal="true" aria-label="Apply to become a partner">
+            
+            <div x-show="show" x-transition.opacity.duration.200ms
+                 @click="close()" class="absolute inset-0 bg-gremsy-dark/85 backdrop-blur-sm"></div>
+
+            
+            <div class="absolute inset-0 overflow-y-auto">
+                <div @click.self="close()" class="flex min-h-full items-center justify-center p-4 sm:p-8">
+                <div x-show="show"
+                     x-transition:enter="transition ease-out duration-250" x-transition:enter-start="opacity-0 translate-y-4" x-transition:enter-end="opacity-100 translate-y-0"
+                     x-transition:leave="transition ease-in duration-150" x-transition:leave-start="opacity-100 translate-y-0" x-transition:leave-end="opacity-0 translate-y-4"
+                     @click.stop
+                     class="relative w-full max-w-2xl rounded-2xl bg-gremsy-dark ring-1 ring-white/10 shadow-2xl shadow-black/60 overflow-hidden">
+
+                    
+                    <button type="button" @click="close()" aria-label="Close"
+                            class="absolute top-4 right-4 z-10 size-9 rounded-lg flex items-center justify-center text-slate-400 hover:text-white hover:bg-white/10 transition-colors">
+                        <i class="ph-bold ph-x text-lg"></i>
+                    </button>
+
+                    
+                    <div x-show="sent" class="p-8 lg:p-12 text-center">
+                        <div class="mx-auto size-16 rounded-full bg-primary/15 flex items-center justify-center text-primary mb-6">
+                            <i class="ph-fill ph-check-circle text-4xl"></i>
+                        </div>
+                        <h3 class="font-outfit text-2xl font-black uppercase tracking-tight text-white mb-3">Application received</h3>
+                        <p class="text-slate-300 leading-relaxed font-medium max-w-md mx-auto">Thank you for your interest in partnering with Gremsy. Our team will review your application and get back to you shortly.</p>
+                        <button type="button" @click="close()" class="mt-8 inline-flex items-center gap-2 rounded-lg bg-white/5 hover:bg-white/10 text-white px-6 py-3 font-outfit uppercase tracking-widest text-[11px] font-bold transition-colors">Close</button>
+                    </div>
+
+                    
+                    <form x-show="!sent" @submit.prevent="submit($event.target)" class="max-h-[calc(100vh-6rem)] overflow-y-auto">
+                        
+                        <div style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true" tabindex="-1">
+    <label for="sg-website-GIcbP6">Leave this field empty</label>
+    <input type="text" id="sg-website-GIcbP6" name="website" tabindex="-1" autocomplete="off">
+</div>
+
+<input type="hidden" name="_ft" value="eyJpdiI6ImxsR1FORHNya0lOUjNHZnNmY28vR2c9PSIsInZhbHVlIjoiMWRNVm1mNGtySHV0L3hadW1CMWJnTHc2UkpBZHVXektFS0pjL1RxK1UxMD0iLCJtYWMiOiI2NWE1YWNlOTVhNWE4ZGRkMzFjZTI3MjNmNzhlODllZDczZjk1NjNiNjU4NDVhZDUwNWY2ODYwNTBhMzVmNjhlIiwidGFnIjoiIn0=">
+
+    
+    <div class="cf-turnstile-holder" style="grid-column: 1 / -1" data-turnstile-sitekey="0x4AAAAAAFIrYjFqy8tgAMdA"></div>
+
+                            
+                        <div class="px-6 lg:px-8 pt-9 pb-5">
+                            <h3 class="font-outfit text-2xl lg:text-3xl font-black uppercase tracking-tight text-white">Apply to become a partner</h3>
+                            <p class="mt-3 text-slate-400 text-sm leading-relaxed">Join our global network to deliver mission-grade stabilization systems worldwide. Please fill out the form below to apply.</p>
+                        </div>
+
+                        <div class="px-6 lg:px-8 pb-2 space-y-5">
+                            
+                            <input type="text" x-model="form.website" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
+
+                            <p class="text-primary font-bold tracking-[0.2em] text-[10px] uppercase data-mono">Personal Contact Information</p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                
+                                <div>
+                                    <label class="block text-slate-300 text-[11px] font-bold uppercase tracking-widest mb-2 data-mono">Full Name <span class="text-primary">*</span></label>
+                                    <input type="text" x-model="form.name" required
+                                           class="w-full bg-white rounded-lg px-4 py-3 text-gremsy-dark placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-primary/60 transition">
+                                    <p class="text-red-400 text-xs mt-1" x-show="errors.name" x-text="errors.name"></p>
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-slate-300 text-[11px] font-bold uppercase tracking-widest mb-2 data-mono">Email <span class="text-primary">*</span></label>
+                                    <input type="email" x-model="form.email" required
+                                           class="w-full bg-white rounded-lg px-4 py-3 text-gremsy-dark placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-primary/60 transition">
+                                    <p class="text-red-400 text-xs mt-1" x-show="errors.email" x-text="errors.email"></p>
+                                </div>
+
+                                
+                                <div>
+                                    <label class="block text-slate-300 text-[11px] font-bold uppercase tracking-widest mb-2 data-mono">Phone Number <span class="text-primary">*</span></label>
+                                    <input type="tel" x-model="form.phone" required
+                                           class="w-full bg-white rounded-lg px-4 py-3 text-gremsy-dark placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-primary/60 transition">
+                                    <p class="text-red-400 text-xs mt-1" x-show="errors.phone" x-text="errors.phone"></p>
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-slate-300 text-[11px] font-bold uppercase tracking-widest mb-2 data-mono">Company Name <span class="text-primary">*</span></label>
+                                    <input type="text" x-model="form.company" required
+                                           class="w-full bg-white rounded-lg px-4 py-3 text-gremsy-dark placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-primary/60 transition">
+                                    <p class="text-red-400 text-xs mt-1" x-show="errors.company" x-text="errors.company"></p>
+                                </div>
+                            </div>
+
+                            <p class="text-primary font-bold tracking-[0.2em] text-[10px] uppercase data-mono pt-2">Company Information</p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                
+                                <div>
+                                    <label class="block text-slate-300 text-[11px] font-bold uppercase tracking-widest mb-2 data-mono">Company Website <span class="text-primary">*</span></label>
+                                    <input type="url" x-model="form.website_url" required placeholder="https://"
+                                           class="w-full bg-white rounded-lg px-4 py-3 text-gremsy-dark placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-primary/60 transition">
+                                    <p class="text-red-400 text-xs mt-1" x-show="errors.website_url" x-text="errors.website_url"></p>
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-slate-300 text-[11px] font-bold uppercase tracking-widest mb-2 data-mono">Country/Region <span class="text-primary">*</span></label>
+                                    <select x-model="form.region" required
+                                            class="w-full bg-white rounded-lg px-4 py-3 text-gremsy-dark focus:outline-none focus:ring-2 focus:ring-primary/60 transition">
+                                        <option value="">Select Country/Region</option>
+                                                                                    <option value="United States">United States</option>
+                                                                                    <option value="Europe">Europe</option>
+                                                                                    <option value="Asia-Pacific">Asia-Pacific</option>
+                                                                                    <option value="India">India</option>
+                                                                                    <option value="Others">Other</option>
+                                                                            </select>
+                                    <p class="text-red-400 text-xs mt-1" x-show="errors.region" x-text="errors.region"></p>
+                                </div>
+                            </div>
+
+                            <p class="text-primary font-bold tracking-[0.2em] text-[10px] uppercase data-mono pt-2">Partnership Opportunity Details</p>
+
+                            
+                            <div>
+                                <label class="block text-slate-300 text-[11px] font-bold uppercase tracking-widest mb-2 data-mono">Type of Partnership You're Interested In</label>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                                                            <label class="flex items-center gap-2.5 bg-white/5 hover:bg-white/10 rounded-lg px-3.5 py-2.5 cursor-pointer transition-colors">
+                                            <input type="checkbox" value="Technology Partner" x-model="form.products_interest"
+                                                   class="size-4 rounded border-slate-500 bg-transparent text-primary focus:ring-primary/50 focus:ring-offset-0">
+                                            <span class="text-slate-200 text-sm font-medium">Technology Partner</span>
+                                        </label>
+                                                                            <label class="flex items-center gap-2.5 bg-white/5 hover:bg-white/10 rounded-lg px-3.5 py-2.5 cursor-pointer transition-colors">
+                                            <input type="checkbox" value="Social Media" x-model="form.products_interest"
+                                                   class="size-4 rounded border-slate-500 bg-transparent text-primary focus:ring-primary/50 focus:ring-offset-0">
+                                            <span class="text-slate-200 text-sm font-medium">Social Media</span>
+                                        </label>
+                                                                            <label class="flex items-center gap-2.5 bg-white/5 hover:bg-white/10 rounded-lg px-3.5 py-2.5 cursor-pointer transition-colors">
+                                            <input type="checkbox" value="Event/Trade Show" x-model="form.products_interest"
+                                                   class="size-4 rounded border-slate-500 bg-transparent text-primary focus:ring-primary/50 focus:ring-offset-0">
+                                            <span class="text-slate-200 text-sm font-medium">Event/Trade Show</span>
+                                        </label>
+                                                                            <label class="flex items-center gap-2.5 bg-white/5 hover:bg-white/10 rounded-lg px-3.5 py-2.5 cursor-pointer transition-colors">
+                                            <input type="checkbox" value="Existing Partner" x-model="form.products_interest"
+                                                   class="size-4 rounded border-slate-500 bg-transparent text-primary focus:ring-primary/50 focus:ring-offset-0">
+                                            <span class="text-slate-200 text-sm font-medium">Existing Partner</span>
+                                        </label>
+                                                                            <label class="flex items-center gap-2.5 bg-white/5 hover:bg-white/10 rounded-lg px-3.5 py-2.5 cursor-pointer transition-colors">
+                                            <input type="checkbox" value="Referral" x-model="form.products_interest"
+                                                   class="size-4 rounded border-slate-500 bg-transparent text-primary focus:ring-primary/50 focus:ring-offset-0">
+                                            <span class="text-slate-200 text-sm font-medium">Referral</span>
+                                        </label>
+                                                                            <label class="flex items-center gap-2.5 bg-white/5 hover:bg-white/10 rounded-lg px-3.5 py-2.5 cursor-pointer transition-colors">
+                                            <input type="checkbox" value="Other" x-model="form.products_interest"
+                                                   class="size-4 rounded border-slate-500 bg-transparent text-primary focus:ring-primary/50 focus:ring-offset-0">
+                                            <span class="text-slate-200 text-sm font-medium">Other</span>
+                                        </label>
+                                                                    </div>
+                            </div>
+
+                            
+                            <div>
+                                <label class="block text-slate-300 text-[11px] font-bold uppercase tracking-widest mb-2 data-mono">Your Message</label>
+                                <textarea x-model="form.message" rows="3"
+                                          class="w-full bg-white rounded-lg px-4 py-3 text-gremsy-dark placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-primary/60 transition resize-none"></textarea>
+                            </div>
+
+                            
+                            <label class="flex items-start gap-3 cursor-pointer">
+                                <input type="checkbox" x-model="agreePrivacy" required
+                                       class="mt-0.5 size-4 rounded border-slate-500 bg-transparent text-primary focus:ring-primary/50 focus:ring-offset-0">
+                                <span class="text-slate-300 text-sm leading-relaxed">I agree to <a href="#" class="text-primary hover:underline">Gremsy's Privacy Policy</a></span>
+                            </label>
+
+                            <p class="text-red-400 text-sm" x-show="formError" x-text="formError"></p>
+                        </div>
+
+                        
+                        <div class="px-6 lg:px-8 py-6">
+                            <button type="submit" :disabled="submitting"
+                                    class="w-full inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-primary to-blue-500 text-white font-bold px-8 py-4 rounded-full hover:brightness-110 disabled:opacity-60 disabled:cursor-not-allowed transition-all active:scale-[0.99] shadow-lg shadow-primary/25 font-outfit uppercase tracking-widest text-xs">
+                                <span x-text="submitting ? 'Sending...' : 'Submit Partnership Inquiry'"></span>
+                                <i class="ph-bold ph-arrow-right" x-show="!submitting"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                </div>
+            </div>
+        </div>
+    </template>
+</div>
+
+    
+    
+    <button type="button"
+            x-data="{ show: false }"
+            x-init="const upd = () => show = window.scrollY > 500; upd(); window.addEventListener('scroll', upd, { passive: true })"
+            x-show="show" x-cloak
+            x-transition:enter="transition ease-out duration-200"
+            x-transition:enter-start="opacity-0 translate-y-3"
+            x-transition:enter-end="opacity-100 translate-y-0"
+            x-transition:leave="transition ease-in duration-150"
+            x-transition:leave-start="opacity-100 translate-y-0"
+            x-transition:leave-end="opacity-0 translate-y-3"
+            @click="window.scrollTo({ top: 0, behavior: 'smooth' })"
+            aria-label="Back to top" title="Back to top"
+            class="fixed bottom-[80px] right-6 z-40 size-12 rounded-full bg-primary text-white shadow-lg shadow-primary/30 flex items-center justify-center hover:brightness-110 hover:-translate-y-0.5 transition-all duration-300">
+        <i class="ph-bold ph-arrow-up text-xl"></i>
+    </button>
+
+    
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    (function () {
+        function attribution() {
+            var q = new URLSearchParams(window.location.search);
+            return {
+                _page_url: window.location.href,
+                _referrer: document.referrer || '',
+                _utm_source: q.get('utm_source') || '',
+                _utm_medium: q.get('utm_medium') || '',
+                _utm_campaign: q.get('utm_campaign') || '',
+                _utm_term: q.get('utm_term') || '',
+                _utm_content: q.get('utm_content') || '',
+                _gclid: q.get('gclid') || '',
+                _fbclid: q.get('fbclid') || '',
+            };
+        }
+        // For Alpine/fetch forms: `body: JSON.stringify({ ...form, ...window.gremsyAttribution() })`.
+        window.gremsyAttribution = attribution;
+
+        // For normal POST forms: inject the values as hidden inputs on load.
+        function injectHiddenInputs(root) {
+            var data = attribution();
+            (root && root.querySelectorAll ? root : document).querySelectorAll('form').forEach(function (form) {
+                var method = (form.getAttribute('method') || '').toUpperCase();
+                if (method !== 'POST') return;
+                Object.keys(data).forEach(function (key) {
+                    if (form.querySelector('[name="' + key + '"]')) return;
+                    var input = document.createElement('input');
+                    input.type = 'hidden';
+                    input.name = key;
+                    input.value = data[key];
+                    form.appendChild(input);
+                });
+            });
+        }
+        // Form moi thay vao trang sau khi gui tai cho (gremsy-forms.js) goi lai: gremsyAttribution.inject(vungVuaThay).
+        attribution.inject = injectHiddenInputs;
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', function () { injectHiddenInputs(); });
+        } else {
+            injectHiddenInputs();
+        }
+    })();
+</script>
+
+    <script src="https://gremsy.com/assets/shared/js/gremsy-site.js"></script>
+    <script src="https://gremsy.com/assets/shared/js/gremsy-forms.js" defer></script>
+    
+    <script id="gremsy-widget-script"
+            src="https://gremsy.com/assets/shared/js/gremsy-widget.js"
+            defer
+            data-ft="eyJpdiI6IkZBWSs5UDd1NHRBUEdKZlZ1ODNFMnc9PSIsInZhbHVlIjoiMnYxaDJ4TVRmSklhTXRLT2xnazN4dz09IiwibWFjIjoiYzNkY2M2YTA0MGM4MWUwODIwNWE5MmE3YzYwM2YxNjliNzdhODFlZjZlYThmMzRkODJjOWI0M2E0NzY1ZThlZiIsInRhZyI6IiJ9"
+            data-turnstile-sitekey="0x4AAAAAAFIrYjFqy8tgAMdA"></script>
+
+    
+    <script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/21642192.js"></script>
+
+<script id="mcjs">!function(c,h,i,m,p){m=c.createElement(h),p=c.getElementsByTagName(h)[0],m.async=1,m.src=i,p.parentNode.insertBefore(m,p)}(document,"script","https://chimpstatic.com/mcjs-connected/js/users/096aa8a201e117c06383ec0e6/d691c6d7030bc52e60496cbfd.js");</script>
+
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') { window.location = url; }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-979932262/ALMpCPuy79cDEOaootMD',
+      'value': 4999.0,
+      'currency': 'USD',
+      'transaction_id': '',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
+        <script src="https://gremsy.com/assets/com/onepages/_shared/vendor/jquery.min.js"></script>
+    <script src="https://gremsy.com/assets/com/onepages/_shared/vendor/swiper.min.js"></script>
+    <script src="https://gremsy.com/assets/com/onepages/_shared/vendor/swiper.thumbnails.js"></script>
+    <script src="https://gremsy.com/assets/com/onepages/_shared/vendor/jquery.fancybox.pack.js"></script>
+    <script src="https://gremsy.com/assets/com/onepages/_shared/legacy-onepages.js"></script>
+    
+        
+    <script>
+        (function () {
+            function wireLegacyTriggers() {
+                var root = document.querySelector('.legacy-onepage');
+                if (!root) return;
+                var map = { '#PreOrder': 'quote', '#TechnicalDoc': 'datasheet' };
+                Object.keys(map).forEach(function (sel) {
+                    root.querySelectorAll('[data-target="' + sel + '"]').forEach(function (btn) {
+                        btn.style.cursor = 'pointer';
+                        btn.removeAttribute('data-toggle');
+                        btn.addEventListener('click', function (e) {
+                            e.preventDefault();
+                            window.dispatchEvent(new CustomEvent('open-product-request', { detail: { kind: map[sel] } }));
+                        });
+                    });
+                });
+            }
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', wireLegacyTriggers);
+            } else {
+                wireLegacyTriggers();
+            }
+        })();
+    </script>
+        <script>
+            document.addEventListener('alpine:init', () => {
+                Alpine.data('comProductRequest', (cfg) => ({
+                    show: false,
+                    sent: false,
+                    submitting: false,
+                    formError: '',
+                    errors: {},
+                    kind: 'quote',
+                    product: cfg.product,
+                    // Khoá Product line khi mở từ CTA của 1 onepage cụ thể (đã có defaultProductLine)
+                    // -> khách đang ở đúng sản phẩm đó, không cho đổi. Value vẫn gửi qua x-model.
+                    productLineLocked: !!cfg.defaultProductLine && !cfg.lineChoice,
+                    form: {
+                        name: '', job_title: '', email: '', company: '', phone: '', address: '',
+                        country: '', business: '', product_line: '', quantity: '',
+                        message: '', heard_about: [], website: '', marketing_consent: false,
+                        // Trường bổ sung cho SP chưa ra mắt (chỉ gửi giá trị khi block prelaunch hiện).
+                        uav_platform: '', application_scenario: '', integration_timeframe: '',
+                    },
+                    // Per-product overrides fall back to the shared defaults when cfg.* is null.
+                    get eyebrow() { return this.kind === 'datasheet' ? 'Datasheet request' : 'Quote request'; },
+                    get title() {
+                        return (cfg.titles && cfg.titles[this.kind])
+                            || (this.kind === 'datasheet' ? 'Request the Datasheet' : 'Request a Quote');
+                    },
+                    get intro() {
+                        return (cfg.intros && cfg.intros[this.kind]) || (this.kind === 'datasheet'
+                            ? 'Tell us a little about you and we will send the full technical datasheet.'
+                            : 'Tell us about your platform and volume - our team returns a tailored quote.');
+                    },
+                    get submitLabel() {
+                        return (cfg.submitLabels && cfg.submitLabels[this.kind])
+                            || (this.kind === 'datasheet' ? 'Send me the datasheet' : 'Submit request');
+                    },
+
+                    openModal(detail) {
+                        this.kind = (detail && detail.kind) === 'datasheet' ? 'datasheet' : 'quote';
+                        // Handle dynamic product line injection from CTA button
+                        let pl = (detail && detail.productLine) || cfg.defaultProductLine || this.product || '';
+                        
+                        this.form.product_line = pl;
+                        // Khoá khi CTA chỉ định rõ productLine, hoặc khi trang chỉ có 1 cấu hình; trang line_choice thì mở select.
+                        this.productLineLocked = !!(detail && detail.productLine) || (!!pl && !cfg.lineChoice);
+                        
+                        this.sent = false;
+                        this.formError = '';
+                        this.errors = {};
+                        this.show = true;
+                    },
+                    close() { this.show = false; },
+
+                    // Lấy các trường chống spam do component spam-guard render trong form (không nằm trong this.form).
+                    guardFields(formEl) {
+                        const out = {};
+                        if (!formEl) return out;
+                        ['_ft', 'cf-turnstile-response'].forEach((n) => {
+                            const el = formEl.querySelector('[name="' + n + '"]');
+                            if (el && el.value) out[n] = el.value;
+                        });
+                        return out;
+                    },
+
+                    async submit(formEl) {
+                        if (this.submitting) return;
+                        // "How did you hear" bắt buộc >=1 khi quote (native required không diễn tả được nhóm checkbox).
+                        if (this.kind === 'quote' && this.form.heard_about.length === 0) {
+                            this.errors = { heard_about: 'Please select at least one option.' };
+                            this.formError = 'Please check the highlighted fields.';
+                            return;
+                        }
+                        this.submitting = true;
+                        this.formError = '';
+                        this.errors = {};
+                        try {
+                            const res = await fetch(cfg.endpoint, {
+                                method: 'POST',
+                                headers: {
+                                    'Content-Type': 'application/json',
+                                    'Accept': 'application/json',
+                                    'X-CSRF-TOKEN': cfg.csrf,
+                                    'X-Requested-With': 'XMLHttpRequest',
+                                },
+                                body: JSON.stringify({ ...this.form, kind: this.kind, ...(window.gremsyAttribution ? window.gremsyAttribution() : {}), ...this.guardFields(formEl) }),
+                            });
+                            if (res.status === 422) {
+                                const data = await res.json();
+                                this.errors = data.errors ? Object.fromEntries(Object.entries(data.errors).map(([k, v]) => [k, v[0]])) : {};
+                                this.formError = 'Please check the highlighted fields.';
+                                return;
+                            }
+                            if (!res.ok) throw new Error('bad status ' + res.status);
+                            this.sent = true;
+                        } catch (err) {
+                            this.formError = 'Something went wrong. Please try again or email sales@gremsy.com.';
+                        } finally {
+                            this.submitting = false;
+                        }
+                    },
+                }));
+            });
+        </script>
+            <script>
+            document.addEventListener('alpine:init', () => {
+                Alpine.data('comSalesRequest', (cfg) => ({
+                    show: false,
+                    sent: false,
+                    submitting: false,
+                    formError: '',
+                    errors: {},
+                    form: { name: '', email: '', country: '', industry: '', products: [], message: '', website: '', marketing_consent: false },
+
+                    open() {
+                        this.sent = false;
+                        this.formError = '';
+                        this.errors = {};
+                        this.show = true;
+                        // Lock the main page scroll while the modal is open (only the modal scrolls).
+                        // The full-screen backdrop covers everything, so any scrollbar shift is hidden.
+                        document.body.style.overflow = 'hidden';
+                    },
+                    close() {
+                        this.show = false;
+                        document.body.style.overflow = '';
+                    },
+
+                    // Lấy các trường chống spam do component spam-guard render trong form (không nằm trong this.form).
+                    guardFields(formEl) {
+                        const out = {};
+                        if (!formEl) return out;
+                        ['_ft', 'cf-turnstile-response'].forEach((n) => {
+                            const el = formEl.querySelector('[name="' + n + '"]');
+                            if (el && el.value) out[n] = el.value;
+                        });
+                        return out;
+                    },
+
+                    async submit(formEl) {
+                        if (this.submitting) return;
+                        this.submitting = true;
+                        this.formError = '';
+                        this.errors = {};
+                        try {
+                            const res = await fetch(cfg.endpoint, {
+                                method: 'POST',
+                                headers: {
+                                    'Content-Type': 'application/json',
+                                    'Accept': 'application/json',
+                                    'X-CSRF-TOKEN': cfg.csrf,
+                                    'X-Requested-With': 'XMLHttpRequest',
+                                },
+                                body: JSON.stringify({ ...this.form, ...(window.gremsyAttribution ? window.gremsyAttribution() : {}), ...this.guardFields(formEl) }),
+                            });
+                            if (res.status === 422) {
+                                const data = await res.json();
+                                this.errors = data.errors ? Object.fromEntries(Object.entries(data.errors).map(([k, v]) => [k, v[0]])) : {};
+                                this.formError = 'Please check the highlighted fields.';
+                                return;
+                            }
+                            if (!res.ok) throw new Error('bad status ' + res.status);
+                            this.sent = true;
+                        } catch (err) {
+                            this.formError = 'Something went wrong. Please try again or email sales@gremsy.com.';
+                        } finally {
+                            this.submitting = false;
+                        }
+                    },
+                }));
+            });
+        </script>
+            <script>
+            document.addEventListener('alpine:init', () => {
+                Alpine.data('comPartnershipRequest', (cfg) => ({
+                    show: false,
+                    sent: false,
+                    submitting: false,
+                    formError: '',
+                    errors: {},
+                    agreePrivacy: false,
+                    form: { name: '', email: '', phone: '', company: '', website_url: '', region: '', products_interest: [], message: '', website: '' },
+
+                    open() {
+                        this.sent = false;
+                        this.formError = '';
+                        this.errors = {};
+                        this.agreePrivacy = false;
+                        this.show = true;
+                        // Lock the main page scroll while the modal is open (only the modal scrolls).
+                        document.body.style.overflow = 'hidden';
+                    },
+                    close() {
+                        this.show = false;
+                        document.body.style.overflow = '';
+                    },
+
+                    // Lấy các trường chống spam do component spam-guard render trong form (không nằm trong this.form).
+                    guardFields(formEl) {
+                        const out = {};
+                        if (!formEl) return out;
+                        ['_ft', 'cf-turnstile-response'].forEach((n) => {
+                            const el = formEl.querySelector('[name="' + n + '"]');
+                            if (el && el.value) out[n] = el.value;
+                        });
+                        return out;
+                    },
+
+                    async submit(formEl) {
+                        if (this.submitting) return;
+                        if (!this.agreePrivacy) {
+                            this.formError = "Please agree to Gremsy's Privacy Policy to continue.";
+                            return;
+                        }
+                        this.submitting = true;
+                        this.formError = '';
+                        this.errors = {};
+                        try {
+                            const res = await fetch(cfg.endpoint, {
+                                method: 'POST',
+                                headers: {
+                                    'Content-Type': 'application/json',
+                                    'Accept': 'application/json',
+                                    'X-CSRF-TOKEN': cfg.csrf,
+                                    'X-Requested-With': 'XMLHttpRequest',
+                                },
+                                body: JSON.stringify({ ...this.form, ...(window.gremsyAttribution ? window.gremsyAttribution() : {}), ...this.guardFields(formEl) }),
+                            });
+                            if (res.status === 422) {
+                                const data = await res.json();
+                                this.errors = data.errors ? Object.fromEntries(Object.entries(data.errors).map(([k, v]) => [k, v[0]])) : {};
+                                this.formError = 'Please check the highlighted fields.';
+                                return;
+                            }
+                            if (!res.ok) throw new Error('bad status ' + res.status);
+                            this.sent = true;
+                        } catch (err) {
+                            this.formError = 'Something went wrong. Please try again or email contact@gremsy.com.';
+                        } finally {
+                            this.submitting = false;
+                        }
+                    },
+                }));
+            });
+        </script>
+                <script>
+                (function () {
+                    if (window.__gremsySpamGuardInit) return;
+                    window.__gremsySpamGuardInit = true;
+
+                    function loadScript() {
+                        if (window.turnstile || document.getElementById('cf-turnstile-script')) return;
+                        var s = document.createElement('script');
+                        s.id = 'cf-turnstile-script';
+                        s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+                        s.async = true;
+                        s.defer = true;
+                        document.head.appendChild(s);
+                    }
+
+                    function renderIn(container) {
+                        // Đánh dấu NGAY trên chính DOM element (không dùng WeakMap riêng của closure
+                        // này) — gremsy-widget.js có container Turnstile RIÊNG trong panel của nó và
+                        // TỰ render (không phụ thuộc script này có mặt hay không); đánh dấu qua thuộc
+                        // tính DOM là cách DUY NHẤT cả hai kịch bản (script này chạy trước, hoặc widget
+                        // tự render trước) đều tránh gọi turnstile.render() hai lần trên cùng một ô.
+                        if (!container || container.getAttribute('data-turnstile-rendered') === '1') return;
+                        if (!window.turnstile || typeof window.turnstile.render !== 'function') {
+                            window.setTimeout(function () { renderIn(container); }, 200);
+                            return;
+                        }
+                        container.setAttribute('data-turnstile-rendered', '1');
+                        window.turnstile.render(container, {
+                            sitekey: container.getAttribute('data-turnstile-sitekey'),
+                            appearance: 'interaction-only',
+                        });
+                    }
+
+                    function renderVisible() {
+                        document.querySelectorAll('.cf-turnstile-holder').forEach(function (el) {
+                            // offsetParent null = display:none ở đâu đó trên cây cha (modal/tab
+                            // đang ẩn) — chưa render, chờ lần gọi kế khi form thật sự hiện ra.
+                            if (el.offsetParent !== null) renderIn(el);
+                        });
+                    }
+
+                    // gremsy-forms.js: sau khi thay vung form bang HTML moi, dung lai Turnstile (token chi dung mot lan).
+                    window.gremsyTurnstileRender = renderVisible;
+
+                    loadScript();
+                    if (document.readyState === 'loading') {
+                        document.addEventListener('DOMContentLoaded', renderVisible);
+                    } else {
+                        renderVisible();
+                    }
+                    // Modal/tab mở ra sau một cú click (Talk to Sales, newsletter...) — dò lại
+                    // sau mỗi lượt click trên trang thay vì gắn listener riêng cho từng modal.
+                    document.addEventListener('click', function () {
+                        window.setTimeout(renderVisible, 60);
+                    }, true);
+                })();
+            </script>
+        <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"855b6ff81d764220bd1cee45c0c783fe","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

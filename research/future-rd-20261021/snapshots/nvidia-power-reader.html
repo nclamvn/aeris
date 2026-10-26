@@ -1,0 +1,143 @@
+Jetson Orin Nano Series, Jetson Orin NX Series, and Jetson AGX Orin Series — NVIDIA Jetson Linux Developer Guide (https://docs.nvidia.com/jetson/archives/r39.2/DeveloperGuide/SD/PlatformPowerAndPerformance/JetsonOrinNanoSeriesJetsonOrinNxSeriesAndJetsonAgxOrinSeries.html)
+citeturn233view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({"ref_id":"https://docs.nvidia.com/jetson/archives/r39.2/DeveloperGuide/SD/PlatformPowerAndPerformance/JetsonOrinNanoSeriesJetsonOrinNxSeriesAndJetsonAgxOrinSeries.html","pattern":"40W"}); Total lines: 2416
+L644: NVP Model Clock Configuration  | Jetson Orin NX 8GB  | Jetson Orin NX 8GB Super
+L645: --- | --- | ---
+L646: Property  | Mode  | Mode
+L647: --- | --- | ---
+L648: MAXN  | 10W  | 15W*  | 20W  | MAXN_SUPER  | 10W  | 15W  | 20W  | 40W*
+L649: --- | --- | --- | --- | --- | --- | --- | --- | ---
+L650: Power budget  | n/a  | 10W  | 15W  | 20W  | n/a  | 10W  | 15W  | 20W  | 40W
+L651: Mode ID  | 0  | 1  | 2  | 3  | 0  | 1  | 2  | 3  | 4
+L652: Online CPU  | 6  | 4  | 4  | 6  | 6  | 4  | 4  | 6  | 6
+L664:  | * The default mode is 15W (mode ID 2). ** The EMC, scf, and hub clocks max frequencies are different for the jetson-orin-nano-devkit and the p3768-0000-p3767-0000-a0-maxn flash configurations. jetson-orin-nano-devkit settings - emc = 3199 MHz, scf/hub clock = 933 MHz p3768-0000-p3767-0000-a0-maxn settings - emc = 3200 MHz, scf/hub clock = 1067 MHz  | * The default mode is 40W (mode ID 4).
+L666: NVP Model Clock Configuration  | Jetson Orin NX 16GB  | Jetson Orin NX 16GB Super
+L667: --- | --- | ---
+L668: Property  | Mode  | Mode
+L669: --- | --- | ---
+L670: MAXN  | 10W  | 15W*  | 25W  | MAXN_SUPER  | 10W  | 15W  | 25W  | 40W*
+L671: --- | --- | --- | --- | --- | --- | --- | --- | ---
+L672: Power budget  | n/a  | 10W  | 15W  | 25W  | n/a  | 10W  | 15W  | 25W  | 40W
+L673: Mode ID  | 0  | 1  | 2  | 3  | 0  | 1  | 2  | 3  | 4
+L674: Online CPU  | 8  | 4  | 4  | 8  | 8  | 4  | 4  | 8  | 8
+L675: CPU maximal frequency (MHz)  | 1984  | 1190.4  | 1420.8  | 1497.6  | 1984  | 1190.4  | 1420.8  | 1497.6  | 1497.6
+L676: GPU TPC  | 4  | 2  | 2  | 4  | 4  | 2  | 2  | 4  | 4
+L677: GPU maximal frequency (MHz)  | 918  | 612  | 612  | 408  | 1173  | 612  | 612  | 408  | 1173
+L678: DLA cores  | 2  | 1  | 1  | 2  | 2  | 1  | 1  | 2  | 2
+L679: DLA Core maximal frequency (MHz)  | 614.4  | 153.6  | 614.4  | 614.4  | 1228.8  | 153.6  | 614.4  | 614.4  | 908.8
+L680: DLA Falcon maximal frequency (MHz)  | 294.4  | 115  | 294.4  | 294.4  | 652.8  | 115  | 294.4  | 294.4  | 435.2
+L681: PVA cores  | 1  | 0  | 0  | 1  | 1  | 0  | 0  | 1  | 1
+L682: PVA VPS maximal frequency (MHz)  | 1190.4  | n/a  | n/a  | 512  | 1190.4  | n/a  | n/a  | 512  | 704
+L683: PVA AXI maximal frequency (MHz)  | 857.6  | n/a  | n/a  | 358.4  | 857.6  | n/a  | n/a  | 358.4  | 486.4
+L684: Memory maximal frequency (MHz)  | 3200**  | 2133  | 3200**  | 3200**  | 3200**  | 2133  | 3200**  | 3200**  | 3200**
+L685: All modes SOC clocks maximal frequency (MHz)  | adsp: 1000 display: 1080 nvjpg: 729.6 sor: 810 ape: 375 display_hub: 408 ofa: 780.8 tsec: 960 axi_cbb: 408 host1x: 408 pcie: 500 vi: 832 bpmp: 563.2 isp: 1011.2 rce: 614.4 vic: 729.6 csi: 642.9 nvdec: 857.6 sce: 614.4 dce: 614.4 nvenc: 793.6 se: 870.4
+L686:  | * The default mode is 15W (mode ID 2). ** The EMC, scf, and hub clocks max frequencies are different for the jetson-orin-nano-devkit and the p3768-0000-p3767-0000-a0-maxn flash configurations. jetson-orin-nano-devkit settings - emc = 3199 MHz, scf/hub clock = 933 MHz p3768-0000-p3767-0000-a0-maxn settings - emc = 3200 MHz, scf/hub clock = 1067 MHz  | * The default mode is 40W (mode ID 4).
+L687: ** The EMC, scf, and hub clocks max frequencies are different for the jetson-orin-nano-devkit-super and the jetson-orin-nano-devkit-super-maxn flash configurations. jetson-orin-nano-devkit-super settings - emc = 3199 MHz, scf/hub clock = 933 MHz jetson-orin-nano-devkit-super-maxn settings - emc = 3200 MHz, scf/hub clock = 1067 MHz
+L688: NVP Model Clock Configuration  | Jetson AGX Orin 32GB  | Jetson AGX Orin 32GB Super
+L689: --- | --- | ---
+L690: Property  | Mode  | Mode
+L691: --- | --- | ---
+L692: MAXN  | 15W  | 30W*  | 40W  | MAXN_SUPER  | 15W  | 30W  | 40W  | 50W*
+L693: --- | --- | --- | --- | --- | --- | --- | --- | ---
+L694: Power budget Mode ID Online CPU CPU maximal frequency (MHz) GPU TPC GPU maximal frequency (MHz) DLA cores DLA Core maximal frequency (MHz) DLA Falcon maximal frequency (MHz) PVA cores PVA VPS maximal frequency (MHz) PVA AXI maximal frequency (MHz) Memory maximal frequency (MHz)  | n/a  | 15W  | 30W  | 40W  | n/a  | 15W  | 30W  | 40W  | 50W
+L695: 0  | 1  | 2  | 3  | 0  | 1  | 2  | 3  | 4
+L696: 8  | 4  | 8  | 8  | 8  | 4  | 8  | 8  | 8
+L697: 2188.8  | 1113.6  | 1728  | 1497.6  | 2188.8  | 1113.6  | 1728  | 1497.6  | 1497.6
+L698: 7  | 3  | 4  | 7  | 7  | 3  | 4  | 7  | 7
+L699: 930.75  | 408  | 612  | 816  | 1301  | 408  | 612  | 816  | 918
+L700: 2  | 2  | 2  | 2  | 2  | 2  | 2  | 2  | 2
+L701: 1408  | 614.4  | 1369.6  | 1228.8  | 1408  | 614.4  | 1369.6  | 1228.8  | 1369.6
+L702: 742.4  | 294.4  | 729.6  | 652.8  | 742.4  | 294.4  | 729.6  | 652.8  | 729.6
+L703: 1  | 1  | 1  | 1  | 1  | 1  | 1  | 1  | 1
+L704: 1190.4  | 307.2  | 512  | 704  | 1190.4  | 307.2  | 512  | 704  | 704
+L705: 857.6  | 217.6  | 358.4  | 486.4  | 857.6  | 217.6  | 358.4  | 486.4  | 486.4
+L706: 3200**  | 2133  | 3200**  | 3200**  | 3200**  | 2133  | 3200**  | 3200**  | 3200**
+L707: All modes SOC clocks maximal frequency (MHz)  | adsp: 1000 display: 1191 nvjpg: 729.6 sor: 810 ape: 375 display_hub: 408 ofa: 780.8 tsec: 960 axi_cbb: 408 host1x: 408 pcie: 500 vi: 832 bpmp: 563.2 isp: 1011.2 rce: 614.4 vic: 729.6 csi: 642.9 nvdec: 857.6 sce: 614.4 dce: 614.4 nvenc: 793.6 se: 870.4  | adsp: 1000 display: 1191 nvjpg: 729.6 sor: 810 ape: 375 display_hub: 408 ofa: 780.8 tsec: 960 axi_cbb: 408 host1x: 408 pcie: 500 vi: 832 bpmp: 563.2 isp: 1011.2 rce: 614.4 vic: 729.6 csi: 642.9 nvdec: 998.4 sce: 614.4 dce: 614.4 nvenc: 998.4 se: 870.4
+L1776:   * CPU: 87.5%
+L1777:   * GPU: 87.5%
+L1778: 40W (Super)*  | VDD_IN Average Power: 40W  | OC2  |
+L1779: 
+L1780:   * CPU: 50%
+L1781:   * GPU: 75%
+L1782: VDD_IN Instantaneous Power: 40W  | OC3  |
+L1783: 
+L1784:   * CPU: 50%
+L1785:   * GPU: 75%
+L1786: Under Voltage: approx. 4.5V  | OC1  |
+L1787: 
+L1788:   * CPU: 50%
+L1789:   * GPU: 75%
+L1790: Jetson Orin NX 8GB  | 20W  | VDD_IN Average Power: 20W  | OC2  |
+L1791: 
+L1792:   * CPU: 50%
+L1793:   * GPU: 50%
+L1794: VDD_IN Instantaneous Power: 25W  | OC3  |
+L1795: 
+L1796:   * CPU: 87.5%
+L1797:   * GPU: 87.5%
+L1798: Under Voltage: approx. 4.5V  | OC1  |
+L1799:   * CPU: 87.5%
+L1800:   * GPU: 87.5%
+L1801: 40W (Super)*  | VDD_IN Average Power: 40W  | OC2  |
+L1802: 
+L1803:   * CPU: 50%
+L1804:   * GPU: 75%
+L1805: VDD_IN Instantaneous Power: 40W  | OC3  |
+L1806: 
+L1807:   * CPU: 50%
+L1808:   * GPU: 75%
+L1809: Under Voltage: approx. 4.5V  | OC1  |
+L1810: 
+L1811:   * CPU: 50%
+L1812:   * GPU: 75%
+L1813: Jetson Orin NanoE 8GB  | 15W  | VDD_IN Average Power: 15W  | OC2  |
+L1814: 
+L1815:   * CPU: 50%
+L1816:   * GPU: 50%
+L1817: VDD_IN Instantaneous Power: 20W  | OC3  |
+L1818: 
+L1819:   * CPU: 87.5%
+L1820:   * GPU: 87.5%
+L1821: Under Voltage: approx. 4.5V  | OC1  |
+L1822:   * CPU: 87.5%
+L1823:   * GPU: 87.5%
+L1824: 25W (Super)*  | VDD_IN Average Power: 25W  | OC2  |
+L1825: 
+L1826:   * CPU: 50%
+L1827:   * GPU: 50%
+L1828: VDD_IN Instantaneous Power: 25W  | OC3  |
+L1829: 
+L1830:   * CPU: 50%
+L1831:   * GPU: 50%
+L1832: Under Voltage: approx. 4.5V  | OC1  |
+L1833: 
+L1834:   * CPU: 50%
+L1835:   * GPU: 50%
+L1836: Jetson Orin Nano 8GB  | 15W  | VDD_IN Average Power: 15W  | OC2  |
+L1837: 
+L1838:   * CPU: 50%
+L1839:   * GPU: 50%
+L1840: VDD_IN Instantaneous Power: 20W  | OC3  |
+L1841: 
+L1842:   * CPU: 87.5%
+L1843:   * GPU: 87.5%
+L1844: Under Voltage: approx. 4.5V  | OC1  |
+L1845:   * CPU: 87.5%
+L1846:   * GPU: 87.5%
+L1847: 25W (Super)*  | VDD_IN Average Power: 25W  | OC2  |
+L1848: 
+L1868:   * CPU: 87.5%
+L1869:   * GPU: 87.5%
+L1870: 25W (Super)*  | VDD_IN Average Power: 25W  | OC2  |
+L1871: 
+L1872:   * CPU: 50%
+L1873:   * GPU: 50%
+L1874: VDD_IN Instantaneous Power: 25W  | OC3  |
+L1875: 
+L1876:   * CPU: 50%
+L1877:   * GPU: 50%
+L1878: Under Voltage: approx. 4.5V  | OC1  |
+L1879: 
+L1880:   * CPU: 50%
+L1881:   * GPU: 50%
+L1882: * The 40W and 25W module TDP budget for Jetson Orin NX and Nano series are applicable only with jetson-orin-nano-devkit-super / jetson-orin-nano-devkit-super-maxn or jetson-orin-nanoe8gb-devkit-super flash configurations.
+

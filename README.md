@@ -1,5 +1,19 @@
 # RtR AERIS · Independent drone GCS
 
+**Current assessment · 26/10/2026:** engineering alpha with verified Android–SITL
+workflows; the integrated beta and complete simulation milestone remain **NOT READY**.
+Read [current product status](docs/PROJECT-STATUS-2026-10-26.md) and the
+[repository guide](docs/REPOSITORY-GUIDE.md) before using the historical launch
+instructions below. `npm start` opens the original web workbench, not the latest
+qualified Android simulator. Simulator results do not qualify a physical Hera.
+
+The exact SIM-STABILITY03 source corrections are retained as an isolated
+[source overlay](snapshots/simstability03/README.md). It is not automatically
+selected or merged into the frozen application. Engineering APKs, large archives,
+runtime caches and raw evidence remain host-local under the repository policy.
+
+## Historical workbench and milestone notes
+
 12/10/2026 · v0.9 / QGC03. RtR phát triển GCS độc lập trên kiến trúc mới, đối chứng A/B với RAGAS, hướng tới cạnh tranh DJI theo workflow. **Không dùng mã nguồn ứng dụng RAGAS.** AI hỗ trợ phát triển qua contract, compiler xác định và bằng chứng kiểm thử. Khảo sát/lập nhiệm vụ là workflow đầu tiên trong sản phẩm điều khiển/vận hành bay đầy đủ. Hera là sản phẩm phục vụ, HeraHub là đích cài; trắng/đen chủ đạo, vàng nhấn ít, độ sáng non-blocking.
 
 ## Native diagnostic / HERA03
