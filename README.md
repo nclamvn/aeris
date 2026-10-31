@@ -1,3 +1,8 @@
+> Bản phát triển private tiếp tục tại tag `development-handoff-2026-10-31-r2`.
+> Bản giao nhóm: [uav-project](https://github.com/nclamvn/uav-project/tree/research-runtime-2026-10-31-r2).
+> Đọc [milestone và hướng tiếp tục](docs/handoff/MILESTONE05.md), [PDF bàn giao](docs/handoff/UAV-PROJECT-HANDOVER.pdf). Beta tích hợp NOT READY;
+> Android–SITL receiver đã chạy nhưng dừng ở EKF/navigation readiness.
+
 # RtR AERIS · Independent drone GCS
 
 **Current assessment · 26/10/2026:** engineering alpha with verified Android–SITL

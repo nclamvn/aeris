@@ -69,3 +69,15 @@ runtime/test-executions/
 
 # Retained web capture contains a credential-like signed download reference.
 /research/mapping-camera-fixed-20261015/snapshots/agisoft-capture.html
+
+# Receiver capsule machine-specific outputs stay outside Git (defense in depth).
+/handoff/receiver-runtime03/CONTRACT.json
+/handoff/receiver-runtime03/CONTRACT.local*.json
+/handoff/receiver-runtime03/PROFILE*.json
+/handoff/receiver-runtime03/PLAN*.json
+/handoff/receiver-runtime03/PREPARED*.json
+/handoff/receiver-runtime03/CHECK*.json
+/handoff/receiver-runtime03/ADMISSION*.json
+/handoff/receiver-runtime03/*.log
+/handoff/receiver-runtime03/local/
+/handoff/receiver-runtime03/reports/
