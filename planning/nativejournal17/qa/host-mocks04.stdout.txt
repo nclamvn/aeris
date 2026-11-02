@@ -1,0 +1,79 @@
+{"status":"PASS_HOST_FILESYSTEM_MOCK_NOT_ANDROID","assertions":1229,"faultCutpoints":72,"fixturesRemoved":true}
+test_cli_historical_originals_only (__main__.Receiver.test_cli_historical_originals_only) ... ok
+test_complete_model_unused_never_closed (__main__.Receiver.test_complete_model_unused_never_closed) ... ok
+test_dot_empty_parent_components (__main__.Receiver.test_dot_empty_parent_components) ... ok
+test_foreign_cached_modules_refused_before_import (__main__.Receiver.test_foreign_cached_modules_refused_before_import) ... ok
+test_stale_installed_receipts_fail_same_cold_window (__main__.Receiver.test_stale_installed_receipts_fail_same_cold_window) ... ok
+test_tar_hardlink_no_extract (__main__.Receiver.test_tar_hardlink_no_extract) ... ok
+test_trailing_nonzero_refused_even_hash_matches (__main__.Receiver.test_trailing_nonzero_refused_even_hash_matches) ... ok
+test_truncated_eoa_refused (__main__.Receiver.test_truncated_eoa_refused) ... ok
+test_unresolved_header_torn_is_not_closed (__main__.Receiver.test_unresolved_header_torn_is_not_closed) ... ok
+test_wrong_full_tar_hash (__main__.Receiver.test_wrong_full_tar_hash) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.752s
+
+OK
+test_archive_manifest_member_must_equal_index_reservation (__main__.Archive.test_archive_manifest_member_must_equal_index_reservation) ... ok
+test_deleted_admin_receipt_cannot_refund (__main__.Archive.test_deleted_admin_receipt_cannot_refund) ... ok
+test_foreign_external_head_refused (__main__.Archive.test_foreign_external_head_refused) ... ok
+test_jvm_full_archive_and_two_explicit_unused_closes (__main__.Archive.test_jvm_full_archive_and_two_explicit_unused_closes) ... ok
+test_manifest_corruption_even_header_journals_refused (__main__.Archive.test_manifest_corruption_even_header_journals_refused) ... ok
+test_missing_independent_receiver_original_refused (__main__.Archive.test_missing_independent_receiver_original_refused) ... ok
+test_missing_index_no_fresh_reset (__main__.Archive.test_missing_index_no_fresh_reset) ... ok
+test_new_unused_open_cannot_infer_close (__main__.Archive.test_new_unused_open_cannot_infer_close) ... ok
+test_original_append_row_positive (__main__.Archive.test_original_append_row_positive) ... ERROR
+test_root_initial_receiver_still_refuses_zero_active (__main__.Archive.test_root_initial_receiver_still_refuses_zero_active) ... ok
+test_torn_index_refused (__main__.Archive.test_torn_index_refused) ... ok
+test_whole_batch_removal_refused (__main__.Archive.test_whole_batch_removal_refused) ... ok
+test_wrong_original_append_elapsed (__main__.Archive.test_wrong_original_append_elapsed) ... FAIL
+test_wrong_original_append_whole_row_sha (__main__.Archive.test_wrong_original_append_whole_row_sha) ... FAIL
+test_zero_external_head_is_not_an_observed_anchor (__main__.Archive.test_zero_external_head_is_not_an_observed_anchor) ... ok
+
+======================================================================
+ERROR: test_original_append_row_positive (__main__.Archive.test_original_append_row_positive)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/os/Downloads/AI technique/aeris/planning/nativejournal17/qa/test-archive17.py", line 36, in test_original_append_row_positive
+    proof=self.verify(self.append_model(self.fixture()),require_selected_closed=[f'{9:032x}']);self.assertEqual(proof['counters']['committedRecords'],2)
+  File "/Users/os/Downloads/AI technique/aeris/planning/nativejournal17/qa/test-archive17.py", line 13, in verify
+    def verify(self,scan,**kw):return verify_archive_index(scan,self.anchor,source_candidate='a'*64,archive_receivers=self.reports,**kw)
+                                      ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/nativejournal17/archive_verifier17.py", line 30, in verify_archive_index
+    need(prior is not None and prior[0]=='GEN_BEGIN'and len(f)==6 and f[0]==prior[1]and f[1]==prior[2][0]and num(f[2])==len(MAGIC)and f[3]==ZERO and num(f[4])>=0 and num(f[5])>0,'INDEX_GEN_COMMIT');g=f[1];members[g]=dict(generation=g,bytes=len(MAGIC),sha256=None,disposition='OPEN',proofSHA256=ZERO,location=ACTIVE+g+'.aj02',records=0,head=ZERO,closed=False,outcome=False,appends=[]);counts['committedGenerations']+=1;pending=None
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/nativejournal17/receiver17.py", line 9, in need
+    if not v:raise ValueError('JOURNAL17_RECEIVER_'+n)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: JOURNAL17_RECEIVER_INDEX_GEN_COMMIT
+
+======================================================================
+FAIL: test_wrong_original_append_elapsed (__main__.Archive.test_wrong_original_append_elapsed)
+----------------------------------------------------------------------
+ValueError: JOURNAL17_RECEIVER_INDEX_GEN_COMMIT
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/os/Downloads/AI technique/aeris/planning/nativejournal17/qa/test-archive17.py", line 40, in test_wrong_original_append_elapsed
+    with self.assertRaisesRegex(ValueError,'APPEND_ORIGINAL_ROW_BINDING'):self.verify(self.append_model(self.fixture(),'elapsed'))
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "APPEND_ORIGINAL_ROW_BINDING" does not match "JOURNAL17_RECEIVER_INDEX_GEN_COMMIT"
+
+======================================================================
+FAIL: test_wrong_original_append_whole_row_sha (__main__.Archive.test_wrong_original_append_whole_row_sha)
+----------------------------------------------------------------------
+ValueError: JOURNAL17_RECEIVER_INDEX_GEN_COMMIT
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/os/Downloads/AI technique/aeris/planning/nativejournal17/qa/test-archive17.py", line 38, in test_wrong_original_append_whole_row_sha
+    with self.assertRaisesRegex(ValueError,'APPEND_ORIGINAL_RANGE_SHA'):self.verify(self.append_model(self.fixture(),'rowSHA'))
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "APPEND_ORIGINAL_RANGE_SHA" does not match "JOURNAL17_RECEIVER_INDEX_GEN_COMMIT"
+
+----------------------------------------------------------------------
+Ran 15 tests in 5.213s
+
+FAILED (failures=2, errors=1)

@@ -1,0 +1,15 @@
+test_deleted_admin_receipt_cannot_refund (__main__.Archive.test_deleted_admin_receipt_cannot_refund) ... ok
+test_foreign_external_head_refused (__main__.Archive.test_foreign_external_head_refused) ... ok
+test_jvm_full_archive_and_two_explicit_unused_closes (__main__.Archive.test_jvm_full_archive_and_two_explicit_unused_closes) ... ok
+test_manifest_corruption_even_header_journals_refused (__main__.Archive.test_manifest_corruption_even_header_journals_refused) ... ok
+test_missing_independent_receiver_original_refused (__main__.Archive.test_missing_independent_receiver_original_refused) ... ok
+test_missing_index_no_fresh_reset (__main__.Archive.test_missing_index_no_fresh_reset) ... ok
+test_new_unused_open_cannot_infer_close (__main__.Archive.test_new_unused_open_cannot_infer_close) ... ok
+test_root_initial_receiver_still_refuses_zero_active (__main__.Archive.test_root_initial_receiver_still_refuses_zero_active) ... ok
+test_torn_index_refused (__main__.Archive.test_torn_index_refused) ... ok
+test_whole_batch_removal_refused (__main__.Archive.test_whole_batch_removal_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 3.762s
+
+OK

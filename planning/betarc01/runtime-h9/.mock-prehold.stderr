@@ -1,0 +1,13 @@
+test_ack_reader_synthetic_success_and_finite_refusals (__main__.H7.test_ack_reader_synthetic_success_and_finite_refusals) ... ok
+test_actual_admin_to_bound_and_capture_original_ack_unknown_no_retry (__main__.H7.test_actual_admin_to_bound_and_capture_original_ack_unknown_no_retry) ... ok
+test_actual_application_original_resume_route_and_raw_forgeries (__main__.H7.test_actual_application_original_resume_route_and_raw_forgeries) ... ok
+test_actual_g103_originals_source_join (__main__.H7.test_actual_g103_originals_source_join) ... ok
+test_actual_m501_GNU_raw_through_original_SDK_close_not_m501_acceptance (__main__.H7.test_actual_m501_GNU_raw_through_original_SDK_close_not_m501_acceptance) ... ok
+test_actual_sdk_close_reaches_full_tar_argv_and_semantic_verifier (__main__.H7.test_actual_sdk_close_reaches_full_tar_argv_and_semantic_verifier) ... ok
+test_full_index_and_conservation_synthetic_not_actual_receipt (__main__.H7.test_full_index_and_conservation_synthetic_not_actual_receipt) ... ok
+test_preserved_h6_all_bytes_modes_and_no_guard_delta (__main__.H7.test_preserved_h6_all_bytes_modes_and_no_guard_delta) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.009s
+
+OK

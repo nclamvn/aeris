@@ -1,11 +1,18 @@
-> Bản phát triển private tiếp tục tại tag `development-handoff-2026-10-31-r2`.
-> Bản giao nhóm: [uav-project](https://github.com/nclamvn/uav-project/tree/research-runtime-2026-10-31-r2).
-> Đọc [milestone và hướng tiếp tục](docs/handoff/MILESTONE05.md), [PDF bàn giao](docs/handoff/UAV-PROJECT-HANDOVER.pdf). Beta tích hợp NOT READY;
-> Android–SITL receiver đã chạy nhưng dừng ở EKF/navigation readiness.
+> **Mốc hiện tại: 02/11/2026 · BETA-RC01 / H10. Beta tích hợp NOT READY.**
+> Bản phát triển private: tag `development-handoff-2026-11-02-h10`.
+> Bản nghiên cứu public: [uav-project](https://github.com/nclamvn/uav-project/tree/research-handoff-2026-11-02-h10).
+> Đọc [báo cáo H10](delivery/COMPLETION-BETA-RC01-CAPS03-H10.md) và [hướng dẫn bàn giao H10](docs/handoff/MILESTONE06-H10.md).
+> Source H10: `planning/betarc01/runtime-h10/`; candidate host-source
+> `5e3c5d69967e415867848208f76e8a9a5b5877a24f36497d2b825d3e64159810`.
+> Artifact 20 MiB, metadata 100 MiB; guard 100/200/250 ms và sàn đĩa 10 GiB giữ nguyên.
+> H10 qua 34 kiểm mock trên host cùng QA độc lập; đã thu forensic nguyên vẹn trạng thái 83 file.
+> G1–G4 chưa nghiệm thu. Cần contract tiếp tục từ trạng thái đã thay đổi trước lượt Android–SITL mới.
+> APK/candidate/raw evidence và BOM/dữ liệu khách hàng được giao riêng; clone Git không tự chứa runtime đã nghiệm thu.
+
 
 # RtR AERIS · Independent drone GCS
 
-**Current assessment · 26/10/2026:** engineering alpha with verified Android–SITL
+**Historical assessment · 26/10/2026:** engineering alpha with verified Android–SITL
 workflows; the integrated beta and complete simulation milestone remain **NOT READY**.
 Read [current product status](docs/PROJECT-STATUS-2026-10-26.md) and the
 [repository guide](docs/REPOSITORY-GUIDE.md) before using the historical launch
