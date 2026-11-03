@@ -1,0 +1,38 @@
+{
+  "format": "aeris-runtime-architecture-decision",
+  "version": 1,
+  "date": "2026-11-03",
+  "status": "AUTHORIZED_DESIGN_PENDING_SOURCE_MOCK_AND_ACTUAL_GATES",
+  "problem": "All G1 qualification/resume/current-domain consumers must agree on actually evolved native data; old75filebaseline cannot qualify current83files after failed g105 sideeffects. Scattered per-entry specialcases would preserve pipeline mismatch.",
+  "decision": "Introduce one source-bound reconcile_h11 boundary with exact fresh m801raw and completeoriginalG103/G105native/provenance/counters as a conservation anchor. SDK qualification, G1resume/domain and coldclose invoke same strict verifier; exact cold currentdata first, append-only same-case transition afterpublicUI. RetainH10genericlosslesscommandresults/normalclose.",
+  "stateAuthority": "m801 is freshreadonlyobservation, NOT oldg105finalACK/normalclosure/acceptance/automaticarchiveauthority. Headandoriginals validpointintimeonly. Priorinitial75decode mustfailclosedforcurrent83.",
+  "capacity": "Existing8livegenerationlimit plus finitecurrent/remaining/repairforecast unchanged. After G1 genuine acceptance, all4 exactCLOSED_UNUSED generations may be considered by a separateexplicitRootcapsule/maintenanceentry only afteroriginalSTATUS/source/PIDepoch/key/fullcoldzerojournalproof. Noautoarchive/usedsourcefallback; preservedunresolvedfailureg105notrelabeled. LaternonemptyG2generations requireexistingfull usedjournal source replay/P256/RX/TX/clock/G2acceptance beforecontrolledarchival.",
+  "alternativesRejected": [
+    "Reuse75decoder with countchanged: failssemanticclosedstate/prefix/counter/sourcecontracts",
+    "Reset/reinstallnativeorblindAPPLYretry: destroysuncertainevidence/authority",
+    "Increase8livequota orremoveoldpools: violatesguards/capacityproof",
+    "Newparallelruntimeowner: unnecessarynewauthorityandIOcomplexity"
+  ],
+  "unchanged": [
+    "HostHealth100ms",
+    "writerRPC200ms",
+    "freshness250ms",
+    "inputlease200ms",
+    "speedup1",
+    "catchup500ms",
+    "allframes/fsyncbeforesensor",
+    "nativeexport/disk10GiBplusreserve/power/PIDguards",
+    "artifact20MiB/metadata100MiB",
+    "all11artifactpools/14owners/future60686336B"
+  ],
+  "acceptance": "Strictrawstate/negative mocks then frozenuniqueH11candidate, two samecandidatecoldSDKboots, freshG1two-native/coldexport/losslessseal/normalclosure. G2/G3/G4 onlyafteractualprerequisiteacceptance. User outcome stableintegratedAPK, notmoremodulecounts.",
+  "nonGoals": [
+    "NohardwareorSDKintegration",
+    "Nopublic/privatehandoffrewrite",
+    "Noproductionrelease/signing",
+    "Nooldfailurepromotion",
+    "NoDJIsuperiorityclaim"
+  ],
+  "directLLMBaseline": "Not applicable: deterministic runtimeintegrityandactualAndroid/APintegration, not an AIreasoningproductchange.",
+  "hostNs": 104545836696916
+}

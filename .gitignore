@@ -67,6 +67,14 @@ runtime/test-executions/
 /delivery/**/*.tar.gz
 /planning/**/*.log
 
+# Component-probe output stays on the evidence host; scripts remain versioned.
+/planning/betarc01/active/experiments/**/*.raw
+/planning/betarc01/active/experiments/**/*.bin
+/planning/betarc01/active/experiments/**/RESULT*.json
+/planning/betarc01/active/experiments/**/ATTEMPT*-FAILED.json
+/planning/betarc01/active/experiments/**/*-profile.json
+/planning/betarc01/active/experiments/**/launch.json
+
 # Retained web capture contains a credential-like signed download reference.
 /research/mapping-camera-fixed-20261015/snapshots/agisoft-capture.html
 

@@ -1,0 +1,10 @@
+/** Actual shared Node state and closed-unused source predicates; synthetic manifest only. */
+import fs from'node:fs';import assert from'node:assert/strict';import{stateFromDescriptor,validateState,expectedAfterCase}from'../continuation_h11/state-h11.mjs';import{emptyClosed}from'../continuation_h11/native-unused-h11.mjs';
+const q=JSON.parse(fs.readFileSync(0)),d=q.descriptor,s=q.snapshot,i=s.input,g={pid:s.pid,processEpoch:s.processEpoch,keyId:i.producerKeyId,publicKeyX509Base64:i.producerPublicKeyX509Base64,journalGeneration:i.journal.generation,journalStatus:i.journal},native={sourceSHA256:s.sourceSHA256,productProtocolSHA256:s.sourceIdentity.productProtocolSHA256};let checks=0;
+const state=stateFromDescriptor(d);assert.deepEqual(expectedAfterCase(state),{lifetimeGenerations:12,directGenerations:4,archivedGenerations:8});checks++;
+for(const[k,v]of[['format','old75'],['version',true],['anchorRawSHA256','0'.repeat(64)],['registryHead','0'.repeat(64)],['lifetimeGenerations',8],['archivedGenerations',7],['inputRecords',1],['newCaseMaximumGenerations',1],['authorityRestorable',true],['directGenerations',[]]]){const bad=structuredClone(state);bad[k]=v;assert.throws(()=>validateState(bad));checks++;}
+for(const key of ['assetSHA256','assetSourcePath']){const bad=structuredClone(d);bad.continuationH11[key]='foreign';assert.throws(()=>stateFromDescriptor(bad));checks++;}
+const foreign=structuredClone(d);foreign.candidateSHA256='0'.repeat(64);assert.throws(()=>stateFromDescriptor(foreign));checks++;
+emptyClosed(s,g,native);checks++;
+for(const[k,v]of[['closed',false],['closeRequested',false],['workerTerminated',false],['configured',true],['pending',true],['failed',true],['sequence',1],['ioReservations',1],['terminalReleaseUnknown',{}]]){const bad=structuredClone(s);bad.input[k]=v;assert.throws(()=>emptyClosed(bad,g,native));checks++;}
+console.log(JSON.stringify({status:'PASS_SELECTED_NODE_STATE_AND_CLOSED_UNUSED_ONLY',checks,syntheticManifest:true,actualOriginalSTATUS:true,SDKOrAPStarted:false,flightAcceptance:false}));

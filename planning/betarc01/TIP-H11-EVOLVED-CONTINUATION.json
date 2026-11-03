@@ -1,0 +1,67 @@
+{
+  "format": "aeris-contractor-tip",
+  "version": 1,
+  "date": "2026-11-03",
+  "status": "AUTHORIZED_ISOLATED_RUNTIME_CONTINUATION_NO_HARDWARE",
+  "outcome": "Close G1 on genuine current native state then G2/G3/G4 same-release Android-SITL integrated beta if prerequisite gates pass",
+  "authority": "Current user triển khai after explicit four-gate milestone. Prior artifact20MiB metadata100MiB, no other guard changes. No public handoff edits/commit/push/production signing. Prior development APK may be retained.",
+  "roles": "Builder implements new isolated source and mocks only; Root owns actual SDK/AP/Android actors and acceptance; QA independently reviews raw/state/source and proofs.",
+  "sourceBase": "planning/betarc01/runtime-h10",
+  "newWorkingRuntime": "planning/betarc01/runtime-h11",
+  "newModuleScope": "planning/betarc01/continuation_h11",
+  "evidenceRoot": "evidence/betarc01",
+  "candidatePool": "evidence/nativejournal17/candidates",
+  "preserve": [
+    "all H10/H9/earlier working and held sources",
+    "frozen candidates and11artifact pools",
+    "ENDURE all attempts and canonical SOT",
+    "nclamvn/uav-project and intake Git/snapshots",
+    "all private original archives and single delivery ZIP",
+    "98pre-existing tracked deletions remain unstaged/unrestored"
+  ],
+  "anchor": {
+    "rawPath": "evidence/betarc01/m801/sessions/beta-rc01-forensic-capture01/native-restart-metadata.tar",
+    "rawSHA256": "3e08bb8f8c23296c5ef6f6f576523b5b293f9d857478c3463cf1fdcfe7adfceb",
+    "files": 83,
+    "directories": 9,
+    "lifetimeGeneration": 10,
+    "archived": 8,
+    "directClosedUnused": 2,
+    "pending": 0,
+    "head": "24ea17accae28334715d452d025ec7dbac51f7bf426de69ea1d549fe310b9588",
+    "currentHeadProvenance": "fresh m801 raw, not prior G105 final ACK nor continuous rollback proof"
+  },
+  "requirements": [
+    "Derive a strict source-bound evolved-state continuation verifier from original m801 fullraw+originalG103/G105bothsessions sixSTATUS/workspace/registry provenance. Independently check conservation of old original bytes/mode/UID/GID/workspace,12line registry hashchain/prefix,counters,archive/request/receipt,newtwoAJ02+STATUS match, no pending. Reject old75state,missing/extra/conflictingfiles,wrongmode/uid/gid,SHA,head,counter,foreignsource/context and forgedrefs. A forensic receipt is not authority and no automatic archive/resume/APPLY.",
+    "Reuse shared architecture paths and actual same APK. New source-qualified SDK qualification and G1 entry accepts current cold data only via strict evolvedstatecontract, then new finite nativegenerationforecast active2+planned2+repair2<=8. Preserve lostACK historicalfail, never resend oldAPPLY. Newrootissuedprovenancecapsule mayauthorize newcontinuation only within usercurrentmilestone; no authorityrestoration.",
+    "At every consumer replace old75initial decoder through one source-bound H11 boundary; full export/cold/archive proof after G1 must accept append-only closedunused newgenerations, verify oldrecords exact, preserve full native signatures and workspace. No fixture-only shortcuts or permissive H6/H7fallback. Determine minimal aliases/rootentry/scenarios/sourceinput closure generation needed.",
+    "Generic H10 durable commandresult and200msnormalclose retained across G1/G2/G3/G4. Prepare actual G1 two native sessions with full lossless seal/ref,cold originalTAR,signature proof,managednormalclosure,restart/persistence and independent receiver. H11scope should integrate qualification/cold continuation while keeping actual Root driver outside active editing after HOLD.",
+    "Mock genuine raw adapter path and actual Node/Python wire; introduce adversarial mutations/oldschema/partialrefs and crosscontext. SourceHOLD/preciseinputpins/resourcepreview before Root freezes candidate and launches anything. Propose fresh slotnames and source-input/inventory role map to Root before actual launch. No Actor byBuilder."
+  ],
+  "guards": {
+    "artifactMiB": 20,
+    "metadataMiB": 100,
+    "ownerCount": 14,
+    "futureBytes": 60686336,
+    "HostHealthMs": 100,
+    "writerRPCMs": 200,
+    "freshnessMs": 250,
+    "leaseMs": 200,
+    "speedup": 1,
+    "catchupMs": 500,
+    "diskFloorGiB": 10,
+    "reserveAndForecast": "unchanged genuine casebudget",
+    "nativeExportAndPowerGuards": "all unchanged"
+  },
+  "gateOrder": [
+    "G0: evolved current state contract +mock+independentQA+resourceclosure",
+    "G1: sourceheld SDK qualification +fresh two-native journey +cold independent receiver and actual normalclosure",
+    "G2: short polygon/corridor with simultaneous video/payload and SAFindependentreceiver",
+    "G3: owned linkloss/APreboot/native restart with revocation/persistence",
+    "G4:600seconds continuous sameconfiguration onlyafterG1/G2/G3real acceptance"
+  ],
+  "finiteAttempts": "One actual attempt/case and one targeted repair/new attempt per evidenced blocker as existingTIP; no oldslot reuse, noautomaticretry. Pre-actorrefusals preserved. Mock maycontinue in scope.",
+  "valueEvidence": "Deterministic runtime correctness: direct LLM benchmark not applicable; no physical Hera/DJI superiority claim. Product evidence only from actual same-source gate results.",
+  "completion": "One honest report gate-by-gate PASS/FAIL/NOT_CHECKED, primary/cleanupcause, raw/SHA/fingerprints and nextblockedgate. No DONE from mock, elapsedtime, ACK or intendedclosure.",
+  "hostNs": 104366203481291
+}
