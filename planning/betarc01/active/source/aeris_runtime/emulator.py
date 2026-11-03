@@ -109,9 +109,20 @@ def run(spec,root,campaign_clock,inventory,*,seconds,budget=None):
  from .mission16 import nominal_duration
  root=Path(root);seconds=nominal_duration(root.parent.name,seconds)
  if root.exists():raise ValueError('GUARDIAN_FRESH_ROOT')
- campaign=Campaign(campaign_clock,budget=budget);repo=repository();guard=None;health=None;server=None;child=None;output=None;failure=None;primary=None;started=time.monotonic_ns();timing=PhaseTiming();owner_pid=os.getppid()
+ campaign=Campaign(campaign_clock,budget=budget);repo=repository();guard=None;health=None;server=None;child=None;output=None;failure=None;primary=None;started=time.monotonic_ns();timing=PhaseTiming();owner_pid=os.getppid();b=None;budget_read_started=None;budget_read_finished=None;budget_comparison_reached=False;sdk_process_start=None
+ def startup_budget_capture():
+  # Cold diagnostic of the original evaluation, never a new query or grant.
+  status='NOT_REACHED'if budget_read_started is None and b is None else'NOT_CAPTURED'
+  if b is not None and budget_comparison_reached and budget_read_started is not None and budget_read_finished is not None:status='STARTUP_ADMITTED'if b['admitted']is True else'STARTUP_REFUSED'
+  return {'format':'aeris-guardian-startup-case-budget-capture','version':1,'status':status,'selectedSeconds':seconds,'readCalculationBracketStartedHostNs':budget_read_started,'readCalculationBracketFinishedHostNs':budget_read_finished,'actualFreeBytes':None if b is None else b['actualFreeBytes'],'requiredFreeBytes':None if b is None else b['requiredFreeBytes'],'admitted':None if b is None else b['admitted'],'comparisonReached':budget_comparison_reached,'candidateSHA256':os.environ.get('AERIS_CANDIDATE_SHA256'),'guardianModule':'aeris_runtime/emulator.py','policyModule':'aeris_runtime/policy.py','policyOrigin':None if b is None else b['policyOrigin'],'observationScope':'SAME_ORIGINAL_STARTUP_EVALUATION_NOT_CURRENT_FREE_OR_EXACT_SYSCALL_TIME','additionalFreeQueries':0,'authority':False}
  try:
-  timing.call('startup_campaign_check',campaign.check);b=case_budget(__import__('shutil').disk_usage(repo).free,seconds)
+  timing.call('startup_campaign_check',campaign.check)
+  try:budget_read_started=time.monotonic_ns()
+  except BaseException:pass
+  b=case_budget(__import__('shutil').disk_usage(repo).free,seconds)
+  try:budget_read_finished=time.monotonic_ns()
+  except BaseException:pass
+  budget_comparison_reached=True
   if b['admitted']is not True:raise ValueError('EMULATOR_EXACT_SELECTED_CASE_BUDGET')
   argv=spec['argv'];avd=Path(spec['AVD']);sdk=Path(spec['SDK']);adb=spec['ADB']
   if argv[:5]!=[str(sdk/'emulator/emulator'),'-avd','aeris-beta-m1','-port','5582'] or '-wipe-data'in argv:raise ValueError('CACHED_OWNED_EMULATOR_ARGV')
@@ -127,8 +138,9 @@ def run(spec,root,campaign_clock,inventory,*,seconds,budget=None):
   health=HostHealth(root,budget,'guardian',inventory=inventory,check_inventory=_caps);ready=timing.call('real_health_prime',health.start);guard=health.disk;prime=ready['actualPrime'];p=ready['power'];timing.call('primed_campaign_check',campaign.check);barrier=health.barrier();timing.call('admission_write',budget.write,'guardian',root/'admission.json',canonical({'ADBServerPreparation':adb_preparation,'capacity':b,'power':p,'actualPrime':prime,'healthBarrier':barrier,'sourceSHA256':sha(__file__),'absoluteCampaignDeadlineNs':campaign.deadline_ns,'APStarted':False})+b'\n')
   console_lease=budget.reserve_lease({'guardian':500*1024+16384});env={**os.environ,'ANDROID_AVD_HOME':str(avd.parent),'ANDROID_USER_HOME':spec['ANDROID_USER_HOME'],'ANDROID_HOME':str(sdk),'ANDROID_SDK_ROOT':str(sdk)};health.check();health.barrier();child=subprocess.Popen(argv,env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,start_new_session=True);budget.bind_lease_child(console_lease,child.pid);output=OwnedOutput(budget,'guardian',child,{'stdout':root/'console.txt'},maximum_each=500*1024,lease=console_lease)
   process_start=_query(['ps','-p',str(os.getpid()),'-o','lstart='],budget,root,maximum=128).strip()
+  sdk_process_start=_query(['ps','-p',str(child.pid),'-o','lstart='],budget,root,maximum=128).strip()
   binding={**budget_binding(budget),'version':1,'instance':secrets.token_hex(16),'pid':os.getpid(),'processStart':process_start,'guardianSourceSHA256':sha(__file__),'healthSourceSHA256':source_sha()}
-  budget.write('guardian',root/'launch.json',canonical({'pid':child.pid,'processStart':_query(['ps','-p',str(child.pid),'-o','lstart='],budget,root,maximum=128).strip(),'guardianPID':os.getpid(),'guardianProcessStart':process_start,'guardianSourceSHA256':sha(__file__),'healthBinding':binding,'argv':argv,'ADBExecutableSHA256':ADB_EXECUTABLE_SHA256,'startedHostNs':started,'originalCampaignDeadlineNs':campaign.deadline_ns})+b'\n')
+  budget.write('guardian',root/'launch.json',canonical({'pid':child.pid,'processStart':sdk_process_start,'guardianPID':os.getpid(),'guardianProcessStart':process_start,'guardianSourceSHA256':sha(__file__),'healthBinding':binding,'argv':argv,'ADBExecutableSHA256':ADB_EXECUTABLE_SHA256,'startedHostNs':started,'originalCampaignDeadlineNs':campaign.deadline_ns})+b'\n')
   health.check();health.barrier();server=HealthServer(root,health,binding);server.start()
   tick=0
   while not STOP:
@@ -141,41 +153,57 @@ def run(spec,root,campaign_clock,inventory,*,seconds,budget=None):
    timing.call('sleep',time.sleep,.5)
  except BaseException as e:
   primary=e;failure=type(e).__name__+':'+str(e)
-  try:budget.write('guardian',root/'failure.json',canonical({'failure':failure[:2048],'hostNs':time.monotonic_ns(),'APStarted':False})+b'\n',closing=True)
+  try:budget.write('guardian',root/'failure.json',canonical({'failure':failure[:2048],'hostNs':time.monotonic_ns(),'APStarted':False,'startupCaseBudget':startup_budget_capture()})+b'\n',closing=True)
   except BaseException as storage:e.add_note('GUARDIAN_FAILURE_DIAGNOSTIC_UNDURABLE:'+str(storage))
  finally:
   from .cleanup import cleanup
+  receipts={};pre_stop_failed=False
   def stop_emulator():
-   if health is not None and(not health.managed_closing or len(health.threads)==3 and health.threads[2].is_alive())and not FAILED_DISPOSAL:raise RuntimeError('OWNED_EMULATOR_RETAINED_INVENTORY_NOT_QUIESCED')
-   observed=[]
-   def wait_owned(seconds):
-    end=time.monotonic()+seconds
+   if child is None:return
+   receipt=receipts.setdefault('SDKStop',{'status':'NO_NORMAL_REQUEST','requestAttempts':0,'forcedDisposal':False,'SDKExit':None});deadline=time.monotonic_ns()+25_000_000_000;observed=[];stop_error=None
+   def wait_owned(end):
     while child.poll()is None:
      if health is not None:
       try:health.closing_check()
       except BaseException as error:
        health.latch(error)
        if not observed:observed.append(error)
-     remaining=end-time.monotonic()
-     if remaining<=0:raise subprocess.TimeoutExpired(child.args,seconds)
+     remaining=(end-time.monotonic_ns())/1e9
+     if remaining<=0:raise subprocess.TimeoutExpired(child.args,25)
      try:child.wait(timeout=min(.1,remaining))
      except subprocess.TimeoutExpired:pass
-   if child is not None and child.poll()is None:
-    os.killpg(child.pid,signal.SIGTERM)
-    try:wait_owned(25)
-    except subprocess.TimeoutExpired:os.killpg(child.pid,signal.SIGKILL);wait_owned(10)
-   if observed:raise observed[0]
-   if not FAILED_DISPOSAL and child is not None and child.returncode!=0:raise RuntimeError('SDK_EXIT_NONZERO_NOT_NORMAL_CLOSURE:'+str(child.returncode))
+   normal=primary is None and not FAILED_DISPOSAL and not pre_stop_failed
+   try:
+    if normal:
+     if health is None or not health.managed_closing or len(health.threads)==3 and health.threads[2].is_alive():raise RuntimeError('OWNED_EMULATOR_RETAINED_INVENTORY_NOT_QUIESCED')
+     from .sdk_shutdown05 import request_stop
+     request_stop(child,sdk_process_start,spec,budget,root,health.closing_check,deadline,receipt,adb_sha=ADB_EXECUTABLE_SHA256)
+     wait_owned(deadline);receipt['SDKExitObservedHostNs']=time.monotonic_ns()
+     if receipt['SDKExitObservedHostNs']>=deadline:raise subprocess.TimeoutExpired(child.args,25)
+     if observed:raise observed[0]
+     if child.returncode!=0:raise RuntimeError('SDK_EXIT_NONZERO_NOT_NORMAL_CLOSURE:'+str(child.returncode))
+    else:raise RuntimeError('SDK_NORMAL_STOP_BLOCKED_BY_PRIOR_FAILURE')
+   except BaseException as error:
+    stop_error=error;receipt['forcedDisposal']=True;receipt['status']='FAILED_DISPOSAL_NOT_NORMAL';receipt['failure']=type(error).__name__+':'+str(error)[:256]
+    try:
+     if child.poll()is None:
+      os.killpg(child.pid,signal.SIGTERM)
+      try:wait_owned(deadline)
+      except subprocess.TimeoutExpired:os.killpg(child.pid,signal.SIGKILL);wait_owned(time.monotonic_ns()+10_000_000_000)
+    except BaseException as secondary:error.add_note('SDK_DISPOSAL_SECONDARY:'+type(secondary).__name__+':'+str(secondary)[:192])
+   finally:receipt['SDKExit']=child.poll();receipt.setdefault('SDKExitObservedHostNs',time.monotonic_ns())
+   if stop_error is not None:raise stop_error
   if FAILED_DISPOSAL and primary is None:primary=RuntimeError('SIMULATOR_FAILED_PHYSICAL_DISPOSAL_NOT_ACCEPTANCE')
-  receipts={}
   def capture_close(label,operation):
-   receipts[label]=operation()
+   nonlocal pre_stop_failed
+   try:receipts[label]=operation()
+   except BaseException:pre_stop_failed=True;raise
   ops=[]
   if child is not None and child.poll()is None and health is not None and primary is None and not FAILED_DISPOSAL:
    from .guest_sync_h4 import guardian_sync
    ops.append(('guarded-guest-sync-before-sdk-stop',lambda:capture_close('guestSyncH4',lambda:guardian_sync(adb,budget,root,health.check))))
   else:receipts['guestSyncH4']={'status':'SKIPPED_FAILED_OR_UNSTARTED_CONTEXT_NO_NEW_COMMAND','flightAcceptance':False}
-  if server is not None:ops.append(('health-endpoint-drain-before-managed-closing',server.close))
+  if server is not None:ops.append(('health-endpoint-drain-before-managed-closing',lambda:capture_close('healthEndpointDrain',server.close)))
   if health is not None:ops.append(('inventory-quiesce-before-owned-stop',lambda:capture_close('managedBefore',health.begin_managed_close)))
   ops.append(('owned-emulator-stop',stop_emulator))
   if output is not None:ops.append(('owned-emulator-output-close',lambda:capture_close('output',output.close)))
@@ -191,9 +219,13 @@ def run(spec,root,campaign_clock,inventory,*,seconds,budget=None):
     if primary is None:primary=diagnostic_error;failure=type(primary).__name__+':'+str(primary)
     else:primary.add_note('IPC10_SERVER_TRACE_SECONDARY:'+str(diagnostic_error)[:256])
   output_receipt=receipts.get('output');health_receipt=receipts.get('health')
-  budget.write('guardian',root/'closure.json',canonical({'failure':failure,'exit':None if child is None else child.poll(),'hostNs':time.monotonic_ns(),'APStarted':False,'flightCommands':0,'ipcTraceRef':receipts.get('ipcTrace'),'cleanupNotes':[]if primary is None else[str(x)[:256]for x in getattr(primary,'__notes__',())[-8:]],'outputCapture':output_receipt,'health':health_receipt,'managedBefore':receipts.get('managedBefore'),'managedAfter':receipts.get('managedAfter'),'guestSyncH4':receipts.get('guestSyncH4'),'exceptionalPhysicalDisposal':FAILED_DISPOSAL,'APGroundProven':False,'flightAcceptance':False,'durablyDrained':not FAILED_DISPOSAL and health_receipt is not None and health_receipt.get('durablyDrained')is True})+b'\n',closing=True)
   try:
-   diagnostic={**timing.snapshot(),'hostHealthTraces':None if health is None else{'acquisition':health.power_trace.snapshot(),'writer':health.audit.trace.snapshot(),'inventoryFault':getattr(health,'inventory_fault',None)},'guardianSourceSHA256':sha(__file__),'originalFailure':failure,'originalGuardDiagnostic':None if guard is None else guard.diagnostic(),'closedHostNs':time.monotonic_ns(),'APStarted':False};body=canonical(diagnostic)+b'\n'
+   budget.write('guardian',root/'closure.json',canonical({'failure':failure,'exit':None if child is None else child.poll(),'hostNs':time.monotonic_ns(),'APStarted':False,'flightCommands':0,'ipcTraceRef':receipts.get('ipcTrace'),'cleanupNotes':[]if primary is None else[str(x)[:256]for x in getattr(primary,'__notes__',())[-8:]],'outputCapture':output_receipt,'health':health_receipt,'managedBefore':receipts.get('managedBefore'),'managedAfter':receipts.get('managedAfter'),'guestSyncH4':receipts.get('guestSyncH4'),'exceptionalPhysicalDisposal':FAILED_DISPOSAL,'APGroundProven':False,'flightAcceptance':False,'startupCaseBudget':startup_budget_capture(),'SDKStop':receipts.get('SDKStop'),'durablyDrained':not FAILED_DISPOSAL and health_receipt is not None and health_receipt.get('durablyDrained')is True})+b'\n',closing=True)
+  except BaseException as storage:
+   if primary is None:raise
+   primary.add_note('GUARDIAN_CLOSURE_DIAGNOSTIC_UNDURABLE:'+type(storage).__name__+':'+str(storage)[:256])
+  try:
+   diagnostic={**timing.snapshot(),'hostHealthTraces':None if health is None else{'acquisition':health.power_trace.snapshot(),'writer':health.audit.trace.snapshot(),'inventoryFault':getattr(health,'inventory_fault',None)},'guardianSourceSHA256':sha(__file__),'originalFailure':failure,'originalGuardDiagnostic':None if guard is None else guard.diagnostic(),'startupCaseBudget':startup_budget_capture(),'closedHostNs':time.monotonic_ns(),'APStarted':False};body=canonical(diagnostic)+b'\n'
    if len(body)>131072:raise ValueError('GUARDIAN_PHASE_DIAGNOSTIC128KiB')
    budget.write('guardian',root/'phase-timing.json',body,closing=True)
   except BaseException as diagnostic_error:print(json.dumps({'secondaryDiagnosticFailure':type(diagnostic_error).__name__+':'+str(diagnostic_error)[:512],'originalFailure':failure,'flightAcceptance':False}),flush=True)

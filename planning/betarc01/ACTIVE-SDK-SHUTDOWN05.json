@@ -1,0 +1,47 @@
+{
+  "format": "aeris-contractor-tip",
+  "version": 1,
+  "date": "2026-11-03",
+  "hostNs": 128336779958375,
+  "status": "AUTHORIZE_BUILDER_THEN_INDEPENDENT_QA_ROOT_ONLY_ACTUAL",
+  "goal": "Diagnose and repair SDK shutdown SIGABRT without accepting nonzero; mock then genuine same-candidate SDK qualification and Android-SITL short only after original live gates. No10min this task.",
+  "baseHOLD04SHA256": "125197677551d0d69a27e55121457a45143c22fe1f46e52fad9b84419da01976",
+  "baseCandidateSHA256": "6935602b7cd67f54e4baf5ce861c4b5e0a98479d8c4e501ad166fde137de3e68",
+  "actualEvidence": {
+    "slot": "m1301",
+    "SDKExit": -6,
+    "guardianExit": 1,
+    "outerExit": 0,
+    "crashSHA256": "6dd8404152c9c78d8839f9932cc106d35ea9675e81e7877d6f6e6168f252933a",
+    "interpretation": "gRPC callback bad_function_call abort during shutdown; exact SIGTERM causal defect UNKNOWN"
+  },
+  "primarySource": "https://developer.android.com/studio/run/emulator-console",
+  "sourceFinding": "Official console kill terminates emulator; adb -s SERIAL emu COMMAND targets one instance; command response is fire-and-forget, not actual SDK exit proof.",
+  "implementation": [
+    "Keep sole active runtime. Preserve exact preimages of every changed file and old HOLD/candidates. No SDK upgrade, graphics/profile/AVD edits, APK build/sign/install or dependencies.",
+    "Repair close_guardian boundary after actual wait/EOF/diagnostic flush: normal requires guardian exit0 AND existing exact normal guardian closure (SDKexit0, failureNone, nonexceptional, durable sync/census/audit/capture). Mark physical closed honestly and never redispose an already closed owner; fail_case still records primary. Do not globally relax DiagnosticJob or cold validator.",
+    "Replace NORMAL SDK SIGTERM initiation only with ONE pinned adb -s emulator-5582 emu kill request. Before dispatch require own Popen alive/exact PID+recorded processStart, exact source pinned adb/spec/candidate binding, fixed loopback console5582 listener owned by SAME live child PID (strict bounded lsof original-output parse), and available original bootstrap serial/boot identity when supported without issuing new mutation. No arbitrary args/port/serial; do not broaden ColdBootDevice whitelist. TCP has no Unix peerPID assumption. Source-bind queries, timestamps and bounded raw outputs.",
+    "Keep guest sync -> health endpoint drain -> inventory quiesce -> graceful request -> wait/health.closing_check -> output EOF -> final census -> health audit. Request uses same overall25s graceful deadline, bounded2s command capture/health checking; no resetting deadlines or weakening health. Record one bounded receipt inside existing closure.json, within existing owner/site/cap. Query/command failure, KO/partial/timeout, health failure or SDK nonzero remains FAIL. TERM/KILL permitted only bounded owned disposal after primary, never normal acceptance; no retries or other-emulator/global adb kill.",
+    "Preserve original guest sync and SDK0 cold criteria. New receipt must support independent cold replay; do not treat ACK/owner0 as qualification. If exact owned listener/start not proven fail closed.",
+    "Update only finite SDK roles to fresh m1401/m1402 new run IDs,180s zeroGenerations. Retain18roles, all other slots/gates and m1001 genuine measurement prior. Add exact46file m1301 closed baseline e35b8486ba1f66387fa7aadf17c54ca9decbe24d22c8898962b92ec5c805105e as next readonlyhistory root; preserve old history and external pins. No retry spent m1301 or forge failed prior.",
+    "Regenerate necessary source/writer/product pins within same14owners/future60686336/artifact20MiB/metadata100MiB. HOLD05 then independent QA; Root freezes exactly once if admitted."
+  ],
+  "mockAcceptance": [
+    "Exercise actual selected close with mocked subprocess boundaries: ordered sync/drain/quiesce/one request/wait/EOF/census/audit; source/PID/start/listener/serial mismatches dispatch0.",
+    "ACK+SDK-6 FAIL; guardian1 FAIL and positive sdk terminal unreachable; SDK0+guardian0 necessary, missing/tampered/partial closure/capture/sync/census proof FAIL. Preserve raw/physical closed truth/original primary under secondary storage/disposal fault.",
+    "Command timeout/KO/outputoverflow/deadline violation no retry; bounded TERM/KILL disposal cannot PASS; health closing checks remain active; exact original deadline not renewed.",
+    "Retain full prior Python/Node tests, source graph/owner caps, no runtime/AP actor in mocks."
+  ],
+  "guards": "UNCHANGED:HostHealth100ms/writer200ms/freshness250ms/lease200ms/fsyncFrames/speedup1cap500/8live+reserve2/14ownersfuture60686336/artifact20metadata100MiB/disk10GiB+forecast/powerentry30stop20/allPIDsourceclockprivateTARexportvideoARM",
+  "actual": "Root only after QA/preservation/fresh admission: first SDK one new slot, cold replay then second only first normal; G1 then short SITL only full pair/actual native gates. Stop on failure; no automatic retry.",
+  "prohibited": [
+    "ENDURE or frozen source/candidate edits",
+    "public/private handoff changes",
+    "production signing",
+    "real aircraft/HeraHub",
+    "10min launch",
+    "accept SDK nonzero",
+    "delete evidence or locks",
+    "automatic retry"
+  ]
+}

@@ -8,7 +8,7 @@ from .paths import PACKAGE_ROOT,repository
 ASSET=PACKAGE_ROOT/'assets/history-storage.json'
 def history_roots(parent):
  value=json.loads(ASSET.read_bytes())
- if set(value)!={'format','version','executionAuthority','roots'}or value['format']!='aeris-finite-readonly-history-storage'or type(value['version'])is not int or value['version']!=1 or value['executionAuthority']is not False or type(value['roots'])is not dict or len(value['roots'])!=24:raise ValueError('FINITE_STORAGE_DECLARATION')
+ if set(value)!={'format','version','executionAuthority','roots'}or value['format']!='aeris-finite-readonly-history-storage'or type(value['version'])is not int or value['version']!=1 or value['executionAuthority']is not False or type(value['roots'])is not dict or len(value['roots'])!=26:raise ValueError('FINITE_STORAGE_DECLARATION')
  parent=Path(parent);out=[]
  from .mission16 import SLOTS
  for name,row in value['roots'].items():

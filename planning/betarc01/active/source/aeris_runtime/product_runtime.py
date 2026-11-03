@@ -287,15 +287,31 @@ class WorkbenchRuntime:
   return result
  def close_guardian(self,*,failed=False):
   if self.guardian is None:return None
+  cached=getattr(self,'guardian_close_result',None)
+  if cached is not None:
+   if not failed:
+    if getattr(self,'guardian_close_failure',None)is not None:raise self.guardian_close_failure
+    need(cached.get('normalSDKAndGuardianExitZero')is True and cached.get('exceptional')is False,'ALREADY_PHYSICALLY_CLOSED_NOT_NORMAL')
+   return cached
   p=self.guardian.process;need(p is not None,'GUARDIAN_START_UNKNOWN')
   if getattr(self,'disk_observer',None)is not None:self.disk_observer.retire()
   if not failed:
    need(self.case is None or self.case['closed']is True,'CASE_MUST_MANAGED_CLOSE');self.health()
   if p.poll()is None:p.send_signal(signal.SIGUSR1 if failed else signal.SIGTERM)
-  result=self.guardian.wait(time.monotonic_ns()+55_000_000_000);self.closed=True
+  try:result=self.guardian.wait(time.monotonic_ns()+55_000_000_000)
+  except BaseException as primary:
+   if p.poll()is not None:
+    self.closed=True;self.guardian_close_failure=primary;self.guardian_close_result={'physicalClose':{'pid':p.pid,'exit':p.poll(),'captureComplete':False},'physicalClosedButCaptureIncomplete':True,'exceptional':True,'flightAcceptance':False}
+   raise
+  self.closed=True;self.guardian_close_result={'physicalClose':result,'exceptional':failed,'flightAcceptance':False};primary=None
   if not failed:
-   self.persist_check_metrics()
+   from .cleanup import cleanup
+   from .sdk_shutdown05 import normal_close
    from .ipc_trace10 import flush_clients
-   flush_clients(self.budget,self.root/'reports/hosthealth-ipc-client.bin')
-   if getattr(self,'disk_observer',None)is not None:self.disk_observer.stop();self.disk_observer.flush(self.budget,self.root/'reports/host-disk-attribution.bin')
-  return {'physicalClose':result,'exceptional':failed,'flightAcceptance':False}
+   if type(result.get('exit'))is not int or result['exit']!=0:primary=RuntimeError('PRODUCT_RUNTIME_GUARDIAN_EXIT_NONZERO_NOT_NORMAL_CLOSURE:'+str(result.get('exit')))
+   ops=[('normal-guardian-sdk-closure',lambda:normal_close(self.root,result,self.digest,self.manifest,spec=self.spec)),('check-metrics',self.persist_check_metrics),('preserve-hosthealth-ipc-client',lambda:flush_clients(self.budget,self.root/'reports/hosthealth-ipc-client.bin'))]
+   if getattr(self,'disk_observer',None)is not None:ops.extend([('host-disk-stop',self.disk_observer.stop),('preserve-host-disk-attribution',lambda:self.disk_observer.flush(self.budget,self.root/'reports/host-disk-attribution.bin'))])
+   primary=cleanup(primary,ops)
+  if primary is not None:self.guardian_close_failure=primary;raise primary
+  self.guardian_close_result['normalSDKAndGuardianExitZero']=not failed
+  return self.guardian_close_result

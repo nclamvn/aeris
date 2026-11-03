@@ -1,0 +1,896 @@
+{
+  "format": "aeris-git-original-path-restoration-manifest",
+  "version": 1,
+  "date": "2026-11-03",
+  "originalCommit": "30afe0e52420f7361423062382ca3ae35a909535",
+  "restoredFiles": 98,
+  "restoredLogicalBytes": 38140043,
+  "source": "Original Git HEAD blobs; HEAD and index matched before restore; verified Git blobSHA1, SHA256, size andmode afterrestore.",
+  "existingFilesOverwritten": false,
+  "historyRewritten": false,
+  "continuousPathPresenceClaim": false,
+  "files": [
+    {
+      "path": "app/assets/IBMPlexSans.ttf",
+      "bytes": 537244,
+      "mode": 420,
+      "gitBlobSHA1": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+      "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "delivery/software-slots/2e03fa6535f0ad271a36711e5dab86b5436060e111c4f98efd86508aaf516b44/app/assets/IBMPlexSans.ttf",
+      "bytes": 537244,
+      "mode": 420,
+      "gitBlobSHA1": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+      "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "delivery/software-slots/5e5eb8fc081e7868d65098bbdc83c317a9495da0905ea8fa18903b9c179ace13/app/assets/IBMPlexSans.ttf",
+      "bytes": 537244,
+      "mode": 420,
+      "gitBlobSHA1": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+      "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "delivery/software-slots/6491d77f96ed927981fc370edc54ad6a51283defc461d2f4a0caa0e3c6badee7/app/assets/IBMPlexSans.ttf",
+      "bytes": 537244,
+      "mode": 420,
+      "gitBlobSHA1": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+      "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "delivery/software-slots/797b2a579cb72a2253bb44b19c3a91f1fadf8d48fb15513ad164e25c43a7c710/app/assets/IBMPlexSans.ttf",
+      "bytes": 537244,
+      "mode": 420,
+      "gitBlobSHA1": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+      "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "delivery/software-slots/7e4e15bedc4ed06132924d78d5df6dc88e76ceb9194c8b0e580051f499ad7116/app/assets/IBMPlexSans.ttf",
+      "bytes": 537244,
+      "mode": 420,
+      "gitBlobSHA1": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+      "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "delivery/software-slots/8d7b4005fcc15a8cb7aed9becad984d7bce3ec4c927562482376d286e7525da8/app/assets/IBMPlexSans.ttf",
+      "bytes": 537244,
+      "mode": 420,
+      "gitBlobSHA1": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+      "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "delivery/software-slots/96dab4a65ed85fdf528a3d2eae627449232c06cdfa86ff099d6d96e40bf7fa73/app/assets/IBMPlexSans.ttf",
+      "bytes": 537244,
+      "mode": 420,
+      "gitBlobSHA1": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+      "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "delivery/software-slots/d42d38d5f86380af5f3a9e6344603d0b6a657ea6c90e5392242d23726c86db8e/app/assets/IBMPlexSans.ttf",
+      "bytes": 537244,
+      "mode": 420,
+      "gitBlobSHA1": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+      "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "delivery/software-slots/d8ba4ca8fe832a0f67f503911811dc373bbd07411771264e9ecee1c011a32e0f/app/assets/IBMPlexSans.ttf",
+      "bytes": 537244,
+      "mode": 420,
+      "gitBlobSHA1": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+      "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "delivery/software-slots/fe9fa34b17a160babfb66e96386868e5bb04ddcffcda85df1f7dcc2603db1647/app/assets/IBMPlexSans.ttf",
+      "bytes": 537244,
+      "mode": 420,
+      "gitBlobSHA1": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+      "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/accept-main-1280-day-fly.png",
+      "bytes": 157111,
+      "mode": 420,
+      "gitBlobSHA1": "93f0c4579c1b9d1e54f0f75ea75e8d5744e1eac7",
+      "sha256": "51c597f0f88b19425633b25f731126f15cc5297b021b8a4ccee5b6a08617fec1",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/accept-main-1280-day-preflight.png",
+      "bytes": 107339,
+      "mode": 420,
+      "gitBlobSHA1": "e43ab3d6e6222b979bef3d31b4b1a18229f704ad",
+      "sha256": "1808756df9d8f866ac305edb831a2d7ce29ccce125e69f13b500a59bd45dec65",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/accept-main-1280-night-fly.png",
+      "bytes": 158116,
+      "mode": 420,
+      "gitBlobSHA1": "acc9883bcdcc29202d54cba3e14e3623a85df64c",
+      "sha256": "c603e916a6e01289eef0a4f65d1c834e4f69cc4b51c760399d011b9718ae8f7a",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/accept-main-1280-night-plan.png",
+      "bytes": 104646,
+      "mode": 420,
+      "gitBlobSHA1": "11eb4f7c8fbbf010303bf92155cdf926b2912452",
+      "sha256": "5ba14d4319936103f9af62801cffe7da269484fad6b2df78bf00dee569d209a3",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/accept-main-1280-night-preflight.png",
+      "bytes": 110660,
+      "mode": 420,
+      "gitBlobSHA1": "42629c8c99925b5d949c66321a28e6ce5f646513",
+      "sha256": "2b5fb1a0a9086ceae29af30e202d47b9b00b707545d8bc70c22e11a5d28d4788",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/accept-main-1280-night-review.png",
+      "bytes": 105281,
+      "mode": 420,
+      "gitBlobSHA1": "aceb549ffe7ea0b82d9f5b036409deb6a2b50c98",
+      "sha256": "bdde5b90f41272fe60673fb3a4e124b74406d6779ece6093aca9e10631b0101c",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/accept-main-1366-day-fly.png",
+      "bytes": 158549,
+      "mode": 420,
+      "gitBlobSHA1": "292aec83866ca64b9285a16698d02838f0e46dde",
+      "sha256": "c78a10dac6c07feee012f8f1cbcb83b680cff50cbafc25ec991b5a5f48628d1c",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/accept-main-1366-day-preflight.png",
+      "bytes": 105741,
+      "mode": 420,
+      "gitBlobSHA1": "1c79e1a1fcee39a21364c9d59a5ae6211d92ab36",
+      "sha256": "2022f14848d00707bc3fbb3300545a448b1545e68215cf3274ea8c6202b8dbec",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/accept-main-1366-night-fly.png",
+      "bytes": 159552,
+      "mode": 420,
+      "gitBlobSHA1": "b2e31b781714294320a8882cd1ce9e9c06b10a77",
+      "sha256": "e596613f2c6934b7240939c894eb6faa0195b52d03f5a04973fc2a1ed5df628c",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/accept-main-1366-night-plan.png",
+      "bytes": 103782,
+      "mode": 420,
+      "gitBlobSHA1": "863f349b9dc3e496422c7cc39592cebd08df527b",
+      "sha256": "6eebdc2bc47cf54a5d78218dc2e80162113b840e8d95f3f78aaf760fc13744c2",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/accept-main-1366-night-preflight.png",
+      "bytes": 108884,
+      "mode": 420,
+      "gitBlobSHA1": "5b0e2fc5d3406bc6e03101ae153a04f8106fed7e",
+      "sha256": "b950f2c48ba70f1441758be77a1dc8e8b94a21ec8aa594f58efb0717c5baea4b",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/accept-main-1366-night-review.png",
+      "bytes": 104315,
+      "mode": 420,
+      "gitBlobSHA1": "0c3d4201afea7655247a854b8c06ac9c6ce9347c",
+      "sha256": "29e081675c1863fb96ca7337688c2dd2d3184fb998336ea3d98bb5941c80a47f",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/accept-main-1920-day-fly.png",
+      "bytes": 290655,
+      "mode": 420,
+      "gitBlobSHA1": "85eb147f371cbbc5660fbea1d782e78052484639",
+      "sha256": "51fc9a70750186664c718f1d436b6212342fbfc12c233581b2e1989e27264d36",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/accept-main-1920-day-plan.png",
+      "bytes": 151148,
+      "mode": 420,
+      "gitBlobSHA1": "1cd349e24afa6ddb18a4423b4e4269311e28f994",
+      "sha256": "7180fa48b8268bf074c611186c1a38ceb058d274f12609ffb8fd04fd0d8e9150",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/accept-main-1920-day-preflight.png",
+      "bytes": 162326,
+      "mode": 420,
+      "gitBlobSHA1": "03749796fdcd7a5518f4b075da075173c2170a65",
+      "sha256": "71a4066c2c30d87a3e84071c1e807101d44b75fed5dd61b444e7e7c8c39b16e8",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/accept-main-1920-day-review.png",
+      "bytes": 130602,
+      "mode": 420,
+      "gitBlobSHA1": "2c06d75c6d1af87b36fe268e0e54affd20d910ef",
+      "sha256": "21df0f10499fb66a61a651e1aca60d88d16b03a8d155813e9304d8e96575e752",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/accept-main-1920-night-fly.png",
+      "bytes": 292175,
+      "mode": 420,
+      "gitBlobSHA1": "14d79de9b44b42618e8003f5041db1e6bdaf6159",
+      "sha256": "212027799ca5554c79a014cb4e42193b57155d495c608d71285b53ff41b00f67",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/accept-main-1920-night-plan.png",
+      "bytes": 156105,
+      "mode": 420,
+      "gitBlobSHA1": "60be25a251abf256a87867f7b00bc236a744d1fb",
+      "sha256": "4a68f54015d7d7444c28b8be163e3a13dc6cd5888562f8c3f65faa06d0f6f084",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/accept-main-1920-night-preflight.png",
+      "bytes": 167544,
+      "mode": 420,
+      "gitBlobSHA1": "f7445670a653611bba119e044958c34249dfa560",
+      "sha256": "49e32e442042a1b95c984586e33374599caee036af2384379e304c72c639be3a",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/accept-main-1920-night-review.png",
+      "bytes": 136358,
+      "mode": 420,
+      "gitBlobSHA1": "c0de7fa30e6abfc2c43fc827d2da97020d0d8123",
+      "sha256": "97290a9fd1f87bbbd293a6a8182f1a93a8dc7e13a2bafc9f8785907e96850bbd",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/matrix-1280-day-fly.png",
+      "bytes": 156885,
+      "mode": 420,
+      "gitBlobSHA1": "c19dd12cf8739aa5a6255d1e66846c6afbd3e891",
+      "sha256": "1962f0e59b06002e36211ec12a3cf5b2ed0ee9513f12874cc093c8d9ad86e6be",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/matrix-1280-night-fly.png",
+      "bytes": 157858,
+      "mode": 420,
+      "gitBlobSHA1": "756c3c3000a27462d81ad6d9f306e9f87aa445ea",
+      "sha256": "678e45d6028eec514c881e0ec46cbf8768c4b6601e6f02582e2c10c5db446137",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/matrix-1366-day-fly.png",
+      "bytes": 158369,
+      "mode": 420,
+      "gitBlobSHA1": "6e9483c04c0645abc332a021dbefa3852c4c6778",
+      "sha256": "e49fc5284737b976b6796e4cf5acdc00264ed144a0b569be28be00db1463c8d1",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/matrix-1366-night-fly.png",
+      "bytes": 159198,
+      "mode": 420,
+      "gitBlobSHA1": "7101ff01d6cc4b55b0493d1fbd475d77d52cff0d",
+      "sha256": "aab1589b7a22d949a3d852a3acdb9b83cf924a5cf6fe205eff334a92d344cdb0",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/matrix-1920-day-fly.png",
+      "bytes": 290293,
+      "mode": 420,
+      "gitBlobSHA1": "8d02587a5bd0e37b4dc845bb746428e78d5b8f25",
+      "sha256": "0b7ea86ae0efec68bfe32a72b9c79e10c50220508fa5f9e79085ffe63c27dac9",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/matrix-1920-night-fly.png",
+      "bytes": 291706,
+      "mode": 420,
+      "gitBlobSHA1": "f349d402de71e797d479fb65a89546ddf6412fc8",
+      "sha256": "d85853d449af11264e515dba5e5517472634c6c69a3857fbfd497ea27d8a4713",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/matrix-1920-night-review.png",
+      "bytes": 106053,
+      "mode": 420,
+      "gitBlobSHA1": "389a5ca305cde8cc876905b6bf9678674da993e3",
+      "sha256": "5f9281e486d4a1df45b7ae4d666f7a0bfdf31816e3454f079a8d2ef29b227b98",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/release-background-day-bright.png",
+      "bytes": 102904,
+      "mode": 420,
+      "gitBlobSHA1": "8f779cac20816a4fefbe947a6200322dbe8c5153",
+      "sha256": "c60ed4c43640b36c831baf37f9c01904ec029c510cdcb7edefb00313e33e7c10",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/release-background-day-dark.png",
+      "bytes": 102904,
+      "mode": 420,
+      "gitBlobSHA1": "8f779cac20816a4fefbe947a6200322dbe8c5153",
+      "sha256": "c60ed4c43640b36c831baf37f9c01904ec029c510cdcb7edefb00313e33e7c10",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "evidence/cockpit85/release-background-night-bright.png",
+      "bytes": 105250,
+      "mode": 420,
+      "gitBlobSHA1": "54a44a20d99bbff7a7627d7e574ef5df1ae4bd1e",
+      "sha256": "a3ae61b37a39dd3b46ac4beb502c21415781dc44d47fc8d56906bfa4da71499a",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/betastability02/host-source/aeris-native-source",
+      "bytes": 122352,
+      "mode": 493,
+      "gitBlobSHA1": "6800688cb877bfa28f376259248eda1382d48ef0",
+      "sha256": "7912bd2ca5e74bcea1c75fbd525f1881ad7f25044618de2b87d62789e87fbcbf",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/cockpit66/assets/Barlow-Bold.ttf",
+      "bytes": 108220,
+      "mode": 420,
+      "gitBlobSHA1": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+      "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/cockpit66/assets/Barlow-Medium.ttf",
+      "bytes": 103536,
+      "mode": 420,
+      "gitBlobSHA1": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+      "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/cockpit66/assets/Barlow-SemiBold.ttf",
+      "bytes": 108348,
+      "mode": 420,
+      "gitBlobSHA1": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+      "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/cockpit81/assets/assets/camera-concept.png",
+      "bytes": 2876179,
+      "mode": 420,
+      "gitBlobSHA1": "aaa6234a23a72d0638e6668dc0899ec7eaee5983",
+      "sha256": "30711d10afa3661c75c6e589f1930466765604cb2a426eb3288f80662c67f39d",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/cockpit81/assets/fonts/Barlow-Bold.ttf",
+      "bytes": 108220,
+      "mode": 420,
+      "gitBlobSHA1": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+      "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/cockpit81/assets/fonts/Barlow-Medium.ttf",
+      "bytes": 103536,
+      "mode": 420,
+      "gitBlobSHA1": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+      "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/cockpit81/assets/fonts/Barlow-SemiBold.ttf",
+      "bytes": 108348,
+      "mode": 420,
+      "gitBlobSHA1": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+      "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/cockpit81/assets/workflow/preflight/definitions.mjs",
+      "bytes": 300461,
+      "mode": 420,
+      "gitBlobSHA1": "c1b7823e0d92ee77a62fda2de6747f528d4dba74",
+      "sha256": "b881e15a33e92634ded232fc25b43693e558b662a36dd82571300899d261da7d",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/cockpit82/assets/assets/camera-concept.png",
+      "bytes": 2876179,
+      "mode": 420,
+      "gitBlobSHA1": "aaa6234a23a72d0638e6668dc0899ec7eaee5983",
+      "sha256": "30711d10afa3661c75c6e589f1930466765604cb2a426eb3288f80662c67f39d",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/cockpit82/assets/fonts/Barlow-Bold.ttf",
+      "bytes": 108220,
+      "mode": 420,
+      "gitBlobSHA1": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+      "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/cockpit82/assets/fonts/Barlow-Medium.ttf",
+      "bytes": 103536,
+      "mode": 420,
+      "gitBlobSHA1": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+      "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/cockpit82/assets/fonts/Barlow-SemiBold.ttf",
+      "bytes": 108348,
+      "mode": 420,
+      "gitBlobSHA1": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+      "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/cockpit82/assets/workflow/preflight/definitions.mjs",
+      "bytes": 300461,
+      "mode": 420,
+      "gitBlobSHA1": "c1b7823e0d92ee77a62fda2de6747f528d4dba74",
+      "sha256": "b881e15a33e92634ded232fc25b43693e558b662a36dd82571300899d261da7d",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/cockpit85/assets/assets/camera-concept.png",
+      "bytes": 2876179,
+      "mode": 420,
+      "gitBlobSHA1": "aaa6234a23a72d0638e6668dc0899ec7eaee5983",
+      "sha256": "30711d10afa3661c75c6e589f1930466765604cb2a426eb3288f80662c67f39d",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/cockpit85/assets/fonts/Barlow-Bold.ttf",
+      "bytes": 108220,
+      "mode": 420,
+      "gitBlobSHA1": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+      "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/cockpit85/assets/fonts/Barlow-Medium.ttf",
+      "bytes": 103536,
+      "mode": 420,
+      "gitBlobSHA1": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+      "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/cockpit85/assets/fonts/Barlow-SemiBold.ttf",
+      "bytes": 108348,
+      "mode": 420,
+      "gitBlobSHA1": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+      "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/cockpit85/assets/workflow/preflight/definitions.mjs",
+      "bytes": 300461,
+      "mode": 420,
+      "gitBlobSHA1": "c1b7823e0d92ee77a62fda2de6747f528d4dba74",
+      "sha256": "b881e15a33e92634ded232fc25b43693e558b662a36dd82571300899d261da7d",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/crew02/assets/direct95/vendor/pilot/apstream40/definitions.mjs",
+      "bytes": 300461,
+      "mode": 420,
+      "gitBlobSHA1": "c1b7823e0d92ee77a62fda2de6747f528d4dba74",
+      "sha256": "b881e15a33e92634ded232fc25b43693e558b662a36dd82571300899d261da7d",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/crew02/assets/workflow/preflight/definitions.mjs",
+      "bytes": 300461,
+      "mode": 420,
+      "gitBlobSHA1": "c1b7823e0d92ee77a62fda2de6747f528d4dba74",
+      "sha256": "b881e15a33e92634ded232fc25b43693e558b662a36dd82571300899d261da7d",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/flightops35/assets/IBMPlexSans.ttf",
+      "bytes": 537244,
+      "mode": 420,
+      "gitBlobSHA1": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+      "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/native83/assets/assets/camera-concept.png",
+      "bytes": 2876179,
+      "mode": 420,
+      "gitBlobSHA1": "aaa6234a23a72d0638e6668dc0899ec7eaee5983",
+      "sha256": "30711d10afa3661c75c6e589f1930466765604cb2a426eb3288f80662c67f39d",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/native83/assets/fonts/Barlow-Bold.ttf",
+      "bytes": 108220,
+      "mode": 420,
+      "gitBlobSHA1": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+      "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/native83/assets/fonts/Barlow-Medium.ttf",
+      "bytes": 103536,
+      "mode": 420,
+      "gitBlobSHA1": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+      "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/native83/assets/fonts/Barlow-SemiBold.ttf",
+      "bytes": 108348,
+      "mode": 420,
+      "gitBlobSHA1": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+      "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/native83/assets/workflow/preflight/definitions.mjs",
+      "bytes": 300461,
+      "mode": 420,
+      "gitBlobSHA1": "c1b7823e0d92ee77a62fda2de6747f528d4dba74",
+      "sha256": "b881e15a33e92634ded232fc25b43693e558b662a36dd82571300899d261da7d",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/native84/assets/assets/camera-concept.png",
+      "bytes": 2876179,
+      "mode": 420,
+      "gitBlobSHA1": "aaa6234a23a72d0638e6668dc0899ec7eaee5983",
+      "sha256": "30711d10afa3661c75c6e589f1930466765604cb2a426eb3288f80662c67f39d",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/native84/assets/fonts/Barlow-Bold.ttf",
+      "bytes": 108220,
+      "mode": 420,
+      "gitBlobSHA1": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+      "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/native84/assets/fonts/Barlow-Medium.ttf",
+      "bytes": 103536,
+      "mode": 420,
+      "gitBlobSHA1": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+      "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/native84/assets/fonts/Barlow-SemiBold.ttf",
+      "bytes": 108348,
+      "mode": 420,
+      "gitBlobSHA1": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+      "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/native84/assets/workflow/preflight/definitions.mjs",
+      "bytes": 300461,
+      "mode": 420,
+      "gitBlobSHA1": "c1b7823e0d92ee77a62fda2de6747f528d4dba74",
+      "sha256": "b881e15a33e92634ded232fc25b43693e558b662a36dd82571300899d261da7d",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "native/preflight44/preflight/definitions.mjs",
+      "bytes": 300461,
+      "mode": 420,
+      "gitBlobSHA1": "c1b7823e0d92ee77a62fda2de6747f528d4dba74",
+      "sha256": "b881e15a33e92634ded232fc25b43693e558b662a36dd82571300899d261da7d",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "pilot/apstream40/definitions.mjs",
+      "bytes": 300461,
+      "mode": 420,
+      "gitBlobSHA1": "c1b7823e0d92ee77a62fda2de6747f528d4dba74",
+      "sha256": "b881e15a33e92634ded232fc25b43693e558b662a36dd82571300899d261da7d",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "pilot/visual56/assets/fonts/Barlow-Bold.ttf",
+      "bytes": 108220,
+      "mode": 420,
+      "gitBlobSHA1": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+      "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "pilot/visual56/assets/fonts/Barlow-Medium.ttf",
+      "bytes": 103536,
+      "mode": 420,
+      "gitBlobSHA1": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+      "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "pilot/visual56/assets/fonts/Barlow-SemiBold.ttf",
+      "bytes": 108348,
+      "mode": 420,
+      "gitBlobSHA1": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+      "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "planning/cockpit80/assets/camera-concept.png",
+      "bytes": 2876179,
+      "mode": 420,
+      "gitBlobSHA1": "aaa6234a23a72d0638e6668dc0899ec7eaee5983",
+      "sha256": "30711d10afa3661c75c6e589f1930466765604cb2a426eb3288f80662c67f39d",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "research/gcs34/ui2/airspace-1280.png",
+      "bytes": 182107,
+      "mode": 420,
+      "gitBlobSHA1": "59a58282ed490e89faf3d76de92396f121e98c67",
+      "sha256": "89ac0db802e98dd4a80f84a8bb315facdac151ad623825e7f9f8dd67f1c4daa4",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "research/gcs34/ui2/battery-1280.png",
+      "bytes": 180405,
+      "mode": 420,
+      "gitBlobSHA1": "a14846ae42dd8d8b27044c20ef8e5be4a76bd3a7",
+      "sha256": "dcf5116cc4a7382abc7be7060764d50a7459799f0fdf595b847c2bcb5812c8c7",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "research/gcs34/ui2/fly-normal-1280.png",
+      "bytes": 180326,
+      "mode": 420,
+      "gitBlobSHA1": "a1abb3939f100bfab168550c9dd877352366030d",
+      "sha256": "f591489fd085c1ea028d83b0ae5ca8fd784483f136a2bec1798c52833eb5d488",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "research/gcs34/ui2/link-1280.png",
+      "bytes": 181211,
+      "mode": 420,
+      "gitBlobSHA1": "2035d4506ebe010258ac2548b8b4084c9ba3cb31",
+      "sha256": "71025397aab1f9c23c53d9c32189ba685e745effac2486420a813daeeef3fdd6",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "research/gcs34/ui2/unknown-1280.png",
+      "bytes": 180954,
+      "mode": 420,
+      "gitBlobSHA1": "29a3cf4037fb4d536899ad12d665da0a77fc3b2b",
+      "sha256": "f2bde97d815821ad8d83094ce6da0dd24601a90651cd32912cc5beda2b005775",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "research/gcs34/ui2/video-1280.png",
+      "bytes": 176586,
+      "mode": 420,
+      "gitBlobSHA1": "632b65e4d7d46f5fb4d571b22862664e2c21a92e",
+      "sha256": "95d706f116fcba47cd1004a34f313d3217438c91e77aad9e7f4f25bfa3b8397f",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "research/gcs34/ui3/airspace-1280.png",
+      "bytes": 182107,
+      "mode": 420,
+      "gitBlobSHA1": "59a58282ed490e89faf3d76de92396f121e98c67",
+      "sha256": "89ac0db802e98dd4a80f84a8bb315facdac151ad623825e7f9f8dd67f1c4daa4",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "research/gcs34/ui3/battery-1280.png",
+      "bytes": 180405,
+      "mode": 420,
+      "gitBlobSHA1": "a14846ae42dd8d8b27044c20ef8e5be4a76bd3a7",
+      "sha256": "dcf5116cc4a7382abc7be7060764d50a7459799f0fdf595b847c2bcb5812c8c7",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "research/gcs34/ui3/fly-normal-1280.png",
+      "bytes": 180326,
+      "mode": 420,
+      "gitBlobSHA1": "a1abb3939f100bfab168550c9dd877352366030d",
+      "sha256": "f591489fd085c1ea028d83b0ae5ca8fd784483f136a2bec1798c52833eb5d488",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "research/gcs34/ui3/unknown-1280.png",
+      "bytes": 180954,
+      "mode": 420,
+      "gitBlobSHA1": "29a3cf4037fb4d536899ad12d665da0a77fc3b2b",
+      "sha256": "f2bde97d815821ad8d83094ce6da0dd24601a90651cd32912cc5beda2b005775",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "research/gcs34/ui3/video-1280.png",
+      "bytes": 176586,
+      "mode": 420,
+      "gitBlobSHA1": "632b65e4d7d46f5fb4d571b22862664e2c21a92e",
+      "sha256": "95d706f116fcba47cd1004a34f313d3217438c91e77aad9e7f4f25bfa3b8397f",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "research/gcs34/ui4/link-1280.png",
+      "bytes": 181211,
+      "mode": 420,
+      "gitBlobSHA1": "2035d4506ebe010258ac2548b8b4084c9ba3cb31",
+      "sha256": "71025397aab1f9c23c53d9c32189ba685e745effac2486420a813daeeef3fdd6",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "research/gcs34/ui5/airspace-1280.png",
+      "bytes": 182107,
+      "mode": 420,
+      "gitBlobSHA1": "59a58282ed490e89faf3d76de92396f121e98c67",
+      "sha256": "89ac0db802e98dd4a80f84a8bb315facdac151ad623825e7f9f8dd67f1c4daa4",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "research/gcs34/ui5/battery-1280.png",
+      "bytes": 180405,
+      "mode": 420,
+      "gitBlobSHA1": "a14846ae42dd8d8b27044c20ef8e5be4a76bd3a7",
+      "sha256": "dcf5116cc4a7382abc7be7060764d50a7459799f0fdf595b847c2bcb5812c8c7",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "research/gcs34/ui5/fly-normal-1280.png",
+      "bytes": 180326,
+      "mode": 420,
+      "gitBlobSHA1": "a1abb3939f100bfab168550c9dd877352366030d",
+      "sha256": "f591489fd085c1ea028d83b0ae5ca8fd784483f136a2bec1798c52833eb5d488",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "research/gcs34/ui5/mobile-360.png",
+      "bytes": 131090,
+      "mode": 420,
+      "gitBlobSHA1": "e8faa4c2c2064921df367a832b5d57331409fd90",
+      "sha256": "29d044d716b104e9343bac5ecb7e6546780da5b76cbab4d5ebe721731f6d1a35",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "research/gcs34/ui5/unknown-1280.png",
+      "bytes": 180954,
+      "mode": 420,
+      "gitBlobSHA1": "29a3cf4037fb4d536899ad12d665da0a77fc3b2b",
+      "sha256": "f2bde97d815821ad8d83094ce6da0dd24601a90651cd32912cc5beda2b005775",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "research/gcs34/ui5/video-1280.png",
+      "bytes": 176586,
+      "mode": 420,
+      "gitBlobSHA1": "632b65e4d7d46f5fb4d571b22862664e2c21a92e",
+      "sha256": "95d706f116fcba47cd1004a34f313d3217438c91e77aad9e7f4f25bfa3b8397f",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    },
+    {
+      "path": "sot/source_canonical/0.BOM26.xlsx",
+      "bytes": 1571857,
+      "mode": 420,
+      "gitBlobSHA1": "a7a7bb749b32a68a4a31cce4e8a1409e54952bea",
+      "sha256": "a575819dfdcdc2eb330b434c6cfddca594a584f8b7965e2d50e73a501eb205b4",
+      "source": "EXACT_HEAD_AND_INDEX_AGREEING_GIT_BLOB",
+      "wasMissing": true
+    }
+  ]
+}

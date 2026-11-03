@@ -1,0 +1,44 @@
+{
+  "format": "aeris-contractor-tip",
+  "version": 1,
+  "date": "2026-11-03",
+  "hostNs": 124734996567958,
+  "status": "AUTHORIZE_MINIMAL_BUILD_MOCK_THEN_INDEPENDENT_QA_ROOT_ACTUAL_CONDITIONAL",
+  "goal": "Retain exact free/required/admitted from the SAME Guardian startup case_budget evaluation; never infer from a later disk read. Recheck admission; Android-SITL short only after all actual SDK/G1/prerequisites and unchanged guards. No10minlaunchinthisround.",
+  "branch": "integration/beta-sim",
+  "activeArea": "planning/betarc01/active",
+  "baseCommit": "30afe0e52420f7361423062382ca3ae35a909535",
+  "baseHOLD03SHA256": "32e3629ea14ed6153bb4330e21cbe969677b32c4383f5398901b84ae562bbf44",
+  "frozenCandidates": [
+    "8ab57d3a8ab128a6745172e0d0a741e545e721f2b2bb5c4211bcfbe67521092c",
+    "dd134837b3ee28b5ede333038fdb0c0e7118221b530b1be9d5eb69824ffe2304"
+  ],
+  "implementation": [
+    "Preserve exact one existing disk_usage(repo).free -> case_budget(..., selectedseconds) read/calculation and original admitted isTrue comparison/error. Retain typed exact actualFreeBytes/requiredFreeBytes/admitted/selectedseconds from b, with bracket start/end and candidate/module context. Bracketed timestamps are not fabricated exact syscalltime. No second statvfs, no fresh budget calculation forfailure record.",
+    "Initialize capture sentinel BEFORE operationaltry. Failure before read/evaluation or incompletecapture explicitly NOT_REACHED/NOT_CAPTURED, no0/pass fabrication. A successful earlier startup comparison accompanying a later unrelated failure is clearly STARTUP_ADMITTED, not presented as current-cause proof.",
+    "Attach bounded diagnostic to existing guardian/failure.json, closure.json and/orphase-timing.json within existing site/owner/maxbytes budgets. No new output path/actor/helper/normalRPC work. Guard refusal must still preclude emulator/ADB/health/AP/control launch. No additional sourcehashI/O onhotRPC; sourcecontext comes fromalreadyverifiedcandidate/coldbinding.",
+    "Preserve original admission/operational primary if optional serialization/storage fails. Narrowly guard existing closure.json write: if primary exists addboundedsecondarynote and retainfailedexit; if no primary propagate storagefailure asbefore. Neverpublish normalclosure/acceptance with missingproof. No cleanupframeworkrewrite.",
+    "Preserve exact preimages/diff ofchangedactive files and old HOLD03. No newruntimecopy. Update ONLYsdk-first/second finite role slots to m1301/m1302,180s/zeroGenerations/newexplicitrunidentity; retain18roles/oneattemptperslot/noauto retry. Add m1201 as25th readonlyhistoryroot using exact20filebaseline SHA f6db5b171eff804016a168e86dcf5fb2771b5bd32760aeafe168e16edf9cba44. No fabricated m1201boot/privateTAR; historical m1001 measurement remains unchanged/qualificationfalse.",
+    "Regenerate necessarysourceclosure/writerpins. All320externalpins retained; addM1201baselineonlyifnotalreadyincluded. Keep oldRUNBOOK/HOLD03 externalbytepins; add currentADMISSION04note. NewHOLD04+QAGate; Rootalone mayfreezeone newimmutablecandidate ifneededforconditionalactual; reuseeed4/c4APK, noinstall/build/sign/dependencies."
+  ],
+  "mockAcceptance": [
+    "Actualemulator.run preactorboundary with processstartforbidden; below/equal/above originalbudget threshold; exactrecordjoin to comparedb and singlefree read; mutate freeprovider afterread toprove recordnever re-reads.",
+    "Originalerror identity remains under failure serialization/write faults and closurewritefailure; no-primaryclosurewritefailure remains fatal; beforebudgetread exception has honest absentcapture. Primarynotreplacedbyunboundlocal/diagnosticexception.",
+    "Positivepath retains sameoriginalrequiredBytes and refusesbeforeactorswhenfalse; diagnosticscannotgrantadmission orresetclock/freshness.",
+    "FiniteSDKrole/history/prior strictness, legacyCtrace regressions retained; sourcegraphcaps and purepercasepreview. Testcounts cannotproveSDK/Beta."
+  ],
+  "guards": "UNCHANGED:HostHealth100ms/writer200ms/freshness250ms/lease200ms/framefsync/speedup1cap500/14ownersfuture60686336/8livejournals+reserve2/20MiBartifact100MiBmetadata/disk10GiB+reserveforecast/powerentry30stop20/PIDsourceclocknativeexportvideoARM",
+  "power": "Currentbattery88% is observation, notAC. Preserve original actualpowerpolicy and prioruserbatteryrunauthorization; no syntheticAC ornewrequireAC. Fresh liveguardstillmandatory.",
+  "actualDecision": [
+    "RootsourceQA/HOLD/fingerprint/preservation then freshoriginalpreview+power/ports andonefreshSDKm1301onlyifadmitted. No retrym1201/m1202 orrelabeloldfailure.",
+    "Ifanylivegatefails close/preserveallraw/exactnewbudgetcapture,stopactual,noautoretry. IfSDKfirstpasses coldverifybeforesecond,thenbothgenuinecurrentcandidateboot/83TAR/nativegatesbeforeG1/SITLshort.",
+    "No10min, productionAPK/signature, physicalHeraHub/SDK orpublichandoffchanges. Noautodelete/rightsrestore."
+  ],
+  "RootOnly": [
+    "candidatefreeze",
+    "actualSDK/AP/native/browseractors",
+    "coldacceptance",
+    "rootauthorizationmetadata"
+  ],
+  "evidenceRule": "Exactinnerbudgetcapturerepairsobservabilitygap; notGuardian100msperformancefix orBetaacceptance."
+}

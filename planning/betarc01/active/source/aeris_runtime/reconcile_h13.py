@@ -31,6 +31,9 @@ def _normal_closure(root,candidate,*,measurement=False,manifest=None,adb=None):
  from .ipc_trace10 import decode as decode_ipc
  need(type(manifest)is dict,'H13_CLOSED_SDK_SOURCE_MANIFEST');launch=decode((root/'guardian/launch.json').read_bytes());binding=launch['healthBinding'];need(binding['healthSourceSHA256']==manifest['sourceSHA256']['aeris_runtime/host_health.py']and binding['guardianSourceSHA256']==launch['guardianSourceSHA256']and binding['pid']==proc['pid']==launch['guardianPID'],'H13_ACTUAL_GUARDIAN_SOURCE_PID')
  client=decode_ipc((root/'reports/hosthealth-ipc-client.bin').read_bytes(),expected_candidate=candidate,expected_binding=binding);raw=(root/'guardian/hosthealth-ipc-server.bin').read_bytes();server=decode_ipc(raw,expected_candidate=candidate,expected_binding=binding);need(server['header']['pid']==proc['pid']and client['header']['endpoint']==server['header']['endpoint']and client['header']['endpointIdentity']==server['header']['endpointIdentity']and guardian['ipcTraceRef']['bytes']==len(raw)and guardian['ipcTraceRef']['sha256']==sha(raw)and all(x['header']['firstFailedSequence']is None and x['header']['recorderFailure']is None and x['header']['frozen']is False for x in(client,server)),'H13_CLOSED_ORIGINAL_IPC_SAME_CANDIDATE_NO_RECORDED_FAILURE')
+ if 'aeris_runtime/sdk_shutdown05.py'in manifest['sourceSHA256']:
+  from .sdk_shutdown05 import normal_close
+  normal_close(root,proc,candidate,manifest)
  return True
 
 def historical_measurement():
