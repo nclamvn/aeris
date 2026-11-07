@@ -1,0 +1,14 @@
+test_code_mock_label_blocks_flight_even_with_host_and_authorization (planning.betasimrc02.test_package_hold.EngineeringHold.test_code_mock_label_blocks_flight_even_with_host_and_authorization) ... ok
+test_code_mock_label_blocks_fresh_install_even_with_host_and_authorization (planning.betasimrc02.test_package_hold.EngineeringHold.test_code_mock_label_blocks_fresh_install_even_with_host_and_authorization) ... ok
+test_direct_authorization_reloads_held_candidate_and_refuses_valid_capsule (planning.betasimrc02.test_package_hold.EngineeringHold.test_direct_authorization_reloads_held_candidate_and_refuses_valid_capsule) ... ok
+test_direct_runtime_bootstrap_refuses_before_guardian_budget_or_inventory (planning.betasimrc02.test_package_hold.EngineeringHold.test_direct_runtime_bootstrap_refuses_before_guardian_budget_or_inventory) ... ok
+test_inspect_is_readonly_and_discloses_hold (planning.betasimrc02.test_package_hold.EngineeringHold.test_inspect_is_readonly_and_discloses_hold) ... ok
+test_actual_receiver_matches_current_build_and_original_candidate (planning.betasimrc02.test_package_hold.OriginalNativeBinding.test_actual_receiver_matches_current_build_and_original_candidate) ... ok
+test_missing_selected_pin_refused (planning.betasimrc02.test_package_hold.OriginalNativeBinding.test_missing_selected_pin_refused) ... ok
+test_unselected_adjacent_native_tree_cannot_supply_receiver (planning.betasimrc02.test_package_hold.OriginalNativeBinding.test_unselected_adjacent_native_tree_cannot_supply_receiver) ... ok
+test_wrong_selected_pin_refused (planning.betasimrc02.test_package_hold.OriginalNativeBinding.test_wrong_selected_pin_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.435s
+
+OK

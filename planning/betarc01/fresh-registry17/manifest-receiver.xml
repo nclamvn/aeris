@@ -1,0 +1,1 @@
+<receiver android:name="vn.rtr.aeris.mission.FreshRegistryReceiver17" android:exported="true" android:permission="android.permission.DUMP"/>

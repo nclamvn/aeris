@@ -1,0 +1,65 @@
+{
+  "format": "aeris-g3-completion",
+  "atUTC": "2026-11-07T15:27:27.098533+00:00",
+  "status": "COMPLETE_CODE_MOCK_ONLY",
+  "productRuntimeStatus": "NOT_QUALIFIED_ANDROID_SITL_NOT_RUN",
+  "frameworkTestCount": 255,
+  "newG3FrameworkTests": 78,
+  "priorRegressionTests": 177,
+  "sourceRuntimeFiles": 182,
+  "sourceGraphPins": 317,
+  "reviewedSourceTreeFiles": 210,
+  "protectedPaths": 68626,
+  "heldExternalPins": 456,
+  "externalPinDrift": 0,
+  "immutableCandidateSourceDrift": 0,
+  "preexistingDocumentDifferences": [
+    "README.md",
+    "docs/ROADMAP.md"
+  ],
+  "evidence": {
+    "verification": {
+      "path": "evidence/betasim-g3/verification03/report.json",
+      "SHA256": "3e8f7431651a9e8e09a890cc5138cdffa1fdb731604db046c7b72b0b4294de74"
+    },
+    "sourceGate": {
+      "path": "evidence/betasim-g3/source-gate04.json",
+      "SHA256": "aa18b60c2bed00436a8566dd6ba95c243da0e16aaa748db7ee058774f456a4af"
+    },
+    "sourceReadback": {
+      "path": "evidence/betasim-g3/final-source-readback01.json",
+      "SHA256": "8abaa0c67d37c0aff134fec8f6d7dfc1b8860f7c0970a1221ef6aca92a2d8f30"
+    },
+    "preservation": {
+      "path": "evidence/betasim-g3/preservation-after02.json",
+      "SHA256": "a9929554324babf17292de155ce6635d19e52601a6e73aa4a726fcea0deaa496"
+    },
+    "QA": {
+      "path": "evidence/betasim-g3/qa/final-review.json",
+      "SHA256": "a61b163281ad4f9b965eb0c6f1095b883ed97acec6f55a43b0c07da53a0d71d8"
+    },
+    "joined": {
+      "path": "evidence/betasim-g3/lifecycle-verification02.json",
+      "SHA256": "c83f4e41b68e575ac8588a77371e5814b02ebd285285de00e114009b3eb128c8"
+    }
+  },
+  "limits": [
+    "Actors/SDK/inventory/fault effects are mocked or synthetic; runtime timing and actual locks are not qualified.",
+    "Ledger choreography uses16 synthetic predecessor closures, actual G3 verifiers for4 roles and only a G4 claim.",
+    "Helper Java/DEX source has not been compiled or executed; android.jar and d8 are absent.",
+    "USED/pending/partial OPEN data is preserved UNKNOWN and blocks a new producer, not automatically recovered."
+  ],
+  "guardsChanged": false,
+  "AndroidStarted": false,
+  "SITLStarted": false,
+  "AVDCreated": false,
+  "APKCreated": false,
+  "candidateCreated": false,
+  "softwareSigned": false,
+  "automaticArchiveOrDelete": false,
+  "ENDUREHistoryRewritten": false,
+  "temporaryDirectoriesRemaining": [],
+  "generatedPythonCachesRemoved": true,
+  "scratchProjectCopyCreated": false,
+  "independentReviewKind": "SEPARATE_QA_AGENT_NOT_DEVICE_OR_THIRD_PARTY_CERTIFICATION"
+}

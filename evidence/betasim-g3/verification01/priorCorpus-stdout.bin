@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: polygon-1: held fixture reaches actual public server and compiler
+ok 1 - polygon-1: held fixture reaches actual public server and compiler
+  ---
+  duration_ms: 15.488083
+  type: 'test'
+  ...
+# Subtest: polygon-2: held fixture reaches actual public server and compiler
+ok 2 - polygon-2: held fixture reaches actual public server and compiler
+  ---
+  duration_ms: 5.078625
+  type: 'test'
+  ...
+# Subtest: polygon-3: held fixture reaches actual public server and compiler
+ok 3 - polygon-3: held fixture reaches actual public server and compiler
+  ---
+  duration_ms: 3.907834
+  type: 'test'
+  ...
+# Subtest: corridor-1: held fixture reaches actual public server and compiler
+ok 4 - corridor-1: held fixture reaches actual public server and compiler
+  ---
+  duration_ms: 4.246083
+  type: 'test'
+  ...
+# Subtest: corridor-2: held fixture reaches actual public server and compiler
+ok 5 - corridor-2: held fixture reaches actual public server and compiler
+  ---
+  duration_ms: 3.9045
+  type: 'test'
+  ...
+# Subtest: corridor-3: held fixture reaches actual public server and compiler
+ok 6 - corridor-3: held fixture reaches actual public server and compiler
+  ---
+  duration_ms: 3.8635
+  type: 'test'
+  ...
+# Subtest: all six KML geometries are distinct before release
+ok 7 - all six KML geometries are distinct before release
+  ---
+  duration_ms: 0.494416
+  type: 'test'
+  ...
+# Subtest: wrong source hash and wrong release refuse instead of falling back
+ok 8 - wrong source hash and wrong release refuse instead of falling back
+  ---
+  duration_ms: 1.093417
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 127.055083

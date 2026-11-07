@@ -1,0 +1,90 @@
+{
+  "format": "aeris-g3-independent-supervisor-footer-review",
+  "version": 1,
+  "provenance": "SYNTHETIC_ORIGINAL_FORMAT_WITH_ACTUAL_FRAME_CLOCK_VALIDATORS_NO_ACTORS",
+  "verifierPatched": false,
+  "tests": [
+    {
+      "name": "source-owned-SIGTERM-healthy-footer",
+      "expectedAccepted": true,
+      "actualAccepted": true,
+      "pass": true,
+      "error": null
+    },
+    {
+      "name": "natural-clean-exit-zero",
+      "expectedAccepted": true,
+      "actualAccepted": true,
+      "pass": true,
+      "error": null
+    },
+    {
+      "name": "late-console-close-error",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_COLD_AP_SUPERVISOR_ORIGINAL_DRAIN_NO_ERROR"
+    },
+    {
+      "name": "unowned-negative15-is-not-clean",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_COLD_CLOCK_PROBE_UNOWNED_NONZERO_EXIT"
+    },
+    {
+      "name": "owned-negative9-remains-failure",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_COLD_CLOCK_PROBE_UNOWNED_NONZERO_EXIT"
+    },
+    {
+      "name": "owned-positive1-remains-failure",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_COLD_CLOCK_PROBE_UNOWNED_NONZERO_EXIT"
+    },
+    {
+      "name": "owned-stop-after-exit-is-impossible",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_COLD_CLOCK_PROBE_UNOWNED_NONZERO_EXIT"
+    },
+    {
+      "name": "stage-terminal-hash-substitution",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_COLD_AP_SUPERVISOR_ORIGINAL_DRAIN_NO_ERROR"
+    },
+    {
+      "name": "clock-console-incomplete",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_COLD_CLOCK_PROBE_ORIGINAL_CONSOLE_DRAIN"
+    },
+    {
+      "name": "AP-pipe-no-EOF",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_COLD_AP_SUPERVISOR_ORIGINAL_DRAIN_NO_ERROR"
+    }
+  ],
+  "count": 10,
+  "passed": 10,
+  "sourceBefore": {
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_lifecycle.py": "bfd71d847d96f4d46ec7252befad212260c1a432d0a0b6cc1db3e9b64361ff6c",
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/ap_supervisor.py": "abbd306f1da3978de50f4a1a53e3e2f7e5ae39bbe5c66dfe16fd56568c7c19b8"
+  },
+  "sourceAfter": {
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_lifecycle.py": "bfd71d847d96f4d46ec7252befad212260c1a432d0a0b6cc1db3e9b64361ff6c",
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/ap_supervisor.py": "abbd306f1da3978de50f4a1a53e3e2f7e5ae39bbe5c66dfe16fd56568c7c19b8"
+  },
+  "flightAcceptance": false,
+  "status": "PASS"
+}

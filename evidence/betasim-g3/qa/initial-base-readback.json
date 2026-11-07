@@ -1,0 +1,11 @@
+{
+  "format": "aeris-g3-qa-initial-frozen-base-readback",
+  "atUTC": "2026-11-07T14:43:56.607045+00:00",
+  "baseCandidateSHA256": "9b4b244db30d1f75459034d20619c8aae6a0595ce75bd404a359a12832e24948",
+  "externalPins": 456,
+  "sourceFiles": 175,
+  "mismatch": [],
+  "status": "PASS",
+  "actorsStarted": false,
+  "sourceWrites": false
+}

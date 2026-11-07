@@ -1,0 +1,11 @@
+test_actual_executor_and_recursive_cold_helpers_held (planning.betasimrc02.test_source_closure.PythonClosure.test_actual_executor_and_recursive_cold_helpers_held) ... ok
+test_changed_helper_digest_refused (planning.betasimrc02.test_source_closure.PythonClosure.test_changed_helper_digest_refused) ... ok
+test_missing_static_local_module_is_failure (planning.betasimrc02.test_source_closure.PythonClosure.test_missing_static_local_module_is_failure) ... ok
+test_omitted_archive_helper_refused (planning.betasimrc02.test_source_closure.PythonClosure.test_omitted_archive_helper_refused) ... ok
+test_symlinked_local_dependency_refused (planning.betasimrc02.test_source_closure.PythonClosure.test_symlinked_local_dependency_refused) ... ok
+test_walk_absolute_relative_and_namespace_without_execution (planning.betasimrc02.test_source_closure.PythonClosure.test_walk_absolute_relative_and_namespace_without_execution) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 6.289s
+
+OK

@@ -1,0 +1,286 @@
+TAP version 13
+# Subtest: polygon: one product model reaches review without closing command
+ok 1 - polygon: one product model reaches review without closing command
+  ---
+  duration_ms: 146.439334
+  type: 'test'
+  ...
+# Subtest: corridor: one product model reaches review without closing command
+ok 2 - corridor: one product model reaches review without closing command
+  ---
+  duration_ms: 72.803667
+  type: 'test'
+  ...
+# Subtest: a boot change after AUTO cannot close an old mission
+ok 3 - a boot change after AUTO cannot close an old mission
+  ---
+  duration_ms: 54.231625
+  type: 'test'
+  ...
+# Subtest: explicit AUTO re-entry does not fail after sending a second mode command
+ok 4 - explicit AUTO re-entry does not fail after sending a second mode command
+  ---
+  duration_ms: 49.097875
+  type: 'test'
+  ...
+# Subtest: a stale landed sample leaves the mission open until fresh original RX
+ok 5 - a stale landed sample leaves the mission open until fresh original RX
+  ---
+  duration_ms: 38.995875
+  type: 'test'
+  ...
+# Subtest: write failure while closing latches fault and never creates accepted review
+ok 6 - write failure while closing latches fault and never creates accepted review
+  ---
+  duration_ms: 38.675042
+  type: 'test'
+  ...
+# Subtest: no observation, replay or restart may arm the terminal
+ok 7 - no observation, replay or restart may arm the terminal
+  ---
+  duration_ms: 5.009209
+  type: 'test'
+  ...
+# Subtest: observed landed AUTO closes exactly once with original proof
+ok 8 - observed landed AUTO closes exactly once with original proof
+  ---
+  duration_ms: 1.981083
+  type: 'test'
+  ...
+# Subtest: identity change retires: run
+ok 9 - identity change retires: run
+  ---
+  duration_ms: 0.344209
+  type: 'test'
+  ...
+# Subtest: identity change retires: session
+ok 10 - identity change retires: session
+  ---
+  duration_ms: 0.45425
+  type: 'test'
+  ...
+# Subtest: identity change retires: boot
+ok 11 - identity change retires: boot
+  ---
+  duration_ms: 0.215709
+  type: 'test'
+  ...
+# Subtest: identity change retires: missionSHA256
+ok 12 - identity change retires: missionSHA256
+  ---
+  duration_ms: 0.178709
+  type: 'test'
+  ...
+# Subtest: blocks busy
+ok 13 - blocks busy
+  ---
+  duration_ms: 0.277791
+  type: 'test'
+  ...
+# Subtest: blocks fault
+ok 14 - blocks fault
+  ---
+  duration_ms: 2.086292
+  type: 'test'
+  ...
+# Subtest: blocks manualObligation
+ok 15 - blocks manualObligation
+  ---
+  duration_ms: 0.515042
+  type: 'test'
+  ...
+# Subtest: blocks authorityUncertain
+ok 16 - blocks authorityUncertain
+  ---
+  duration_ms: 0.59825
+  type: 'test'
+  ...
+# Subtest: rejects insufficient completion: complete
+ok 17 - rejects insufficient completion: complete
+  ---
+  duration_ms: 0.597542
+  type: 'test'
+  ...
+# Subtest: rejects insufficient completion: autoObserved
+ok 18 - rejects insufficient completion: autoObserved
+  ---
+  duration_ms: 0.174625
+  type: 'test'
+  ...
+# Subtest: rejects insufficient completion: groundDisarmed
+ok 19 - rejects insufficient completion: groundDisarmed
+  ---
+  duration_ms: 0.097417
+  type: 'test'
+  ...
+# Subtest: rejects insufficient completion: nearHome
+ok 20 - rejects insufficient completion: nearHome
+  ---
+  duration_ms: 0.081583
+  type: 'test'
+  ...
+# Subtest: rejects insufficient completion: expectedTerminalRTL
+ok 21 - rejects insufficient completion: expectedTerminalRTL
+  ---
+  duration_ms: 0.076917
+  type: 'test'
+  ...
+# Subtest: rejects insufficient completion: modeInterruption
+ok 22 - rejects insufficient completion: modeInterruption
+  ---
+  duration_ms: 0.079209
+  type: 'test'
+  ...
+# Subtest: rejects insufficient completion: missingNavigation
+ok 23 - rejects insufficient completion: missingNavigation
+  ---
+  duration_ms: 0.076167
+  type: 'test'
+  ...
+# Subtest: original sample 0 age -1 rejected
+ok 24 - original sample 0 age -1 rejected
+  ---
+  duration_ms: 0.1515
+  type: 'test'
+  ...
+# Subtest: original sample 0 age 251 rejected
+ok 25 - original sample 0 age 251 rejected
+  ---
+  duration_ms: 0.098542
+  type: 'test'
+  ...
+# Subtest: original sample 33 age -1 rejected
+ok 26 - original sample 33 age -1 rejected
+  ---
+  duration_ms: 0.140875
+  type: 'test'
+  ...
+# Subtest: original sample 33 age 251 rejected
+ok 27 - original sample 33 age 251 rejected
+  ---
+  duration_ms: 0.089416
+  type: 'test'
+  ...
+# Subtest: original sample 245 age -1 rejected
+ok 28 - original sample 245 age -1 rejected
+  ---
+  duration_ms: 0.077209
+  type: 'test'
+  ...
+# Subtest: original sample 245 age 251 rejected
+ok 29 - original sample 245 age 251 rejected
+  ---
+  duration_ms: 0.071375
+  type: 'test'
+  ...
+# Subtest: exact250ms boundary is admitted without extending it
+ok 30 - exact250ms boundary is admitted without extending it
+  ---
+  duration_ms: 0.286625
+  type: 'test'
+  ...
+# Subtest: requires durable RX and digest
+ok 31 - requires durable RX and digest
+  ---
+  duration_ms: 0.145625
+  type: 'test'
+  ...
+# Subtest: requires durable RX and digest
+ok 32 - requires durable RX and digest
+  ---
+  duration_ms: 0.094792
+  type: 'test'
+  ...
+# Subtest: concurrent ticks cannot close twice while commit is pending
+ok 33 - concurrent ticks cannot close twice while commit is pending
+  ---
+  duration_ms: 0.311584
+  type: 'test'
+  ...
+# Subtest: state change during durable barrier is latched
+ok 34 - state change during durable barrier is latched
+  ---
+  duration_ms: 1.174875
+  type: 'test'
+  ...
+# Subtest: state change during durable barrier is latched
+ok 35 - state change during durable barrier is latched
+  ---
+  duration_ms: 0.243
+  type: 'test'
+  ...
+# Subtest: state change during durable barrier is latched
+ok 36 - state change during durable barrier is latched
+  ---
+  duration_ms: 0.193667
+  type: 'test'
+  ...
+# Subtest: state change during durable barrier is latched
+ok 37 - state change during durable barrier is latched
+  ---
+  duration_ms: 0.684208
+  type: 'test'
+  ...
+# Subtest: state change during durable barrier is latched
+ok 38 - state change during durable barrier is latched
+  ---
+  duration_ms: 0.592541
+  type: 'test'
+  ...
+# Subtest: state change during durable barrier is latched
+ok 39 - state change during durable barrier is latched
+  ---
+  duration_ms: 0.224334
+  type: 'test'
+  ...
+# Subtest: state change during durable barrier is latched
+ok 40 - state change during durable barrier is latched
+  ---
+  duration_ms: 1.656917
+  type: 'test'
+  ...
+# Subtest: state change during durable barrier is latched
+ok 41 - state change during durable barrier is latched
+  ---
+  duration_ms: 0.452125
+  type: 'test'
+  ...
+# Subtest: slow commit cannot be excused by refreshed samples
+ok 42 - slow commit cannot be excused by refreshed samples
+  ---
+  duration_ms: 1.557875
+  type: 'test'
+  ...
+# Subtest: caller mutation cannot extend the recorded original timestamp
+ok 43 - caller mutation cannot extend the recorded original timestamp
+  ---
+  duration_ms: 0.774333
+  type: 'test'
+  ...
+# Subtest: clock regression fails loudly
+ok 44 - clock regression fails loudly
+  ---
+  duration_ms: 0.917542
+  type: 'test'
+  ...
+# Subtest: explicit AUTO re-entry preserves the same mission latch, never crosses boot
+ok 45 - explicit AUTO re-entry preserves the same mission latch, never crosses boot
+  ---
+  duration_ms: 0.637292
+  type: 'test'
+  ...
+# Subtest: writer failure is preserved and never retried
+ok 46 - writer failure is preserved and never retried
+  ---
+  duration_ms: 0.57025
+  type: 'test'
+  ...
+1..46
+# tests 46
+# suites 0
+# pass 46
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 731.639208

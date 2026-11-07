@@ -1,0 +1,41 @@
+{
+  "format": "aeris-betasimrc01-historical-readonly-recheck",
+  "protectedPaths": 68626,
+  "contentMatched": 68624,
+  "contentMatchedThroughExistingSymlink": 30,
+  "missing": [],
+  "different": [
+    {
+      "path": "README.md",
+      "expectedSHA256": "80266a84eda2b6c650e2b895f448af8ee5c328b40a95c86a3a9fd80e543c6670",
+      "actualSHA256": "9ae9e59748c90dae615a80e3365dbdf6d6279649b4d39067d3f85236de47fe37"
+    },
+    {
+      "path": "docs/ROADMAP.md",
+      "expectedSHA256": "50d035727878438b59d9bb6d864cc2d5476d2af01d621529ef60e55d2cc1310f",
+      "actualSHA256": "8c8fd4ea3ec2fef3422ff00c49fcdcfc03ee6987c8cf7b04a014082ea4321585"
+    }
+  ],
+  "unexpectedDifferent": [],
+  "explicitLinkTargets": 82,
+  "wrongLinkTargets": [],
+  "manifestErrors": [],
+  "candidateManifests": 50,
+  "candidateReferences": 9875,
+  "candidateIssues": [],
+  "candidateScope": "EXACT_ELEVEN_CUMULATIVE_GUARDED_POOLS_PLUS_CONTENT_OBJECTS",
+  "status": "PASS_WITH_REPORTED_PREEXISTING_DOCUMENT_DIFFERENCES",
+  "protectedTargetWrites": false,
+  "candidateWrites": false,
+  "ENDUREHistoryRewritten": false,
+  "continuousPathPresenceClaim": false,
+  "AndroidStarted": false,
+  "observedAtUTC": "2026-11-07T15:26:14.266474+00:00",
+  "codeMockCandidateSHA256": "9b4b244db30d1f75459034d20619c8aae6a0595ce75bd404a359a12832e24948",
+  "heldExternalPins": 456,
+  "heldExternalDrift": [],
+  "immutableCandidateSourceFiles": 175,
+  "immutableCandidateSourceDrift": [],
+  "baselineDifferencesUnchanged": true,
+  "thisTaskPreservationStatus": "PASS"
+}

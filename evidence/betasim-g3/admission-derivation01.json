@@ -1,0 +1,6 @@
+{
+  "base": "planning/betasimrc02/admission.py",
+  "baseSHA256": "b6ad78493ab32e5449c0bebc09717b00eb8ea7b9112140cd9210af3f62669991",
+  "guardsChanged": false,
+  "wholeCampaignForecastNotAcceptance": true
+}

@@ -1,0 +1,40 @@
+{
+  "format": "aeris-g3-git-publication-review",
+  "atUTC": "2026-11-07T15:30:50.673765+00:00",
+  "branch": "integration/beta-sim",
+  "baseCommit": "b2b7593bbef6883ee20496e7e413777da57cd70f",
+  "scope": [
+    "IsolatedG3Source",
+    "RequiredRC01RC02Prerequisites",
+    "ScopedG3CodeMockEvidence",
+    "CompletionReports"
+  ],
+  "indexReadbackMatchedG3Files": 210,
+  "indexReadbackDrift": [],
+  "newDeletions": [],
+  "softwareBinaryOrSigningMaterialAdded": false,
+  "credentialPatternMatches": [],
+  "inheritedWhitespaceExceptions": [
+    {
+      "file": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/cancellation.py",
+      "identicalToOriginalCandidate": true,
+      "SHA256": "632b465c7fc04e5b1e3e9f9cadbcc22b5c50a24b84c83936e00690047c1d64e2"
+    },
+    {
+      "file": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/native_chain.py",
+      "identicalToOriginalCandidate": true,
+      "SHA256": "f3bc1edb98939c73035666b9506340a1e71ac1dedd73152c77471eea8a98a194"
+    },
+    {
+      "file": "planning/betasimrc02/g3/runtime/source/aeris_runtime/foundation/frame_adapter.py",
+      "identicalToOriginalCandidate": true,
+      "SHA256": "5eec99e9a3329fc4478da3b4edef13c58859f5bcfa2d9eab51c9d202afd37874"
+    }
+  ],
+  "whitespaceDecision": "PRESERVE_EXACT_FROZEN_DERIVED_BYTES_NO_SOURCE_REWRITE",
+  "testEvidence": "evidence/betasim-g3/verification03/report.json",
+  "frameworkTestsPassed": 255,
+  "historicalRuntimeArtifacts": "HOST_LOCAL_PER_REPOSITORY_POLICY_NOT_BUNDLED_IN_GIT",
+  "otherPreexistingSourceChangesIncluded": false,
+  "AndroidSITLStarted": false
+}

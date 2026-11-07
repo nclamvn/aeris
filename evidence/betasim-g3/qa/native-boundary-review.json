@@ -1,0 +1,71 @@
+{
+  "format": "aeris-g3-independent-native-preactivity-review",
+  "version": 1,
+  "provenance": "SYNTHETIC_ORIGINAL_COMMANDS_AND_NATIVE_PROOFS_NO_ANDROID",
+  "fullColdVerifiersReplacedForSuccess": false,
+  "hotHeavyCalls": "ASSERT_FORBIDDEN_NOT_EXPECTED_TO_EXECUTE",
+  "tests": [
+    {
+      "name": "exact-empty-native-commit-permits-later-activity",
+      "expectedAccepted": true,
+      "actualAccepted": true,
+      "pass": true,
+      "error": null,
+      "nextActivityMarker": [
+        "SIMULATED_NEXT_ACTIVITY_ONLY_AFTER_GATE"
+      ],
+      "realActivityStarted": false
+    },
+    {
+      "name": "used-unknown-blocks-before-activity",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_NATIVE_USED_OR_PENDING_OPEN_BLOCKS_NEW_ACTIVITY",
+      "nextActivityMarker": [],
+      "realActivityStarted": false
+    },
+    {
+      "name": "pending-unknown-blocks-before-activity",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_NATIVE_USED_OR_PENDING_OPEN_BLOCKS_NEW_ACTIVITY",
+      "nextActivityMarker": [],
+      "realActivityStarted": false
+    },
+    {
+      "name": "empty-without-native-prepared-proof-blocks",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_NATIVE_ACTUAL_NATIVE_PREPARED_COMMIT_BOUNDARY",
+      "nextActivityMarker": [],
+      "realActivityStarted": false
+    },
+    {
+      "name": "native-commit-over200ms-blocks",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_NATIVE_NATIVE_COMMIT_BOUNDARY200MS",
+      "nextActivityMarker": [],
+      "realActivityStarted": false
+    },
+    {
+      "name": "reused-producer-PID-blocks",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_NATIVE_NO_LIVE_PRODUCER_OR_PID_REUSE",
+      "nextActivityMarker": [],
+      "realActivityStarted": false
+    }
+  ],
+  "count": 6,
+  "passed": 6,
+  "sourceSHA256": "4e00b4d0a5d3b933c2ceab0aad8b018eddd8c505d9bfcd1fc5702d0d21a45e9b",
+  "sourceStable": true,
+  "flightAcceptance": false,
+  "status": "PASS"
+}

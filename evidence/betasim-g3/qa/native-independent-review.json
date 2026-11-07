@@ -1,0 +1,107 @@
+{
+  "format": "aeris-g3-independent-native-review",
+  "version": 1,
+  "provenance": "SYNTHETIC_ORIGINAL_FORMAT_NO_ANDROID_HELPER_BUILD_OR_ACTOR",
+  "verifierPatched": false,
+  "tests": [
+    {
+      "name": "positive-empty-original-native-commit",
+      "expectedAccepted": true,
+      "actualAccepted": true,
+      "pass": true,
+      "error": null
+    },
+    {
+      "name": "positive-used-original-preserved",
+      "expectedAccepted": true,
+      "actualAccepted": true,
+      "pass": true,
+      "error": null
+    },
+    {
+      "name": "echo-correct-hash-text-is-not-sha-command",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_NATIVE_ORIGINAL_EXECUTABLE_HASH_helper"
+    },
+    {
+      "name": "hash-after-identity-is-not-preidentity",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_NATIVE_ORIGINAL_EXECUTABLE_HASH_helper"
+    },
+    {
+      "name": "missing-plan-original-hash",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "'plan'"
+    },
+    {
+      "name": "self-authored-plan-authority-restorable",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_NATIVE_EXACT_FENCE_HELPER_COMMAND"
+    },
+    {
+      "name": "reserve-is-not-recovery-commit",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_NATIVE_EXACT_NATIVE_APPEND_ONLY_RECOVERY_COMMIT"
+    },
+    {
+      "name": "unknown-open-cannot-append",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "JOURNAL17_RECEIVER_AJ02_TORN"
+    },
+    {
+      "name": "prior-generation-cannot-disappear",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_NATIVE_EXACT_RECOVERY_FILE_SET"
+    },
+    {
+      "name": "capture-context-rebound",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_NATIVE_EXACT_CAPTURE_CONTEXT"
+    },
+    {
+      "name": "old-snapshot-source-rebound",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_NATIVE_SELECTED_NATIVE_SOURCE"
+    },
+    {
+      "name": "host-summary-true-does-not-recover-used",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_NATIVE_UNUSED_EXACT_MAGIC_ONLY"
+    }
+  ],
+  "count": 12,
+  "passed": 12,
+  "sourceBefore": {
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_native.py": "4e00b4d0a5d3b933c2ceab0aad8b018eddd8c505d9bfcd1fc5702d0d21a45e9b",
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_device.py": "1107915af65af988a7a656206aff56b2a1a196db43cbb2d8449e8a5f646cb6cd",
+    "planning/betasimrc02/g3/native/AndroidG3Native.java": "1c9f0c8569893bb2f5b2e1eb4f9b22b0f402c7da2d1004e3037285a1a4102ecb"
+  },
+  "sourceAfter": {
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_native.py": "4e00b4d0a5d3b933c2ceab0aad8b018eddd8c505d9bfcd1fc5702d0d21a45e9b",
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_device.py": "1107915af65af988a7a656206aff56b2a1a196db43cbb2d8449e8a5f646cb6cd",
+    "planning/betasimrc02/g3/native/AndroidG3Native.java": "1c9f0c8569893bb2f5b2e1eb4f9b22b0f402c7da2d1004e3037285a1a4102ecb"
+  },
+  "scratchRemoved": true,
+  "flightAcceptance": false,
+  "status": "PASS"
+}

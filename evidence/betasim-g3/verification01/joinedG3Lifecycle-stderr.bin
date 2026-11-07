@@ -1,0 +1,21 @@
+test_heavy_cold_replay_cannot_run_before_sdk (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_heavy_cold_replay_cannot_run_before_sdk) ... ok
+test_joined_ap_reboot (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_joined_ap_reboot) ... ok
+test_joined_link_loss (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_joined_link_loss) ... ok
+test_joined_native_restart_unknown_preserved (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_joined_native_restart_unknown_preserved) ... ok
+test_joined_native_restart_unused_recovered (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_joined_native_restart_unused_recovered) ... ok
+test_joined_readonly_new_ap_observation_after_sdk (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_joined_readonly_new_ap_observation_after_sdk) ... ok
+test_native_pending_blocks_before_healthy_close (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_native_pending_blocks_before_healthy_close) ... ok
+test_no_pending_servo_no_retirement_credit (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_no_pending_servo_no_retirement_credit) ... ok
+test_observer_same_old_context_refused (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_observer_same_old_context_refused) ... ok
+test_observer_stale_crc_refused (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_observer_stale_crc_refused) ... ok
+test_real_frame_mutation_refuses (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_real_frame_mutation_refuses) ... ok
+test_reboot_nonce_substitution_refuses (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_reboot_nonce_substitution_refuses) ... ok
+test_retirement_ack_clock_guard_unchanged (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_retirement_ack_clock_guard_unchanged) ... ok
+test_sdk_nonzero_never_finalizes (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_sdk_nonzero_never_finalizes) ... ok
+test_source_refuses_concurrent_writer_failure (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_source_refuses_concurrent_writer_failure) ... ok
+test_source_refuses_unknown_failure_not_expected_fault (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_source_refuses_unknown_failure_not_expected_fault) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.609s
+
+OK

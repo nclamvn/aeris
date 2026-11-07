@@ -1,0 +1,12 @@
+test_ack_cannot_precede_publication_or_be_in_future (planning.betasimrc02.g3.test_clock.GuestClock.test_ack_cannot_precede_publication_or_be_in_future) ... ok
+test_clock_bounds_refuse_overflow (planning.betasimrc02.g3.test_clock.GuestClock.test_clock_bounds_refuse_overflow) ... ok
+test_context_reference_schema_and_boolean_forgery_refuse (planning.betasimrc02.g3.test_clock.GuestClock.test_context_reference_schema_and_boolean_forgery_refuse) ... ok
+test_future_and_too_old_request_refuse (planning.betasimrc02.g3.test_clock.GuestClock.test_future_and_too_old_request_refuse) ... ok
+test_large_clock_offset_is_converted_not_directly_subtracted (planning.betasimrc02.g3.test_clock.GuestClock.test_large_clock_offset_is_converted_not_directly_subtracted) ... ok
+test_negative_offset_is_valid (planning.betasimrc02.g3.test_clock.GuestClock.test_negative_offset_is_valid) ... ok
+test_worst_case_interval_enforces_250ms (planning.betasimrc02.g3.test_clock.GuestClock.test_worst_case_interval_enforces_250ms) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK

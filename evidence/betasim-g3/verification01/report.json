@@ -1,0 +1,294 @@
+{
+  "format": "aeris-g3-code-mock-verification",
+  "checks": {
+    "clockHostGuest": {
+      "argv": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "-m",
+        "unittest",
+        "planning.betasimrc02.g3.test_clock",
+        "-v"
+      ],
+      "exit": 0,
+      "startedAtUTC": "2026-11-07T15:12:27.905260+00:00",
+      "durationSeconds": 0.062109,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrSHA256": "380de6a71826c17411fe13a89cf4e1c91a3916054d42ae06ad19fe698142a310",
+      "frameworkTestCount": 7
+    },
+    "rootExecutionHold": {
+      "argv": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "-m",
+        "unittest",
+        "planning.betasimrc02.g3.test_root",
+        "-v"
+      ],
+      "exit": 0,
+      "startedAtUTC": "2026-11-07T15:12:27.967460+00:00",
+      "durationSeconds": 0.147541,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrSHA256": "5d1da3de18a5780af5ed7fc11c334ca829501166cd550eda6e5e1a0e2beb0a9f",
+      "frameworkTestCount": 6
+    },
+    "nativeProducerRecovery": {
+      "argv": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "-m",
+        "unittest",
+        "planning.betasimrc02.g3.native.test_native",
+        "-v"
+      ],
+      "exit": 0,
+      "startedAtUTC": "2026-11-07T15:12:28.115079+00:00",
+      "durationSeconds": 0.90949,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrSHA256": "5d11d4a54beb04c429bf7dcb73594f628216c315cb45319507e28a7cad02cbbf",
+      "frameworkTestCount": 32
+    },
+    "joinedG3Lifecycle": {
+      "argv": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "-m",
+        "unittest",
+        "planning.betasimrc02.g3.test_lifecycle",
+        "-v"
+      ],
+      "exit": 0,
+      "startedAtUTC": "2026-11-07T15:12:29.024628+00:00",
+      "durationSeconds": 0.969054,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrSHA256": "73847a01f559f2c1c475d0a374331b3a2db26db764d32843b0851a8ae7425b55",
+      "frameworkTestCount": 16
+    },
+    "priorRuntime": {
+      "argv": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "-m",
+        "unittest",
+        "planning.betasimrc02.test_runtime",
+        "-v"
+      ],
+      "exit": 0,
+      "startedAtUTC": "2026-11-07T15:12:29.993747+00:00",
+      "durationSeconds": 1.026732,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrSHA256": "d9a6652f9e41ab5db0ac2f295c7a3625b40d2403d2e28e612ec969b20bdeda6a",
+      "frameworkTestCount": 20
+    },
+    "priorArchive": {
+      "argv": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "-m",
+        "unittest",
+        "planning.betasimrc02.test_archive",
+        "-v"
+      ],
+      "exit": 0,
+      "startedAtUTC": "2026-11-07T15:12:31.020541+00:00",
+      "durationSeconds": 0.272858,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrSHA256": "a0989c75051bda2b574ebeaf5d1a69d2ac1c684f744c9c932aacad2420bbcdbe",
+      "frameworkTestCount": 22
+    },
+    "priorRoles": {
+      "argv": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "-m",
+        "unittest",
+        "planning.betasimrc02.test_fault_roles",
+        "-v"
+      ],
+      "exit": 0,
+      "startedAtUTC": "2026-11-07T15:12:31.293464+00:00",
+      "durationSeconds": 0.185506,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrSHA256": "58dd10b86d7c07b0160766ca90cba93a35850fb99baad85b957858f38f62a501",
+      "frameworkTestCount": 14
+    },
+    "priorSourceClosure": {
+      "argv": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "-m",
+        "unittest",
+        "planning.betasimrc02.test_source_closure",
+        "-v"
+      ],
+      "exit": 0,
+      "startedAtUTC": "2026-11-07T15:12:31.479028+00:00",
+      "durationSeconds": 1.629916,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrSHA256": "1f8eb65b15d94e01340f8acb1d36e44152bc0a6d59f2ec33411744e636cc69af",
+      "frameworkTestCount": 6
+    },
+    "priorPackageHold": {
+      "argv": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "-m",
+        "unittest",
+        "planning.betasimrc02.test_package_hold",
+        "-v"
+      ],
+      "exit": 0,
+      "startedAtUTC": "2026-11-07T15:12:33.109003+00:00",
+      "durationSeconds": 0.216193,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrSHA256": "2790051036373b1a6d32de33dfc6898d1f2e529ead854b443aa9316d84f86dad",
+      "frameworkTestCount": 9
+    },
+    "priorControlGenesis": {
+      "argv": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "-m",
+        "unittest",
+        "planning.betasimrc01.test_control",
+        "-v"
+      ],
+      "exit": 0,
+      "startedAtUTC": "2026-11-07T15:12:33.325274+00:00",
+      "durationSeconds": 0.066195,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrSHA256": "8648df57b26c280bafb3af5cac526f82e78f64b0e89f4e9df9128352ab093608",
+      "frameworkTestCount": 11
+    },
+    "priorGenesis": {
+      "argv": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "-m",
+        "unittest",
+        "planning.betasimrc01.test_genesis",
+        "-v"
+      ],
+      "exit": 0,
+      "startedAtUTC": "2026-11-07T15:12:33.391532+00:00",
+      "durationSeconds": 0.232805,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrSHA256": "d3ade1e9a2bcb8c6566ebc25cd7c9bd0cad44cc248428a2032200de5398b2f5e",
+      "frameworkTestCount": 11
+    },
+    "priorStrictArchive": {
+      "argv": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "planning/betarc01/archive/test_archive_rc01.py"
+      ],
+      "exit": 0,
+      "startedAtUTC": "2026-11-07T15:12:33.624400+00:00",
+      "durationSeconds": 0.242672,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrSHA256": "bbe7244a2c3147b7e129356a91bd2d1b7689c2530495e6078ecbbf12633f8c8c",
+      "frameworkTestCount": 14
+    },
+    "priorSignedArchive": {
+      "argv": [
+        "node",
+        "planning/betarc01/archive/test_used_crypto.mjs"
+      ],
+      "exit": 0,
+      "startedAtUTC": "2026-11-07T15:12:33.867132+00:00",
+      "durationSeconds": 0.176397,
+      "stdoutSHA256": "82bd45b4f7758fe80c58a9100a90523e2e58bc3ba608587e29568927c78d2714",
+      "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "frameworkTestCount": 0
+    },
+    "priorCorpus": {
+      "argv": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "planning/betasimrc02/corpus.test.mjs"
+      ],
+      "exit": 0,
+      "startedAtUTC": "2026-11-07T15:12:34.043590+00:00",
+      "durationSeconds": 0.162959,
+      "stdoutSHA256": "4c626498dce112b8205b92dc7bb38045c633265958f41b5f664432b22c70319a",
+      "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "frameworkTestCount": 8
+    },
+    "priorProductMock": {
+      "argv": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "planning/betaandroid01/terminal.test.mjs",
+        "planning/betaandroid01/session.test.mjs"
+      ],
+      "exit": 0,
+      "startedAtUTC": "2026-11-07T15:12:34.206615+00:00",
+      "durationSeconds": 0.209187,
+      "stdoutSHA256": "5694064700578f4ca7fa2df2c7b677c9b1315d603ab9444e22c111dee0e208ec",
+      "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "frameworkTestCount": 46
+    },
+    "priorFreshRunner": {
+      "argv": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "planning/betarc01/fresh-registry17",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit": 0,
+      "startedAtUTC": "2026-11-07T15:12:34.415865+00:00",
+      "durationSeconds": 0.215637,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrSHA256": "ae73a810a722c828bd4734372fe8446bb61caa1615c5abefb77fbc2614ea97c5",
+      "frameworkTestCount": 16
+    },
+    "nativeHelperSourceInspection": {
+      "argv": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "planning/betasimrc02/g3/native/build_helper.py"
+      ],
+      "exit": 0,
+      "startedAtUTC": "2026-11-07T15:12:34.631561+00:00",
+      "durationSeconds": 0.062818,
+      "stdoutSHA256": "ec39b0c9d36ef0837032d6adf2c8247e46652c22693bbc6e05b608284c7d85b0",
+      "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "frameworkTestCount": 0
+    },
+    "readOnlyAdmission": {
+      "argv": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "planning/betasimrc02/g3/admission.py"
+      ],
+      "exit": 0,
+      "startedAtUTC": "2026-11-07T15:12:34.694436+00:00",
+      "durationSeconds": 0.507639,
+      "stdoutSHA256": "d4cd91ebb2cee6a0a1bb8e87ce3ed2669131fab191bf991151bbdb078134deda",
+      "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "frameworkTestCount": 0
+    }
+  },
+  "status": "PASS",
+  "frameworkTestCount": 238,
+  "actualAndroid": false,
+  "actualSITL": false,
+  "APKOrHelperBuilt": false,
+  "overallProductStatus": "NOT_READY_LIVE_G3_NOT_RUN",
+  "temporaryDirectoriesRemaining": [],
+  "limits": [
+    "Synthetic original-format fixtures exercise real parsers and cold verifiers, not actual OS scheduling or fault effects.",
+    "Mock actor/transport closure is not native lock, SDK exit or flight acceptance on a device.",
+    "No native helper compilation, APK build, signature, fresh AVD or Android/SITL run in this scope.",
+    "Read-only admission forecasts and source gates do not authorize execution or constitute beta acceptance."
+  ]
+}

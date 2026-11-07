@@ -1,0 +1,56 @@
+{
+  "format": "aeris-g3-independent-cold-retirement-review",
+  "version": 1,
+  "provenance": "SYNTHETIC_ORIGINAL_FORMAT_NO_ACTOR",
+  "verifierPatched": false,
+  "tests": [
+    {
+      "name": "positive-full-raw-and-clock",
+      "expectedAccepted": true,
+      "actualAccepted": true,
+      "pass": true,
+      "error": null
+    },
+    {
+      "name": "ack-framecount-must-equal-admitted",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_COLD_RETIREMENT_REQUEST_ACK_ANCHORS_PENDING_FRAMES"
+    },
+    {
+      "name": "ack-request-original-SHA",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_COLD_RETIREMENT_REQUEST_ACK_ANCHORS_PENDING_FRAMES"
+    },
+    {
+      "name": "ack-main-anchor-must-be-actual",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_COLD_RETIREMENT_REQUEST_ACK_ANCHORS_PENDING_FRAMES"
+    },
+    {
+      "name": "ack-pending-servo-must-be-original",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_COLD_RETIREMENT_REQUEST_ACK_ANCHORS_PENDING_FRAMES"
+    },
+    {
+      "name": "ack-no-normal-flight-credit",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_COLD_RETIREMENT_REQUEST_ACK_ANCHORS_PENDING_FRAMES"
+    }
+  ],
+  "count": 6,
+  "passed": 6,
+  "sourceSHA256": "4795e2b4795c30aac18ad315af492b9a8cd6348c7685608ae2100ba84c33f2b7",
+  "sourceStable": true,
+  "flightAcceptance": false,
+  "status": "PASS"
+}

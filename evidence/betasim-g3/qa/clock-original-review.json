@@ -1,0 +1,51 @@
+{
+  "format": "aeris-g3-qa-original-clock-replay",
+  "atUTC": "2026-11-07T14:57:05.683458+00:00",
+  "sourceSHA256": "5de1e3536bf77018e6f8af75fe3fa925b26c23235f49426c3a2a9bb16b772b54",
+  "fixtureProvenance": "ASSISTANT_AUTHORED_ORIGINAL_FORMAT_NOT_ACTUAL_HOST_PRIMING",
+  "results": [
+    {
+      "name": "actual_original_journal_replay",
+      "accepted": true,
+      "matched": 1
+    },
+    {
+      "name": "wrong_publication_sha",
+      "accepted": false,
+      "error": "G3_CLOCK_COLD_ORIGINAL_RESPONSE_PUBLICATION_JOIN"
+    },
+    {
+      "name": "wrong_response_sequence",
+      "accepted": false,
+      "error": "G3_CLOCK_COLD_ORIGINAL_RESPONSE_PUBLICATION_JOIN"
+    },
+    {
+      "name": "wrong_response_sha",
+      "accepted": false,
+      "error": "G3_CLOCK_COLD_ORIGINAL_RESPONSE_PUBLICATION_JOIN"
+    },
+    {
+      "name": "forged_bracket",
+      "accepted": false,
+      "error": "G3_CLOCK_COLD_ORIGINAL_BRACKET"
+    },
+    {
+      "name": "unknown_publication",
+      "accepted": false,
+      "error": "G3_CLOCK_COLD_PUBLICATION_PRESENT"
+    },
+    {
+      "name": "false_context",
+      "accepted": false,
+      "error": "G3_CLOCK_COLD_PUBLICATION_CONTEXT"
+    },
+    {
+      "name": "rewritten_hash_chain_but_wrong_correlator_response",
+      "accepted": false,
+      "error": "CLOCK_CORRELATOR_REPLAY_MISMATCH"
+    }
+  ],
+  "assessment": "PASS_COLD_CLOCK_ORIGINAL_JOIN_WITH_SYNTHETIC_BYTES",
+  "actorsStarted": false,
+  "scratchRemaining": []
+}

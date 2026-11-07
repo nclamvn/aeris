@@ -1,0 +1,37 @@
+{
+  "format": "aeris-g3-joined-mock-verification",
+  "version": 1,
+  "status": "JOINED_CODE_MOCK_FAILED",
+  "tests": 20,
+  "exit": 1,
+  "elapsedNs": 13979024791,
+  "rawLog": {
+    "path": "evidence/betasim-g3/lifecycle-tests01.log",
+    "bytes": 2578,
+    "sha256": "7ae38a1da77c2e1728fa173e96f871a0df6023cf82221639f2ce3158687b3988"
+  },
+  "testSourceSHA256": "69f6a2ea8aa17e5f2324ba74948f900e577572888f208b6c8ef35f69ddfd82f1",
+  "actualValidators": [
+    "CRC_MAVLink_and_transport_hashchain",
+    "workspace_WAL_and_lossless_AJZ01",
+    "native_original_STATUS_ACK_and_P256_DTO",
+    "native_TAR_full_registry_and_two_phase_recovery",
+    "FDM_Compact10_model_AP_stage_full_capture",
+    "durable_clock_correlator_publication",
+    "MetadataBudget_actual_fsync_and_reservations",
+    "Escrow_21_role_original_hashchain_and_G3_to_G4_prerequisite"
+  ],
+  "mocked": [
+    "actor_process_IO_and_device_commands",
+    "SDK_physical_boundary_not_real_SDK_acceptance",
+    "synthetic_predecessor_receipts_not_G0_G2_qualification",
+    "authored_one_frame_original_format_bytes_not15s_prime"
+  ],
+  "AndroidStarted": false,
+  "SITLStarted": false,
+  "AVDCreated": false,
+  "APKBuiltOrSigned": false,
+  "liveG3Accepted": false,
+  "G4Accepted": false,
+  "flightAcceptance": false
+}

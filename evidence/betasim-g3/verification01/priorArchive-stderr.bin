@@ -1,0 +1,27 @@
+test_complete_registry_requires_fresh_genesis_binding (planning.betasimrc02.test_archive.ArchiveFlow.test_complete_registry_requires_fresh_genesis_binding) ... ok
+test_disk_quota_refusal_never_reaches_admin (planning.betasimrc02.test_archive.ArchiveFlow.test_disk_quota_refusal_never_reaches_admin) ... ok
+test_foreign_receiver_sha_refused_before_admin (planning.betasimrc02.test_archive.ArchiveFlow.test_foreign_receiver_sha_refused_before_admin) ... ok
+test_interruption_after_apply_no_checkpoint_or_retry (planning.betasimrc02.test_archive.ArchiveFlow.test_interruption_after_apply_no_checkpoint_or_retry) ... ok
+test_lost_private_file_after_archive_refuses_checkpoint (planning.betasimrc02.test_archive.ArchiveFlow.test_lost_private_file_after_archive_refuses_checkpoint) ... ok
+test_original_open_refused_before_admin (planning.betasimrc02.test_archive.ArchiveFlow.test_original_open_refused_before_admin) ... ok
+test_original_unused_full_archive_preserves_bytes_and_checkpoint (planning.betasimrc02.test_archive.ArchiveFlow.test_original_unused_full_archive_preserves_bytes_and_checkpoint) ... ok
+test_original_used_and_unused_requires_signed_source_provider (planning.betasimrc02.test_archive.ArchiveFlow.test_original_used_and_unused_requires_signed_source_provider) ... ok
+test_partial_receiver_refused (planning.betasimrc02.test_archive.ArchiveFlow.test_partial_receiver_refused) ... ok
+test_pending_generation_refused_before_admin (planning.betasimrc02.test_archive.ArchiveFlow.test_pending_generation_refused_before_admin) ... ok
+test_substituted_plan_refused_even_with_valid_plan_sha (planning.betasimrc02.test_archive.ArchiveFlow.test_substituted_plan_refused_even_with_valid_plan_sha) ... ok
+test_used_without_root_approved_proof_never_reaches_admin (planning.betasimrc02.test_archive.ArchiveFlow.test_used_without_root_approved_proof_never_reaches_admin) ... ok
+test_wrong_candidate_cold_replay_rejected_by_actual_receiver (planning.betasimrc02.test_archive.ArchiveFlow.test_wrong_candidate_cold_replay_rejected_by_actual_receiver) ... ok
+test_wrong_head_refused (planning.betasimrc02.test_archive.ArchiveFlow.test_wrong_head_refused) ... ok
+test_wrong_profile_store_rejected_by_actual_receiver (planning.betasimrc02.test_archive.ArchiveFlow.test_wrong_profile_store_rejected_by_actual_receiver) ... ok
+test_wrong_selected_count_refused_before_admin (planning.betasimrc02.test_archive.ArchiveFlow.test_wrong_selected_count_refused_before_admin) ... ok
+test_final_native_original_proof_publishes_fresh_checkpoint (planning.betasimrc02.test_archive.SourceBinding.test_final_native_original_proof_publishes_fresh_checkpoint) ... ok
+test_fresh_adaptation_keeps_all_strict_used_semantics (planning.betasimrc02.test_archive.SourceBinding.test_fresh_adaptation_keeps_all_strict_used_semantics) ... ok
+test_missing_source_refs_cannot_be_silently_granted (planning.betasimrc02.test_archive.SourceBinding.test_missing_source_refs_cannot_be_silently_granted) ... ok
+test_root_dispatch_executes_exact_fresh_archive_role_and_profile (planning.betasimrc02.test_archive.SourceBinding.test_root_dispatch_executes_exact_fresh_archive_role_and_profile) ... ok
+test_root_dispatch_uses_new_archive_driver_not_historical (planning.betasimrc02.test_archive.SourceBinding.test_root_dispatch_uses_new_archive_driver_not_historical) ... ok
+test_wrong_candidate_approved_source_rejected (planning.betasimrc02.test_archive.SourceBinding.test_wrong_candidate_approved_source_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.132s
+
+OK

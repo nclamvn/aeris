@@ -1,0 +1,78 @@
+{
+  "format": "aeris-g3-independent-clock-math-review",
+  "atUTC": "2026-11-07T14:49:46.809121+00:00",
+  "sourceSHA256": "7518c9816f119da5c7e5ed3c4846ef10b88832d3f812e1e556f2c70d20dab239",
+  "existingSevenTestsPass": true,
+  "signMatchesOriginalCorrelator": true,
+  "extraBoundaryChecks": [
+    {
+      "name": "exact_250ms_worst_case",
+      "accepted": true,
+      "expectedAccepted": true,
+      "result": {
+        "hostNowLowNs": 10249000000,
+        "hostNowHighNs": 10250000000,
+        "clockMaximumAgeNs": 250000000,
+        "requestMaximumAgeNs": 350000000,
+        "requiresColdPublicationReplay": true,
+        "flightAcceptance": false,
+        "authorityRestorable": false
+      },
+      "error": null
+    },
+    {
+      "name": "250ms_plus_one_refuses",
+      "accepted": false,
+      "expectedAccepted": false,
+      "result": null,
+      "error": "G3_CLOCK_PUBLICATION_FRESH_250MS_WORST_CASE"
+    },
+    {
+      "name": "exact_two_second_request",
+      "accepted": true,
+      "expectedAccepted": true,
+      "result": {
+        "hostNowLowNs": 10020000000,
+        "hostNowHighNs": 10021000000,
+        "clockMaximumAgeNs": 21000000,
+        "requestMaximumAgeNs": 2000000000,
+        "requiresColdPublicationReplay": true,
+        "flightAcceptance": false,
+        "authorityRestorable": false
+      },
+      "error": null
+    },
+    {
+      "name": "two_second_plus_one_refuses",
+      "accepted": false,
+      "expectedAccepted": false,
+      "result": null,
+      "error": "G3_CLOCK_REQUEST_FRESH_2S_WORST_CASE"
+    },
+    {
+      "name": "ack_at_conservative_lower_bound",
+      "accepted": true,
+      "expectedAccepted": true,
+      "result": {
+        "hostNowLowNs": 10020000000,
+        "hostNowHighNs": 10021000000,
+        "clockMaximumAgeNs": 21000000,
+        "requestMaximumAgeNs": 121000000,
+        "requiresColdPublicationReplay": true,
+        "flightAcceptance": false,
+        "authorityRestorable": false
+      },
+      "error": null
+    },
+    {
+      "name": "ack_after_conservative_lower_bound_refuses",
+      "accepted": false,
+      "expectedAccepted": false,
+      "result": null,
+      "error": "G3_CLOCK_DURABLE_ACK_CAUSALITY"
+    }
+  ],
+  "assessment": "PASS_PURE_ARITHMETIC_NOT_SOURCE_AUTHENTICATION",
+  "requiresOriginalPublicationReplay": true,
+  "actorsStarted": false
+}

@@ -1,0 +1,25 @@
+test_runtime_adapter_replays_original_install_without_new_release_credit (planning.betasimrc02.test_runtime.GenesisAdapterRegression.test_runtime_adapter_replays_original_install_without_new_release_credit) ... ok
+test_all_corresponding_runtime_roles_and_runways (planning.betasimrc02.test_runtime.RuntimeIntegration.test_all_corresponding_runtime_roles_and_runways) ... ok
+test_case_scope_no_skip_no_second_owner (planning.betasimrc02.test_runtime.RuntimeIntegration.test_case_scope_no_skip_no_second_owner) ... ok
+test_changed_snapshot_and_missing_commit_marker_rejected (planning.betasimrc02.test_runtime.RuntimeIntegration.test_changed_snapshot_and_missing_commit_marker_rejected) ... ok
+test_closed_continuation_uses_fresh_raw_verifier (planning.betasimrc02.test_runtime.RuntimeIntegration.test_closed_continuation_uses_fresh_raw_verifier) ... ok
+test_control_path_alias_rejected_before_writing_target (planning.betasimrc02.test_runtime.RuntimeIntegration.test_control_path_alias_rejected_before_writing_target) ... ok
+test_control_writes_preserve_disk_floor (planning.betasimrc02.test_runtime.RuntimeIntegration.test_control_writes_preserve_disk_floor) ... ok
+test_current_release_genesis_cannot_fall_back_to_m1905 (planning.betasimrc02.test_runtime.RuntimeIntegration.test_current_release_genesis_cannot_fall_back_to_m1905) ... ok
+test_deleted_manifest_never_enables_legacy_mode (planning.betasimrc02.test_runtime.RuntimeIntegration.test_deleted_manifest_never_enables_legacy_mode) ... ok
+test_duplicate_commit_and_source_rebinding_rejected (planning.betasimrc02.test_runtime.RuntimeIntegration.test_duplicate_commit_and_source_rebinding_rejected) ... ok
+test_export192_limit_carries_across_steps (planning.betasimrc02.test_runtime.RuntimeIntegration.test_export192_limit_carries_across_steps) ... ok
+test_failed_lease_or_quota_refund_rejected (planning.betasimrc02.test_runtime.RuntimeIntegration.test_failed_lease_or_quota_refund_rejected) ... ok
+test_fresh_continuation_dispatch_never_enters_legacy_install (planning.betasimrc02.test_runtime.RuntimeIntegration.test_fresh_continuation_dispatch_never_enters_legacy_install) ... ok
+test_interrupted_snapshot_is_preserved_and_never_reinitialized (planning.betasimrc02.test_runtime.RuntimeIntegration.test_interrupted_snapshot_is_preserved_and_never_reinitialized) ... ok
+test_local_finalize_requires_actual_normal_sdk_replay (planning.betasimrc02.test_runtime.RuntimeIntegration.test_local_finalize_requires_actual_normal_sdk_replay) ... ok
+test_missing_corpus_or_repair_reserve_cannot_be_discounted (planning.betasimrc02.test_runtime.RuntimeIntegration.test_missing_corpus_or_repair_reserve_cannot_be_discounted) ... ok
+test_profile_cannot_be_created_when_admission_refuses (planning.betasimrc02.test_runtime.RuntimeIntegration.test_profile_cannot_be_created_when_admission_refuses) ... ok
+test_restart_with_active_owner_blocks_even_when_process_died (planning.betasimrc02.test_runtime.RuntimeIntegration.test_restart_with_active_owner_blocks_even_when_process_died) ... ok
+test_root_sdk_dispatch_keeps_profile_and_authorization_binding (planning.betasimrc02.test_runtime.RuntimeIntegration.test_root_sdk_dispatch_keeps_profile_and_authorization_binding) ... ok
+test_twenty_steps_share_actual_modified_budget_without_refund (planning.betasimrc02.test_runtime.RuntimeIntegration.test_twenty_steps_share_actual_modified_budget_without_refund) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 4.773s
+
+OK

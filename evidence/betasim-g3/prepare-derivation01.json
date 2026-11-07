@@ -1,0 +1,7 @@
+{
+  "base": "planning/betasimrc02/prepare.py",
+  "baseSHA256": "15168a12b10a67348157af07d027cad5b817df54e77786227852fe3b33d61253",
+  "target": "planning/betasimrc02/g3/prepare.py",
+  "purpose": "new-source-only-closure-no-old-pin-edit",
+  "executed": false
+}

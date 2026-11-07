@@ -1,0 +1,36 @@
+{
+  "format": "aeris-g3-independent-ap-observation-review",
+  "version": 1,
+  "provenance": "SYNTHETIC_ORIGINAL_CRC_NO_ACTOR",
+  "verifierPatched": false,
+  "tests": [
+    {
+      "name": "valid-new-context",
+      "expectedAccepted": true,
+      "actualAccepted": true,
+      "pass": true,
+      "error": null
+    },
+    {
+      "name": "same-old-context-must-refuse",
+      "expectedAccepted": false,
+      "actualAccepted": true,
+      "pass": false,
+      "error": null
+    },
+    {
+      "name": "stale-recorded-observation-must-refuse",
+      "expectedAccepted": false,
+      "actualAccepted": true,
+      "pass": false,
+      "error": null
+    }
+  ],
+  "count": 3,
+  "passed": 1,
+  "sourceSHA256": "6f58fef0a44516a1fff9a0eb2aed585aa2f8eb268150f050de9404f0d7c1d827",
+  "sourceStable": true,
+  "scratchRemoved": true,
+  "flightAcceptance": false,
+  "status": "FAIL"
+}

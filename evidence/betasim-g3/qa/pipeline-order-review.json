@@ -1,0 +1,171 @@
+{
+  "format": "aeris-g3-independent-pipeline-order-review",
+  "version": 1,
+  "provenance": "SYNTHETIC_ACTORS_AND_ORIGINAL_FORMAT_FRAMES_NO_ANDROID_OR_SITL",
+  "instrumentation": "WRAPPERS_DELEGATE_TO_EACH_ACTUAL_VALIDATOR_WITHOUT_RESULT_SUBSTITUTION",
+  "actualEscrowClaim": "NOT_TESTED_HERE_SEPARATE_AUTHORED_REAL_METADATA_SUITE",
+  "tests": [
+    {
+      "kind": "LINK_LOSS",
+      "pass": true,
+      "fullValidatorsBeforeSDK": [],
+      "actualValidatorCalls": [
+        {
+          "validator": "aeris_runtime.g3_lifecycle.verify_fault_source",
+          "SDKExit0": true,
+          "caseClosed": true,
+          "liveOwnedChildren": []
+        },
+        {
+          "validator": "aeris_runtime.g3_lifecycle.verify_complete_capture",
+          "SDKExit0": true,
+          "caseClosed": true,
+          "liveOwnedChildren": []
+        },
+        {
+          "validator": "aeris_runtime.foundation.ap_stage09.verify_stage",
+          "SDKExit0": true,
+          "caseClosed": true,
+          "liveOwnedChildren": []
+        },
+        {
+          "validator": "aeris_runtime.product_native09.verify_input_tar",
+          "SDKExit0": true,
+          "caseClosed": true,
+          "liveOwnedChildren": []
+        }
+      ],
+      "normalMissionAccepted": false
+    },
+    {
+      "kind": "AP_REBOOT",
+      "pass": true,
+      "fullValidatorsBeforeSDK": [],
+      "actualValidatorCalls": [
+        {
+          "validator": "aeris_runtime.g3_lifecycle.verify_fault_source",
+          "SDKExit0": true,
+          "caseClosed": true,
+          "liveOwnedChildren": []
+        },
+        {
+          "validator": "aeris_runtime.foundation.ap_stage09.verify_stage",
+          "SDKExit0": true,
+          "caseClosed": true,
+          "liveOwnedChildren": []
+        },
+        {
+          "validator": "aeris_runtime.g3_lifecycle.verify_complete_capture",
+          "SDKExit0": true,
+          "caseClosed": true,
+          "liveOwnedChildren": []
+        },
+        {
+          "validator": "aeris_runtime.foundation.ap_stage09.verify_stage",
+          "SDKExit0": true,
+          "caseClosed": true,
+          "liveOwnedChildren": []
+        },
+        {
+          "validator": "aeris_runtime.product_native09.verify_input_tar",
+          "SDKExit0": true,
+          "caseClosed": true,
+          "liveOwnedChildren": []
+        }
+      ],
+      "normalMissionAccepted": false
+    },
+    {
+      "kind": "NATIVE_RESTART",
+      "pass": true,
+      "fullValidatorsBeforeSDK": [],
+      "actualValidatorCalls": [
+        {
+          "validator": "aeris_runtime.g3_lifecycle.verify_fault_source",
+          "SDKExit0": true,
+          "caseClosed": true,
+          "liveOwnedChildren": []
+        },
+        {
+          "validator": "aeris_runtime.g3_lifecycle.verify_complete_capture",
+          "SDKExit0": true,
+          "caseClosed": true,
+          "liveOwnedChildren": []
+        },
+        {
+          "validator": "aeris_runtime.foundation.ap_stage09.verify_stage",
+          "SDKExit0": true,
+          "caseClosed": true,
+          "liveOwnedChildren": []
+        },
+        {
+          "validator": "aeris_runtime.g3_native.verify_capture",
+          "SDKExit0": true,
+          "caseClosed": true,
+          "liveOwnedChildren": []
+        },
+        {
+          "validator": "aeris_runtime.product_native09.verify_input_tar",
+          "SDKExit0": true,
+          "caseClosed": true,
+          "liveOwnedChildren": []
+        },
+        {
+          "validator": "aeris_runtime.g3_native.verify_capture",
+          "SDKExit0": true,
+          "caseClosed": true,
+          "liveOwnedChildren": []
+        },
+        {
+          "validator": "aeris_runtime.product_native09.verify_input_tar",
+          "SDKExit0": true,
+          "caseClosed": true,
+          "liveOwnedChildren": []
+        }
+      ],
+      "normalMissionAccepted": false
+    },
+    {
+      "kind": "AP_OBSERVATION",
+      "pass": true,
+      "fullValidatorsBeforeSDK": [],
+      "actualValidatorCalls": [
+        {
+          "validator": "aeris_runtime.foundation.ap_stage09.verify_stage",
+          "SDKExit0": true,
+          "caseClosed": true,
+          "liveOwnedChildren": []
+        },
+        {
+          "validator": "aeris_runtime.g3_lifecycle.verify_complete_capture",
+          "SDKExit0": true,
+          "caseClosed": true,
+          "liveOwnedChildren": []
+        },
+        {
+          "validator": "aeris_runtime.foundation.ap_stage09.verify_stage",
+          "SDKExit0": true,
+          "caseClosed": true,
+          "liveOwnedChildren": []
+        }
+      ],
+      "normalMissionAccepted": false
+    }
+  ],
+  "count": 4,
+  "passed": 4,
+  "sourceBefore": {
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_lifecycle.py": "bfd71d847d96f4d46ec7252befad212260c1a432d0a0b6cc1db3e9b64361ff6c",
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_native.py": "4e00b4d0a5d3b933c2ceab0aad8b018eddd8c505d9bfcd1fc5702d0d21a45e9b",
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_native_capture.py": "f91746bf4cc0707c57a2e7229dcc421c6569326f78b03574e197f04afab7777e",
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_reboot.py": "013973f41d3b55b2bf7ce6a8435ccf6e325a7b591d71287276049d438cd79f5f"
+  },
+  "sourceAfter": {
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_lifecycle.py": "bfd71d847d96f4d46ec7252befad212260c1a432d0a0b6cc1db3e9b64361ff6c",
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_native.py": "4e00b4d0a5d3b933c2ceab0aad8b018eddd8c505d9bfcd1fc5702d0d21a45e9b",
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_native_capture.py": "f91746bf4cc0707c57a2e7229dcc421c6569326f78b03574e197f04afab7777e",
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_reboot.py": "013973f41d3b55b2bf7ce6a8435ccf6e325a7b591d71287276049d438cd79f5f"
+  },
+  "flightAcceptance": false,
+  "status": "PASS"
+}

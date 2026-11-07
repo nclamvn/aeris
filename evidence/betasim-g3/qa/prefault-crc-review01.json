@@ -1,0 +1,49 @@
+{
+  "format": "aeris-g3-independent-prefault-crc-review",
+  "atUTC": "2026-11-07T14:59:01.819022+00:00",
+  "sourceSHA256": "a73623bc5433561a87699265ac25219dfa9344b1d49c1c28e5e141474322987d",
+  "sourceChangedDuringCheck": false,
+  "fixtureProvenance": "SYNTHETIC_RAW_PACKET_BYTES_FROM_PINNED_MAVGEN_ORACLE",
+  "results": [
+    {
+      "name": "actual_crc_airborne",
+      "accepted": true,
+      "expectedAccepted": true,
+      "error": null
+    },
+    {
+      "name": "ground_crc_with_forged_airborne_fields",
+      "accepted": false,
+      "expectedAccepted": false,
+      "error": "G3_ACTUAL_CRC_AIRBORNE_SOURCE"
+    },
+    {
+      "name": "stale_actual_crc_airborne",
+      "accepted": false,
+      "expectedAccepted": false,
+      "error": "G3_AIRBORNE_OLD_CONTEXT_FRESH1_5S"
+    },
+    {
+      "name": "wrong_committed_prefix_sha",
+      "accepted": false,
+      "expectedAccepted": false,
+      "error": "COMMITTED_PREFIX_HEAD_MISMATCH"
+    },
+    {
+      "name": "prefix_includes_fault_request_should_not_be_prefault",
+      "accepted": true,
+      "expectedAccepted": false,
+      "error": null
+    }
+  ],
+  "unexpected": [
+    {
+      "name": "prefix_includes_fault_request_should_not_be_prefault",
+      "accepted": true,
+      "expectedAccepted": false,
+      "error": null
+    }
+  ],
+  "actorsStarted": false,
+  "scratchRemaining": []
+}

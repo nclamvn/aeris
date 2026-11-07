@@ -1,0 +1,21 @@
+test_clean_profile (test_avd_gate.PreGuardianTest.test_clean_profile) ... ok
+test_reject_any_mutation_to_argv (test_avd_gate.PreGuardianTest.test_reject_any_mutation_to_argv) ... ok
+test_reject_changed_profile_pins_and_wrong_sdk (test_avd_gate.PreGuardianTest.test_reject_changed_profile_pins_and_wrong_sdk) ... ok
+test_reject_path_and_config_even_when_rehashed (test_avd_gate.PreGuardianTest.test_reject_path_and_config_even_when_rehashed) ... ok
+test_reject_preexisting_data_and_extra_index (test_avd_gate.PreGuardianTest.test_reject_preexisting_data_and_extra_index) ... ok
+test_reject_profile_link_aliases (test_avd_gate.PreGuardianTest.test_reject_profile_link_aliases) ... ok
+test_reject_wrong_or_aliased_sdk_seed (test_avd_gate.PreGuardianTest.test_reject_wrong_or_aliased_sdk_seed) ... ok
+test_derive_only_the_guardian_call (test_guardian_hook.TestGuardianHook.test_derive_only_the_guardian_call) ... ok
+test_guardian_waits_for_persisted_current_proof (test_guardian_hook.TestGuardianHook.test_guardian_waits_for_persisted_current_proof) ... ok
+test_resource_boundary_and_scope (test_guardian_hook.TestGuardianHook.test_resource_boundary_and_scope) ... ok
+test_adapter_keeps_absolute_activity_deadline_after_guard_work (test_runner.TestFreshRunner.test_adapter_keeps_absolute_activity_deadline_after_guard_work) ... ok
+test_adapter_refuses_direct_activity (test_runner.TestFreshRunner.test_adapter_refuses_direct_activity) ... ok
+test_exact_install_and_two_tars_before_single_activity_permit (test_runner.TestFreshRunner.test_exact_install_and_two_tars_before_single_activity_permit) ... ok
+test_postinstall_refusals (test_runner.TestFreshRunner.test_postinstall_refusals) ... ok
+test_preinstall_refusals (test_runner.TestFreshRunner.test_preinstall_refusals) ... ok
+test_rechecks_and_expiry (test_runner.TestFreshRunner.test_rechecks_and_expiry) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.540s
+
+OK

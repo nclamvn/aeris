@@ -1,0 +1,28 @@
+............E.......
+======================================================================
+ERROR: test_real_budget_and_escrow_all_g3_then_g4_prerequisite (__main__.JoinedG3.test_real_budget_and_escrow_all_g3_then_g4_prerequisite)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3/test_lifecycle.py", line 173, in test_real_budget_and_escrow_all_g3_then_g4_prerequisite
+    self.admit_actual_budget(o);closure=reboot.close(o,obs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3/test_lifecycle.py", line 148, in admit_actual_budget
+    b=MetadataBudget(owner.root/'metadata-budget',lambda:{'metadataBytes':20*2**20},mock=True,free=lambda:100*2**30);b.admit();owner.budget=b
+                                                                                                                     ~~~~~~~^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3/runtime/source/aeris_runtime/metadata_budget.py", line 256, in admit
+    escrow=release_claim(self,n);value.update(remaining=dict(escrow['remaining']),closureRemaining=escrow['closureRemaining'],closingOwners=dict(escrow['closingOwners']),campaignFutureOtherBytes=escrow['futureOtherBytes'],releaseEscrow=escrow,campaignPriorExportBytes=escrow['priorExportBytes'],usedUpperBound=n+escrow['entryChargeBytes'])
+  File "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3/runtime/source/aeris_runtime/metadata_campaign.py", line 124, in claim
+    return Escrow(metadata_root(),h,v).claim(budget.evidence.name,current,budget.source_identity())
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3/runtime/source/aeris_runtime/metadata_campaign.py", line 86, in claim
+    need(state['sourceIdentity']==identity and state['active']is None,'ESCROW_ACTIVE_OR_SOURCE_DRIFT')
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3/runtime/source/aeris_runtime/integrated_release.py", line 13, in need
+    if not v:raise ValueError('INTEGRATED_RELEASE_'+n)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: INTEGRATED_RELEASE_ESCROW_ACTIVE_OR_SOURCE_DRIFT
+
+----------------------------------------------------------------------
+Ran 20 tests in 12.117s
+
+FAILED (errors=1)

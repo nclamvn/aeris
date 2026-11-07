@@ -1,0 +1,244 @@
+{
+  "format": "aeris-g3-independent-final-review",
+  "version": 1,
+  "status": "PASS_CODE_MOCK_NOT_RUNTIME_ACCEPTANCE",
+  "sourceGateRef": {
+    "path": "evidence/betasim-g3/source-gate04.json",
+    "sha256": "aa18b60c2bed00436a8566dd6ba95c243da0e16aaa748db7ee058774f456a4af",
+    "sourcePinsSHA256": "8aad232a52978dd3f5e37b32acad57be86bf18272c83bcb13d4092fa2cbf28f8"
+  },
+  "reviewedSource": [
+    {
+      "path": "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_lifecycle.py",
+      "sha256": "bfd71d847d96f4d46ec7252befad212260c1a432d0a0b6cc1db3e9b64361ff6c",
+      "sourceGateSHA256": "bfd71d847d96f4d46ec7252befad212260c1a432d0a0b6cc1db3e9b64361ff6c",
+      "matchesSourceGate": true
+    },
+    {
+      "path": "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_native.py",
+      "sha256": "4e00b4d0a5d3b933c2ceab0aad8b018eddd8c505d9bfcd1fc5702d0d21a45e9b",
+      "sourceGateSHA256": "4e00b4d0a5d3b933c2ceab0aad8b018eddd8c505d9bfcd1fc5702d0d21a45e9b",
+      "matchesSourceGate": true
+    },
+    {
+      "path": "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_native_capture.py",
+      "sha256": "f91746bf4cc0707c57a2e7229dcc421c6569326f78b03574e197f04afab7777e",
+      "sourceGateSHA256": "f91746bf4cc0707c57a2e7229dcc421c6569326f78b03574e197f04afab7777e",
+      "matchesSourceGate": true
+    },
+    {
+      "path": "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_device.py",
+      "sha256": "1107915af65af988a7a656206aff56b2a1a196db43cbb2d8449e8a5f646cb6cd",
+      "sourceGateSHA256": "1107915af65af988a7a656206aff56b2a1a196db43cbb2d8449e8a5f646cb6cd",
+      "matchesSourceGate": true
+    },
+    {
+      "path": "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_reboot.py",
+      "sha256": "013973f41d3b55b2bf7ce6a8435ccf6e325a7b591d71287276049d438cd79f5f",
+      "sourceGateSHA256": "013973f41d3b55b2bf7ce6a8435ccf6e325a7b591d71287276049d438cd79f5f",
+      "matchesSourceGate": true
+    },
+    {
+      "path": "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_clock.py",
+      "sha256": "5de1e3536bf77018e6f8af75fe3fa925b26c23235f49426c3a2a9bb16b772b54",
+      "sourceGateSHA256": "5de1e3536bf77018e6f8af75fe3fa925b26c23235f49426c3a2a9bb16b772b54",
+      "matchesSourceGate": true
+    },
+    {
+      "path": "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_retirement.py",
+      "sha256": "4ae48f7a69f856c8d4ffb51d760de370355b9d94174669d260217f9cdf2e923b",
+      "sourceGateSHA256": "4ae48f7a69f856c8d4ffb51d760de370355b9d94174669d260217f9cdf2e923b",
+      "matchesSourceGate": true
+    },
+    {
+      "path": "planning/betasimrc02/g3/runtime/source/aeris_runtime/product_native09.py",
+      "sha256": "ce1f18c9bdfe51e0b5f5385c77e953729ecd28eb833aa7be76507720693bbda8",
+      "sourceGateSHA256": "ce1f18c9bdfe51e0b5f5385c77e953729ecd28eb833aa7be76507720693bbda8",
+      "matchesSourceGate": true
+    },
+    {
+      "path": "planning/betasimrc02/g3/runtime/source/aeris_runtime/product_runtime.py",
+      "sha256": "da2ca141846a91f17c2df1d9d798692662016c086356a183bb943287c00b5ac5",
+      "sourceGateSHA256": "da2ca141846a91f17c2df1d9d798692662016c086356a183bb943287c00b5ac5",
+      "matchesSourceGate": true
+    },
+    {
+      "path": "planning/betasimrc02/g3/runtime/source/aeris_runtime/product_types.py",
+      "sha256": "f9808266ce69f76b15be749d4262db2ea13f2bd5a9e00e610ffbf0f7dba6c9f6",
+      "sourceGateSHA256": "f9808266ce69f76b15be749d4262db2ea13f2bd5a9e00e610ffbf0f7dba6c9f6",
+      "matchesSourceGate": true
+    },
+    {
+      "path": "planning/betasimrc02/g3/runtime/source/aeris_runtime/metadata_campaign.py",
+      "sha256": "03d38d1faee4b006301920c11c6e9c75a3f5bcd8f1335747d63be34b73bf5ab9",
+      "sourceGateSHA256": "03d38d1faee4b006301920c11c6e9c75a3f5bcd8f1335747d63be34b73bf5ab9",
+      "matchesSourceGate": true
+    },
+    {
+      "path": "planning/betasimrc02/g3/runtime/source/aeris_runtime/backend.py",
+      "sha256": "60edf1d78b76bab0a5860bd243ab68dbab04be253eadb65d83b2ad40bed44755",
+      "sourceGateSHA256": "60edf1d78b76bab0a5860bd243ab68dbab04be253eadb65d83b2ad40bed44755",
+      "matchesSourceGate": true
+    },
+    {
+      "path": "planning/betasimrc02/g3/runtime/source/aeris_runtime/ap_supervisor.py",
+      "sha256": "abbd306f1da3978de50f4a1a53e3e2f7e5ae39bbe5c66dfe16fd56568c7c19b8",
+      "sourceGateSHA256": "abbd306f1da3978de50f4a1a53e3e2f7e5ae39bbe5c66dfe16fd56568c7c19b8",
+      "matchesSourceGate": true
+    },
+    {
+      "path": "planning/betasimrc02/g3/runtime/source/aeris_runtime/release_plan_h13.py",
+      "sha256": "0b3d7af7d563e6b4431e3067fd6792809b693b3c02202ff3ba3378f1b9e83ae7",
+      "sourceGateSHA256": "0b3d7af7d563e6b4431e3067fd6792809b693b3c02202ff3ba3378f1b9e83ae7",
+      "matchesSourceGate": true
+    },
+    {
+      "path": "planning/betasimrc02/g3/runtime/source/aeris_runtime/integrated_release.py",
+      "sha256": "62d1b62aab29a55ec8a4ac81f05e2e273d0b5bdaccb0e2d007d4644e92044d07",
+      "sourceGateSHA256": "62d1b62aab29a55ec8a4ac81f05e2e273d0b5bdaccb0e2d007d4644e92044d07",
+      "matchesSourceGate": true
+    },
+    {
+      "path": "planning/betasimrc02/g3/owner.py",
+      "sha256": "d1631b7d22a5ba0bd7563cdc2168ed632f4e3a192fdfb38ade85fbb4f5c8a723",
+      "sourceGateSHA256": "d1631b7d22a5ba0bd7563cdc2168ed632f4e3a192fdfb38ade85fbb4f5c8a723",
+      "matchesSourceGate": true
+    },
+    {
+      "path": "planning/betasimrc02/g3/reboot_owner.py",
+      "sha256": "e1bc9a9fa4c5141bc9367d17515b261009d0e4b550b405836537a7ed75b7a99c",
+      "sourceGateSHA256": "e1bc9a9fa4c5141bc9367d17515b261009d0e4b550b405836537a7ed75b7a99c",
+      "matchesSourceGate": true
+    },
+    {
+      "path": "planning/betasimrc02/g3/scenario.py",
+      "sha256": "39bcb52a2653b2cda0021ccec9406d17b808968807c543f618a1ed1600bba732",
+      "sourceGateSHA256": "39bcb52a2653b2cda0021ccec9406d17b808968807c543f618a1ed1600bba732",
+      "matchesSourceGate": true
+    },
+    {
+      "path": "planning/betasimrc02/g3/root.py",
+      "sha256": "4401da96f153132bacf2a3d7731f13422b14fec504645cd4186c2985c75a33f7",
+      "sourceGateSHA256": "4401da96f153132bacf2a3d7731f13422b14fec504645cd4186c2985c75a33f7",
+      "matchesSourceGate": true
+    },
+    {
+      "path": "planning/betasimrc02/g3/native/AndroidG3Native.java",
+      "sha256": "1c9f0c8569893bb2f5b2e1eb4f9b22b0f402c7da2d1004e3037285a1a4102ecb",
+      "sourceGateSHA256": "1c9f0c8569893bb2f5b2e1eb4f9b22b0f402c7da2d1004e3037285a1a4102ecb",
+      "matchesSourceGate": true
+    },
+    {
+      "path": "planning/betasimrc02/g3/native/identity.sh",
+      "sha256": "9c4ceeac907c816f0079c8d2392c5e957244efd030dabacd8d994ed06d31e64f",
+      "sourceGateSHA256": "9c4ceeac907c816f0079c8d2392c5e957244efd030dabacd8d994ed06d31e64f",
+      "matchesSourceGate": true
+    },
+    {
+      "path": "planning/betasimrc02/g3/native/run.sh",
+      "sha256": "c9e297934adeab77512447aa0b2fa4072e9198405f2537940e56da82d920514f",
+      "sourceGateSHA256": "c9e297934adeab77512447aa0b2fa4072e9198405f2537940e56da82d920514f",
+      "matchesSourceGate": true
+    }
+  ],
+  "independentAdversarialRuns": [
+    {
+      "title": "pre-fault CRC and context",
+      "path": "evidence/betasim-g3/qa/prefault-crc-review04.json",
+      "sha256": "6448f3accccdf7ed509a9cf900b8f87049f86ed611fa63cae7ddebde9a3f4ae5",
+      "checks": 9,
+      "status": "PASS"
+    },
+    {
+      "title": "AP cold distinct context and freshness",
+      "path": "evidence/betasim-g3/qa/ap-observation-review03.json",
+      "sha256": "d3b520ffb60c76144de6b2e0e707d1aa5287c9cc2d6a9c481f9951b3cddee866",
+      "checks": 3,
+      "status": "PASS"
+    },
+    {
+      "title": "retirement exact original joins",
+      "path": "evidence/betasim-g3/qa/retirement-review04.json",
+      "sha256": "c369fe3638c6dd34b9f60c1d41e55defe736df6cebd73e5f63dc463c339e0e8f",
+      "checks": 6,
+      "status": "PASS"
+    },
+    {
+      "title": "native source/fence/append originals",
+      "path": "evidence/betasim-g3/qa/native-independent-review.json",
+      "sha256": "861a62cae793055f261ecd7e3ceda3585b878728ca125bc667dd00ff5ad724e6",
+      "checks": 12,
+      "status": "PASS"
+    },
+    {
+      "title": "native final closure cold replay",
+      "path": "evidence/betasim-g3/qa/native-final-review03.json",
+      "sha256": "414b23d4bdee3bb6848c6787cc8147162c218bac208c990f106f3cdbf7bd8f2c",
+      "checks": 6,
+      "status": "PASS"
+    },
+    {
+      "title": "native pre-Activity boundary",
+      "path": "evidence/betasim-g3/qa/native-boundary-review.json",
+      "sha256": "0c78b83189d5e972c6d48f904115e108696f700c2f4457984066d45eb799fe89",
+      "checks": 6,
+      "status": "PASS"
+    },
+    {
+      "title": "full-replay phase ordering",
+      "path": "evidence/betasim-g3/qa/pipeline-order-review.json",
+      "sha256": "b8b75767290f1c1fd911afdc93f4189d0339930eefa391d1f113761ffa7aa073",
+      "checks": 4,
+      "status": "PASS"
+    },
+    {
+      "title": "supervisor footer and owned clock exit",
+      "path": "evidence/betasim-g3/qa/supervisor-footer-review.json",
+      "sha256": "d6c35ffd8f480060276788fc1d2944c391da1759329160d76742450fd93143e6",
+      "checks": 10,
+      "status": "PASS"
+    }
+  ],
+  "independentlyRerunAuthoredSuites": {
+    "native": 37,
+    "clock": 7,
+    "root": 6
+  },
+  "joinedActualMetadataSuiteOwner": "Parent and lifecycle builder: lifecycle-verification02.json,24tests; actual accounting code under synthetic predecessor and mockSDK inventory. Independently inspected here; independently authored phase instrumentation is separate.",
+  "provenance": {
+    "data": "SYNTHETIC_ORIGINAL_FORMAT_WITH_REAL_CODECS_AND_DETERMINISTIC_MODEL",
+    "validators": "ACTUAL_UNPATCHED_VALIDATORS; pipeline-order wrappers delegate to originals and boundary tests assert heavy methods never called",
+    "physicalTimingAndPriming": "NOT_CHECKED; strict schema fixture fields do not claim actual live15s prime, hardware clocks or fsync duration",
+    "nativeGuest": "JAVA_SOURCE_REVIEW_ONLY_NOT_COMPILED_OR_EXECUTED",
+    "all21RoleEscrowSuite": "Actual MetadataBudget/Escrow code with a synthetic predecessor history and mocked SDK/AVD inventory; no real Android state, physical SDK resources, actual installed-device capacity or previously accepted live campaign is claimed."
+  },
+  "fixedIssuesReviewed": [
+    "native request receipt namespace and full actual DTO/ACK/command originals",
+    "mutating phase1 verifier used as final closure gate",
+    "cold retirement ACK source/anchor/frame/pending joins",
+    "cold AP distinct/fresh CRC observation and original event binding",
+    "source-held committed EMPTY recovery required before new Activity; USED/pending remains blocked",
+    "native contender cleanup and actual unlock timestamp; registry ordinal",
+    "full raw/source/native replay moved after normal SDKexit0; failed cold replay poisons without success terminal/escrow advance",
+    "supervisor late console-close errors/EOF/drain/terminal join and owned clock-probe exit provenance",
+    "source-held control path lookup hoisted out of physics loop"
+  ],
+  "remainingP1InReviewedCode": [],
+  "requiredLiveGates": [
+    "build and source-hold native-g3.jar and helper-build.json from declared SDK; verify binary provenance",
+    "admission and two cold Android boots under unchanged guards",
+    "actual native fence/recovery with owned contender and target-filesystem durability",
+    "short Android\u2013SITL before10min integrated video/payload/link-loss/reboot/persistence; no live result inferred from mock"
+  ],
+  "runtimeAdmission": false,
+  "AndroidStarted": false,
+  "SITLStarted": false,
+  "AVDCreated": false,
+  "APKOrJARBuilt": false,
+  "newCandidateCreated": false,
+  "newSignatureCreated": false,
+  "authorityRestored": false,
+  "flightAcceptance": false,
+  "scope": "QA writes restricted to evidence/betasim-g3/qa; builders own new isolated G3 tree; historical failures and fixture erratum retained",
+  "ownedScratchDirectoriesRemaining": []
+}

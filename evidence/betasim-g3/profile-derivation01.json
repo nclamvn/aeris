@@ -1,0 +1,23 @@
+{
+  "format": "aeris-g3-profile-source-derivation",
+  "files": {
+    "planning/betasimrc02/g3/fresh/admission.py": {
+      "base": "planning/betasimrc02/fresh/admission.py",
+      "baseSHA256": "f6181cf6faf41fcfc2b0ad1ce8087c265efe3c2621cd48849120fba78c34b97b",
+      "sha256": "f6181cf6faf41fcfc2b0ad1ce8087c265efe3c2621cd48849120fba78c34b97b"
+    },
+    "planning/betasimrc02/g3/fresh/avd_gate.py": {
+      "base": "planning/betasimrc02/fresh/avd_gate.py",
+      "baseSHA256": "75241c24c1b99292363b6bc2e40f6681c81836a4edf94026cc8dea9f5d914ad2",
+      "sha256": "93269298e4686d79dc891f4dbcbd875fe06d47e4d574d6c29ee74e6a8fd34f5c"
+    },
+    "planning/betasimrc02/g3/fresh/guarded_transport.py": {
+      "base": "planning/betasimrc02/fresh/guarded_transport.py",
+      "baseSHA256": "837150f56d2e11a59c08a2fe792d7aba8fd60c501d1e15fba2442a4e926c3d22",
+      "sha256": "5479ebcbbee44d316974dae5b46657d7b5610fd46437a13524cee3ede915ca69"
+    }
+  },
+  "profileDefinitionOnly": true,
+  "profileCreated": false,
+  "AndroidStarted": false
+}

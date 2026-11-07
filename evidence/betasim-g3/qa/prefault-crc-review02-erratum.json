@@ -1,0 +1,6 @@
+{
+  "scope": "QA_FIXTURE_ERROR_NOT_PRODUCT_FAILURE",
+  "affected": "raw_claimed_fields",
+  "reason": "Mutation set armed=True while base fixture already airborne=True, so actual raw and claimed fields were equal. Corrected fixture toggles the field; source product code unchanged.",
+  "priorEvidencePreserved": true
+}

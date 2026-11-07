@@ -1,0 +1,16 @@
+test_bool_not_valid_integer_cap (planning.betasimrc01.test_control.CampaignContract.test_bool_not_valid_integer_cap) ... ok
+test_completion_is_not_exposed_as_a_pass_summary_api (planning.betasimrc01.test_control.CampaignContract.test_completion_is_not_exposed_as_a_pass_summary_api) ... ok
+test_full_journal_schedule_fits_without_used_archive (planning.betasimrc01.test_control.CampaignContract.test_full_journal_schedule_fits_without_used_archive) ... ok
+test_no_archive_boundary_change (planning.betasimrc01.test_control.CampaignContract.test_no_archive_boundary_change) ... ok
+test_no_auto_archive_or_retry (planning.betasimrc01.test_control.CampaignContract.test_no_auto_archive_or_retry) ... ok
+test_no_corpus_case_can_disappear (planning.betasimrc01.test_control.CampaignContract.test_no_corpus_case_can_disappear) ... ok
+test_no_timing_relaxation (planning.betasimrc01.test_control.CampaignContract.test_no_timing_relaxation) ... ok
+test_policy_cannot_silently_reduce_recording_budget (planning.betasimrc01.test_control.CampaignContract.test_policy_cannot_silently_reduce_recording_budget) ... ok
+test_restart_latches_unknown_and_never_restores_authority (planning.betasimrc01.test_control.CampaignContract.test_restart_latches_unknown_and_never_restores_authority) ... ok
+test_single_release_and_order (planning.betasimrc01.test_control.CampaignContract.test_single_release_and_order) ... ok
+test_whole_budget_exact_boundary_and_old_pool_charge (planning.betasimrc01.test_control.CampaignContract.test_whole_budget_exact_boundary_and_old_pool_charge) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.012s
+
+OK

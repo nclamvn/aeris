@@ -1,0 +1,61 @@
+{
+  "scope": "SYNTHETIC_ONE_FRAME_FDM_CLOCK_APSTAGE_FIXTURE_SELF_CHECK",
+  "proof": {
+    "status": "EXACT_ADMITTED_FRAME_AND_ORIGINAL_MODEL_BYTES_PASS",
+    "frames": 1,
+    "stageRows": 1,
+    "APCoveredFrames": 1,
+    "APEventCount": 11,
+    "APExit": 0,
+    "unadmittedTail": {
+      "frame": 1,
+      "kinds": [
+        10,
+        11,
+        12
+      ],
+      "classification": "UNADMITTED_PENDING_SERVO_WITH_RETRANSMIT_OBSERVATIONS",
+      "servoSendAttempts": 1,
+      "notGroundOrExecutionEvidence": true
+    },
+    "clockRegistered": 1,
+    "clockMatched": 1,
+    "independentClockJournal": {
+      "state": "COMPLETE_RECORDING_EXTERNAL_ANCHOR_MATCH",
+      "byteSequenceComplete": true,
+      "run": "qa-original-clock",
+      "epoch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "segments": 1,
+      "records": 6,
+      "frames": 0,
+      "receivedFrames": 0,
+      "intents": 0,
+      "localSends": 0,
+      "unknownSends": 0,
+      "events": 4,
+      "stageRows": 0,
+      "stageSummary": {},
+      "pendingPhase": "BETWEEN",
+      "partialTail": false,
+      "failureMarker": false,
+      "head": "ca96fb327fd755ef02e43f33108e80d64012ddced95ed52f655b40e174d9882f",
+      "APExecutionAccepted": false,
+      "writerCommitAttested": true,
+      "publicationAllowed": false,
+      "durability": "EXTERNAL_ANCHOR_MATCH_NOT_SOURCE_AUTH_OR_POWERLOSS_PROOF",
+      "scope": "BYTE_SEQUENCE_AND_RECORDING_COMPLETENESS_ONLY_NOT_ACTUAL_SENSOR_SEND_OR_FLIGHT_PROOF"
+    },
+    "clockPublicationCount": 1,
+    "clockFreshnessCheckedAtReceiveAndBeforeSend": true,
+    "maximumFrameGroupNs": 6000000,
+    "originalPurePythonReplay": true,
+    "pacerSourceUnchanged": "CHECK_SOURCE_PINS_SEPARATELY",
+    "publicationAllowed": false,
+    "APExecutionAccepted": false,
+    "HeraCalibrated": false,
+    "actualRTF": "READ_BACKEND_AND_TIMING_RECEIPTS_SEPARATELY"
+  },
+  "actorsStarted": false,
+  "actualPrimingPerformed": false,
+  "scratchRemaining": []
+}

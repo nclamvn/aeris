@@ -1,0 +1,39 @@
+{
+  "format": "aeris-g3-joined-mock-verification",
+  "version": 1,
+  "status": "JOINED_CODE_MOCK_PASS",
+  "tests": 24,
+  "exit": 0,
+  "elapsedNs": 14745737166,
+  "rawLog": {
+    "path": "evidence/betasim-g3/lifecycle-tests02.log",
+    "bytes": 124,
+    "sha256": "99bcf4ec02bedf2f9ef97e5a64a8dce5cad9da9fac66100d168ad9ef97ed2e86"
+  },
+  "testSourceSHA256": "01f4123fc04667570a346a75c4037be93285f2f57f1e843aab618b10886fc7f3",
+  "actualValidators": [
+    "MAVLink_CRC_transport_chain",
+    "workspace_WAL_AJZ01",
+    "native_STATUS_ACK_DTO_P256_identity",
+    "native_TAR_registry_two_phase_recovery",
+    "FDM_Compact10_model_AP_stage_all_fixture_frames",
+    "durable_clock_correlator_publication",
+    "MetadataBudget_fsync_reservations_poison",
+    "Escrow_original_hashchain"
+  ],
+  "mockBoundaries": [
+    "owned_process_and_native_device_IO",
+    "SDK_physical_boundary_not_real_SDK_proof",
+    "16_authored_predecessor_schema_closures_not_G0_G1_G2_qualification",
+    "inventory20MiB_free100GiB",
+    "one_frame_authored_original_format_bytes_no_real15s_prime"
+  ],
+  "ledgerExercise": "21_step_ledger_choreography_actual_G3_cold_verifiers_for_four_roles_and_G4_claim_only",
+  "AndroidStarted": false,
+  "SITLStarted": false,
+  "AVDCreated": false,
+  "APKBuiltOrSigned": false,
+  "liveG3Accepted": false,
+  "G4Accepted": false,
+  "flightAcceptance": false
+}

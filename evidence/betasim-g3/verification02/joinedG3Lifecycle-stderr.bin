@@ -1,0 +1,67 @@
+test_cold_failure_retains_normal_sdk_and_blocks_terminal (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_cold_failure_retains_normal_sdk_and_blocks_terminal) ... ok
+test_failed_g3_cold_cannot_transfer_real_escrow (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_failed_g3_cold_cannot_transfer_real_escrow) ... ERROR
+test_heavy_cold_replay_cannot_run_before_sdk (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_heavy_cold_replay_cannot_run_before_sdk) ... ok
+test_joined_ap_reboot (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_joined_ap_reboot) ... ok
+test_joined_link_loss (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_joined_link_loss) ... ok
+test_joined_native_restart_unused_recovered (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_joined_native_restart_unused_recovered) ... ok
+test_joined_readonly_new_ap_observation_after_sdk (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_joined_readonly_new_ap_observation_after_sdk) ... ok
+test_native_pending_blocks_before_new_producer (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_native_pending_blocks_before_new_producer) ... ok
+test_no_current_cold_ack_source_substitution (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_no_current_cold_ack_source_substitution) ... ok
+test_no_pending_servo_no_retirement_credit (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_no_pending_servo_no_retirement_credit) ... ok
+test_observer_same_old_context_refused (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_observer_same_old_context_refused) ... ok
+test_observer_stale_crc_refused (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_observer_stale_crc_refused) ... ok
+test_real_budget_and_escrow_all_g3_then_g4_prerequisite (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_real_budget_and_escrow_all_g3_then_g4_prerequisite) ... ERROR
+test_real_frame_mutation_refuses (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_real_frame_mutation_refuses) ... ok
+test_reboot_nonce_substitution_refuses (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_reboot_nonce_substitution_refuses) ... ok
+test_retirement_ack_clock_guard_unchanged (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_retirement_ack_clock_guard_unchanged) ... ok
+test_sdk_nonzero_never_finalizes (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_sdk_nonzero_never_finalizes) ... ok
+test_source_refuses_concurrent_writer_failure (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_source_refuses_concurrent_writer_failure) ... ok
+test_source_refuses_unknown_failure_not_expected_fault (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_source_refuses_unknown_failure_not_expected_fault) ... ok
+test_used_open_stays_unknown_and_blocks_new_producer (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_used_open_stays_unknown_and_blocks_new_producer) ... ok
+
+======================================================================
+ERROR: test_failed_g3_cold_cannot_transfer_real_escrow (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_failed_g3_cold_cannot_transfer_real_escrow)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3/test_lifecycle.py", line 192, in test_failed_g3_cold_cannot_transfer_real_escrow
+    life.record_cold_failure(o,caught.exception)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_lifecycle.py", line 220, in record_cold_failure
+    owner.write('g3-cold-failure.json',{'format':'aeris-g3-cold-failure','version':1,'candidateSHA256':owner.digest,'error':str(error)[:1024],'normalSDKReceiptRetained':True,'escrowAdvanceAuthorized':False,'automaticRetry':False,'flightAcceptance':False},closing=True)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3/test_lifecycle.py", line 60, in write
+    return owner.budget.write('external_task',owner.root/'reports'/name,raw)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3/runtime/source/aeris_runtime/metadata_budget.py", line 446, in write
+    state=self._state();self._ready(state,closing);self._path(path,owner,closing)
+                        ~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3/runtime/source/aeris_runtime/metadata_budget.py", line 269, in _ready
+    if not state['admitted']or state.get('closed')or state.get('failed')and not closing:raise ValueError('METADATA_REFUSED_OR_POISONED')
+                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: METADATA_REFUSED_OR_POISONED
+
+======================================================================
+ERROR: test_real_budget_and_escrow_all_g3_then_g4_prerequisite (planning.betasimrc02.g3.test_lifecycle.JoinedG3.test_real_budget_and_escrow_all_g3_then_g4_prerequisite)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3/test_lifecycle.py", line 178, in test_real_budget_and_escrow_all_g3_then_g4_prerequisite
+    doc=reboot.terminal(o,closure)if kind=='AP_OBSERVATION'else life.terminal(o,closure)
+        ~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_reboot.py", line 99, in terminal
+    finish_cold(owner,closure)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_reboot.py", line 107, in finish_cold
+    observation=json.loads(read(owner.root,closure['observationRef']));replay_observation(owner,observation)
+                                                                       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_reboot.py", line 68, in replay_observation
+    need(context['run']!=observation['oldContext']['run']and context['boot']!=observation['oldContext']['boot'],'G3_READONLY_COLD_DISTINCT_CONTEXT')
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3/runtime/source/aeris_runtime/rc01.py", line 17, in need
+    if not v:raise ValueError('RC01_'+n)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: RC01_G3_READONLY_COLD_DISTINCT_CONTEXT
+
+----------------------------------------------------------------------
+Ran 20 tests in 9.054s
+
+FAILED (errors=2)

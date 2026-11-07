@@ -1,0 +1,16 @@
+test_actual_historical_originals_derive_same_anchor_not_beta_credit (planning.betasimrc01.test_genesis.OriginalGenesis.test_actual_historical_originals_derive_same_anchor_not_beta_credit) ... ok
+test_actual_tar_corruption_rejected (planning.betasimrc01.test_genesis.OriginalGenesis.test_actual_tar_corruption_rejected) ... ok
+test_clock_reversal_rejected (planning.betasimrc01.test_genesis.OriginalGenesis.test_clock_reversal_rejected) ... ok
+test_head_cannot_come_from_summary_only (planning.betasimrc01.test_genesis.OriginalGenesis.test_head_cannot_come_from_summary_only) ... ok
+test_missing_command_cannot_pass (planning.betasimrc01.test_genesis.OriginalGenesis.test_missing_command_cannot_pass) ... ok
+test_old_installer_cannot_qualify_another_candidate (planning.betasimrc01.test_genesis.OriginalGenesis.test_old_installer_cannot_qualify_another_candidate) ... ok
+test_partial_capture_rejected (planning.betasimrc01.test_genesis.OriginalGenesis.test_partial_capture_rejected) ... ok
+test_substituted_certificate (planning.betasimrc01.test_genesis.OriginalGenesis.test_substituted_certificate) ... ok
+test_substituted_profile (planning.betasimrc01.test_genesis.OriginalGenesis.test_substituted_profile) ... ok
+test_uid_cannot_come_from_summary_only (planning.betasimrc01.test_genesis.OriginalGenesis.test_uid_cannot_come_from_summary_only) ... ok
+test_wrong_device_rejected (planning.betasimrc01.test_genesis.OriginalGenesis.test_wrong_device_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.674s
+
+OK

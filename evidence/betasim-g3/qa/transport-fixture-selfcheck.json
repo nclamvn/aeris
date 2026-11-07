@@ -1,0 +1,73 @@
+{
+  "scope": "FIXTURE_BASE_DECODER_SELF_CHECK_NOT_G3_ACCEPTANCE",
+  "results": [
+    {
+      "name": "valid",
+      "complete": true,
+      "frames": 2,
+      "expectedHB": true,
+      "expectedPosition": true,
+      "nativeIngress": false,
+      "pendingForward": false,
+      "error": null
+    },
+    {
+      "name": "bad_crc",
+      "error": "FramingError:CRC"
+    },
+    {
+      "name": "claimed_fields",
+      "error": "ValueError:OBSERVED_FIELDS_NOT_RAW"
+    },
+    {
+      "name": "old_boot",
+      "error": "ValueError:LIVE_RAW_BOOT"
+    },
+    {
+      "name": "time_regression",
+      "error": "ValueError:PASSIVE_OBSERVATION_REGRESSION"
+    },
+    {
+      "name": "foreign_source",
+      "complete": true,
+      "frames": 2,
+      "expectedHB": false,
+      "expectedPosition": false,
+      "nativeIngress": false,
+      "pendingForward": false,
+      "error": null
+    },
+    {
+      "name": "foreign_component",
+      "complete": true,
+      "frames": 2,
+      "expectedHB": false,
+      "expectedPosition": false,
+      "nativeIngress": false,
+      "pendingForward": false,
+      "error": null
+    },
+    {
+      "name": "native_connected",
+      "complete": true,
+      "frames": 2,
+      "expectedHB": true,
+      "expectedPosition": true,
+      "nativeIngress": true,
+      "pendingForward": false,
+      "error": null
+    },
+    {
+      "name": "pending_forward",
+      "complete": true,
+      "frames": 2,
+      "expectedHB": true,
+      "expectedPosition": true,
+      "nativeIngress": false,
+      "pendingForward": true,
+      "error": null
+    }
+  ],
+  "actorsStarted": false,
+  "scratchRemaining": []
+}

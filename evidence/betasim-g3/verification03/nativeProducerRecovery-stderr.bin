@@ -1,0 +1,42 @@
+test_changed_second_read_refuses (planning.betasimrc02.g3.native.test_native.NativeLoss.test_changed_second_read_refuses) ... ok
+test_collision_must_be_distinct_and_actual_busy_exit (planning.betasimrc02.g3.native.test_native.NativeLoss.test_collision_must_be_distinct_and_actual_busy_exit) ... ok
+test_commit200ms_not_extended (planning.betasimrc02.g3.native.test_native.NativeLoss.test_commit200ms_not_extended) ... ok
+test_double_read250ms_not_extended (planning.betasimrc02.g3.native.test_native.NativeLoss.test_double_read250ms_not_extended) ... ok
+test_empty_open_requires_real_native_append_to_become_unused (planning.betasimrc02.g3.native.test_native.NativeLoss.test_empty_open_requires_real_native_append_to_become_unused) ... ok
+test_exact_native_request_receipt_and_command_schema_required (planning.betasimrc02.g3.native.test_native.NativeLoss.test_exact_native_request_receipt_and_command_schema_required) ... ok
+test_external_guard_inode_cannot_be_swapped (planning.betasimrc02.g3.native.test_native.NativeLoss.test_external_guard_inode_cannot_be_swapped) ... ok
+test_final_capture_has_no_full_tar_index_or_p256_replay (planning.betasimrc02.g3.native.test_native.NativeLoss.test_final_capture_has_no_full_tar_index_or_p256_replay) ... ok
+test_guest_echo_cannot_replace_held_binary_hash (planning.betasimrc02.g3.native.test_native.NativeLoss.test_guest_echo_cannot_replace_held_binary_hash) ... ok
+test_guest_source_has_owned_contender_cleanup_actual_unlock_and_next_ordinal (planning.betasimrc02.g3.native.test_native.NativeLoss.test_guest_source_has_owned_contender_cleanup_actual_unlock_and_next_ordinal) ... ok
+test_interruption_after_reserve_or_receipt_never_commits (planning.betasimrc02.g3.native.test_native.NativeLoss.test_interruption_after_reserve_or_receipt_never_commits) ... ok
+test_lock100ms_not_extended (planning.betasimrc02.g3.native.test_native.NativeLoss.test_lock100ms_not_extended) ... ok
+test_lock_identity_or_validity_failure_refuses (planning.betasimrc02.g3.native.test_native.NativeLoss.test_lock_identity_or_validity_failure_refuses) ... ok
+test_missing_native_prepared_proof_cannot_be_close_credit (planning.betasimrc02.g3.native.test_native.NativeLoss.test_missing_native_prepared_proof_cannot_be_close_credit) ... ok
+test_missing_original_identity_ref_refuses (planning.betasimrc02.g3.native.test_native.NativeLoss.test_missing_original_identity_ref_refuses) ... ok
+test_multigeneration_registry_not_reset_to_three_rows (planning.betasimrc02.g3.native.test_native.NativeLoss.test_multigeneration_registry_not_reset_to_three_rows) ... ok
+test_new_kernel_requires_matching_native_death_basis (planning.betasimrc02.g3.native.test_native.NativeLoss.test_new_kernel_requires_matching_native_death_basis) ... ok
+test_no_live_helper_fallback_when_source_only_binary_missing (planning.betasimrc02.g3.native.test_native.NativeLoss.test_no_live_helper_fallback_when_source_only_binary_missing) ... ok
+test_old_registry_or_private_bytes_must_not_be_rewritten (planning.betasimrc02.g3.native.test_native.NativeLoss.test_old_registry_or_private_bytes_must_not_be_rewritten) ... ok
+test_once_only_capture_retains_unknown_on_io_failure (planning.betasimrc02.g3.native.test_native.NativeLoss.test_once_only_capture_retains_unknown_on_io_failure) ... ok
+test_other_same_uid_producer_refused (planning.betasimrc02.g3.native.test_native.NativeLoss.test_other_same_uid_producer_refused) ... ok
+test_pending_original_is_retained_but_blocks_continuation (planning.betasimrc02.g3.native.test_native.NativeLoss.test_pending_original_is_retained_but_blocks_continuation) ... ok
+test_phase1_is_joined_owner_api_and_not_final_close (planning.betasimrc02.g3.native.test_native.NativeLoss.test_phase1_is_joined_owner_api_and_not_final_close) ... ok
+test_phase2_joins_new_closed_generation_and_keeps_counters (planning.betasimrc02.g3.native.test_native.NativeLoss.test_phase2_joins_new_closed_generation_and_keeps_counters) ... ok
+test_pid_reuse_refused (planning.betasimrc02.g3.native.test_native.NativeLoss.test_pid_reuse_refused) ... ok
+test_preactivity_gate_replays_actual_bounded_commands_without_tar_or_index (planning.betasimrc02.g3.native.test_native.NativeLoss.test_preactivity_gate_replays_actual_bounded_commands_without_tar_or_index) ... ok
+test_preserve_open_is_not_inferred_closed_from_empty_bytes (planning.betasimrc02.g3.native.test_native.NativeLoss.test_preserve_open_is_not_inferred_closed_from_empty_bytes) ... ok
+test_start_ticks_cannot_be_recreated_after_death (planning.betasimrc02.g3.native.test_native.NativeLoss.test_start_ticks_cannot_be_recreated_after_death) ... ok
+test_tampered_snapshot_ack_refused (planning.betasimrc02.g3.native.test_native.NativeLoss.test_tampered_snapshot_ack_refused) ... ok
+test_truncated_tars_and_journals_refused (planning.betasimrc02.g3.native.test_native.NativeLoss.test_truncated_tars_and_journals_refused) ... ok
+test_unknown_helper_build_or_changed_source_refused (planning.betasimrc02.g3.native.test_native.NativeLoss.test_unknown_helper_build_or_changed_source_refused) ... ok
+test_used_and_pending_open_block_rollover_before_new_activity (planning.betasimrc02.g3.native.test_native.NativeLoss.test_used_and_pending_open_block_rollover_before_new_activity) ... ok
+test_used_cannot_recover_as_unused (planning.betasimrc02.g3.native.test_native.NativeLoss.test_used_cannot_recover_as_unused) ... ok
+test_used_paired_originals_preserved_unknown_with_actual_p256_fixture (planning.betasimrc02.g3.native.test_native.NativeLoss.test_used_paired_originals_preserved_unknown_with_actual_p256_fixture) ... ok
+test_wrong_candidate_context_or_package_refused (planning.betasimrc02.g3.native.test_native.NativeLoss.test_wrong_candidate_context_or_package_refused) ... ok
+test_wrong_kernel_death_basis_refused (planning.betasimrc02.g3.native.test_native.NativeLoss.test_wrong_kernel_death_basis_refused) ... ok
+test_wrong_uid_refused (planning.betasimrc02.g3.native.test_native.NativeLoss.test_wrong_uid_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 2.918s
+
+OK

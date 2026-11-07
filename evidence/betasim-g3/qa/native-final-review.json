@@ -1,0 +1,92 @@
+{
+  "format": "aeris-g3-independent-final-native-review",
+  "version": 1,
+  "provenance": "SYNTHETIC_ORIGINAL_FORMAT_NO_ANDROID_ACTORS",
+  "verifierPatched": false,
+  "tests": [
+    {
+      "name": "valid-unused-two-phase",
+      "expectedAccepted": true,
+      "actualAccepted": true,
+      "pass": true,
+      "error": null,
+      "dispatchedCommands": 0,
+      "proofUnchanged": true
+    },
+    {
+      "name": "valid-used-unknown-two-phase",
+      "expectedAccepted": true,
+      "actualAccepted": true,
+      "pass": true,
+      "error": null,
+      "dispatchedCommands": 0,
+      "proofUnchanged": true
+    },
+    {
+      "name": "phase1-cannot-stand-for-final",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_NATIVE_FINAL_NATIVE_PROOF_SCOPE",
+      "dispatchedCommands": 0,
+      "proofUnchanged": true
+    },
+    {
+      "name": "forged-new-process-epoch",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_NATIVE_FINAL_FRESH_CURRENT_IDENTITY",
+      "dispatchedCommands": 0,
+      "proofUnchanged": true
+    },
+    {
+      "name": "old-observation-cannot-be-current",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_NATIVE_FINAL_FRESH_CURRENT_IDENTITY",
+      "dispatchedCommands": 0,
+      "proofUnchanged": true
+    },
+    {
+      "name": "counter-refund-rejected",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_NATIVE_FINAL_COUNTERS_AND_REGISTRY_HEAD",
+      "dispatchedCommands": 0,
+      "proofUnchanged": true
+    },
+    {
+      "name": "unknown-cannot-be-normalized",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_NATIVE_FINAL_ORIGINAL_UNKNOWN_STATE",
+      "dispatchedCommands": 0,
+      "proofUnchanged": true
+    },
+    {
+      "name": "hash-only-current-tar-substitution",
+      "expectedAccepted": false,
+      "actualAccepted": false,
+      "pass": true,
+      "error": "G3_NATIVE_FINAL_TAR_REF",
+      "dispatchedCommands": 0,
+      "proofUnchanged": true
+    }
+  ],
+  "count": 8,
+  "passed": 8,
+  "sourceBefore": {
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_native.py": "fa8765542018e726fa0eec0abf3f338913658c0f2d3367040e57ef3377f61943",
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_lifecycle.py": "9d65bd5cfaf5b17245ba71997a34d689c87346666b10144fcfc14b0caf7c30c6"
+  },
+  "sourceAfter": {
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_native.py": "fa8765542018e726fa0eec0abf3f338913658c0f2d3367040e57ef3377f61943",
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_lifecycle.py": "9d65bd5cfaf5b17245ba71997a34d689c87346666b10144fcfc14b0caf7c30c6"
+  },
+  "flightAcceptance": false,
+  "status": "PASS"
+}
