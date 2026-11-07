@@ -1,0 +1,21 @@
+{
+  "format": "aeris-workspace07-final-readonly-guard",
+  "atUTC": "2026-11-07T11:56:51.508814+00:00",
+  "HEAD": "b02220b79c346f27e6726ff166083108f60720af",
+  "HEADUnchanged": true,
+  "gitIndexHasNoStagedChanges": true,
+  "originalMissingGitSetUnchanged": true,
+  "existingModifiedAndUntrackedBytesUnchanged": true,
+  "preparedTargets": 790,
+  "verifiedCurrentFileDonors": 231,
+  "allSourcesVerified": true,
+  "logicalRestorationBytes": 805047565,
+  "freeDiskBytesAtCheck": 21232390144,
+  "restorationPerformed": false,
+  "AndroidStarted": false,
+  "guardChanges": false,
+  "ENDUREWrites": [],
+  "sourceAndCandidateWrites": [],
+  "SHAConflictCount": 0,
+  "claim": "RESTORATION_PREPARATION_ONLY_NO_EXECUTION_AUTHORIZATION"
+}

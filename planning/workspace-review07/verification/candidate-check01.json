@@ -1,0 +1,12 @@
+{
+  "format": "aeris-workspace07-retained-candidate-readonly-check",
+  "manifests": 49,
+  "references": 7997,
+  "allReferencesMatch": true,
+  "issues": [],
+  "stagingRuntime171MatchesHeldSourceGate": true,
+  "stagingIssues": [],
+  "artifactBytes": 25124864,
+  "AndroidStarted": false,
+  "sourceOrCandidateWrites": []
+}

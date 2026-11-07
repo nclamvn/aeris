@@ -1,0 +1,67 @@
+{
+  "format": "aeris-workspace07-endure-readonly-comparison",
+  "sets": {
+    "evidence/endure20/source-manifest.json": {
+      "references": 2009,
+      "matched": 1989,
+      "missing": [
+        "app/assets/IBMPlexSans.ttf",
+        "delivery/releases/endure20/aeris-1.15.0-seq8.aeris-software",
+        "delivery/releases/endure20-revision2/aeris-1.15.1-seq9.aeris-software",
+        "delivery/releases/load19/aeris-1.14.0-seq7.aeris-software",
+        "delivery/releases/resource18/aeris-1.13.0-seq5.aeris-software",
+        "delivery/releases/resource18/aeris-1.13.1-seq6.aeris-software",
+        "delivery/releases/trust16/aeris-1.11.0-seq3.aeris-software",
+        "delivery/releases/update17/aeris-1.12.0-seq4.aeris-software",
+        "delivery/software-slots/2e03fa6535f0ad271a36711e5dab86b5436060e111c4f98efd86508aaf516b44/app/assets/IBMPlexSans.ttf",
+        "delivery/software-slots/5e5eb8fc081e7868d65098bbdc83c317a9495da0905ea8fa18903b9c179ace13/app/assets/IBMPlexSans.ttf",
+        "delivery/software-slots/6491d77f96ed927981fc370edc54ad6a51283defc461d2f4a0caa0e3c6badee7/app/assets/IBMPlexSans.ttf",
+        "delivery/software-slots/797b2a579cb72a2253bb44b19c3a91f1fadf8d48fb15513ad164e25c43a7c710/app/assets/IBMPlexSans.ttf",
+        "delivery/software-slots/7e4e15bedc4ed06132924d78d5df6dc88e76ceb9194c8b0e580051f499ad7116/app/assets/IBMPlexSans.ttf",
+        "delivery/software-slots/8d7b4005fcc15a8cb7aed9becad984d7bce3ec4c927562482376d286e7525da8/app/assets/IBMPlexSans.ttf",
+        "delivery/software-slots/96dab4a65ed85fdf528a3d2eae627449232c06cdfa86ff099d6d96e40bf7fa73/app/assets/IBMPlexSans.ttf",
+        "delivery/software-slots/d42d38d5f86380af5f3a9e6344603d0b6a657ea6c90e5392242d23726c86db8e/app/assets/IBMPlexSans.ttf",
+        "delivery/software-slots/d8ba4ca8fe832a0f67f503911811dc373bbd07411771264e9ecee1c011a32e0f/app/assets/IBMPlexSans.ttf",
+        "delivery/software-slots/fe9fa34b17a160babfb66e96386868e5bb04ddcffcda85df1f7dcc2603db1647/app/assets/IBMPlexSans.ttf"
+      ],
+      "differentFromHistoricalSHA": [
+        {
+          "path": "README.md",
+          "expectedSHA256": "80266a84eda2b6c650e2b895f448af8ee5c328b40a95c86a3a9fd80e543c6670",
+          "actualSHA256": "9ae9e59748c90dae615a80e3365dbdf6d6279649b4d39067d3f85236de47fe37"
+        },
+        {
+          "path": "docs/ROADMAP.md",
+          "expectedSHA256": "50d035727878438b59d9bb6d864cc2d5476d2af01d621529ef60e55d2cc1310f",
+          "actualSHA256": "8c8fd4ea3ec2fef3422ff00c49fcdcfc03ee6987c8cf7b04a014082ea4321585"
+        }
+      ]
+    },
+    "evidence/endure20/controller-pins.json": {
+      "references": 5,
+      "matched": 5,
+      "missing": [],
+      "differentFromHistoricalSHA": []
+    },
+    "evidence/endure27/controller-pins.json": {
+      "references": 17,
+      "matched": 17,
+      "missing": [],
+      "differentFromHistoricalSHA": []
+    },
+    "ENDURE27_HISTORICAL_STABLE_914": {
+      "references": 914,
+      "matched": 913,
+      "missing": [
+        "delivery/releases/endure20-revision2/aeris-1.15.1-seq9.aeris-software"
+      ],
+      "differentFromHistoricalSHA": []
+    }
+  },
+  "referencesChecked": 2945,
+  "uniqueExistingContentsRead": 2913,
+  "historyRewritten": false,
+  "campaignLaunched": false,
+  "claim": "HISTORICAL_SNAPSHOT_COMPARISON_NOT_24H_ACCEPTANCE_OR_CONTINUOUS_PRESENCE",
+  "mutableProgressNotComparedToOldSnapshot": true
+}

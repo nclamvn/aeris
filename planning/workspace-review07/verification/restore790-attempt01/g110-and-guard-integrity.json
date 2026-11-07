@@ -1,0 +1,30 @@
+{
+  "format": "aeris-restoration07-g110-and-guard-no-mutation",
+  "originalG110PinsMatch": true,
+  "originalM2405AndProducerReplayMatch": true,
+  "latestProvenG110Generation": "bdee3859dfc841aaaa1e5e92e918e06d",
+  "latestProvenDisposition": "OPEN",
+  "recordCount": 0,
+  "sourceClosedContract": {
+    "format": "aeris-source-closed-writer-contract",
+    "version": 4,
+    "sourceFiles": 171,
+    "sites": 273,
+    "owners": 14,
+    "futureBytes": 60686336,
+    "frozenLeafs": 16,
+    "sourcePinsSHA256": "471a8131482ab31e148ceab568a59c986d881a407975d646795e7e0265624320",
+    "metadataBoundaryClosed": true,
+    "allOtherRuntimeGatesStillRequired": true
+  },
+  "artifactMiB": 24,
+  "HostHealthMs": 100,
+  "writerMs": 200,
+  "freshnessMs": 250,
+  "metadataMiB": 100,
+  "diskFloorGiB": 10,
+  "AndroidStarted": false,
+  "APStarted": false,
+  "journalRecoveryExecuted": false,
+  "guardChanged": false
+}
