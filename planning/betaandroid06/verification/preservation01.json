@@ -1,0 +1,18 @@
+{
+  "format": "aeris-recovery06-preservation",
+  "manifestCount": 49,
+  "referenceChecks": 9647,
+  "uniqueContentsRead": 638,
+  "errors": [],
+  "allCheckedReferencesMatch": true,
+  "artifactUnionBytes": 25124864,
+  "artifactCapBytes": 25165824,
+  "G110StatusAndM2405OriginalsReplayed": true,
+  "G110LatestProvenDisposition": "OPEN",
+  "G110JournalBytes": 23,
+  "sourceGuardNoArchiveReset": true,
+  "AndroidStarted": false,
+  "m2505Created": false,
+  "ENDUREWrites": [],
+  "scope": "RETAINED_CANDIDATE_SOURCE_OBJECT_AND_FROZEN_INPUTS_NOT_WHOLE_CHECKOUT"
+}

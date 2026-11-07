@@ -1,0 +1,11 @@
+# Domain admission before Activity and cold journal inspection
+
+07/11/2026 execution continuation. Keep original source/app/candidates and ENDURE immutable; reuse the small runtime staging directory. Reuse exact APK/profile. No archive, reset, clear, reinstall, receiver mutation or authority restore.
+
+Repair the integration contract, not the missing-attribute symptom: existing generic application-domain verifier already supports a PRESENT application without claiming legacy inventory. Bind actual presence, installed path/SHA and run-as private path from captured commands before Activity, and cold-verify that same receipt. Initialize the field and make start/status refuse before dispatch if absent or invalid. Keep legacy domain branches working.
+
+Add one finite read-only forensic role/driver (m2405), full private TAR twice with exact-byte comparison, explicit absence observations, current boot/UID/profile/APK and original command references. Replay Registry17/AJ02 against the original genesis and g110 last-status generation. Report OPEN/closed from actual registry, never infer CLOSE from an empty AJ02. Keep retained bytes/counters and no automatic lifecycle action. If journal is OPEN or outcomes unknown, G1/SITL stay blocked. New G1 only after domain and journal prerequisites actually pass.
+
+Mock/fault injection before actual owner. Keep100ms HostHealth/200ms writer/UI/250ms freshness, artifact23MiB/metadata100MiB, floor10GiB, source full-recording/fsync and every remaining guard. New immutable candidate required for new actor source/slot; no patching retained candidates. If artifact admission fails, finish code/mock and show the exact forecast before any request to alter that cap. One forensic attempt; no automatic retry. One agent design/build/verify, no independent-review claim.
+
+Execution amendment 07/11/2026: user explicitly authorized artifact24MiB only. Original preapproval scope above is retained as history. New held candidate uses24MiB with the same other guards; m1705 retired storage membership is restored to accounting without a launch role. See delivery/COMPLETION-BETA-ANDROID05-COLD.md for the one actual forensic execution and G1 block on original OPEN journal. No lifecycle action was authorized or performed in this amendment.

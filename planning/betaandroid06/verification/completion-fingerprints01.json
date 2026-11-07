@@ -1,0 +1,119 @@
+{
+  "format": "aeris-recovery06-completion-fingerprints",
+  "status": "CODE_MOCK_READY_ANDROID_NOT_RUN_ARTIFACT24_REFUSED",
+  "requirement": "PRESERVE_ORIGINAL_OPEN_UNTIL_ACTUAL_FENCED_RECOVERY_VERIFIED",
+  "sourceClosure": {
+    "format": "aeris-source-closed-writer-contract",
+    "version": 4,
+    "sourceFiles": 171,
+    "sites": 273,
+    "owners": 14,
+    "futureBytes": 60686336,
+    "frozenLeafs": 16,
+    "sourcePinsSHA256": "471a8131482ab31e148ceab568a59c986d881a407975d646795e7e0265624320",
+    "metadataBoundaryClosed": true,
+    "allOtherRuntimeGatesStillRequired": true
+  },
+  "AndroidStarted": false,
+  "newCandidateCreated": false,
+  "m2505Exists": false,
+  "scratchRemaining": [],
+  "pins": {
+    "delivery/COMPLETION-BETA-ANDROID06-RECOVERY.md": {
+      "sha256": "64a98fb35613a07ca9715bb61fa30b0f9d95abb04538672c7300f5e9fafe9215",
+      "bytes": 7021
+    },
+    "evidence/betaandroid06/candidate-preview01.json": {
+      "sha256": "5f609fb015e01013e2f26b866b07c56916d737ad697e259e018c3dfad4db0405",
+      "bytes": 1550
+    },
+    "evidence/betaandroid06/helper-build01.json": {
+      "sha256": "ce9e375234bfefa8b59f40e88471c0cfc795f120150714db144e36485148da25",
+      "bytes": 549
+    },
+    "evidence/betaandroid06/helper-build02.json": {
+      "sha256": "59657ac6d66fa8a48b71af22c783771f8785d2c7e958322aad7ce93808986caf",
+      "bytes": 3321
+    },
+    "evidence/betaandroid06/preservation01.json": {
+      "sha256": "6346bb0184962be8a928894deefe4bc37aeb3b8f789cf7e3b289a8f861cec58c",
+      "bytes": 555
+    },
+    "evidence/betaandroid06/resource-estimate01.json": {
+      "sha256": "7631b1cce1a6a94c414ff239282fcff93df8eb6cfb702a2aea5dfe824d10b4ac",
+      "bytes": 9043
+    },
+    "evidence/betaandroid06/source-gate01.json": {
+      "sha256": "89792ce61970c8dfc14a4b702e7f58dbfe5ebf11a0e9d11661f2d170bbb5f8d4",
+      "bytes": 93894
+    },
+    "evidence/betaandroid06/tests01.json": {
+      "sha256": "35a52162d1d97b20d6b8afe65ba767e12ae288fd5b1415792e0bd035e682e693",
+      "bytes": 1147
+    },
+    "evidence/betaandroid06/tests02.json": {
+      "sha256": "49a8dccee6fad3bb5aa03fbb4d4520ab6c53d9921757ca3d91cc77655b015a8d",
+      "bytes": 1231
+    },
+    "evidence/betaandroid06/tests03.json": {
+      "sha256": "078d82ee501c51395e5cf62b88427e4ccaf98d13b8138f2335a58abf3c719092",
+      "bytes": 1466
+    },
+    "evidence/betaandroid06/tests04.json": {
+      "sha256": "ea38ca7758dea89cd57f2caa9b9f2767404878eb950971a8ed64d04d8e9abe22",
+      "bytes": 1470
+    },
+    "planning/betaandroid06/ADR.md": {
+      "sha256": "accc820f059c573078edd82aefccddb3c3fb937ba7c4b08b3ade356376f593d8",
+      "bytes": 1547
+    },
+    "planning/betaandroid06/AndroidRecovery06.java": {
+      "sha256": "b8467e1f44ef7a1c202dc1cf436a2920fcaa2cfc4ba8715c9c42966a01169b02",
+      "bytes": 10100
+    },
+    "planning/betaandroid06/JvmRecovery06.java": {
+      "sha256": "537ebc2539ccb3213cf85af3194072cc2fb1257197e6bd46695773b16bce8029",
+      "bytes": 6465
+    },
+    "planning/betaandroid06/RecoveryCore06.java": {
+      "sha256": "d5ec7144eedc982daeca265d73776cb00201d2dc09db919bb8525f79c962f665",
+      "bytes": 12057
+    },
+    "planning/betaandroid06/TIP.md": {
+      "sha256": "5ff723f21eeffe0af2cf2d54bcc621dd1b181ea1e559353623261701ab6c2c26",
+      "bytes": 1873
+    },
+    "planning/betaandroid06/build-helper.sh": {
+      "sha256": "595a76f6bd44028d7caab24bed9748c14ed7281bcfcdbd8a5b9bfd7106e48f5c",
+      "bytes": 849
+    },
+    "planning/betaandroid06/driver.py": {
+      "sha256": "b3ec91ae15886a3c5bbc4bf830eb76554d11e829db97b73b9f8bdc8a1cc969e6",
+      "bytes": 9149
+    },
+    "planning/betaandroid06/hold.py": {
+      "sha256": "61e6b72597b1cd41a7e954f860a2e7d5de6f7e18bedc5a8bf16f15adcab9c6f1",
+      "bytes": 3526
+    },
+    "planning/betaandroid06/recovery06.jar": {
+      "sha256": "6dcad27c5e56d8a38dfb2b451984c1a0fb643795536954a4bf3874bcb7aa26eb",
+      "bytes": 14493
+    },
+    "planning/betaandroid06/replay.py": {
+      "sha256": "4525dcb08885cdbea51fef191f6d34caea6d0780e76eec2d80264f127f85c9db",
+      "bytes": 10220
+    },
+    "planning/betaandroid06/run-guest.sh": {
+      "sha256": "f63b953e91a72665e84065073c608135265b8f456df8ec9e17cf0d367ee59ad4",
+      "bytes": 428
+    },
+    "planning/betaandroid06/test_binding.py": {
+      "sha256": "a70305e6c12a05f2eb3f5c0e4f379980a42b0aacc41bfca5bad5e59c603240b1",
+      "bytes": 4122
+    },
+    "planning/betaandroid06/test_recovery.py": {
+      "sha256": "69015bd13d2a31bac3afd07bd38abd8fb627ba4551a1491fa0e9b7d0d89dc54e",
+      "bytes": 11437
+    }
+  }
+}

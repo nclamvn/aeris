@@ -1,0 +1,41 @@
+{
+  "format": "aeris-g110-recovery06-mock-and-regression",
+  "rows": [
+    {
+      "test": "planning/betaandroid06/test_recovery.py",
+      "exit": 0,
+      "stdout": "",
+      "stderr": ".................................\n----------------------------------------------------------------------\nRan 33 tests in 18.726s\n\nOK\n"
+    },
+    {
+      "test": "planning/betaandroid05/test_domain.py",
+      "exit": 0,
+      "stdout": "",
+      "stderr": ".............\n----------------------------------------------------------------------\nRan 13 tests in 0.058s\n\nOK\n"
+    },
+    {
+      "test": "planning/betaandroid05/test_journal.py",
+      "exit": 0,
+      "stdout": "",
+      "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.002s\n\nOK\n"
+    },
+    {
+      "test": "planning/betaandroid05/test_capture.py",
+      "exit": 0,
+      "stdout": "",
+      "stderr": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.008s\n\nOK\n"
+    },
+    {
+      "test": "planning/betaandroid06/test_binding.py",
+      "exit": 0,
+      "stdout": "",
+      "stderr": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.239s\n\nOK\n"
+    }
+  ],
+  "allPassed": true,
+  "AndroidStarted": false,
+  "sourceSyntaxParsed": true,
+  "independentReviewer": false,
+  "testCount": 65,
+  "unchangedRegressionRowsReusedNotDoubleCounted": true
+}
