@@ -1,0 +1,144 @@
+{
+  "format": "aeris-g3-live-independent-namespace-source-review",
+  "version": 1,
+  "status": "PASS_PREPARATION_ONLY_NOT_RUNTIME_QUALIFIED",
+  "checks": [
+    {
+      "name": "new-source-gate-exact-runtime-product-bytes",
+      "pass": true,
+      "detail": {
+        "runtimeFiles": 182,
+        "productPins": 319,
+        "readInputs": 238,
+        "gateSHA256": "e5f88472fd94610abe69a0f63c09a9716c589862ce14a49d879daa1be817a10f"
+      }
+    },
+    {
+      "name": "actual-two-charged-artifacts-and-five-held-native-inputs",
+      "pass": true,
+      "detail": {
+        "outsideArtifactReadOnly": false,
+        "chargedArtifacts": {
+          "planning/betasimrc02/g3live/native/native-g3.jar": {
+            "sha256": "3e2c27a30eff7d8b0dc544cd7f21b922bddeef6c9e3ee94ad7d4f91f026c739b",
+            "bytes": 23336,
+            "CASObjectPath": "evidence/nativejournal17/candidates/objects/3e2c27a30eff7d8b0dc544cd7f21b922bddeef6c9e3ee94ad7d4f91f026c739b",
+            "classification": "NEW_CUMULATIVE_ARTIFACT32M_ALREADY_CHARGED_NOT_READONLY_EXEMPTION"
+          },
+          "planning/betasimrc02/g3live/native/helper-build.json": {
+            "sha256": "9b3b4474cbef3902da41116f565d2bd2f23937ece91fe197b3f5caae4b36bd62",
+            "bytes": 2377,
+            "CASObjectPath": "evidence/nativejournal17/candidates/objects/9b3b4474cbef3902da41116f565d2bd2f23937ece91fe197b3f5caae4b36bd62",
+            "classification": "NEW_CUMULATIVE_ARTIFACT32M_ALREADY_CHARGED_NOT_READONLY_EXEMPTION"
+          }
+        },
+        "allFiveNativeInputsHeld": true
+      }
+    },
+    {
+      "name": "reject-flag-readonly",
+      "pass": true,
+      "detail": {
+        "rejected": "PRODUCT_INPUT_EXACT_TRANSITIVE_GRAPH_OR_ASSET_DRIFT",
+        "actualCASOrSourceMutated": false
+      }
+    },
+    {
+      "name": "reject-omit-all-charge-facts",
+      "pass": true,
+      "detail": {
+        "rejected": "PRODUCT_INPUT_EXACT_TRANSITIVE_GRAPH_OR_ASSET_DRIFT",
+        "actualCASOrSourceMutated": false
+      }
+    },
+    {
+      "name": "reject-charge-size-refund",
+      "pass": true,
+      "detail": {
+        "rejected": "PRODUCT_INPUT_EXACT_TRANSITIVE_GRAPH_OR_ASSET_DRIFT",
+        "actualCASOrSourceMutated": false
+      }
+    },
+    {
+      "name": "reject-exempt-classification",
+      "pass": true,
+      "detail": {
+        "rejected": "PRODUCT_INPUT_EXACT_TRANSITIVE_GRAPH_OR_ASSET_DRIFT",
+        "actualCASOrSourceMutated": false
+      }
+    },
+    {
+      "name": "reject-wrong-CAS-object",
+      "pass": true,
+      "detail": {
+        "rejected": "PRODUCT_INPUT_EXACT_TRANSITIVE_GRAPH_OR_ASSET_DRIFT",
+        "actualCASOrSourceMutated": false
+      }
+    },
+    {
+      "name": "reject-mutable-physical-fact-serialization",
+      "pass": true,
+      "detail": {
+        "rejected": "PRODUCT_INPUT_EXACT_TRANSITIVE_GRAPH_OR_ASSET_DRIFT",
+        "actualCASOrSourceMutated": false
+      }
+    },
+    {
+      "name": "reject-drop-actual-JAR-input",
+      "pass": true,
+      "detail": {
+        "rejected": "PRODUCT_INPUT_NEW_HELPER_BOTH_ARTIFACTS_EXPLICITLY_HELD",
+        "actualCASOrSourceMutated": false
+      }
+    },
+    {
+      "name": "new-profile-spec-config-index-and-argv-consistency",
+      "pass": true,
+      "detail": {
+        "newHome": "/Users/os/Downloads/AI technique/aeris/.local/betaintegrated01/betasim-g3-live",
+        "exists": false,
+        "AVDConfigSHA256": "5853287c042350cc12aa03637948e8982ed13118c50638d89784af1f1221805e",
+        "indexSHA256": "4b5f050fdf5b62b410d0e7d83bd22cf2d388116b51b5b5afd527afb315312308",
+        "argvExact": true
+      }
+    },
+    {
+      "name": "all21-order-and-guards-preserved-no-ledger-or-slot-adoption",
+      "pass": true,
+      "detail": {
+        "roles": 21,
+        "allOldRoleObjectsEqual": true,
+        "guardsEqual": true,
+        "noLedgerOrSlotsCreated": true,
+        "metadataRoot": "evidence/betarc01/release-g3-live"
+      }
+    },
+    {
+      "name": "code-mock-hold-remains-effective",
+      "pass": true,
+      "detail": {
+        "oldCodeMockHoldStillRefused": true,
+        "noCandidateLoadOrExecution": true
+      }
+    },
+    {
+      "name": "old210-still-exact-byte-preserved",
+      "pass": true,
+      "detail": {
+        "files": 210,
+        "drift": []
+      }
+    }
+  ],
+  "sourceGateRef": {
+    "path": "evidence/betasim-g3-live/source-gate02.json",
+    "sha256": "e5f88472fd94610abe69a0f63c09a9716c589862ce14a49d879daa1be817a10f"
+  },
+  "negativeCasesUseMemoryOnly": true,
+  "compilerRun": false,
+  "AndroidStarted": false,
+  "SITLStarted": false,
+  "AVDCreated": false,
+  "candidateCreated": false,
+  "flightAcceptance": false
+}

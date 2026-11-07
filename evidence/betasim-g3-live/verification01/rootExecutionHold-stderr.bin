@@ -1,0 +1,11 @@
+test_code_mock_package_cannot_execute (planning.betasimrc02.g3live.test_root.RootDispatch.test_code_mock_package_cannot_execute) ... ok
+test_duplicate_identity_refuses (planning.betasimrc02.g3live.test_root.RootDispatch.test_duplicate_identity_refuses) ... ok
+test_fault_dispatch_retains_source_role_run_profile_and_authorization (planning.betasimrc02.g3live.test_root.RootDispatch.test_fault_dispatch_retains_source_role_run_profile_and_authorization) ... ok
+test_observer_has_its_own_driver_no_caller_run_or_duration (planning.betasimrc02.g3live.test_root.RootDispatch.test_observer_has_its_own_driver_no_caller_run_or_duration) ... ok
+test_readonly_inspection_never_dispatches_or_authorizes (planning.betasimrc02.g3live.test_root.RootDispatch.test_readonly_inspection_never_dispatches_or_authorizes) ... ok
+test_refused_admission_and_role_override_do_not_dispatch (planning.betasimrc02.g3live.test_root.RootDispatch.test_refused_admission_and_role_override_do_not_dispatch) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.291s
+
+OK

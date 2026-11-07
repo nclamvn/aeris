@@ -1,0 +1,19 @@
+test_all_current_faults_derive_from_same_held_manifest (planning.betasimrc02.test_fault_roles.FaultRoleAdmission.test_all_current_faults_derive_from_same_held_manifest) ... ok
+test_all_four_planned_archive_boundaries_have_maintenance_scope (planning.betasimrc02.test_fault_roles.FaultRoleAdmission.test_all_four_planned_archive_boundaries_have_maintenance_scope) ... ok
+test_link_cut_preserves_request_before_effect_and_once_latch (planning.betasimrc02.test_fault_roles.FaultRoleAdmission.test_link_cut_preserves_request_before_effect_and_once_latch) ... ok
+test_maintenance_cannot_create_journal_generation (planning.betasimrc02.test_fault_roles.FaultRoleAdmission.test_maintenance_cannot_create_journal_generation) ... ok
+test_native_restart_only_stops_exact_selected_android_package (planning.betasimrc02.test_fault_roles.FaultRoleAdmission.test_native_restart_only_stops_exact_selected_android_package) ... ok
+test_nominal_and_fault_roles_are_not_maintenance (planning.betasimrc02.test_fault_roles.FaultRoleAdmission.test_nominal_and_fault_roles_are_not_maintenance) ... ok
+test_nominal_and_native_role_cannot_inject_fault (planning.betasimrc02.test_fault_roles.FaultRoleAdmission.test_nominal_and_native_role_cannot_inject_fault) ... ok
+test_nonairborne_cannot_inject (planning.betasimrc02.test_fault_roles.FaultRoleAdmission.test_nonairborne_cannot_inject) ... ok
+test_old_fault_slot_cannot_be_reused_for_new_campaign (planning.betasimrc02.test_fault_roles.FaultRoleAdmission.test_old_fault_slot_cannot_be_reused_for_new_campaign) ... ok
+test_original_effect_write_error_never_claims_dispatched (planning.betasimrc02.test_fault_roles.FaultRoleAdmission.test_original_effect_write_error_never_claims_dispatched) ... ok
+test_qualification_roles_keep_their_cold_scope (planning.betasimrc02.test_fault_roles.FaultRoleAdmission.test_qualification_roles_keep_their_cold_scope) ... ok
+test_reboot_is_new_context_request_not_flight_command (planning.betasimrc02.test_fault_roles.FaultRoleAdmission.test_reboot_is_new_context_request_not_flight_command) ... ok
+test_role_name_does_not_grant_archive_without_driver_and_kind (planning.betasimrc02.test_fault_roles.FaultRoleAdmission.test_role_name_does_not_grant_archive_without_driver_and_kind) ... ok
+test_run_or_kind_mismatch_refuses_before_effect (planning.betasimrc02.test_fault_roles.FaultRoleAdmission.test_run_or_kind_mismatch_refuses_before_effect) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.008s
+
+OK

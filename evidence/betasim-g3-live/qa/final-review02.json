@@ -1,0 +1,220 @@
+{
+  "format": "aeris-g3-live-independent-preparation-final-review",
+  "version": 1,
+  "status": "PASS_HELPER_BUILT_AND_PREPARED_NOT_ANDROID_QUALIFIED",
+  "latestUserScope": "ONLY_HELPER_AND_PREPARATION_NO_RUNTIME_EVEN_IF_ADMISSION_IMPROVES",
+  "sourceGateRef": {
+    "path": "evidence/betasim-g3-live/source-gate03.json",
+    "bytes": 60459,
+    "sha256": "913cbfddd47fed4f5df9bf998ba131e56f5e70a7557ffb59de4796a6a1e209ec"
+  },
+  "writerContractSHA256": "0a5f6d5de5496f9ad5452ff5c093610c02bf4efb0933151d863fba9da1455a46",
+  "independentChecks": {
+    "helperActualByteChecks": 6,
+    "namespaceActualAndMemoryAttackChecks": 13,
+    "helperReport": {
+      "path": "evidence/betasim-g3-live/qa/helper-verification02.json",
+      "bytes": 3864,
+      "sha256": "eeb895195746091608e4d4077f7907158b61b15373006bdb6e15291b93e616cd"
+    },
+    "namespaceReport": {
+      "path": "evidence/betasim-g3-live/qa/namespace-verification02.json",
+      "bytes": 4636,
+      "sha256": "6fc303ab567a71cab270f0dd282319cbcc54a81c422fed5c1e25c0ffc30d8c05"
+    },
+    "profilePreparationChecks": 5,
+    "profileReport": {
+      "path": "evidence/betasim-g3-live/qa/profile-preparation-check01.json",
+      "bytes": 1388,
+      "sha256": "529a21af263cea61392c03819f831d9056db4a589f959288b9ccb506dc85fe6a"
+    }
+  },
+  "reviewedFileFingerprints": [
+    {
+      "path": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/g3_native.py",
+      "bytes": 42120,
+      "sha256": "ea77dab005109d004f2ea0217aa5604f801d6aa49404c3f8ff51f0bfad9d1d42"
+    },
+    {
+      "path": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/g3_device.py",
+      "bytes": 13063,
+      "sha256": "5becc1de6f75d29bdb182a1c7ab7d538efdab4b00264e1126607c50e899af67d"
+    },
+    {
+      "path": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/product_inputs.py",
+      "bytes": 6361,
+      "sha256": "7180eef67551f66427d438cda88818bf5fd047ff04d9bdc29244e3df9d3d091b"
+    },
+    {
+      "path": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/integrated_release.py",
+      "bytes": 7993,
+      "sha256": "6124849a7d844839de9183a643f3a7ead64f413a7a89bdf25b10def7adb3f719"
+    },
+    {
+      "path": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/release_plan_h13.py",
+      "bytes": 7057,
+      "sha256": "0b3d7af7d563e6b4431e3067fd6792809b693b3c02202ff3ba3378f1b9e83ae7"
+    },
+    {
+      "path": "planning/betasimrc02/g3live/native/AndroidG3Native.java",
+      "bytes": 21366,
+      "sha256": "1c9f0c8569893bb2f5b2e1eb4f9b22b0f402c7da2d1004e3037285a1a4102ecb"
+    },
+    {
+      "path": "planning/betasimrc02/g3live/native/identity.sh",
+      "bytes": 178,
+      "sha256": "9c4ceeac907c816f0079c8d2392c5e957244efd030dabacd8d994ed06d31e64f"
+    },
+    {
+      "path": "planning/betasimrc02/g3live/native/run.sh",
+      "bytes": 209,
+      "sha256": "c9e297934adeab77512447aa0b2fa4072e9198405f2537940e56da82d920514f"
+    },
+    {
+      "path": "planning/betasimrc02/g3live/native/build_helper.py",
+      "bytes": 6523,
+      "sha256": "a2b90d214ff9873ee6b4386a1a6cda609bbed2f02f421d2338167c325d84e172"
+    },
+    {
+      "path": "planning/betasimrc02/g3live/prepare.py",
+      "bytes": 8402,
+      "sha256": "bc520a3f11767c8e89d7278cd9e73d57f8147152de7a1a16058a109482349743"
+    },
+    {
+      "path": "planning/betasimrc02/g3live/fresh/avd_gate.py",
+      "bytes": 7484,
+      "sha256": "84f70ad3bf93c9c139959c03152533a0276ab978c2e48bc161d5f13e1844a018"
+    },
+    {
+      "path": "planning/betasimrc02/g3live/fresh-emulator-spec.json",
+      "bytes": 2284,
+      "sha256": "68de1a72354eb736de0b754d640e9fda4614219cc6a6f35ca3f0c1fda0af0119"
+    },
+    {
+      "path": "planning/betasimrc02/g3live/profile.py",
+      "bytes": 2046,
+      "sha256": "2287d2965f981554482401f3effe5085fa6844a676da53078d811cb6a74cc381"
+    }
+  ],
+  "completeOuterBuildTrace": [
+    {
+      "path": "evidence/betasim-g3-live/helper-build01-entry.json",
+      "bytes": 2567,
+      "sha256": "f0d916063249901b7966d2c2266ad880bd38e62d1df4a8efca5c8ec7344a751a"
+    },
+    {
+      "path": "evidence/betasim-g3-live/helper-build01-result.json",
+      "bytes": 4673,
+      "sha256": "b3a44fa660ffbb79912c54189d97ce5694d9ed7f97fe0ccf6f800b38e9864d03"
+    },
+    {
+      "path": "evidence/betasim-g3-live/helper-build01-tool01.json",
+      "bytes": 1294,
+      "sha256": "d7faa314a6e302b0f15d721f8c287ed8ae7b6d006f5c35403c5254a8d5f30ddd"
+    },
+    {
+      "path": "evidence/betasim-g3-live/helper-build01-tool02.json",
+      "bytes": 1254,
+      "sha256": "df52bcd47a64268d6d662465c69bff7ddd788a3603883dc9be1ae21a89987c98"
+    },
+    {
+      "path": "evidence/betasim-g3-live/helper-build01-tool01.stdout.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/betasim-g3-live/helper-build01-tool01.stderr.bin",
+      "bytes": 319,
+      "sha256": "74b1307e67a7a658d4b2321c8ba479cba35fd6a6da419d6bf8532e86fa3f76de"
+    },
+    {
+      "path": "evidence/betasim-g3-live/helper-build01-tool02.stdout.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/betasim-g3-live/helper-build01-tool02.stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/betasim-g3-live/helper-build01.stdout.bin",
+      "bytes": 553,
+      "sha256": "f8be4ee58911895f3ee5143c037e0aa3e35f0d36114179d6b323be52679fa4b5"
+    },
+    {
+      "path": "evidence/betasim-g3-live/helper-build01.stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/betasim-g3-live/run-helper-build01.py",
+      "bytes": 7481,
+      "sha256": "c2e83e057a9cd041d972a23cff9c61cfb3d1fb5eafef5601e2541fbf2bbf76a6"
+    }
+  ],
+  "provenance": {
+    "helperBinary": "ACTUAL_JAVAC_D8_OUTPUT_TWO_SUCCESSFUL_COMMANDS_NO_RECOMPILE_BY_QA",
+    "DEX": "STRUCTURE_AND_INTERNAL_CHECKSUMS_VERIFIED_039_NOT_ANDROID_EXECUTION",
+    "innerReceiptToolBinding": "androidJar,d8script,javac_SHA256",
+    "outerTraceAdditionalToolBinding": "java_binary_and_d8RuntimeJar_SHA256_independently_rehashed_and_bound_by_this_QA_manifest",
+    "toolchainCompleteness": "Five_observed_tool_files_NOT_full_OS_or_JDK_dependency_attestation",
+    "mockSuite": "Builder reports260fullnewnamespace tests before profileaddition; impacted16(profile5/CAS5/root6) rerun afterprofileaddition. Not represented as independently authored276checks.",
+    "predecessorProofs": "Synthetic predecessor/mockSDK inventory in code tests are NOT live G0G1G2acceptance"
+  },
+  "actualArtifactPins": [
+    {
+      "path": "planning/betasimrc02/g3live/native/native-g3.jar",
+      "bytes": 23336,
+      "sha256": "3e2c27a30eff7d8b0dc544cd7f21b922bddeef6c9e3ee94ad7d4f91f026c739b"
+    },
+    {
+      "path": "planning/betasimrc02/g3live/native/helper-build.json",
+      "bytes": 2377,
+      "sha256": "9b3b4474cbef3902da41116f565d2bd2f23937ece91fe197b3f5caae4b36bd62"
+    }
+  ],
+  "charge": {
+    "artifactPool": "evidence/nativejournal17/candidates",
+    "beforeBytes": 25923584,
+    "afterBytes": 25952256,
+    "actualNewAllocatedBytes": 28672,
+    "capBytes": 33554432,
+    "outsideArtifactReadOnly": false,
+    "newChargedArtifactsCount": 2,
+    "oldPoolsCounted": true
+  },
+  "frozenOldG3": {
+    "files": 210,
+    "SHA256Drift": [],
+    "checkedInBothIndependentReports": true
+  },
+  "profilePreparation": "Newspec/config/index/argv hashes agree; explicit future profile.py targets newhome/spec with relative newnamespace imports and no autoentry; all3 admissiondenials occur before mkdir; profilehome,AVD,ledger,21rolepaths absent;21stepobjects andguards unchanged.",
+  "remainingP1InReviewedPreparation": [],
+  "unrunRequiredGates": [
+    "actualAndroidhelperload/APIcompatibility/kernelUIDPID/lockcontender/fencing/recoverycommitdurability",
+    "freshprofilegenesis andsamecandidate twoSDKcoldboots/native/corpusacceptances",
+    "actualAPreboot/newCRCbootobservation andAndroidSITLshort/integrated10min"
+  ],
+  "runtimeAdmission": false,
+  "runtimePermission": false,
+  "APKBuilt": false,
+  "AVDCreated": false,
+  "AndroidStarted": false,
+  "SITLStarted": false,
+  "candidateCreated": false,
+  "candidateSelected": false,
+  "newSoftwareSignatureCreated": false,
+  "oldCandidateOrENDUREMutatedByQA": false,
+  "flightAcceptance": false,
+  "QAEnvironmentErratum": "helper-verification01.json missing AERIS_REPOSITORY_ROOT in verifier only; fixed verifier02PASS; no artifact/tool/source rebuild",
+  "qaScratchDirectoriesRemaining": [],
+  "supersedes": "evidence/betasim-g3-live/qa/final-review01.json",
+  "sourceGraph": {
+    "runtimeFiles": 182,
+    "productPins": 320,
+    "readInputs": 239,
+    "explicitProfileCreatorHeld": true,
+    "allFiveHelperInputsHeld": true
+  }
+}

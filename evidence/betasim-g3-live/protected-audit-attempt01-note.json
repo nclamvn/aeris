@@ -1,0 +1,10 @@
+{
+  "status": "UNKNOWN_NO_COMPLETE_RESULT",
+  "PID": 55029,
+  "rawPath": "protected-before01.raw.json",
+  "observedRawBytes": 0,
+  "PIDNoLongerPresent": true,
+  "cause": "UNKNOWN",
+  "replacementReadOnlyAudit": "protected-before02.raw.json",
+  "noSourceOrCandidateWrites": true
+}

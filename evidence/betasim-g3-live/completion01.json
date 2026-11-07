@@ -1,0 +1,88 @@
+{
+  "format": "aeris-g3live-helper-preparation-completion",
+  "atUTC": "2026-11-07T15:47:49.785605+00:00",
+  "status": "READY_PREPARATION_ONLY_NOT_ANDROID_QUALIFIED",
+  "latestUserScope": "ONLY_HELPER_AND_PREPARATION_NO_RUNTIME",
+  "jarPath": "planning/betasimrc02/g3live/native/native-g3.jar",
+  "jarSHA256": "3e2c27a30eff7d8b0dc544cd7f21b922bddeef6c9e3ee94ad7d4f91f026c739b",
+  "jarBytes": 23336,
+  "helperBuildReceipt": "planning/betasimrc02/g3live/native/helper-build.json",
+  "compilerAttempts": 1,
+  "javacExit": 0,
+  "D8Exit": 0,
+  "actualAndroidExecution": "NOT_CHECKED",
+  "actualOPENRecovery": "NOT_CHECKED",
+  "actualAPRebootObservation": "NOT_CHECKED",
+  "actualAndroidSITL": "NOT_CHECKED",
+  "runtimeDeferredByUser": true,
+  "previousWholeAdmissionRefusedDisk": true,
+  "newCandidateCreated": false,
+  "newAVDCreated": false,
+  "newAPKCreated": false,
+  "productionSigned": false,
+  "guardsChanged": false,
+  "wholeFrameworkTestCountBeforeProfileAddition": 260,
+  "targetedProfileCASRootRerunCount": 16,
+  "newProfileTestsWithinTargeted": 5,
+  "testCountsMustNotBeAddedAs276": true,
+  "runtimeSourceFiles": 182,
+  "productPins": 320,
+  "newPreparationFingerprintFiles": 218,
+  "oldG3FrozenFiles": 210,
+  "oldG3Drift": [],
+  "protectedPaths": 68626,
+  "protectedMissing": [],
+  "protectedUnexpectedDrift": [],
+  "artifactAllocatedBytes": 25952256,
+  "artifactCapBytes": 33554432,
+  "temporaryDirectoriesRemaining": [],
+  "compilerScratchRemoved": true,
+  "dependencyDownloadsOrInstalls": false,
+  "extraProjectOrTmpCopies": false,
+  "limits": [
+    "DEX structure and compiler success do not prove Android33 syscall/lock/runtime behavior.",
+    "No actual producer-loss OPEN, AP restart, flight, SDK exit or timing qualification took place.",
+    "Inner helper receipt holds android.jar/d8 script/javac; outer trace separately holds Java and d8.jar and raw compiler outputs.",
+    "One javac warning about system modules path retained; D8 had no stderr.",
+    "One helper build only; repeated-build bit identity was not measured.",
+    "Old protected README/ROADMAP differences were preexisting and not rewritten."
+  ],
+  "evidence": {
+    "build": {
+      "path": "evidence/betasim-g3-live/helper-build01-result.json",
+      "SHA256": "b3a44fa660ffbb79912c54189d97ce5694d9ed7f97fe0ccf6f800b38e9864d03"
+    },
+    "entryTools": {
+      "path": "evidence/betasim-g3-live/helper-build01-entry.json",
+      "SHA256": "f0d916063249901b7966d2c2266ad880bd38e62d1df4a8efca5c8ec7344a751a"
+    },
+    "sourceGate": {
+      "path": "evidence/betasim-g3-live/source-gate03.json",
+      "SHA256": "913cbfddd47fed4f5df9bf998ba131e56f5e70a7557ffb59de4796a6a1e209ec"
+    },
+    "readback": {
+      "path": "evidence/betasim-g3-live/final-readback01.json",
+      "SHA256": "4e46f31b2b4a80e4a397439c5abee7de3234487ce4db1682a92adaa89a7aee1d"
+    },
+    "verification": {
+      "path": "evidence/betasim-g3-live/verification01/report.json",
+      "SHA256": "b62888ea1a0bc7e5da21772ab18a0068afa394c9172d1c07d86acbf5e8d6f8ee"
+    },
+    "profileVerification": {
+      "path": "evidence/betasim-g3-live/profile-preparation-verification01.json",
+      "SHA256": "e23a0b2303ac72205d2db645857f5fb4375d2b5c84ce738b86409ee304f7c28b"
+    },
+    "QA": {
+      "path": "evidence/betasim-g3-live/qa/final-review02.json",
+      "SHA256": "c0d30baac3169c4462d086c4890e578712a7b6d25071cd74455aca81ce917666"
+    },
+    "protection": {
+      "path": "evidence/betasim-g3-live/protected-before02.raw.json",
+      "SHA256": "01dc07e35433051393abc02db6e0928a0b546d834a3a4869a30d29d7ad21aedd"
+    },
+    "admission": {
+      "path": "evidence/betasim-g3-live/final-admission01.json",
+      "SHA256": "dccb699ab476363344a2bb0579762eec692a810a742a98e3f4d1d4b61081d654"
+    }
+  }
+}

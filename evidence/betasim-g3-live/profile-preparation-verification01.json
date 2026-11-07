@@ -1,0 +1,22 @@
+{
+  "format": "aeris-g3live-profile-preparation-verification",
+  "version": 1,
+  "atUTC": "2026-11-07T15:45:09.740621+00:00",
+  "status": "PASS",
+  "tests": 16,
+  "modules": [
+    "planning.betasimrc02.g3live.test_profile_prepare",
+    "planning.betasimrc02.g3live.test_charged_artifacts",
+    "planning.betasimrc02.g3live.test_root"
+  ],
+  "exit": 0,
+  "sourceGate": "evidence/betasim-g3-live/source-gate03.json",
+  "logSHA256": "4ee6b6f578da1d3fd576fb9512d7f55f922623952618a04b3d6f5f4f2660924e",
+  "creatorSourceSHA256": "2287d2965f981554482401f3effe5085fa6844a676da53078d811cb6a74cc381",
+  "actualProfileCreated": false,
+  "AVDCreated": false,
+  "AndroidStarted": false,
+  "SITLStarted": false,
+  "newNamespaceUncreated": true,
+  "gatesOrCapsRelaxed": false
+}

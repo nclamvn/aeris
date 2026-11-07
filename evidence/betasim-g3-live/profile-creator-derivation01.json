@@ -1,0 +1,28 @@
+{
+  "format": "aeris-g3live-profile-creator-derivation",
+  "version": 1,
+  "atUTC": "2026-11-07T15:43:20.385053+00:00",
+  "classification": "ADDITIONAL_PREPARATION_SOURCE_OUTSIDE_FROZEN_210",
+  "originalPath": "planning/betasimrc02/profile.py",
+  "originalSHA256": "38f8af25b20e1fe55a68a8baabb0b4f5a62c56127fdd31c5d5aaeecc4bfcc89e",
+  "derivedPath": "planning/betasimrc02/g3live/profile.py",
+  "derivedSHA256": "2287d2965f981554482401f3effe5085fa6844a676da53078d811cb6a74cc381",
+  "namespaceSubstitutions": [
+    {
+      "from": "planning/betasimrc02/fresh-emulator-spec.json",
+      "to": "planning/betasimrc02/g3live/fresh-emulator-spec.json"
+    },
+    {
+      "from": ".local/betaintegrated01/betasimrc02",
+      "to": ".local/betaintegrated01/betasim-g3-live"
+    }
+  ],
+  "relativeImportsNowResolveUnder": "planning.betasimrc02.g3live",
+  "admissionPowerDiskNoLinksNoOverwriteGuardsChanged": false,
+  "automaticCLIExecutionAdded": false,
+  "profileProvisionInvoked": false,
+  "profileCreated": false,
+  "AndroidStarted": false,
+  "SITLStarted": false,
+  "oldSourceWritten": false
+}

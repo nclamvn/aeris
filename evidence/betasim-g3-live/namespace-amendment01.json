@@ -1,0 +1,23 @@
+{
+  "format": "aeris-g3live-namespace-amendment",
+  "changes": [
+    {
+      "path": "planning/betasimrc02/g3live/test_lifecycle.py",
+      "oldSHA256": "a455686d1a2292adb1e8a9863f8696930541fc8635895c5816effbeff2469377",
+      "newSHA256": "d16e68ddedd1eaaea6f8c4d7a5635e47b2a8edee7ab96a8e46e8db88c6e9f2d1",
+      "operation": "complete_python_module_namespace_boundary",
+      "count": 1
+    }
+  ],
+  "additionalOperations": [
+    "new_prepare_excludes_inactive_frozen_G3_read_inputs",
+    "new_prepare_omits_new_runtime_staging_duplicate_pins",
+    "new_profile_index_SHA_recomputed_from_new_expected_index_without_creating_profile",
+    "new_protect_reads_old_preservation_baseline_only",
+    "oldTIP_and_HANDOFF_retained_as_BASE_G3_documents",
+    "newTIP_HANDOFF_clarify_helper_only_no_actors_scope"
+  ],
+  "oldSourceWritten": false,
+  "AVDCreated": false,
+  "AndroidStarted": false
+}

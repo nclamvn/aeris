@@ -1,0 +1,38 @@
+{
+  "argv": [
+    "/opt/homebrew/Cellar/openjdk/26.0.2.1/libexec/openjdk.jdk/Contents/Home/bin/javac",
+    "-encoding",
+    "UTF-8",
+    "-source",
+    "11",
+    "-target",
+    "11",
+    "-classpath",
+    "/opt/homebrew/share/android-commandlinetools/platforms/android-37.0/android.jar",
+    "-d",
+    "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3live/native/codex-tmp-g3-native-build-20261107-bizagmq3/classes",
+    "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3live/native/AndroidG3Native.java"
+  ],
+  "cwd": "/Users/os/Downloads/AI technique/aeris",
+  "exit": 0,
+  "failure": null,
+  "finishedHostNs": 335734029610458,
+  "format": "aeris-g3-live-original-compiler-command",
+  "observedStderrBytes": 319,
+  "observedStdoutBytes": 0,
+  "ordinal": 1,
+  "retainedCompleteOriginal": true,
+  "startedHostNs": 335732350372208,
+  "stderrRef": {
+    "bytes": 319,
+    "path": "evidence/betasim-g3-live/helper-build01-tool01.stderr.bin",
+    "sha256": "74b1307e67a7a658d4b2321c8ba479cba35fd6a6da419d6bf8532e86fa3f76de"
+  },
+  "stdoutRef": {
+    "bytes": 0,
+    "path": "evidence/betasim-g3-live/helper-build01-tool01.stdout.bin",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "timeoutSecondsUnchanged": 60,
+  "version": 1
+}

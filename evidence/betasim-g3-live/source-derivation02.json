@@ -1,0 +1,1710 @@
+{
+  "format": "aeris-g3live-completed-source-derivation",
+  "version": 2,
+  "atUTC": "2026-11-07T15:40:43.056375+00:00",
+  "status": "DERIVED_AND_SOURCE_SEALED_NOT_RUNTIME_QUALIFIED",
+  "priorDerivation": "evidence/betasim-g3-live/source-derivation01.json",
+  "namespaceAmendment": "evidence/betasim-g3-live/namespace-amendment01.json",
+  "frozenOriginalFiles": 210,
+  "original210Unchanged": true,
+  "mappedFiles": [
+    {
+      "originalPath": "planning/betasimrc02/g3/HANDOFF.md",
+      "originalSHA256": "871f4e0ef7c2b2e54eafe5f801c2c319a00886a788786096fe82d01a879ffb4d",
+      "derivedPath": "planning/betasimrc02/g3live/BASE-G3-HANDOFF.md",
+      "derivedSHA256": "871f4e0ef7c2b2e54eafe5f801c2c319a00886a788786096fe82d01a879ffb4d",
+      "derivedBytes": 4723,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/TIP-ADR.md",
+      "originalSHA256": "e78c90a60ff1884bb070202f3454a57d7d4ad7c29e051e3d92d1594ee5e106f6",
+      "derivedPath": "planning/betasimrc02/g3live/BASE-G3-TIP.md",
+      "derivedSHA256": "e78c90a60ff1884bb070202f3454a57d7d4ad7c29e051e3d92d1594ee5e106f6",
+      "derivedBytes": 4787,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/admission.py",
+      "originalSHA256": "f05a772525d5c4c1d9530808646a497939459eab8e00bcd7f17ad95287856506",
+      "derivedPath": "planning/betasimrc02/g3live/admission.py",
+      "derivedSHA256": "b77961cc7b0ad81975dc20e459121877e6fae3333352df9b36b23e3d045427fb",
+      "derivedBytes": 3801,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/fixtures.py",
+      "originalSHA256": "e4be1df2fe30292f1b40870065d18dbd16c227268823cd32a67597873d1b009d",
+      "derivedPath": "planning/betasimrc02/g3live/fixtures.py",
+      "derivedSHA256": "eb9132ee871ef2a2958a97306c10bbf601ecd472734b8dd8f4eea83ddcdaad6f",
+      "derivedBytes": 7244,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/fresh/admission.py",
+      "originalSHA256": "f6181cf6faf41fcfc2b0ad1ce8087c265efe3c2621cd48849120fba78c34b97b",
+      "derivedPath": "planning/betasimrc02/g3live/fresh/admission.py",
+      "derivedSHA256": "f6181cf6faf41fcfc2b0ad1ce8087c265efe3c2621cd48849120fba78c34b97b",
+      "derivedBytes": 2073,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/fresh/avd_gate.py",
+      "originalSHA256": "93269298e4686d79dc891f4dbcbd875fe06d47e4d574d6c29ee74e6a8fd34f5c",
+      "derivedPath": "planning/betasimrc02/g3live/fresh/avd_gate.py",
+      "derivedSHA256": "84f70ad3bf93c9c139959c03152533a0276ab978c2e48bc161d5f13e1844a018",
+      "derivedBytes": 7484,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/fresh/guarded_transport.py",
+      "originalSHA256": "5479ebcbbee44d316974dae5b46657d7b5610fd46437a13524cee3ede915ca69",
+      "derivedPath": "planning/betasimrc02/g3live/fresh/guarded_transport.py",
+      "derivedSHA256": "0ea918d76772a6a79591169e1edb82c86e49a20d32df7d58adc730ab30b3b7f5",
+      "derivedBytes": 17351,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/fresh-emulator-spec.json",
+      "originalSHA256": "11f6c7d9cdd223c8c1d5c62efb0eae836f6bfcde853e39acfa5760cda2cdcac5",
+      "derivedPath": "planning/betasimrc02/g3live/fresh-emulator-spec.json",
+      "derivedSHA256": "68de1a72354eb736de0b754d640e9fda4614219cc6a6f35ca3f0c1fda0af0119",
+      "derivedBytes": 2284,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/native/AndroidG3Native.java",
+      "originalSHA256": "1c9f0c8569893bb2f5b2e1eb4f9b22b0f402c7da2d1004e3037285a1a4102ecb",
+      "derivedPath": "planning/betasimrc02/g3live/native/AndroidG3Native.java",
+      "derivedSHA256": "1c9f0c8569893bb2f5b2e1eb4f9b22b0f402c7da2d1004e3037285a1a4102ecb",
+      "derivedBytes": 21366,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/native/build_helper.py",
+      "originalSHA256": "a6e137d342b994778732335920e64d3d0b8d897f7cce1504809572f2be3fdc28",
+      "derivedPath": "planning/betasimrc02/g3live/native/build_helper.py",
+      "derivedSHA256": "a2b90d214ff9873ee6b4386a1a6cda609bbed2f02f421d2338167c325d84e172",
+      "derivedBytes": 6523,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/native/fixtures.py",
+      "originalSHA256": "c58dc609a661f025df1847f00aea29758b26107f4a4a25aaa07fb93ddb23b104",
+      "derivedPath": "planning/betasimrc02/g3live/native/fixtures.py",
+      "derivedSHA256": "b915d98bffccdc836844a14acbda446908e59d8dbd3ab503bbbe50ae28e28993",
+      "derivedBytes": 18816,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/native/identity.sh",
+      "originalSHA256": "9c4ceeac907c816f0079c8d2392c5e957244efd030dabacd8d994ed06d31e64f",
+      "derivedPath": "planning/betasimrc02/g3live/native/identity.sh",
+      "derivedSHA256": "9c4ceeac907c816f0079c8d2392c5e957244efd030dabacd8d994ed06d31e64f",
+      "derivedBytes": 178,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/native/run.sh",
+      "originalSHA256": "c9e297934adeab77512447aa0b2fa4072e9198405f2537940e56da82d920514f",
+      "derivedPath": "planning/betasimrc02/g3live/native/run.sh",
+      "derivedSHA256": "c9e297934adeab77512447aa0b2fa4072e9198405f2537940e56da82d920514f",
+      "derivedBytes": 209,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/native/test_native.py",
+      "originalSHA256": "2d06019395b3569936fd8cfdc9966def97d5934910eff4e777bd642f82e2130e",
+      "derivedPath": "planning/betasimrc02/g3live/native/test_native.py",
+      "derivedSHA256": "b58b449f875ee238003d5d6fe54b562979a9513637ddec63fc592c9880c34f52",
+      "derivedBytes": 15406,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/owner.py",
+      "originalSHA256": "d1631b7d22a5ba0bd7563cdc2168ed632f4e3a192fdfb38ade85fbb4f5c8a723",
+      "derivedPath": "planning/betasimrc02/g3live/owner.py",
+      "derivedSHA256": "d1631b7d22a5ba0bd7563cdc2168ed632f4e3a192fdfb38ade85fbb4f5c8a723",
+      "derivedBytes": 11582,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/prepare.py",
+      "originalSHA256": "40e168e8efcc1d918075050820177b5d551380fa949b7086d24e89b6b9a17fc1",
+      "derivedPath": "planning/betasimrc02/g3live/prepare.py",
+      "derivedSHA256": "bc520a3f11767c8e89d7278cd9e73d57f8147152de7a1a16058a109482349743",
+      "derivedBytes": 8402,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/protect.py",
+      "originalSHA256": "30b3e3a12ac42469198caeec2c3f9b2550172488358ddee7771680de2177ea63",
+      "derivedPath": "planning/betasimrc02/g3live/protect.py",
+      "derivedSHA256": "63693a089221c3374a17301f9cb130a8243a1537f40b1cb53dbd362b2c66823e",
+      "derivedBytes": 2186,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/reboot_owner.py",
+      "originalSHA256": "e1bc9a9fa4c5141bc9367d17515b261009d0e4b550b405836537a7ed75b7a99c",
+      "derivedPath": "planning/betasimrc02/g3live/reboot_owner.py",
+      "derivedSHA256": "e1bc9a9fa4c5141bc9367d17515b261009d0e4b550b405836537a7ed75b7a99c",
+      "derivedBytes": 3037,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/root.py",
+      "originalSHA256": "4401da96f153132bacf2a3d7731f13422b14fec504645cd4186c2985c75a33f7",
+      "derivedPath": "planning/betasimrc02/g3live/root.py",
+      "derivedSHA256": "2908df2e7057a671076a937bb7e7d059563e0c36bf7457bf0cf855f699f5584d",
+      "derivedBytes": 3955,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/__init__.py",
+      "originalSHA256": "ff1b0c8ef1fe0b59b326ce21194b3b3bc1384e8ae2af79c037f2c9a3f34f486f",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/__init__.py",
+      "derivedSHA256": "ff1b0c8ef1fe0b59b326ce21194b3b3bc1384e8ae2af79c037f2c9a3f34f486f",
+      "derivedBytes": 44,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/acceptance_profile.py",
+      "originalSHA256": "c36e648fb712d9a8659b88082beb08d2d2cf361b280b4997b8185de8472e1852",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/acceptance_profile.py",
+      "derivedSHA256": "c36e648fb712d9a8659b88082beb08d2d2cf361b280b4997b8185de8472e1852",
+      "derivedBytes": 650,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/acceptance_rc01.py",
+      "originalSHA256": "d125645824556da0ca9c42fb060d273af4e1369864e0fbb636cc716980a320a6",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/acceptance_rc01.py",
+      "derivedSHA256": "d125645824556da0ca9c42fb060d273af4e1369864e0fbb636cc716980a320a6",
+      "derivedBytes": 5856,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/ack_observer.py",
+      "originalSHA256": "2e2f886e227c2bfe8d6091dd68cc29f6d5850dac260a0b3751b62cf7b5e1badf",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/ack_observer.py",
+      "derivedSHA256": "2e2f886e227c2bfe8d6091dd68cc29f6d5850dac260a0b3751b62cf7b5e1badf",
+      "derivedBytes": 10465,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/admission.py",
+      "originalSHA256": "90c1e356f9863fe5ab6c2a84557818edbc1746dd8c54f757f51260d72999587b",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/admission.py",
+      "derivedSHA256": "90c1e356f9863fe5ab6c2a84557818edbc1746dd8c54f757f51260d72999587b",
+      "derivedBytes": 7725,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/adoption17.py",
+      "originalSHA256": "c25525414b216f1b632570003e6c6cebc09992b9acbae336072b5099489643fe",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/adoption17.py",
+      "derivedSHA256": "c25525414b216f1b632570003e6c6cebc09992b9acbae336072b5099489643fe",
+      "derivedBytes": 13791,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/android.py",
+      "originalSHA256": "2fa5459562ac3b6613c355544b2a9e6392867fbe9b80c785d95a4de8f3a48197",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/android.py",
+      "derivedSHA256": "2fa5459562ac3b6613c355544b2a9e6392867fbe9b80c785d95a4de8f3a48197",
+      "derivedBytes": 71360,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/ap_supervisor.py",
+      "originalSHA256": "abbd306f1da3978de50f4a1a53e3e2f7e5ae39bbe5c66dfe16fd56568c7c19b8",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/ap_supervisor.py",
+      "derivedSHA256": "abbd306f1da3978de50f4a1a53e3e2f7e5ae39bbe5c66dfe16fd56568c7c19b8",
+      "derivedBytes": 13355,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/application09.py",
+      "originalSHA256": "f11001333447ca017e0ded12de8357cfd8f02894e0e7468014dd1e17cb10edd2",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/application09.py",
+      "derivedSHA256": "f11001333447ca017e0ded12de8357cfd8f02894e0e7468014dd1e17cb10edd2",
+      "derivedBytes": 4276,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/adoption17-originals.json",
+      "originalSHA256": "681f842227fcf192ecf52592745b427038d0140400dd3c4585d5b14bee5a9e46",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/adoption17-originals.json",
+      "derivedSHA256": "681f842227fcf192ecf52592745b427038d0140400dd3c4585d5b14bee5a9e46",
+      "derivedBytes": 2349,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/continuation-m801-originals.json",
+      "originalSHA256": "5185dc1b5571255bd91286428b1b2222e03f611792c5570bb6700fedc41279c8",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/continuation-m801-originals.json",
+      "derivedSHA256": "5185dc1b5571255bd91286428b1b2222e03f611792c5570bb6700fedc41279c8",
+      "derivedBytes": 25136,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/current-state08-originals.json",
+      "originalSHA256": "b8b3913a129c3f0b6c8f57fdb8cfd254a7464a3bf5ae7569788ccd27338f30e2",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/current-state08-originals.json",
+      "derivedSHA256": "b8b3913a129c3f0b6c8f57fdb8cfd254a7464a3bf5ae7569788ccd27338f30e2",
+      "derivedBytes": 39383,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/current-state10-originals.json",
+      "originalSHA256": "20bc65cf74bbb75462e8432665e5b24e981d0f949376834f57f71d59b0bb8606",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/current-state10-originals.json",
+      "derivedSHA256": "20bc65cf74bbb75462e8432665e5b24e981d0f949376834f57f71d59b0bb8606",
+      "derivedBytes": 26614,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/domain-forensic-anchor.json",
+      "originalSHA256": "bd84153a6532633d78d784a28c53b97c1785074c4d7490c22f01aeeb6670aa63",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/domain-forensic-anchor.json",
+      "derivedSHA256": "bd84153a6532633d78d784a28c53b97c1785074c4d7490c22f01aeeb6670aa63",
+      "derivedBytes": 1214,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/fresh-g1-anchor.json",
+      "originalSHA256": "c373f2dc11a2203b3f869c75b0ccee712b27e4506bb5adc03b9f8cd9cc5f7953",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/fresh-g1-anchor.json",
+      "derivedSHA256": "c373f2dc11a2203b3f869c75b0ccee712b27e4506bb5adc03b9f8cd9cc5f7953",
+      "derivedBytes": 1816,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/fresh-native-source.json",
+      "originalSHA256": "2929ea25f36c5f6a2ff7efbc36faf96f0f48c44555c16cd597c52785d85f5170",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/fresh-native-source.json",
+      "derivedSHA256": "2929ea25f36c5f6a2ff7efbc36faf96f0f48c44555c16cd597c52785d85f5170",
+      "derivedBytes": 2815,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/health-h12-prior-originals.json",
+      "originalSHA256": "b0cf2c54f0c635df452345a7fcc1bdb720ca79847d6c61385ac9d6bb06391c9e",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/health-h12-prior-originals.json",
+      "derivedSHA256": "b0cf2c54f0c635df452345a7fcc1bdb720ca79847d6c61385ac9d6bb06391c9e",
+      "derivedBytes": 3225,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/history-storage.json",
+      "originalSHA256": "db264c1d1e96c201a6aa300eff8c4acaf5ca787c5424716690910c8a22e80e55",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/history-storage.json",
+      "derivedSHA256": "db264c1d1e96c201a6aa300eff8c4acaf5ca787c5424716690910c8a22e80e55",
+      "derivedBytes": 5267,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/input-roles10.json",
+      "originalSHA256": "cc74f801af19143cfe050fd47fd6d4c9c6ed5713bf818dbbc9a0f61352336f70",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/input-roles10.json",
+      "derivedSHA256": "cc74f801af19143cfe050fd47fd6d4c9c6ed5713bf818dbbc9a0f61352336f70",
+      "derivedBytes": 24854,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/integrated-release.json",
+      "originalSHA256": "144ec1acd279594697fb85ca9244a74705d5304a9ee7a6369a4e72cf3a27abf1",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/integrated-release.json",
+      "derivedSHA256": "f7d6e3837c4b54223530db4a0fec362d36f3c56233c676ff7410ff0b9a1521ee",
+      "derivedBytes": 3783,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/media-engineering-selection.json",
+      "originalSHA256": "24e28b95ab34ac4f016357ead5a799bf9e541bcac5b0f651a5f0e244ac176a35",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/media-engineering-selection.json",
+      "derivedSHA256": "24e28b95ab34ac4f016357ead5a799bf9e541bcac5b0f651a5f0e244ac176a35",
+      "derivedBytes": 206,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/native-tar-profile-h7.json",
+      "originalSHA256": "c7fb95a524935f8f5349b3b2a018ce3d9945f7cb8dd41dc58254e228e96fdfae",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/native-tar-profile-h7.json",
+      "derivedSHA256": "c7fb95a524935f8f5349b3b2a018ce3d9945f7cb8dd41dc58254e228e96fdfae",
+      "derivedBytes": 807,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/observer-intervals.txt",
+      "originalSHA256": "6efcaa33c70bfa1f8d5b5a1cd7a8f715346577fe3d12ed6e013a3bc8e3efcefb",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/observer-intervals.txt",
+      "derivedSHA256": "6efcaa33c70bfa1f8d5b5a1cd7a8f715346577fe3d12ed6e013a3bc8e3efcefb",
+      "derivedBytes": 23,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/pipeline-writer-pins.json",
+      "originalSHA256": "8aad232a52978dd3f5e37b32acad57be86bf18272c83bcb13d4092fa2cbf28f8",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/pipeline-writer-pins.json",
+      "derivedSHA256": "8c937165af89d74e0cd2860e43684a01c5f96659cd5be55cda01f7e46a310c5d",
+      "derivedBytes": 140330,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/product-input-closure.json",
+      "originalSHA256": "e9c25fb3de4414e0673b3313871b92833e9571674d0d6c6f1d36db4f65b65e96",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/product-input-closure.json",
+      "derivedSHA256": "76881db61ec2a88f9292a51aa6a61888d2d2d72993256fa187831caa7cc9c1db",
+      "derivedBytes": 56333,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/readonly-probe-intervals-rc01.txt",
+      "originalSHA256": "61167d5426afc7da3542e68ab7bfdf35de1f6342f80372b57b7cadc5d6fa4e8e",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/readonly-probe-intervals-rc01.txt",
+      "derivedSHA256": "61167d5426afc7da3542e68ab7bfdf35de1f6342f80372b57b7cadc5d6fa4e8e",
+      "derivedBytes": 37,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/reconcile-g103-originals.json",
+      "originalSHA256": "db6b264ce3f23095b76ffd28dc48ee6bfd7aa01e3ab319e714cc229e65964210",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/reconcile-g103-originals.json",
+      "derivedSHA256": "db6b264ce3f23095b76ffd28dc48ee6bfd7aa01e3ab319e714cc229e65964210",
+      "derivedBytes": 1497,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/recovery06-anchor.json",
+      "originalSHA256": "0521ab56a8206036286a980e1354e955ffe3d37f5274dd294aa4e6040980905e",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/recovery06-anchor.json",
+      "derivedSHA256": "0521ab56a8206036286a980e1354e955ffe3d37f5274dd294aa4e6040980905e",
+      "derivedBytes": 1468,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/release-plan-h13.json",
+      "originalSHA256": "94a162548a506c8b82f5cd4f309731856eacd721cf5ba56601b07bd24a7834a2",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/release-plan-h13.json",
+      "derivedSHA256": "19a6039e5d5a6882b3545297b48172f8b533de4be4cae9ee93a0b1f344b27009",
+      "derivedBytes": 5763,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/release-prior-h13.json",
+      "originalSHA256": "b21dda2a17511335eed7e7f7321f7ff923d4192125d2476f136f5233bd1d770c",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/release-prior-h13.json",
+      "derivedSHA256": "b21dda2a17511335eed7e7f7321f7ff923d4192125d2476f136f5233bd1d770c",
+      "derivedBytes": 2929,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/resource-policy.json",
+      "originalSHA256": "d07c1600a16c4b188c247e354a6eef75f345f8f89753bf0c2cd0ea77fb1d87d1",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/resource-policy.json",
+      "derivedSHA256": "d07c1600a16c4b188c247e354a6eef75f345f8f89753bf0c2cd0ea77fb1d87d1",
+      "derivedBytes": 7104,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/workbench-profiles/nominal/control.parm",
+      "originalSHA256": "4ea8a33ad4ccf95fbe3f4125bd6ef22c7d663111f2102a1076b2b90887ce47c0",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/workbench-profiles/nominal/control.parm",
+      "derivedSHA256": "4ea8a33ad4ccf95fbe3f4125bd6ef22c7d663111f2102a1076b2b90887ce47c0",
+      "derivedBytes": 1132,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/workbench-profiles/nominal/typed-profile.json",
+      "originalSHA256": "b512d14f741505fa0f203fb5d8bc98c9ed4d36b7616f208e4525605d13d610f3",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/workbench-profiles/nominal/typed-profile.json",
+      "derivedSHA256": "b512d14f741505fa0f203fb5d8bc98c9ed4d36b7616f208e4525605d13d610f3",
+      "derivedBytes": 7427,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/assets/workbench-provider.json",
+      "originalSHA256": "e998ae15a6150d19fdda4f43d0c566c06270db2715a81ab134c675bf3da69947",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/assets/workbench-provider.json",
+      "derivedSHA256": "e998ae15a6150d19fdda4f43d0c566c06270db2715a81ab134c675bf3da69947",
+      "derivedBytes": 7011,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/__init__.py",
+      "originalSHA256": "6aa1d88aef931de22cc15cebb0d88cc7422fc573f8ee4d1fde1a9edc71db8d8a",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/__init__.py",
+      "derivedSHA256": "6aa1d88aef931de22cc15cebb0d88cc7422fc573f8ee4d1fde1a9edc71db8d8a",
+      "derivedBytes": 87,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/cancellation.py",
+      "originalSHA256": "632b465c7fc04e5b1e3e9f9cadbcc22b5c50a24b84c83936e00690047c1d64e2",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/cancellation.py",
+      "derivedSHA256": "632b465c7fc04e5b1e3e9f9cadbcc22b5c50a24b84c83936e00690047c1d64e2",
+      "derivedBytes": 30732,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/checkpoint.py",
+      "originalSHA256": "e614f398177be098bf110352fe75348da36efc92cf5ed4e70d0b3049d894fe10",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/checkpoint.py",
+      "derivedSHA256": "e614f398177be098bf110352fe75348da36efc92cf5ed4e70d0b3049d894fe10",
+      "derivedBytes": 9876,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/clock_receiver.py",
+      "originalSHA256": "ed72d0f0f0f1b641060f2626e4d7fbc9ecaf669037b504b63f1bb8a78f2acb42",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/clock_receiver.py",
+      "derivedSHA256": "ed72d0f0f0f1b641060f2626e4d7fbc9ecaf669037b504b63f1bb8a78f2acb42",
+      "derivedBytes": 6880,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/compact.py",
+      "originalSHA256": "44857a188808207568855c7af8decc01bf9505fc46fa2ebd6a99fef187fe1c6e",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/compact.py",
+      "derivedSHA256": "44857a188808207568855c7af8decc01bf9505fc46fa2ebd6a99fef187fe1c6e",
+      "derivedBytes": 4290,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/confirmation.py",
+      "originalSHA256": "33fa46ad4c9a9e9bbf461386467054c235e5b0d430db6aa1e9174e2e990efe68",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/confirmation.py",
+      "derivedSHA256": "33fa46ad4c9a9e9bbf461386467054c235e5b0d430db6aa1e9174e2e990efe68",
+      "derivedBytes": 9789,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/control.py",
+      "originalSHA256": "3b59d7b6286ad232e44241ae76702781f94f1e1303ffddb9db13f43ca9f8da1e",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/control.py",
+      "derivedSHA256": "3b59d7b6286ad232e44241ae76702781f94f1e1303ffddb9db13f43ca9f8da1e",
+      "derivedBytes": 16933,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/geocollect.py",
+      "originalSHA256": "0848482d495e5f92534b4445d6b50cead2e1ef3ec7550843ef17906e925520ac",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/geocollect.py",
+      "derivedSHA256": "0848482d495e5f92534b4445d6b50cead2e1ef3ec7550843ef17906e925520ac",
+      "derivedBytes": 2827,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/geography.py",
+      "originalSHA256": "aaece1777d8da478be87a879a557e966c65d7b7fbb3b7df103f5a2029c9534ef",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/geography.py",
+      "derivedSHA256": "aaece1777d8da478be87a879a557e966c65d7b7fbb3b7df103f5a2029c9534ef",
+      "derivedBytes": 11015,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/lifecycle.py",
+      "originalSHA256": "32de9069329283ebfd4f936d87819516879b7944b5bf916e3d08b050e3da2459",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/lifecycle.py",
+      "derivedSHA256": "32de9069329283ebfd4f936d87819516879b7944b5bf916e3d08b050e3da2459",
+      "derivedBytes": 5724,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/native_authority.py",
+      "originalSHA256": "0c58d5a25687b3b83701460078d6c2d80836abb037f79fea8560e834f14fde3f",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/native_authority.py",
+      "derivedSHA256": "0c58d5a25687b3b83701460078d6c2d80836abb037f79fea8560e834f14fde3f",
+      "derivedBytes": 14751,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/native_chain.py",
+      "originalSHA256": "f3bc1edb98939c73035666b9506340a1e71ac1dedd73152c77471eea8a98a194",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/native_chain.py",
+      "derivedSHA256": "f3bc1edb98939c73035666b9506340a1e71ac1dedd73152c77471eea8a98a194",
+      "derivedBytes": 9046,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/native_chain_json.py",
+      "originalSHA256": "c2baaaa7e51d986fd66d65a1e1bdbd356b573cbdccbab3dec9e0f34b515b5a3d",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/native_chain_json.py",
+      "derivedSHA256": "c2baaaa7e51d986fd66d65a1e1bdbd356b573cbdccbab3dec9e0f34b515b5a3d",
+      "derivedBytes": 372,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/native_release.py",
+      "originalSHA256": "cc96bc78ca595ef787ef9d399241def2d0e213609d85c1f1a47a612131759d27",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/native_release.py",
+      "derivedSHA256": "cc96bc78ca595ef787ef9d399241def2d0e213609d85c1f1a47a612131759d27",
+      "derivedBytes": 4405,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/native_stream.py",
+      "originalSHA256": "75ecdaa163f9df48d78e9f05bbd53f20df1d767662fd8c616f70557cb0dd6bf9",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/native_stream.py",
+      "derivedSHA256": "75ecdaa163f9df48d78e9f05bbd53f20df1d767662fd8c616f70557cb0dd6bf9",
+      "derivedBytes": 8674,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/native_wire.py",
+      "originalSHA256": "2771282eb1a6c8b1417e6d3977c3639024002b9b7c59f249a29f7100a78cc7a7",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/native_wire.py",
+      "derivedSHA256": "2771282eb1a6c8b1417e6d3977c3639024002b9b7c59f249a29f7100a78cc7a7",
+      "derivedBytes": 2683,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/oracles.py",
+      "originalSHA256": "591485a678b79544c468c8e7240a0de2a123fb9e80199bc5f7d4b4143d907589",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/oracles.py",
+      "derivedSHA256": "591485a678b79544c468c8e7240a0de2a123fb9e80199bc5f7d4b4143d907589",
+      "derivedBytes": 5441,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/receiver.py",
+      "originalSHA256": "516b8485081ce796f761f69beea36ac1ee9ea78a2ecacbe6fcfbb019ebae3ca3",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/receiver.py",
+      "derivedSHA256": "516b8485081ce796f761f69beea36ac1ee9ea78a2ecacbe6fcfbb019ebae3ca3",
+      "derivedBytes": 15811,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/rx_group.py",
+      "originalSHA256": "8727df1a6746d3f5a7847da4a2a17576de8a32dcb1d8c67f1a0940dd1f95a990",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/rx_group.py",
+      "derivedSHA256": "8727df1a6746d3f5a7847da4a2a17576de8a32dcb1d8c67f1a0940dd1f95a990",
+      "derivedBytes": 4224,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/transactions.py",
+      "originalSHA256": "511078532bd533519eb178691d79b2acee60f02e6579e7d30d0fc4c3682a00cf",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/transactions.py",
+      "derivedSHA256": "511078532bd533519eb178691d79b2acee60f02e6579e7d30d0fc4c3682a00cf",
+      "derivedBytes": 15872,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/transport.py",
+      "originalSHA256": "b3a391cd167eccd98871dc528b151101ba0ebeb630f136723748568995c67c04",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/transport.py",
+      "derivedSHA256": "b3a391cd167eccd98871dc528b151101ba0ebeb630f136723748568995c67c04",
+      "derivedBytes": 9440,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/verify_capture.py",
+      "originalSHA256": "f410dc55b3bda9e775c8a3c267f4e451fb627be118741109315453a8b7463922",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/verify_capture.py",
+      "derivedSHA256": "f410dc55b3bda9e775c8a3c267f4e451fb627be118741109315453a8b7463922",
+      "derivedBytes": 8968,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/audit/window.py",
+      "originalSHA256": "eeca2616dd27a31f1d779b0ff62a0f2395ac7c147c6655d8be9456ac2e1458ce",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/window.py",
+      "derivedSHA256": "eeca2616dd27a31f1d779b0ff62a0f2395ac7c147c6655d8be9456ac2e1458ce",
+      "derivedBytes": 1705,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/backend.py",
+      "originalSHA256": "60edf1d78b76bab0a5860bd243ab68dbab04be253eadb65d83b2ad40bed44755",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/backend.py",
+      "derivedSHA256": "60edf1d78b76bab0a5860bd243ab68dbab04be253eadb65d83b2ad40bed44755",
+      "derivedBytes": 12205,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/broker_reader.py",
+      "originalSHA256": "c16352dab66b33138fa434fc57d4e199a4c711f075dd83fa6cb3955dc3482ec6",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/broker_reader.py",
+      "derivedSHA256": "c16352dab66b33138fa434fc57d4e199a4c711f075dd83fa6cb3955dc3482ec6",
+      "derivedBytes": 14531,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/budget_fileio.py",
+      "originalSHA256": "3b354bd6a2090d02130c2d9ce7c15a99bac5f7ce122276f0e32369a12dd845d5",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/budget_fileio.py",
+      "derivedSHA256": "3b354bd6a2090d02130c2d9ce7c15a99bac5f7ce122276f0e32369a12dd845d5",
+      "derivedBytes": 1558,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/campaign.py",
+      "originalSHA256": "0f5ff26c590a0fc6414482c4c6134a9166b4b17665bd81952ae41b29ff1fed33",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/campaign.py",
+      "derivedSHA256": "0f5ff26c590a0fc6414482c4c6134a9166b4b17665bd81952ae41b29ff1fed33",
+      "derivedBytes": 3968,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/candidate.py",
+      "originalSHA256": "97880444896c742de53190ee48f16f21842b93ae5bee16f91759dfff1d8d4604",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/candidate.py",
+      "derivedSHA256": "97880444896c742de53190ee48f16f21842b93ae5bee16f91759dfff1d8d4604",
+      "derivedBytes": 52062,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/check_metrics.py",
+      "originalSHA256": "868166275a471a7f75223b415ce4447acf62f2fcae9c553272fd9dd361fbf455",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/check_metrics.py",
+      "derivedSHA256": "868166275a471a7f75223b415ce4447acf62f2fcae9c553272fd9dd361fbf455",
+      "derivedBytes": 2114,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/cleanup.py",
+      "originalSHA256": "fad8867b1d8c9612ffd3152abf1a0e9af69dfc37181f7f9ac94eca114447805c",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/cleanup.py",
+      "derivedSHA256": "fad8867b1d8c9612ffd3152abf1a0e9af69dfc37181f7f9ac94eca114447805c",
+      "derivedBytes": 644,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/command_results_h10.py",
+      "originalSHA256": "795c725a525393aa4c767a77d14e3779b7c74a5240bf18739f25c37092d3a3c3",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/command_results_h10.py",
+      "derivedSHA256": "795c725a525393aa4c767a77d14e3779b7c74a5240bf18739f25c37092d3a3c3",
+      "derivedBytes": 6073,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/commands.py",
+      "originalSHA256": "ef59f0a1906910e180ebb24e08eb625da92194b4198b8cb2e22a93ef12fc812a",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/commands.py",
+      "derivedSHA256": "ef59f0a1906910e180ebb24e08eb625da92194b4198b8cb2e22a93ef12fc812a",
+      "derivedBytes": 3155,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/current_state08.py",
+      "originalSHA256": "d9994f5264f11b38c5415eeb251952b0c80ce961e9bfad8085e5755abde7d1cf",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/current_state08.py",
+      "derivedSHA256": "d9994f5264f11b38c5415eeb251952b0c80ce961e9bfad8085e5755abde7d1cf",
+      "derivedBytes": 12398,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/current_state10.py",
+      "originalSHA256": "53cffe8fea5e0d7ef9ec0d25468efd619ed4dee57b3b01a541014c983dc9130d",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/current_state10.py",
+      "derivedSHA256": "53cffe8fea5e0d7ef9ec0d25468efd619ed4dee57b3b01a541014c983dc9130d",
+      "derivedBytes": 11306,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/darwin_disk11.py",
+      "originalSHA256": "1783091c27e11ef0610e8b013366c979cfdf49c699ebbaffef197f2da13d537d",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/darwin_disk11.py",
+      "derivedSHA256": "1783091c27e11ef0610e8b013366c979cfdf49c699ebbaffef197f2da13d537d",
+      "derivedBytes": 19031,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/dependencies.py",
+      "originalSHA256": "e47b41de6edd6b2ffa073c353f49306062dbefe920a5603d0c4d12dcbe772249",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/dependencies.py",
+      "derivedSHA256": "e47b41de6edd6b2ffa073c353f49306062dbefe920a5603d0c4d12dcbe772249",
+      "derivedBytes": 1512,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/diagnostic_job.py",
+      "originalSHA256": "a5b0ca68ea1acf15620eb60d2aa75a635591e84f5e3a395857b82ab99c0e42fb",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/diagnostic_job.py",
+      "derivedSHA256": "a5b0ca68ea1acf15620eb60d2aa75a635591e84f5e3a395857b82ab99c0e42fb",
+      "derivedBytes": 2526,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/disposal.py",
+      "originalSHA256": "22e1c9a91804e0c5bc6d69aacfee38d7b87612064d51b7b720cf064222008e90",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/disposal.py",
+      "derivedSHA256": "22e1c9a91804e0c5bc6d69aacfee38d7b87612064d51b7b720cf064222008e90",
+      "derivedBytes": 4100,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/domain_contract.py",
+      "originalSHA256": "1a21a45d71ae039460882fea106be622806e028ec01acc0908e6f8378c2cb079",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/domain_contract.py",
+      "derivedSHA256": "1a21a45d71ae039460882fea106be622806e028ec01acc0908e6f8378c2cb079",
+      "derivedBytes": 3447,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/domain_forensic.py",
+      "originalSHA256": "91555b773fc3acceb16cd2cb6242301d3d65c3ae60bb523eccc7ed4626e2f484",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/domain_forensic.py",
+      "derivedSHA256": "91555b773fc3acceb16cd2cb6242301d3d65c3ae60bb523eccc7ed4626e2f484",
+      "derivedBytes": 5912,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/emulator.py",
+      "originalSHA256": "07c7c9518061a34fc7caf556236b65e68044def8cd23564cc498b249f2a2f8c7",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/emulator.py",
+      "derivedSHA256": "07c7c9518061a34fc7caf556236b65e68044def8cd23564cc498b249f2a2f8c7",
+      "derivedBytes": 21417,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/entry.py",
+      "originalSHA256": "bcf7d4f59a285ade1cb040d41ebf2818a1525ceefbf88aaf46bf7a5582855590",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/entry.py",
+      "derivedSHA256": "bcf7d4f59a285ade1cb040d41ebf2818a1525ceefbf88aaf46bf7a5582855590",
+      "derivedBytes": 1503,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/factory.py",
+      "originalSHA256": "ef9fd2e284da5ca2d124f9c8c206bf1dd2c211a5040e57c0d47ce64daa26bc1b",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/factory.py",
+      "derivedSHA256": "ef9fd2e284da5ca2d124f9c8c206bf1dd2c211a5040e57c0d47ce64daa26bc1b",
+      "derivedBytes": 10203,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/fault_rc01.py",
+      "originalSHA256": "993e909b7c7866fd8ab7f05ffed4348c03b594f6170458ad12ae1e99d482f56e",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/fault_rc01.py",
+      "derivedSHA256": "993e909b7c7866fd8ab7f05ffed4348c03b594f6170458ad12ae1e99d482f56e",
+      "derivedBytes": 3671,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/flight_interval.py",
+      "originalSHA256": "95fe100e4795eed437a3bd9b426f15ecf719445b3e70580ed51ffafb0eda8958",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/flight_interval.py",
+      "derivedSHA256": "95fe100e4795eed437a3bd9b426f15ecf719445b3e70580ed51ffafb0eda8958",
+      "derivedBytes": 5591,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/forensic_h10.py",
+      "originalSHA256": "fae2e9f7fa96527f18b8b929fa91274693a0c561c61db11d1124955a3fdd93df",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/forensic_h10.py",
+      "derivedSHA256": "fae2e9f7fa96527f18b8b929fa91274693a0c561c61db11d1124955a3fdd93df",
+      "derivedBytes": 4297,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/forensic_h11.py",
+      "originalSHA256": "4348ab58d58d0f4fc6bb997075163ac3599ac17d5eaee4b2e918519e4525c16e",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/forensic_h11.py",
+      "derivedSHA256": "4348ab58d58d0f4fc6bb997075163ac3599ac17d5eaee4b2e918519e4525c16e",
+      "derivedBytes": 4297,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/forensic_h13.py",
+      "originalSHA256": "d26eca83764a39534e83ec81faa71d2fab32378efb6b0897c1d4d2cd2735ee3c",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/forensic_h13.py",
+      "derivedSHA256": "d26eca83764a39534e83ec81faa71d2fab32378efb6b0897c1d4d2cd2735ee3c",
+      "derivedBytes": 4871,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/foundation/__init__.py",
+      "originalSHA256": "97127a3154bb2390757d8a1da743fde5324087db5a3a8b935bd550e3ac909328",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/foundation/__init__.py",
+      "derivedSHA256": "97127a3154bb2390757d8a1da743fde5324087db5a3a8b935bd550e3ac909328",
+      "derivedBytes": 78,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/foundation/ap_stage09.py",
+      "originalSHA256": "076f06fd593cf600c3709852e4b64fc9a056f50b07885ac5473b13b82aa6bd95",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/foundation/ap_stage09.py",
+      "derivedSHA256": "076f06fd593cf600c3709852e4b64fc9a056f50b07885ac5473b13b82aa6bd95",
+      "derivedBytes": 18815,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/foundation/clock_pipeline09.py",
+      "originalSHA256": "68cf34144caedb8f81a0ed6e399a2bd9be30e88df2c647eff4df096313ad6fb3",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/foundation/clock_pipeline09.py",
+      "derivedSHA256": "68cf34144caedb8f81a0ed6e399a2bd9be30e88df2c647eff4df096313ad6fb3",
+      "derivedBytes": 5872,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/foundation/clock_socket.py",
+      "originalSHA256": "d134a6638ad41713adcb11c15e4e6cb7219471be0bae8c46c1ed27e239176a21",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/foundation/clock_socket.py",
+      "derivedSHA256": "d134a6638ad41713adcb11c15e4e6cb7219471be0bae8c46c1ed27e239176a21",
+      "derivedBytes": 3901,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/foundation/delivery.py",
+      "originalSHA256": "071fd11a084f6f3d25e629d9fb3d093a9d9f0f52af95171b2101f6a9dc5fa57c",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/foundation/delivery.py",
+      "derivedSHA256": "071fd11a084f6f3d25e629d9fb3d093a9d9f0f52af95171b2101f6a9dc5fa57c",
+      "derivedBytes": 2215,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/foundation/diagnostics.py",
+      "originalSHA256": "c1c7b7cf66ca0fefb0f7e2e59e1b9fbae57f4e3579a61bc4676b7cdfb42bc742",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/foundation/diagnostics.py",
+      "derivedSHA256": "c1c7b7cf66ca0fefb0f7e2e59e1b9fbae57f4e3579a61bc4676b7cdfb42bc742",
+      "derivedBytes": 2708,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/foundation/fdm09.py",
+      "originalSHA256": "e3db3fa32c577bd1d31fc44310fc686b778226129bfbb404805d54717e51c000",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/foundation/fdm09.py",
+      "derivedSHA256": "e3db3fa32c577bd1d31fc44310fc686b778226129bfbb404805d54717e51c000",
+      "derivedBytes": 16922,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/foundation/frame_adapter.py",
+      "originalSHA256": "5eec99e9a3329fc4478da3b4edef13c58859f5bcfa2d9eab51c9d202afd37874",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/foundation/frame_adapter.py",
+      "derivedSHA256": "5eec99e9a3329fc4478da3b4edef13c58859f5bcfa2d9eab51c9d202afd37874",
+      "derivedBytes": 12815,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/foundation/frame_core.py",
+      "originalSHA256": "ad780a13b7a477b22b44d373772c28904a94257e26d6ce90aa2eecce2e9999cb",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/foundation/frame_core.py",
+      "derivedSHA256": "ad780a13b7a477b22b44d373772c28904a94257e26d6ce90aa2eecce2e9999cb",
+      "derivedBytes": 2708,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/foundation/journal.py",
+      "originalSHA256": "2e71a3750b0944e191ef2a6808311462cde830642a93a0d56c906115d39e1ebe",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/foundation/journal.py",
+      "derivedSHA256": "2e71a3750b0944e191ef2a6808311462cde830642a93a0d56c906115d39e1ebe",
+      "derivedBytes": 3371,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/foundation/journal_base/__init__.py",
+      "originalSHA256": "050fa7c57dc495bae021d949cfe316a4ab4f5a0d34f1cbbfa6124afeb2319dd5",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/foundation/journal_base/__init__.py",
+      "derivedSHA256": "050fa7c57dc495bae021d949cfe316a4ab4f5a0d34f1cbbfa6124afeb2319dd5",
+      "derivedBytes": 119,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/foundation/journal_base/receiver.py",
+      "originalSHA256": "38fcc3549c29c1633cf782fcb2eae9abe4383980f85747b2225faa0f715ad4b6",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/foundation/journal_base/receiver.py",
+      "derivedSHA256": "38fcc3549c29c1633cf782fcb2eae9abe4383980f85747b2225faa0f715ad4b6",
+      "derivedBytes": 13030,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/foundation/journal_base/writer.py",
+      "originalSHA256": "4174d88dc5251226b349c309abba6368fc20570c2a02b7b1d8b421057e6e4d2e",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/foundation/journal_base/writer.py",
+      "derivedSHA256": "4174d88dc5251226b349c309abba6368fc20570c2a02b7b1d8b421057e6e4d2e",
+      "derivedBytes": 14830,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/foundation/owner.py",
+      "originalSHA256": "7cb74a710665ef1abe5560aa81195b8a1ac3bcaac20500f1bab624cd1d71d5aa",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/foundation/owner.py",
+      "derivedSHA256": "7cb74a710665ef1abe5560aa81195b8a1ac3bcaac20500f1bab624cd1d71d5aa",
+      "derivedBytes": 11373,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/foundation/owner_base.py",
+      "originalSHA256": "8acabaee1e48688029dface7012b7283336457e1534c1f96b30e001cd064eb19",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/foundation/owner_base.py",
+      "derivedSHA256": "8acabaee1e48688029dface7012b7283336457e1534c1f96b30e001cd064eb19",
+      "derivedBytes": 9604,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/foundation/profile.py",
+      "originalSHA256": "d20c8694f2eff8bb8d038135c2a836cc43ad0d4ff519e87cd0b706e2222c938a",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/foundation/profile.py",
+      "derivedSHA256": "d20c8694f2eff8bb8d038135c2a836cc43ad0d4ff519e87cd0b706e2222c938a",
+      "derivedBytes": 2902,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/foundation/transport.py",
+      "originalSHA256": "f0c70689e6886817afba859fb457cf0f39cd77cfbe8133571066278448992bdf",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/foundation/transport.py",
+      "derivedSHA256": "f0c70689e6886817afba859fb457cf0f39cd77cfbe8133571066278448992bdf",
+      "derivedBytes": 23810,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/fresh_contract.py",
+      "originalSHA256": "c205f9fe9b19371b640e5625fae60643cd8b8c5c9d2952f7f7f196a73e2bb029",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/fresh_contract.py",
+      "derivedSHA256": "c205f9fe9b19371b640e5625fae60643cd8b8c5c9d2952f7f7f196a73e2bb029",
+      "derivedBytes": 2681,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/fresh_qualification.py",
+      "originalSHA256": "ac50870fc025ea0ffbb2523fed0e74eb7b079331be5b5d7e0db56addf1ca4e12",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/fresh_qualification.py",
+      "derivedSHA256": "ac50870fc025ea0ffbb2523fed0e74eb7b079331be5b5d7e0db56addf1ca4e12",
+      "derivedBytes": 10000,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/fresh_storage.py",
+      "originalSHA256": "dc4e6bbdbba1f92855ed1008bf47b23ba88ea183a3f0a2fea5bb8a0bc54190e5",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/fresh_storage.py",
+      "derivedSHA256": "dc4e6bbdbba1f92855ed1008bf47b23ba88ea183a3f0a2fea5bb8a0bc54190e5",
+      "derivedBytes": 5314,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_clock.py",
+      "originalSHA256": "5de1e3536bf77018e6f8af75fe3fa925b26c23235f49426c3a2a9bb16b772b54",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/g3_clock.py",
+      "derivedSHA256": "5de1e3536bf77018e6f8af75fe3fa925b26c23235f49426c3a2a9bb16b772b54",
+      "derivedBytes": 6103,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_device.py",
+      "originalSHA256": "1107915af65af988a7a656206aff56b2a1a196db43cbb2d8449e8a5f646cb6cd",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/g3_device.py",
+      "derivedSHA256": "5becc1de6f75d29bdb182a1c7ab7d538efdab4b00264e1126607c50e899af67d",
+      "derivedBytes": 13063,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_lifecycle.py",
+      "originalSHA256": "bfd71d847d96f4d46ec7252befad212260c1a432d0a0b6cc1db3e9b64361ff6c",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/g3_lifecycle.py",
+      "derivedSHA256": "bfd71d847d96f4d46ec7252befad212260c1a432d0a0b6cc1db3e9b64361ff6c",
+      "derivedBytes": 29897,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_native.py",
+      "originalSHA256": "4e00b4d0a5d3b933c2ceab0aad8b018eddd8c505d9bfcd1fc5702d0d21a45e9b",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/g3_native.py",
+      "derivedSHA256": "ea77dab005109d004f2ea0217aa5604f801d6aa49404c3f8ff51f0bfad9d1d42",
+      "derivedBytes": 42120,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_native_capture.py",
+      "originalSHA256": "f91746bf4cc0707c57a2e7229dcc421c6569326f78b03574e197f04afab7777e",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/g3_native_capture.py",
+      "derivedSHA256": "f91746bf4cc0707c57a2e7229dcc421c6569326f78b03574e197f04afab7777e",
+      "derivedBytes": 3709,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_reboot.py",
+      "originalSHA256": "013973f41d3b55b2bf7ce6a8435ccf6e325a7b591d71287276049d438cd79f5f",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/g3_reboot.py",
+      "derivedSHA256": "013973f41d3b55b2bf7ce6a8435ccf6e325a7b591d71287276049d438cd79f5f",
+      "derivedBytes": 15930,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/g3_retirement.py",
+      "originalSHA256": "4ae48f7a69f856c8d4ffb51d760de370355b9d94174669d260217f9cdf2e923b",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/g3_retirement.py",
+      "derivedSHA256": "4ae48f7a69f856c8d4ffb51d760de370355b9d94174669d260217f9cdf2e923b",
+      "derivedBytes": 4989,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/guardian_cause11.py",
+      "originalSHA256": "f21bd53baa07909caf8012e7a9407dad21aae5cfa282845e6c902a1580dc2127",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/guardian_cause11.py",
+      "derivedSHA256": "f21bd53baa07909caf8012e7a9407dad21aae5cfa282845e6c902a1580dc2127",
+      "derivedBytes": 2972,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/guest_sync_h4.py",
+      "originalSHA256": "dc74502c7d25349e0305bd202434ecdc7ea1bb0570cd128cc9a9f848ffc3727d",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/guest_sync_h4.py",
+      "derivedSHA256": "dc74502c7d25349e0305bd202434ecdc7ea1bb0570cd128cc9a9f848ffc3727d",
+      "derivedBytes": 2006,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/health_stage_h12.py",
+      "originalSHA256": "8fb0302a1d8bacac31bec82d10a093ac31a33c81763c7d85b7ea126b68ed1ea9",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/health_stage_h12.py",
+      "derivedSHA256": "8fb0302a1d8bacac31bec82d10a093ac31a33c81763c7d85b7ea126b68ed1ea9",
+      "derivedBytes": 7458,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/history_storage.py",
+      "originalSHA256": "98046e8938d794162c1f18a5e690a4ad4d809f5e0be9ae114e94ae340973cf96",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/history_storage.py",
+      "derivedSHA256": "98046e8938d794162c1f18a5e690a4ad4d809f5e0be9ae114e94ae340973cf96",
+      "derivedBytes": 1489,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/host_health.py",
+      "originalSHA256": "a720e17861b244b9154236815afee6e403937a9f563ccc21896f263ace8327a3",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/host_health.py",
+      "derivedSHA256": "a720e17861b244b9154236815afee6e403937a9f563ccc21896f263ace8327a3",
+      "derivedBytes": 49640,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/identity.py",
+      "originalSHA256": "29cd5bc75a36e7d2cd6f295e521e4397a33b0b67087bb8c5f29e1dbea6c2394a",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/identity.py",
+      "derivedSHA256": "29cd5bc75a36e7d2cd6f295e521e4397a33b0b67087bb8c5f29e1dbea6c2394a",
+      "derivedBytes": 2936,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/input_roles10.py",
+      "originalSHA256": "69d610a560039125847d59edc67b95369ccd136673313df12b405e187937b9f0",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/input_roles10.py",
+      "derivedSHA256": "69d610a560039125847d59edc67b95369ccd136673313df12b405e187937b9f0",
+      "derivedBytes": 2382,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/install17.py",
+      "originalSHA256": "97e0f32aa0e1a46d5d883fa5ee9e2d6886f7e6670bf47add9b3fb847bd794ea3",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/install17.py",
+      "derivedSHA256": "97e0f32aa0e1a46d5d883fa5ee9e2d6886f7e6670bf47add9b3fb847bd794ea3",
+      "derivedBytes": 11702,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/installclosure_h4.py",
+      "originalSHA256": "6dcc9ec4b41e72d21a356153ec33f87a269b8d096d835fab95ae1e8188e718dd",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/installclosure_h4.py",
+      "derivedSHA256": "6dcc9ec4b41e72d21a356153ec33f87a269b8d096d835fab95ae1e8188e718dd",
+      "derivedBytes": 15054,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/integrated_release.py",
+      "originalSHA256": "62d1b62aab29a55ec8a4ac81f05e2e273d0b5bdaccb0e2d007d4644e92044d07",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/integrated_release.py",
+      "derivedSHA256": "6124849a7d844839de9183a643f3a7ead64f413a7a89bdf25b10def7adb3f719",
+      "derivedBytes": 7993,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/inventory.py",
+      "originalSHA256": "b62790e932fe252b750c719214c99a2f2cecaa455b82ab37386e32e6447454b3",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/inventory.py",
+      "derivedSHA256": "b62790e932fe252b750c719214c99a2f2cecaa455b82ab37386e32e6447454b3",
+      "derivedBytes": 19399,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/io_broker.py",
+      "originalSHA256": "57ff78162830b79255b6f62168ed5354c4fb6448f4aad62c1c403093d5994d34",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/io_broker.py",
+      "derivedSHA256": "57ff78162830b79255b6f62168ed5354c4fb6448f4aad62c1c403093d5994d34",
+      "derivedBytes": 19063,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/io_conformance.py",
+      "originalSHA256": "c02bf49e0999a5fa36a54e7c2ce50efa34108f3d1caa9193613942f016da0979",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/io_conformance.py",
+      "derivedSHA256": "c02bf49e0999a5fa36a54e7c2ce50efa34108f3d1caa9193613942f016da0979",
+      "derivedBytes": 5095,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/ipc_trace10.py",
+      "originalSHA256": "57ba7cee4907438bbfb439096d05da002fb684c040c69b586cf4666a472583b1",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/ipc_trace10.py",
+      "derivedSHA256": "57ba7cee4907438bbfb439096d05da002fb684c040c69b586cf4666a472583b1",
+      "derivedBytes": 22562,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/journey.py",
+      "originalSHA256": "979bef5dff129e3899d34ecc17d5615fb3553fce878a1bd7bf655023127960cb",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/journey.py",
+      "derivedSHA256": "979bef5dff129e3899d34ecc17d5615fb3553fce878a1bd7bf655023127960cb",
+      "derivedBytes": 18171,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/launch.py",
+      "originalSHA256": "b717810372c11441840021fc9969248f511c28869f4fd9c3290d07a3b7831a61",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/launch.py",
+      "derivedSHA256": "b717810372c11441840021fc9969248f511c28869f4fd9c3290d07a3b7831a61",
+      "derivedBytes": 5707,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/lifecycle.py",
+      "originalSHA256": "efede0502ce04401ed0f972c7582fb66c02da9eb9e424ba7e7a2490fd9a57b3a",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/lifecycle.py",
+      "derivedSHA256": "efede0502ce04401ed0f972c7582fb66c02da9eb9e424ba7e7a2490fd9a57b3a",
+      "derivedBytes": 13069,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/measurement_h12.py",
+      "originalSHA256": "a081b91a0f30cf31dfe911d7259a7a727ec1ba9a789390676f473f2d200b3916",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/measurement_h12.py",
+      "derivedSHA256": "a081b91a0f30cf31dfe911d7259a7a727ec1ba9a789390676f473f2d200b3916",
+      "derivedBytes": 10535,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/metadata_budget.py",
+      "originalSHA256": "057993f3a388eb322dae82d093d599d9f1a80e0bf8e17ce298446daa088ee19c",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/metadata_budget.py",
+      "derivedSHA256": "057993f3a388eb322dae82d093d599d9f1a80e0bf8e17ce298446daa088ee19c",
+      "derivedBytes": 46714,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/metadata_campaign.py",
+      "originalSHA256": "03d38d1faee4b006301920c11c6e9c75a3f5bcd8f1335747d63be34b73bf5ab9",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/metadata_campaign.py",
+      "derivedSHA256": "03d38d1faee4b006301920c11c6e9c75a3f5bcd8f1335747d63be34b73bf5ab9",
+      "derivedBytes": 10590,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/mission16.py",
+      "originalSHA256": "a25bafb74f937569927b32bda7595b80312152c84ec4855178214829cfe0ff38",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/mission16.py",
+      "derivedSHA256": "a25bafb74f937569927b32bda7595b80312152c84ec4855178214829cfe0ff38",
+      "derivedBytes": 7889,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/monitor.py",
+      "originalSHA256": "f4a6d59079d842de3030346dbb16b8b74a78ca317729940d7ff5145a5112c9c0",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/monitor.py",
+      "derivedSHA256": "f4a6d59079d842de3030346dbb16b8b74a78ca317729940d7ff5145a5112c9c0",
+      "derivedBytes": 14842,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/native.py",
+      "originalSHA256": "4f3152344ee8bf352853f3028fa0a3be0b5266d4e62926a6118598ac91b9b490",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/native.py",
+      "derivedSHA256": "4f3152344ee8bf352853f3028fa0a3be0b5266d4e62926a6118598ac91b9b490",
+      "derivedBytes": 21443,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/native17.py",
+      "originalSHA256": "09a72b610d17e9c368a59bb95b70863635244fa4e423513deb6a64f58d6db149",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/native17.py",
+      "derivedSHA256": "09a72b610d17e9c368a59bb95b70863635244fa4e423513deb6a64f58d6db149",
+      "derivedBytes": 26682,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/navigation08.py",
+      "originalSHA256": "f6780fe872d19a27cef1417de13d2d79134dd69c2895a8afe24e3c4e92146979",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/navigation08.py",
+      "derivedSHA256": "f6780fe872d19a27cef1417de13d2d79134dd69c2895a8afe24e3c4e92146979",
+      "derivedBytes": 9204,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/node_alias_h9.py",
+      "originalSHA256": "2937d4a5ed89be7236a765ec8197178fed6f60182c3e810ec69e1718816d498c",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/node_alias_h9.py",
+      "derivedSHA256": "2937d4a5ed89be7236a765ec8197178fed6f60182c3e810ec69e1718816d498c",
+      "derivedBytes": 1795,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/once_reader.py",
+      "originalSHA256": "d1c6b2f1eabf9be05c62f7819a965b706ccbcb35b0f30776fa4d11e33c11912f",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/once_reader.py",
+      "derivedSHA256": "d1c6b2f1eabf9be05c62f7819a965b706ccbcb35b0f30776fa4d11e33c11912f",
+      "derivedBytes": 38171,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/once_store.py",
+      "originalSHA256": "f9aa0247dc9249750834f06930f9a7ccad0bbde77088e508fb3841cc82b343e9",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/once_store.py",
+      "derivedSHA256": "f9aa0247dc9249750834f06930f9a7ccad0bbde77088e508fb3841cc82b343e9",
+      "derivedBytes": 5078,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/operator.py",
+      "originalSHA256": "8208f8ddccc7a89ceee9876ef77bbc00464d93e8e6b203ab303cd653e1e50e12",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/operator.py",
+      "derivedSHA256": "8208f8ddccc7a89ceee9876ef77bbc00464d93e8e6b203ab303cd653e1e50e12",
+      "derivedBytes": 11798,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/owned_output.py",
+      "originalSHA256": "004aa429f8050fe1ca6c8177d9934d2181ef861717f24f9c535b24131d115800",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/owned_output.py",
+      "derivedSHA256": "004aa429f8050fe1ca6c8177d9934d2181ef861717f24f9c535b24131d115800",
+      "derivedBytes": 2632,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/paths.py",
+      "originalSHA256": "0f69ca49e81290c2c83a2ee54858a8fc6f9ff3fdbff640c84f3cb9a70004d276",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/paths.py",
+      "derivedSHA256": "0f69ca49e81290c2c83a2ee54858a8fc6f9ff3fdbff640c84f3cb9a70004d276",
+      "derivedBytes": 617,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/pipeline_contract.py",
+      "originalSHA256": "a5984472ab5e9f8fc715e5acfe06ef2fc9885df2ad724a5f363186253bbe3634",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/pipeline_contract.py",
+      "derivedSHA256": "a5984472ab5e9f8fc715e5acfe06ef2fc9885df2ad724a5f363186253bbe3634",
+      "derivedBytes": 19018,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/policy.py",
+      "originalSHA256": "658e9e75cc21a98845ba6100567e1953d0415f457f03e97ba999913e366c697b",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/policy.py",
+      "derivedSHA256": "658e9e75cc21a98845ba6100567e1953d0415f457f03e97ba999913e366c697b",
+      "derivedBytes": 5501,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/power_worker.py",
+      "originalSHA256": "aa6ebec684c47ab9b547a1858d605ca420538380ff2d36bf94d4f568a17be478",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/power_worker.py",
+      "derivedSHA256": "aa6ebec684c47ab9b547a1858d605ca420538380ff2d36bf94d4f568a17be478",
+      "derivedBytes": 16054,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/predecessor15.py",
+      "originalSHA256": "8617dd3d694ac92e69435bbcc2058252aede7705ae4ebd04f4a5d20c3446f968",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/predecessor15.py",
+      "derivedSHA256": "8617dd3d694ac92e69435bbcc2058252aede7705ae4ebd04f4a5d20c3446f968",
+      "derivedBytes": 1135,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/preview10.py",
+      "originalSHA256": "15d18ec1e9826dbd8ff7cd45aeb1ca99700b5253f92503654c1982bb865dbfb2",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/preview10.py",
+      "derivedSHA256": "15d18ec1e9826dbd8ff7cd45aeb1ca99700b5253f92503654c1982bb865dbfb2",
+      "derivedBytes": 3743,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/product_inputs.py",
+      "originalSHA256": "9b4a9b1373a4857f4f3ec4eba14595a44d1dfaa93e6658b235e872a2f05ad908",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/product_inputs.py",
+      "derivedSHA256": "7180eef67551f66427d438cda88818bf5fd047ff04d9bdc29244e3df9d3d091b",
+      "derivedBytes": 6361,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/product_native.py",
+      "originalSHA256": "680a9548cc4803f3da04841f9d8f17ba6b072f0bc3ecb68b33a7d9cecc31f4bf",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/product_native.py",
+      "derivedSHA256": "680a9548cc4803f3da04841f9d8f17ba6b072f0bc3ecb68b33a7d9cecc31f4bf",
+      "derivedBytes": 27089,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/product_native09.py",
+      "originalSHA256": "ce1f18c9bdfe51e0b5f5385c77e953729ecd28eb833aa7be76507720693bbda8",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/product_native09.py",
+      "derivedSHA256": "ce1f18c9bdfe51e0b5f5385c77e953729ecd28eb833aa7be76507720693bbda8",
+      "derivedBytes": 33801,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/product_runtime.py",
+      "originalSHA256": "da2ca141846a91f17c2df1d9d798692662016c086356a183bb943287c00b5ac5",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/product_runtime.py",
+      "derivedSHA256": "790ec74f3a3eed90a19b070e63eda43ecf5e429e0f77ba8cb4cf456a0690049b",
+      "derivedBytes": 41861,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/product_seal.py",
+      "originalSHA256": "8fc107a5f08ab0f63678d5bb47946b5a1d622ddb0e1a1c2c7795edf24287b83c",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/product_seal.py",
+      "derivedSHA256": "8fc107a5f08ab0f63678d5bb47946b5a1d622ddb0e1a1c2c7795edf24287b83c",
+      "derivedBytes": 8095,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/product_trace15.py",
+      "originalSHA256": "b66ac22fdbb023c44cff6d5b92e1959581fe520444ba87f134349b35327e4edf",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/product_trace15.py",
+      "derivedSHA256": "b66ac22fdbb023c44cff6d5b92e1959581fe520444ba87f134349b35327e4edf",
+      "derivedBytes": 11694,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/product_types.py",
+      "originalSHA256": "f9808266ce69f76b15be749d4262db2ea13f2bd5a9e00e610ffbf0f7dba6c9f6",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/product_types.py",
+      "derivedSHA256": "f9808266ce69f76b15be749d4262db2ea13f2bd5a9e00e610ffbf0f7dba6c9f6",
+      "derivedBytes": 1443,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/product_writer.py",
+      "originalSHA256": "e95739400a01ce4cebc2466ef494681d80a55717447b48d300d48d68b85b9bbb",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/product_writer.py",
+      "derivedSHA256": "e95739400a01ce4cebc2466ef494681d80a55717447b48d300d48d68b85b9bbb",
+      "derivedBytes": 29392,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/proofs.py",
+      "originalSHA256": "5a1d596a2740fb6b72f2a59bb70a30ad9261bf72f647e76945c93a2261171b00",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/proofs.py",
+      "derivedSHA256": "5a1d596a2740fb6b72f2a59bb70a30ad9261bf72f647e76945c93a2261171b00",
+      "derivedBytes": 19645,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/public_ui_workload.py",
+      "originalSHA256": "7047895fa7f54914a7a65dfb088ce021e6cfd075c33e597f82beb16485f015c1",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/public_ui_workload.py",
+      "derivedSHA256": "7047895fa7f54914a7a65dfb088ce021e6cfd075c33e597f82beb16485f015c1",
+      "derivedBytes": 24456,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/raw_console.py",
+      "originalSHA256": "aaf06e7b18be7f1ea1dfafa79f7a993be05003954b798fc5396bb8ae06cc2909",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/raw_console.py",
+      "derivedSHA256": "aaf06e7b18be7f1ea1dfafa79f7a993be05003954b798fc5396bb8ae06cc2909",
+      "derivedBytes": 2309,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/raw_export.py",
+      "originalSHA256": "a0e828adec990dc423b3bb836f4daef4f7342f3fafb4f223b028e4295ba541aa",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/raw_export.py",
+      "derivedSHA256": "a0e828adec990dc423b3bb836f4daef4f7342f3fafb4f223b028e4295ba541aa",
+      "derivedBytes": 10837,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/rc01.py",
+      "originalSHA256": "9f23df9bf3a417a47546259ddf029be025b5a2f92092692cc3a09a1bd8add056",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/rc01.py",
+      "derivedSHA256": "9f23df9bf3a417a47546259ddf029be025b5a2f92092692cc3a09a1bd8add056",
+      "derivedBytes": 6438,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/reboot_rc01.py",
+      "originalSHA256": "43c30c443b9ed84a708504ab60afb745857b9a6a6a8a44a335af5eb10000e545",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/reboot_rc01.py",
+      "derivedSHA256": "43c30c443b9ed84a708504ab60afb745857b9a6a6a8a44a335af5eb10000e545",
+      "derivedBytes": 10572,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/reconcile_h11.py",
+      "originalSHA256": "32d6ee9b2bba9f403d6b6075dccf43bf0faaec125696bad22dee62332d1f0431",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/reconcile_h11.py",
+      "derivedSHA256": "32d6ee9b2bba9f403d6b6075dccf43bf0faaec125696bad22dee62332d1f0431",
+      "derivedBytes": 13994,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/reconcile_h13.py",
+      "originalSHA256": "576c326b65788afb345050aca34c806837eedd59b2767870453f595fe6ee87e5",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/reconcile_h13.py",
+      "derivedSHA256": "576c326b65788afb345050aca34c806837eedd59b2767870453f595fe6ee87e5",
+      "derivedBytes": 25426,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/reconcile_h6.py",
+      "originalSHA256": "1eb37e336e7e605337a80b27800c444282183fcb91be4e301322556abb1b1991",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/reconcile_h6.py",
+      "derivedSHA256": "1eb37e336e7e605337a80b27800c444282183fcb91be4e301322556abb1b1991",
+      "derivedBytes": 20432,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/reconcile_h7.py",
+      "originalSHA256": "b7c662683b8ff415f186c4e4f78b4ef3b5f3f01ba9836a583d1a53732e682488",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/reconcile_h7.py",
+      "derivedSHA256": "b7c662683b8ff415f186c4e4f78b4ef3b5f3f01ba9836a583d1a53732e682488",
+      "derivedBytes": 20716,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/recovery06.py",
+      "originalSHA256": "3eed4f5a4a0324ecd89a7d75651b32a6079ebddfd62c30d0900c822dda7b31e3",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/recovery06.py",
+      "derivedSHA256": "3eed4f5a4a0324ecd89a7d75651b32a6079ebddfd62c30d0900c822dda7b31e3",
+      "derivedBytes": 3032,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/release_plan_h13.py",
+      "originalSHA256": "0b3d7af7d563e6b4431e3067fd6792809b693b3c02202ff3ba3378f1b9e83ae7",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/release_plan_h13.py",
+      "derivedSHA256": "0b3d7af7d563e6b4431e3067fd6792809b693b3c02202ff3ba3378f1b9e83ae7",
+      "derivedBytes": 7057,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/resources.py",
+      "originalSHA256": "9a6f4bc709411a4a83b758109ee9565cbe46831b39925778e1c1b2cab0807731",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/resources.py",
+      "derivedSHA256": "9a6f4bc709411a4a83b758109ee9565cbe46831b39925778e1c1b2cab0807731",
+      "derivedBytes": 12123,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/saf_receiver.py",
+      "originalSHA256": "41f2dbe8ec63f0863a6b290010133eea15ebcbb65e9abe359578fa8ca0ad040b",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/saf_receiver.py",
+      "derivedSHA256": "41f2dbe8ec63f0863a6b290010133eea15ebcbb65e9abe359578fa8ca0ad040b",
+      "derivedBytes": 16101,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/saf_stream.py",
+      "originalSHA256": "70ee7780a851ffd1d9ee55a78c6ec865bd7784843fc7c41fd2acd65a5058a1be",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/saf_stream.py",
+      "derivedSHA256": "70ee7780a851ffd1d9ee55a78c6ec865bd7784843fc7c41fd2acd65a5058a1be",
+      "derivedBytes": 8362,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/scene_channel.py",
+      "originalSHA256": "dd04edb554cf813c7694a7f625745b14266c0093f720e458e9400496b44a065d",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/scene_channel.py",
+      "derivedSHA256": "dd04edb554cf813c7694a7f625745b14266c0093f720e458e9400496b44a065d",
+      "derivedBytes": 11659,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/sdk_only_h5.py",
+      "originalSHA256": "960075bb7e0a3ef471cf807103737514dd87e8ad198fdfe35f4be86f0e7142f5",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/sdk_only_h5.py",
+      "derivedSHA256": "960075bb7e0a3ef471cf807103737514dd87e8ad198fdfe35f4be86f0e7142f5",
+      "derivedBytes": 5089,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/sdk_shutdown05.py",
+      "originalSHA256": "7124f95aa0842390b00ac441431fb4db931c90ce77bb56424dfb2dbd3b75b945",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/sdk_shutdown05.py",
+      "derivedSHA256": "7124f95aa0842390b00ac441431fb4db931c90ce77bb56424dfb2dbd3b75b945",
+      "derivedBytes": 16992,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/semantic_journal.py",
+      "originalSHA256": "1800b4d6381b641ec1eeb1574a9abcc0496fb16220fc86aa9595b8a178f72cc2",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/semantic_journal.py",
+      "derivedSHA256": "1800b4d6381b641ec1eeb1574a9abcc0496fb16220fc86aa9595b8a178f72cc2",
+      "derivedBytes": 2875,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/serving_qos.py",
+      "originalSHA256": "9ba12d5a553b39fdf6315b1ed4f0b26832fe946682cd140125047fc55cc74dac",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/serving_qos.py",
+      "derivedSHA256": "9ba12d5a553b39fdf6315b1ed4f0b26832fe946682cd140125047fc55cc74dac",
+      "derivedBytes": 3472,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/stage_trace.py",
+      "originalSHA256": "00ab29f2a02bb2e24474a1f8b676ea61acbebe720193445266d4c049a17a3256",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/stage_trace.py",
+      "derivedSHA256": "00ab29f2a02bb2e24474a1f8b676ea61acbebe720193445266d4c049a17a3256",
+      "derivedBytes": 4440,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/state_binding.py",
+      "originalSHA256": "98dbdbbdc0706391c8e6136fb606fb3131bbab7518867cd1e1f8d8079370a890",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/state_binding.py",
+      "derivedSHA256": "98dbdbbdc0706391c8e6136fb606fb3131bbab7518867cd1e1f8d8079370a890",
+      "derivedBytes": 6296,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/status15_reader.py",
+      "originalSHA256": "d18fbaab9de342e9434dc004e71d1c46f450b62fa141c00813accf76467cef35",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/status15_reader.py",
+      "derivedSHA256": "d18fbaab9de342e9434dc004e71d1c46f450b62fa141c00813accf76467cef35",
+      "derivedBytes": 24027,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/status15_timing.py",
+      "originalSHA256": "abf0a8f385697700a419ecd7aea68dd90670a90950f9d9ce04b94992c966097b",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/status15_timing.py",
+      "derivedSHA256": "abf0a8f385697700a419ecd7aea68dd90670a90950f9d9ce04b94992c966097b",
+      "derivedBytes": 1559,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/status15_wire.py",
+      "originalSHA256": "22739f336971b7d38fe05755bf1667dff97c7fa231134cfd844a52b6d1cdd3fe",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/status15_wire.py",
+      "derivedSHA256": "22739f336971b7d38fe05755bf1667dff97c7fa231134cfd844a52b6d1cdd3fe",
+      "derivedBytes": 2817,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/status_socket.py",
+      "originalSHA256": "a159a99d2d3ed18e4d10ded5fa877ddc051d6a7574415a6b3e22cd13ef8d3308",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/status_socket.py",
+      "derivedSHA256": "a159a99d2d3ed18e4d10ded5fa877ddc051d6a7574415a6b3e22cd13ef8d3308",
+      "derivedBytes": 12470,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/supervisor.py",
+      "originalSHA256": "33cd0c1b9588a4eb7556d6ca143f231695bc2a8d52401dfc3565ac4896675776",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/supervisor.py",
+      "derivedSHA256": "33cd0c1b9588a4eb7556d6ca143f231695bc2a8d52401dfc3565ac4896675776",
+      "derivedBytes": 35411,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/tar_profile_h7.py",
+      "originalSHA256": "df324b6cd26f349a84c52c722462bb5ded2182e06f40baaed08d1c6dfc7a5f92",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/tar_profile_h7.py",
+      "derivedSHA256": "df324b6cd26f349a84c52c722462bb5ded2182e06f40baaed08d1c6dfc7a5f92",
+      "derivedBytes": 1392,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/telemetry.py",
+      "originalSHA256": "3da8f3c7c892ddad6f4c4c3dc24bdd82678dde817e3a46b8ebe942ea751acbb0",
+      "derivedPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/telemetry.py",
+      "derivedSHA256": "3da8f3c7c892ddad6f4c4c3dc24bdd82678dde817e3a46b8ebe942ea751acbb0",
+      "derivedBytes": 15226,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/scenario.py",
+      "originalSHA256": "39bcb52a2653b2cda0021ccec9406d17b808968807c543f618a1ed1600bba732",
+      "derivedPath": "planning/betasimrc02/g3live/scenario.py",
+      "derivedSHA256": "39bcb52a2653b2cda0021ccec9406d17b808968807c543f618a1ed1600bba732",
+      "derivedBytes": 22253,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/test_clock.py",
+      "originalSHA256": "31152e3fca28715940a557df917688bdd51ee0e3ce87e528c7b05e00e2ec1ee2",
+      "derivedPath": "planning/betasimrc02/g3live/test_clock.py",
+      "derivedSHA256": "31152e3fca28715940a557df917688bdd51ee0e3ce87e528c7b05e00e2ec1ee2",
+      "derivedBytes": 2921,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/test_contract.py",
+      "originalSHA256": "a93f881329c8c8b386bdbeba5d278b4903315f2795b57b3a756f15e65c787091",
+      "derivedPath": "planning/betasimrc02/g3live/test_contract.py",
+      "derivedSHA256": "a93f881329c8c8b386bdbeba5d278b4903315f2795b57b3a756f15e65c787091",
+      "derivedBytes": 2284,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/test_lifecycle.py",
+      "originalSHA256": "01f4123fc04667570a346a75c4037be93285f2f57f1e843aab618b10886fc7f3",
+      "derivedPath": "planning/betasimrc02/g3live/test_lifecycle.py",
+      "derivedSHA256": "d16e68ddedd1eaaea6f8c4d7a5635e47b2a8edee7ab96a8e46e8db88c6e9f2d1",
+      "derivedBytes": 23527,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/test_root.py",
+      "originalSHA256": "f6851fe6c7744dde6ea29753f607037c8db7e82e89f81856fa14f767d19894fa",
+      "derivedPath": "planning/betasimrc02/g3live/test_root.py",
+      "derivedSHA256": "f248ab2642ca0841506e9efa5b5ec2bbb7bfba2e36405fe2b1d8441791fb20c8",
+      "derivedBytes": 4491,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/test_support/clock_original_fixture.py",
+      "originalSHA256": "36830375a20d4e10561024209cdb66d33af9680ac169053df0c1528759b89b41",
+      "derivedPath": "planning/betasimrc02/g3live/test_support/clock_original_fixture.py",
+      "derivedSHA256": "36830375a20d4e10561024209cdb66d33af9680ac169053df0c1528759b89b41",
+      "derivedBytes": 4256,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/test_support/full_capture_fixture.py",
+      "originalSHA256": "74b8db49751b2a8d4ff288f8789f53e1517f8e285349c1302b04b6a6e985a596",
+      "derivedPath": "planning/betasimrc02/g3live/test_support/full_capture_fixture.py",
+      "derivedSHA256": "74b8db49751b2a8d4ff288f8789f53e1517f8e285349c1302b04b6a6e985a596",
+      "derivedBytes": 6103,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/test_support/transport_fixture.py",
+      "originalSHA256": "c06b359be5dcb6204c6e0cffe65dc948bade26df921891ae8e505c5d5c3da54f",
+      "derivedPath": "planning/betasimrc02/g3live/test_support/transport_fixture.py",
+      "derivedSHA256": "c06b359be5dcb6204c6e0cffe65dc948bade26df921891ae8e505c5d5c3da54f",
+      "derivedBytes": 3455,
+      "noHardlink": true
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/verify.py",
+      "originalSHA256": "08199dd0f24753c8911bc0e75fe9afde60589f971fb62ae8fccb16842752c09d",
+      "derivedPath": "planning/betasimrc02/g3live/verify.py",
+      "derivedSHA256": "a15950c1cd6a97b97c2f8f7f333ca2bc7f72c808efa0441eed90110bbd2c1bd9",
+      "derivedBytes": 4631,
+      "noHardlink": true
+    }
+  ],
+  "additionalNewScopeDocuments": [
+    "planning/betasimrc02/g3live/TIP-ADR.md",
+    "planning/betasimrc02/g3live/HANDOFF.md"
+  ],
+  "namespace": "planning.betasimrc02.g3live",
+  "profileHome": ".local/betaintegrated01/betasim-g3-live",
+  "metadataRoot": "evidence/betarc01/release-g3-live",
+  "all21RoleObjectsUnchanged": true,
+  "guardsUnchanged": true,
+  "artifactCapBytes": 33554432,
+  "metadataCapBytes": 104857600,
+  "occupiedRoleSlots": [],
+  "slotReuseAuthorized": false,
+  "actualExecutionAuthorized": false,
+  "AndroidStarted": false,
+  "SITLStarted": false,
+  "AVDCreated": false,
+  "candidateCreated": false
+}

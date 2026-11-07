@@ -1,0 +1,67 @@
+{
+  "APKCreated": false,
+  "AndroidStarted": false,
+  "SITLStarted": false,
+  "atUTC": "2026-11-07T15:38:07.892000+00:00",
+  "candidateCreated": false,
+  "compilerLogCapBytes": 8388608,
+  "environment": {
+    "JAVA_HOME": "/opt/homebrew/Cellar/openjdk/26.0.2.1/libexec/openjdk.jdk/Contents/Home",
+    "PATH": "/opt/homebrew/Cellar/openjdk/26.0.2.1/libexec/openjdk.jdk/Contents/Home/bin:/usr/bin:/bin:/usr/sbin:/sbin",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "format": "aeris-g3-live-helper-build-trace-entry",
+  "freeBytes": 17156354048,
+  "newOnlyNamespace": "planning/betasimrc02/g3live/native",
+  "oldSourceCount": 210,
+  "oldSourceSHA256": "ce17fdcf3e5f5f0a58134791709ba9a508e171e8d142c16286ab5537b6891795",
+  "resultOrTimeoutAdjusted": false,
+  "singleAttempt": true,
+  "source": {
+    "AndroidG3Native.java": {
+      "bytes": 21366,
+      "sha256": "1c9f0c8569893bb2f5b2e1eb4f9b22b0f402c7da2d1004e3037285a1a4102ecb"
+    },
+    "build_helper.py": {
+      "bytes": 6523,
+      "sha256": "a2b90d214ff9873ee6b4386a1a6cda609bbed2f02f421d2338167c325d84e172"
+    },
+    "identity.sh": {
+      "bytes": 178,
+      "sha256": "9c4ceeac907c816f0079c8d2392c5e957244efd030dabacd8d994ed06d31e64f"
+    },
+    "run.sh": {
+      "bytes": 209,
+      "sha256": "c9e297934adeab77512447aa0b2fa4072e9198405f2537940e56da82d920514f"
+    }
+  },
+  "tools": {
+    "androidJar": {
+      "bytes": 43044472,
+      "path": "/opt/homebrew/share/android-commandlinetools/platforms/android-37.0/android.jar",
+      "sha256": "bf1b4387cc7ca94fc6ef684f040d9d16fbf16248e181819f020736ea2053f177"
+    },
+    "d8": {
+      "bytes": 2678,
+      "path": "/opt/homebrew/share/android-commandlinetools/build-tools/36.0.0/d8",
+      "sha256": "b773a721be3d4988dea9660815a9e441b76100e5b0f5c72b5893cfadadc76c6f"
+    },
+    "d8RuntimeJar": {
+      "bytes": 17998582,
+      "path": "/opt/homebrew/share/android-commandlinetools/build-tools/36.0.0/lib/d8.jar",
+      "sha256": "4097ff9c46c185c6e7214da7fe9b1befb5adeea5cc9ca349270e0249904f9240"
+    },
+    "java": {
+      "bytes": 51856,
+      "path": "/opt/homebrew/Cellar/openjdk/26.0.2.1/libexec/openjdk.jdk/Contents/Home/bin/java",
+      "sha256": "38025293a292f9d2161c9c2683191555eabefeb8b987cde9d8c88cafb843d333"
+    },
+    "javac": {
+      "bytes": 51792,
+      "path": "/opt/homebrew/Cellar/openjdk/26.0.2.1/libexec/openjdk.jdk/Contents/Home/bin/javac",
+      "sha256": "a587e4bfa51de17788dfc9de7b22960174f11cb5fed8f21bf2867151eb2524fa"
+    }
+  },
+  "version": 1,
+  "wrapperSHA256": "c2e83e057a9cd041d972a23cff9c61cfb3d1fb5eafef5601e2541fbf2bbf76a6"
+}

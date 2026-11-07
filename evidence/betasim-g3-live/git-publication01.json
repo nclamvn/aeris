@@ -1,0 +1,42 @@
+{
+  "format": "aeris-g3live-git-publication-check",
+  "atUTC": "2026-11-07T16:06:26.749555+00:00",
+  "baseCommit": "cd5457ad35b871f4b0855f289bfb7dbce2c535df",
+  "branch": "integration/beta-sim",
+  "matchedIndexSourceFiles": 216,
+  "indexSourceDrift": [],
+  "oldFrozenG3Files": 210,
+  "oldFrozenG3Drift": [],
+  "forbiddenArtifacts": [],
+  "credentialPatternMatches": [],
+  "deletions": [],
+  "stagedFilesBeforeThisRecord": 311,
+  "hostLocalExcludedBuiltArtifacts": [
+    "planning/betasimrc02/g3live/native/helper-build.json",
+    "planning/betasimrc02/g3live/native/native-g3.jar"
+  ],
+  "hostArtifactJAR_SHA256": "3e2c27a30eff7d8b0dc544cd7f21b922bddeef6c9e3ee94ad7d4f91f026c739b",
+  "inheritedWhitespaceExceptions": [
+    {
+      "path": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/cancellation.py",
+      "identicalToFrozenG3": true,
+      "SHA256": "632b465c7fc04e5b1e3e9f9cadbcc22b5c50a24b84c83936e00690047c1d64e2"
+    },
+    {
+      "path": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/audit/native_chain.py",
+      "identicalToFrozenG3": true,
+      "SHA256": "f3bc1edb98939c73035666b9506340a1e71ac1dedd73152c77471eea8a98a194"
+    },
+    {
+      "path": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/foundation/frame_adapter.py",
+      "identicalToFrozenG3": true,
+      "SHA256": "5eec99e9a3329fc4478da3b4edef13c58859f5bcfa2d9eab51c9d202afd37874"
+    }
+  ],
+  "activeGitHooks": [],
+  "sourceCandidateENDURERewritten": false,
+  "AndroidEmulatorSITLStarted": false,
+  "guardChanges": false,
+  "qualification": "HELPER_BUILT_AND_PREPARED_NOT_ANDROID_QUALIFIED",
+  "otherPreexistingChangesKeptOutsideCommit": true
+}

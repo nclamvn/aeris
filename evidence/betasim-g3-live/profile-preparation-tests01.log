@@ -1,0 +1,21 @@
+test_definition_has_no_module_level_provision_or_main_execution (planning.betasimrc02.g3live.test_profile_prepare.ProfilePreparation.test_definition_has_no_module_level_provision_or_main_execution) ... ok
+test_each_admission_refusal_creates_nothing (planning.betasimrc02.g3live.test_profile_prepare.ProfilePreparation.test_each_admission_refusal_creates_nothing) ... ok
+test_new_source_paths_and_import_namespace_only (planning.betasimrc02.g3live.test_profile_prepare.ProfilePreparation.test_new_source_paths_and_import_namespace_only) ... ok
+test_only_declared_namespace_changes_from_original_creator (planning.betasimrc02.g3live.test_profile_prepare.ProfilePreparation.test_only_declared_namespace_changes_from_original_creator) ... ok
+test_power_refusal_before_any_profile_path_write (planning.betasimrc02.g3live.test_profile_prepare.ProfilePreparation.test_power_refusal_before_any_profile_path_write) ... ok
+test_actual_cas_identity_pinned_without_host_inode_serialization (planning.betasimrc02.g3live.test_charged_artifacts.ArtifactBinding.test_actual_cas_identity_pinned_without_host_inode_serialization) ... ok
+test_built_real_helper_is_held_and_counted (planning.betasimrc02.g3live.test_charged_artifacts.ArtifactBinding.test_built_real_helper_is_held_and_counted) ... ok
+test_copied_readonly_file_is_not_cas_charge_proof (planning.betasimrc02.g3live.test_charged_artifacts.ArtifactBinding.test_copied_readonly_file_is_not_cas_charge_proof) ... ok
+test_missing_one_publication_or_omitted_receipt_refuses (planning.betasimrc02.g3live.test_charged_artifacts.ArtifactBinding.test_missing_one_publication_or_omitted_receipt_refuses) ... ok
+test_unchanged_32m_cap_refuses_overflow (planning.betasimrc02.g3live.test_charged_artifacts.ArtifactBinding.test_unchanged_32m_cap_refuses_overflow) ... ok
+test_code_mock_package_cannot_execute (planning.betasimrc02.g3live.test_root.RootDispatch.test_code_mock_package_cannot_execute) ... ok
+test_duplicate_identity_refuses (planning.betasimrc02.g3live.test_root.RootDispatch.test_duplicate_identity_refuses) ... ok
+test_fault_dispatch_retains_source_role_run_profile_and_authorization (planning.betasimrc02.g3live.test_root.RootDispatch.test_fault_dispatch_retains_source_role_run_profile_and_authorization) ... ok
+test_observer_has_its_own_driver_no_caller_run_or_duration (planning.betasimrc02.g3live.test_root.RootDispatch.test_observer_has_its_own_driver_no_caller_run_or_duration) ... ok
+test_readonly_inspection_never_dispatches_or_authorizes (planning.betasimrc02.g3live.test_root.RootDispatch.test_readonly_inspection_never_dispatches_or_authorizes) ... ok
+test_refused_admission_and_role_override_do_not_dispatch (planning.betasimrc02.g3live.test_root.RootDispatch.test_refused_admission_and_role_override_do_not_dispatch) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 4.763s
+
+OK

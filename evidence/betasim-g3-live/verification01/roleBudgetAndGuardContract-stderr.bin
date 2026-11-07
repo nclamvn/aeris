@@ -1,0 +1,9 @@
+test_full_lifetime_metadata_control_fits_existing_caps (planning.betasimrc02.g3live.test_contract.SourceContract.test_full_lifetime_metadata_control_fits_existing_caps) ... ok
+test_guards_not_relaxed (planning.betasimrc02.g3live.test_contract.SourceContract.test_guards_not_relaxed) ... ok
+test_observer_accounted_between_reboot_and_restart_without_native_generation (planning.betasimrc02.g3live.test_contract.SourceContract.test_observer_accounted_between_reboot_and_restart_without_native_generation) ... ok
+test_old_resource_policy_bytes_unchanged (planning.betasimrc02.g3live.test_contract.SourceContract.test_old_resource_policy_bytes_unchanged) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.012s
+
+OK

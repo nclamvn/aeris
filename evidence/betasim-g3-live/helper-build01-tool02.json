@@ -1,0 +1,34 @@
+{
+  "argv": [
+    "/opt/homebrew/share/android-commandlinetools/build-tools/36.0.0/d8",
+    "--lib",
+    "/opt/homebrew/share/android-commandlinetools/platforms/android-37.0/android.jar",
+    "--min-api",
+    "33",
+    "--output",
+    "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3live/native/codex-tmp-g3-native-build-20261107-bizagmq3/dex",
+    "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3live/native/codex-tmp-g3-native-build-20261107-bizagmq3/classes.jar"
+  ],
+  "cwd": "/Users/os/Downloads/AI technique/aeris",
+  "exit": 0,
+  "failure": null,
+  "finishedHostNs": 335735353797458,
+  "format": "aeris-g3-live-original-compiler-command",
+  "observedStderrBytes": 0,
+  "observedStdoutBytes": 0,
+  "ordinal": 2,
+  "retainedCompleteOriginal": true,
+  "startedHostNs": 335734032748500,
+  "stderrRef": {
+    "bytes": 0,
+    "path": "evidence/betasim-g3-live/helper-build01-tool02.stderr.bin",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdoutRef": {
+    "bytes": 0,
+    "path": "evidence/betasim-g3-live/helper-build01-tool02.stdout.bin",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "timeoutSecondsUnchanged": 60,
+  "version": 1
+}

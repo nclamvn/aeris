@@ -1,0 +1,128 @@
+{
+  "APKCreated": false,
+  "AVDCreated": false,
+  "AndroidStarted": false,
+  "SITLStarted": false,
+  "artifactAllocatedAfterBytes": 25952256,
+  "artifactAllocatedBeforeBytes": 25923584,
+  "artifactCapBytes": 33554432,
+  "artifactPool": "evidence/nativejournal17/candidates",
+  "candidateCreated": false,
+  "compilerCommands": [
+    {
+      "argv": [
+        "/opt/homebrew/Cellar/openjdk/26.0.2.1/libexec/openjdk.jdk/Contents/Home/bin/javac",
+        "-encoding",
+        "UTF-8",
+        "-source",
+        "11",
+        "-target",
+        "11",
+        "-classpath",
+        "/opt/homebrew/share/android-commandlinetools/platforms/android-37.0/android.jar",
+        "-d",
+        "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3live/native/codex-tmp-g3-native-build-20261107-bizagmq3/classes",
+        "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3live/native/AndroidG3Native.java"
+      ],
+      "cwd": "/Users/os/Downloads/AI technique/aeris",
+      "exit": 0,
+      "failure": null,
+      "finishedHostNs": 335734029610458,
+      "format": "aeris-g3-live-original-compiler-command",
+      "observedStderrBytes": 319,
+      "observedStdoutBytes": 0,
+      "ordinal": 1,
+      "retainedCompleteOriginal": true,
+      "startedHostNs": 335732350372208,
+      "stderrRef": {
+        "bytes": 319,
+        "path": "evidence/betasim-g3-live/helper-build01-tool01.stderr.bin",
+        "sha256": "74b1307e67a7a658d4b2321c8ba479cba35fd6a6da419d6bf8532e86fa3f76de"
+      },
+      "stdoutRef": {
+        "bytes": 0,
+        "path": "evidence/betasim-g3-live/helper-build01-tool01.stdout.bin",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "timeoutSecondsUnchanged": 60,
+      "version": 1
+    },
+    {
+      "argv": [
+        "/opt/homebrew/share/android-commandlinetools/build-tools/36.0.0/d8",
+        "--lib",
+        "/opt/homebrew/share/android-commandlinetools/platforms/android-37.0/android.jar",
+        "--min-api",
+        "33",
+        "--output",
+        "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3live/native/codex-tmp-g3-native-build-20261107-bizagmq3/dex",
+        "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/g3live/native/codex-tmp-g3-native-build-20261107-bizagmq3/classes.jar"
+      ],
+      "cwd": "/Users/os/Downloads/AI technique/aeris",
+      "exit": 0,
+      "failure": null,
+      "finishedHostNs": 335735353797458,
+      "format": "aeris-g3-live-original-compiler-command",
+      "observedStderrBytes": 0,
+      "observedStdoutBytes": 0,
+      "ordinal": 2,
+      "retainedCompleteOriginal": true,
+      "startedHostNs": 335734032748500,
+      "stderrRef": {
+        "bytes": 0,
+        "path": "evidence/betasim-g3-live/helper-build01-tool02.stderr.bin",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdoutRef": {
+        "bytes": 0,
+        "path": "evidence/betasim-g3-live/helper-build01-tool02.stdout.bin",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "timeoutSecondsUnchanged": 60,
+      "version": 1
+    }
+  ],
+  "failure": null,
+  "finishedHostNs": 335735565695208,
+  "format": "aeris-g3-live-actual-helper-build-result",
+  "freeBytes": 17125883904,
+  "oldSourceCount": 210,
+  "oldSourceSHA256After": "ce17fdcf3e5f5f0a58134791709ba9a508e171e8d142c16286ab5537b6891795",
+  "oldSourceUnchanged": true,
+  "outputs": {
+    "helper-build.json": {
+      "bytes": 2377,
+      "device": 16777231,
+      "inode": 110429390,
+      "links": 2,
+      "path": "planning/betasimrc02/g3live/native/helper-build.json",
+      "sha256": "9b3b4474cbef3902da41116f565d2bd2f23937ece91fe197b3f5caae4b36bd62"
+    },
+    "native-g3.jar": {
+      "bytes": 23336,
+      "device": 16777231,
+      "inode": 110429387,
+      "links": 2,
+      "path": "planning/betasimrc02/g3live/native/native-g3.jar",
+      "sha256": "3e2c27a30eff7d8b0dc544cd7f21b922bddeef6c9e3ee94ad7d4f91f026c739b"
+    }
+  },
+  "productionSigned": false,
+  "qualification": "NOT_CHECKED",
+  "retainedCompleteOuterOutputs": true,
+  "sourcesUnchanged": true,
+  "startedHostNs": 335732227438958,
+  "status": "BUILT_NOT_ANDROID_QUALIFIED",
+  "stderrRef": {
+    "bytes": 0,
+    "path": "evidence/betasim-g3-live/helper-build01.stderr.bin",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdoutRef": {
+    "bytes": 553,
+    "path": "evidence/betasim-g3-live/helper-build01.stdout.bin",
+    "sha256": "f8be4ee58911895f3ee5143c037e0aa3e35f0d36114179d6b323be52679fa4b5"
+  },
+  "temporaryCompilerDirectoriesRemaining": [],
+  "version": 1
+}

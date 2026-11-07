@@ -1,0 +1,10 @@
+test_actual_cas_identity_pinned_without_host_inode_serialization (planning.betasimrc02.g3live.test_charged_artifacts.ArtifactBinding.test_actual_cas_identity_pinned_without_host_inode_serialization) ... ok
+test_built_real_helper_is_held_and_counted (planning.betasimrc02.g3live.test_charged_artifacts.ArtifactBinding.test_built_real_helper_is_held_and_counted) ... ok
+test_copied_readonly_file_is_not_cas_charge_proof (planning.betasimrc02.g3live.test_charged_artifacts.ArtifactBinding.test_copied_readonly_file_is_not_cas_charge_proof) ... ok
+test_missing_one_publication_or_omitted_receipt_refuses (planning.betasimrc02.g3live.test_charged_artifacts.ArtifactBinding.test_missing_one_publication_or_omitted_receipt_refuses) ... ok
+test_unchanged_32m_cap_refuses_overflow (planning.betasimrc02.g3live.test_charged_artifacts.ArtifactBinding.test_unchanged_32m_cap_refuses_overflow) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.048s
+
+OK

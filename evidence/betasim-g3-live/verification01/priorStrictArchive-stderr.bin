@@ -1,0 +1,19 @@
+test_closed_cannot_be_unused (__main__.Archive.test_closed_cannot_be_unused) ... ok
+test_live_paths_have_no_process_creation (__main__.Archive.test_live_paths_have_no_process_creation) ... ok
+test_missing_original_and_receipt (__main__.Archive.test_missing_original_and_receipt) ... ok
+test_original_conservation_no_deletion (__main__.Archive.test_original_conservation_no_deletion) ... ok
+test_original_receiver_required (__main__.Archive.test_original_receiver_required) ... ok
+test_unresolved_active_cannot_rotate (__main__.Archive.test_unresolved_active_cannot_rotate) ... ok
+test_used_active_requires_current_full_proof (__main__.Archive.test_used_active_requires_current_full_proof) ... ok
+test_used_index_structural_positive (__main__.Archive.test_used_index_structural_positive) ... ok
+test_used_requires_proof (__main__.Archive.test_used_requires_proof) ... ok
+test_wrong_proof_each_original_field (__main__.Archive.test_wrong_proof_each_original_field) ... ok
+test_zero_and_foreign_head (__main__.Archive.test_zero_and_foreign_head) ... ok
+test_capture_setup_failure_closes_owned_child (__main__.OfflineCapture.test_capture_setup_failure_closes_owned_child) ... ok
+test_complete_offline_child (__main__.OfflineCapture.test_complete_offline_child) ... ok
+test_timeout_and_overflow (__main__.OfflineCapture.test_timeout_and_overflow) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.136s
+
+OK

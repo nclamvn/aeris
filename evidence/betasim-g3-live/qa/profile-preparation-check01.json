@@ -1,0 +1,45 @@
+{
+  "format": "aeris-g3-live-independent-profile-preparation-check",
+  "version": 1,
+  "status": "PASS_NO_PROFILE_CREATION",
+  "checks": [
+    {
+      "name": "import-does-not-provision",
+      "pass": true,
+      "actualProfileCreated": false
+    },
+    {
+      "name": "new-specific-relative-imports-paths-no-auto-entry",
+      "pass": true
+    },
+    {
+      "name": "refuse-diskWholeAdmitted",
+      "pass": true,
+      "actualProfileCreated": false,
+      "error": "RC02_PROFILE_ADMISSION_REFUSED_NO_CREATION",
+      "provider": "MEMORY_ONLY_ADMISSION_VECTOR_NOT_REAL_ADMISSION"
+    },
+    {
+      "name": "refuse-artifactWholeAdmitted",
+      "pass": true,
+      "actualProfileCreated": false,
+      "error": "RC02_PROFILE_ADMISSION_REFUSED_NO_CREATION",
+      "provider": "MEMORY_ONLY_ADMISSION_VECTOR_NOT_REAL_ADMISSION"
+    },
+    {
+      "name": "refuse-metadataSourceInventoryAdmitted",
+      "pass": true,
+      "actualProfileCreated": false,
+      "error": "RC02_PROFILE_ADMISSION_REFUSED_NO_CREATION",
+      "provider": "MEMORY_ONLY_ADMISSION_VECTOR_NOT_REAL_ADMISSION"
+    }
+  ],
+  "profileSourceSHA256": "2287d2965f981554482401f3effe5085fa6844a676da53078d811cb6a74cc381",
+  "sourceUnchanged": true,
+  "provisionSuccessPathInvoked": false,
+  "AVDCreated": false,
+  "AndroidStarted": false,
+  "SITLStarted": false,
+  "candidateCreated": false,
+  "flightAcceptance": false
+}

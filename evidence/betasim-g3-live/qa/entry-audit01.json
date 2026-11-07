@@ -1,0 +1,79 @@
+{
+  "format": "aeris-g3-live-independent-entry-audit",
+  "version": 1,
+  "scope": "READ_ONLY_SOURCE_AND_INPUT_EXISTENCE_NO_BUILD_NO_ACTORS",
+  "status": "LIVE_BLOCKED_WHOLE_ADMISSION_AND_NEW_QUALIFICATION_REQUIRED",
+  "inputsPresentNotNewlyQualified": {
+    "ADB": true,
+    "emulator": true,
+    "android33ARM64SystemImage": true,
+    "userdataSeed": true,
+    "oldG3ProfileExists": false,
+    "androidJar": "/opt/homebrew/share/android-commandlinetools/platforms/android-37.0/android.jar",
+    "d8": "/opt/homebrew/share/android-commandlinetools/build-tools/36.0.0/d8",
+    "realJDK17": "/opt/homebrew/Cellar/openjdk@17/17.0.20.1/libexec/openjdk.jdk/Contents/Home/bin/javac",
+    "toolPathsMustResolveAndBeHashedBeforeUse": true
+  },
+  "disk": {
+    "actualFreeBytes": 17211641856,
+    "requiredWholeFreeBytes": 35188160896,
+    "requiredWholeGiB": 32.77152860164642,
+    "standaloneFreshShortBytesNotExecutionAuthority": 18615198336,
+    "parts": {
+      "floor": 10737418240,
+      "reserve": 268435456,
+      "shared": 1028653056,
+      "freshAVDBeyondGrowth": 5939134464,
+      "shortLane": 641557120,
+      "shortLaneReservations": 22,
+      "longLane": 3100263040
+    }
+  },
+  "blockers": [
+    "The old code/mock label explicitly blocks actors; original source and all old candidates remain frozen.",
+    "Unbuilt helper JAR/build receipt are mandatory source-held inputs; old build/prepare writes into frozenG3 paths.",
+    "Fresh profile/genesis and same-new-candidate two-cold-boot SDK/native/corpus acceptances do not exist; mock predecessor closures are not acceptance.",
+    "Shared Escrow preserves exact21step order; AP/newAP/OPEN G3 roles cannot be launched by inventing prior proof or resetting metadata.",
+    "Current disk does not satisfy whole admission; even standalone fresh short requirement is not authority to bypass it."
+  ],
+  "newDerivativePlan": [
+    "Create only a targeted new G3 source/driver/helper derivation at same depth, e.g.planning/betasim-g3-live/g3; preserve byte fingerprints of old210files.",
+    "Declare a new profile home/spec, release escrow root and fresh21role slots/runs; preserve same guard values and shared pools, retain all prior metadata accounting.",
+    "Rebind explicit source paths/helper PREFIX, entrypoints, Python imports, physical profile validator and aliases; do not run frozen prepare/profile/build functions that write oldpaths.",
+    "Resolve and hash existing Android37 platformJAR,d8,JDK17; compile helper minAPI33 only in new derivation and cleanup bounded scratch; publish new immutable objects into original cumulative32MiB pool.",
+    "Seal complete new source graph including actual helperJAR/buildreceipt and regenerate writer contract only in derivative; independent source/mock gates before new immutable candidate freeze.",
+    "Reuse exact original development APK/buildreceipt if unchanged and independently valid; no new Android APK is intrinsically required just for app_process helper. Candidate must bind both unchanged APK and new helper/runtime bytes.",
+    "Admit entire campaign with sufficientdisk/power/artifact/metadata, qualify profile then actualfresh install/genesis, two coldboots, nativeG1, archive and all G2corpus roles in declaredorder.",
+    "Only then use same-candidate original gates/storage/checkpoints for link-loss, oldAPreboot, separate newAP observation and nativeOPEN recovery. Used/pending remainsblocking; no retries or authority restoration."
+  ],
+  "forbiddenShortcuts": [
+    "No label-only promotion",
+    "No reuse of oldG0G2 or synthetic acceptance as currentrelease proof",
+    "No profile/AVD clone or userdata reset to erase journalhistory",
+    "No new artifact pool or invisible helperartifact exemption",
+    "No oldsource asset refresh or helperoutput insertion into frozenG3 tree",
+    "No reduced guard or reordered21step escrow to reach G3"
+  ],
+  "reviewedSourceSHA256": {
+    "planning/betasimrc02/g3/root.py": "4401da96f153132bacf2a3d7731f13422b14fec504645cd4186c2985c75a33f7",
+    "planning/betasimrc02/g3/owner.py": "d1631b7d22a5ba0bd7563cdc2168ed632f4e3a192fdfb38ade85fbb4f5c8a723",
+    "planning/betasimrc02/g3/reboot_owner.py": "e1bc9a9fa4c5141bc9367d17515b261009d0e4b550b405836537a7ed75b7a99c",
+    "planning/betasimrc02/g3/admission.py": "f05a772525d5c4c1d9530808646a497939459eab8e00bcd7f17ad95287856506",
+    "planning/betasimrc02/g3/prepare.py": "40e168e8efcc1d918075050820177b5d551380fa949b7086d24e89b6b9a17fc1",
+    "planning/betasimrc02/g3/fresh-emulator-spec.json": "11f6c7d9cdd223c8c1d5c62efb0eae836f6bfcde853e39acfa5760cda2cdcac5",
+    "planning/betasimrc02/g3/native/build_helper.py": "a6e137d342b994778732335920e64d3d0b8d897f7cce1504809572f2be3fdc28",
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/release_plan_h13.py": "0b3d7af7d563e6b4431e3067fd6792809b693b3c02202ff3ba3378f1b9e83ae7",
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/fresh_storage.py": "dc4e6bbdbba1f92855ed1008bf47b23ba88ea183a3f0a2fea5bb8a0bc54190e5",
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/acceptance_rc01.py": "d125645824556da0ca9c42fb060d273af4e1369864e0fbb636cc716980a320a6",
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/integrated_release.py": "62d1b62aab29a55ec8a4ac81f05e2e273d0b5bdaccb0e2d007d4644e92044d07",
+    "planning/betasimrc02/g3/runtime/source/aeris_runtime/candidate.py": "97880444896c742de53190ee48f16f21842b93ae5bee16f91759dfff1d8d4604"
+  },
+  "AndroidStarted": false,
+  "SITLStarted": false,
+  "AVDCreated": false,
+  "buildPerformed": false,
+  "downloadPerformed": false,
+  "candidateCreated": false,
+  "frozenSourceMutated": false,
+  "flightAcceptance": false
+}

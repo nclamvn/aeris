@@ -1,0 +1,53 @@
+{
+  "format": "aeris-g3live-engineering-amendment",
+  "version": 1,
+  "atUTC": "2026-11-07T15:41:53.309066+00:00",
+  "sourceDerivation": "evidence/betasim-g3-live/source-derivation02.json",
+  "operations": [
+    "new_namespace_product_graph_declares_JAR_and_build_receipt_as_new_charged_artifacts_not_readonly_exemptions",
+    "verify_immutable_CAS_shared_identity_hash_and_existing_cumulative32MiB_cap_without_serializing_hostinode",
+    "prepare_holds_exact_built_JAR_and_receipt_plus_other3native_inputs_and_excludes_inactive_oldG3_codepaths",
+    "new_profile_index_SHA_derived_from_definition_only_no_profile_created",
+    "new_protect_reads_historical_baseline_without_mutating_it",
+    "new_verifier_distinguishes_its_mock_scope_from_separate_actual_helper_build_receipt"
+  ],
+  "changedSources": [
+    {
+      "originalPath": "planning/betasimrc02/g3/runtime/source/aeris_runtime/product_inputs.py",
+      "originalSHA256": "9b4a9b1373a4857f4f3ec4eba14595a44d1dfaa93e6658b235e872a2f05ad908",
+      "newPath": "planning/betasimrc02/g3live/runtime/source/aeris_runtime/product_inputs.py",
+      "newSHA256": "7180eef67551f66427d438cda88818bf5fd047ff04d9bdc29244e3df9d3d091b"
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/prepare.py",
+      "originalSHA256": "40e168e8efcc1d918075050820177b5d551380fa949b7086d24e89b6b9a17fc1",
+      "newPath": "planning/betasimrc02/g3live/prepare.py",
+      "newSHA256": "bc520a3f11767c8e89d7278cd9e73d57f8147152de7a1a16058a109482349743"
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/protect.py",
+      "originalSHA256": "30b3e3a12ac42469198caeec2c3f9b2550172488358ddee7771680de2177ea63",
+      "newPath": "planning/betasimrc02/g3live/protect.py",
+      "newSHA256": "63693a089221c3374a17301f9cb130a8243a1537f40b1cb53dbd362b2c66823e"
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/verify.py",
+      "originalSHA256": "08199dd0f24753c8911bc0e75fe9afde60589f971fb62ae8fccb16842752c09d",
+      "newPath": "planning/betasimrc02/g3live/verify.py",
+      "newSHA256": "a15950c1cd6a97b97c2f8f7f333ca2bc7f72c808efa0441eed90110bbd2c1bd9"
+    },
+    {
+      "originalPath": "planning/betasimrc02/g3/fresh-emulator-spec.json",
+      "originalSHA256": "11f6c7d9cdd223c8c1d5c62efb0eae836f6bfcde853e39acfa5760cda2cdcac5",
+      "newPath": "planning/betasimrc02/g3live/fresh-emulator-spec.json",
+      "newSHA256": "68de1a72354eb736de0b754d640e9fda4614219cc6a6f35ca3f0c1fda0af0119"
+    }
+  ],
+  "newAccountingTests": "planning/betasimrc02/g3live/test_charged_artifacts.py",
+  "oldSourceWritten": false,
+  "guardOrCapRelaxed": false,
+  "candidateCreated": false,
+  "profileCreated": false,
+  "AndroidStarted": false,
+  "SITLStarted": false
+}

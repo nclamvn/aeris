@@ -1,0 +1,115 @@
+{
+  "format": "aeris-g3-live-independent-helper-byte-verification",
+  "version": 1,
+  "status": "FAIL",
+  "checks": [
+    {
+      "name": "actual-JAR-DEX-structure-and-corruption-rejection",
+      "pass": true,
+      "detail": {
+        "version": "039",
+        "bytes": 23216,
+        "tableCounts": {
+          "string": 442,
+          "type": 64,
+          "proto": 86,
+          "field": 32,
+          "method": 149,
+          "class": 1
+        },
+        "definedClasses": [
+          "LAndroidG3Native;"
+        ],
+        "internalChecksumsVerified": true
+      }
+    },
+    {
+      "name": "source-wrapper-and-binary-binding",
+      "pass": true,
+      "detail": {
+        "sourceSHA256": "1c9f0c8569893bb2f5b2e1eb4f9b22b0f402c7da2d1004e3037285a1a4102ecb",
+        "jarSHA256": "3e2c27a30eff7d8b0dc544cd7f21b922bddeef6c9e3ee94ad7d4f91f026c739b",
+        "minimumAPI": 33
+      }
+    },
+    {
+      "name": "actual-tool-byte-hashes-including-java-d8jar",
+      "pass": true,
+      "detail": {
+        "verifiedTools": [
+          "androidJar",
+          "d8",
+          "d8RuntimeJar",
+          "java",
+          "javac"
+        ],
+        "fullToolchainOuterTraceBoundByQA": true
+      }
+    },
+    {
+      "name": "actual-compiler-original-logs-and-receipt-join",
+      "pass": true,
+      "detail": {
+        "compilerCalls": 2,
+        "javacExit": 0,
+        "d8Exit": 0,
+        "javacWarningPreserved": true
+      }
+    },
+    {
+      "name": "cumulative-original-pool-actual-new-artifact-charge",
+      "pass": false,
+      "error": "ValueError:RUNTIME_REPOSITORY_REQUIRED"
+    },
+    {
+      "name": "frozen-old210-and-clean-compiler-scratch",
+      "pass": true,
+      "detail": {
+        "oldFiles": 210,
+        "drift": [],
+        "compilerScratchRemaining": []
+      }
+    }
+  ],
+  "actualArtifactPins": {
+    "jar": {
+      "path": "planning/betasimrc02/g3live/native/native-g3.jar",
+      "bytes": 23336,
+      "sha256": "3e2c27a30eff7d8b0dc544cd7f21b922bddeef6c9e3ee94ad7d4f91f026c739b"
+    },
+    "receipt": {
+      "path": "planning/betasimrc02/g3live/native/helper-build.json",
+      "bytes": 2377,
+      "sha256": "9b3b4474cbef3902da41116f565d2bd2f23937ece91fe197b3f5caae4b36bd62"
+    }
+  },
+  "outerBuildTracePins": [
+    {
+      "path": "evidence/betasim-g3-live/helper-build01-entry.json",
+      "bytes": 2567,
+      "sha256": "f0d916063249901b7966d2c2266ad880bd38e62d1df4a8efca5c8ec7344a751a"
+    },
+    {
+      "path": "evidence/betasim-g3-live/helper-build01-result.json",
+      "bytes": 4673,
+      "sha256": "b3a44fa660ffbb79912c54189d97ce5694d9ed7f97fe0ccf6f800b38e9864d03"
+    },
+    {
+      "path": "evidence/betasim-g3-live/helper-build01-tool01.json",
+      "bytes": 1294,
+      "sha256": "d7faa314a6e302b0f15d721f8c287ed8ae7b6d006f5c35403c5254a8d5f30ddd"
+    },
+    {
+      "path": "evidence/betasim-g3-live/helper-build01-tool02.json",
+      "bytes": 1254,
+      "sha256": "df52bcd47a64268d6d662465c69bff7ddd788a3603883dc9be1ae21a89987c98"
+    }
+  ],
+  "provenance": "ACTUAL_COMPILER_LOGS_AND_ACTUAL_DEX_BYTES_READ_ONLY_VERIFICATION; NO_RECOMPILE_OR_ANDROID_EXECUTION",
+  "AndroidStarted": false,
+  "SITLStarted": false,
+  "candidateCreated": false,
+  "APKCreated": false,
+  "compilationPerformedByQA": false,
+  "flightAcceptance": false
+}
