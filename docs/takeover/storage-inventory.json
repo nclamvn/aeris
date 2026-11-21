@@ -1,0 +1,3056 @@
+{
+ "format": "aeris-takeover-storage-inventory",
+ "version": 1,
+ "scope": "READ_ONLY_PROPOSAL_NO_FILE_MOVED_OR_DELETED",
+ "rule": "candidate = not referenced by live source paths, untouched >=14 days, >=50 MiB allocated",
+ "liveSourceRoots": [
+  "planning/betarc01/active",
+  "planning/betarc01/fresh-registry17",
+  "planning/native-console03",
+  "planning/native-console03-qa",
+  "planning/native-console03-budget",
+  "planning/betaandroid01",
+  "aeris_runtime",
+  "pilot/autosurvey01",
+  "pilot/simtrain53",
+  "pilot/aeris57",
+  "tools",
+  "tests",
+  "services",
+  "app",
+  "package.json"
+ ],
+ "totals": {
+  "evidence": 11133087744,
+  ".local": 10214797312,
+  "runtime": 909410304
+ },
+ "candidateBytes": 9245933568,
+ "candidateCount": 36,
+ "entries": [
+  {
+   "path": ".local/betaintegrated01",
+   "bytes": 4622446592,
+   "files": 310,
+   "lastModifiedDaysAgo": 4.3,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/native86-android",
+   "bytes": 2146873344,
+   "files": 373,
+   "lastModifiedDaysAgo": 35.0,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/simtrain53",
+   "bytes": 1381076992,
+   "files": 581,
+   "lastModifiedDaysAgo": 15.3,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/simstability03",
+   "bytes": 1142239232,
+   "files": 503,
+   "lastModifiedDaysAgo": 26.0,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-entry10-flight",
+   "bytes": 1030041600,
+   "files": 4434,
+   "lastModifiedDaysAgo": 24.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": ".local/native90-android",
+   "bytes": 895913984,
+   "files": 22,
+   "lastModifiedDaysAgo": 32.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "runtime/sim32-instrument01-build",
+   "bytes": 835596288,
+   "files": 11977,
+   "lastModifiedDaysAgo": 8.3,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-clockflight02",
+   "bytes": 801792000,
+   "files": 5254,
+   "lastModifiedDaysAgo": 24.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": ".local/field02",
+   "bytes": 665722880,
+   "files": 22,
+   "lastModifiedDaysAgo": 26.0,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/sim32-pacing02",
+   "bytes": 504233984,
+   "files": 395,
+   "lastModifiedDaysAgo": 38.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/sim32",
+   "bytes": 495652864,
+   "files": 608,
+   "lastModifiedDaysAgo": 38.9,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/sim32-pipe03",
+   "bytes": 392056832,
+   "files": 626,
+   "lastModifiedDaysAgo": 38.4,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betastability02",
+   "bytes": 384581632,
+   "files": 6748,
+   "lastModifiedDaysAgo": 26.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/sim32-instrument01",
+   "bytes": 362594304,
+   "files": 373,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/alloc60",
+   "bytes": 270196736,
+   "files": 439,
+   "lastModifiedDaysAgo": 37.0,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/pace58",
+   "bytes": 267567104,
+   "files": 437,
+   "lastModifiedDaysAgo": 37.1,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": ".local/simverify02",
+   "bytes": 238981120,
+   "files": 495,
+   "lastModifiedDaysAgo": 26.1,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/betaintegrated01-m1control01",
+   "bytes": 214925312,
+   "files": 4158,
+   "lastModifiedDaysAgo": 24.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/runtime-observe04",
+   "bytes": 203902976,
+   "files": 3483,
+   "lastModifiedDaysAgo": 24.0,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/betasim-integrated01",
+   "bytes": 188329984,
+   "files": 2756,
+   "lastModifiedDaysAgo": 21.3,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/field02",
+   "bytes": 175198208,
+   "files": 2281,
+   "lastModifiedDaysAgo": 30.0,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/io59",
+   "bytes": 168267776,
+   "files": 278,
+   "lastModifiedDaysAgo": 37.0,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/beta06",
+   "bytes": 166854656,
+   "files": 7558,
+   "lastModifiedDaysAgo": 28.3,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/thread62",
+   "bytes": 162811904,
+   "files": 460,
+   "lastModifiedDaysAgo": 37.0,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/isolate61",
+   "bytes": 161210368,
+   "files": 352,
+   "lastModifiedDaysAgo": 37.0,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/betaintegrated01-m1control02",
+   "bytes": 152489984,
+   "files": 2893,
+   "lastModifiedDaysAgo": 24.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/nativejournal17",
+   "bytes": 137859072,
+   "files": 8532,
+   "lastModifiedDaysAgo": 5.4,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaintegrated01-m1runtime",
+   "bytes": 130908160,
+   "files": 1499,
+   "lastModifiedDaysAgo": 24.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/missionbeta01",
+   "bytes": 129671168,
+   "files": 4183,
+   "lastModifiedDaysAgo": 26.8,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/operator01-runtime",
+   "bytes": 127827968,
+   "files": 325,
+   "lastModifiedDaysAgo": 32.9,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": ".local/resource18",
+   "bytes": 122572800,
+   "files": 1363,
+   "lastModifiedDaysAgo": 39.4,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/endure20",
+   "bytes": 122511360,
+   "files": 1348,
+   "lastModifiedDaysAgo": 39.2,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/endure27",
+   "bytes": 122503168,
+   "files": 1346,
+   "lastModifiedDaysAgo": 39.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/runtime-hostguard07",
+   "bytes": 118038528,
+   "files": 701,
+   "lastModifiedDaysAgo": 23.3,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/runtime-transport15-atomic-prep",
+   "bytes": 116641792,
+   "files": 718,
+   "lastModifiedDaysAgo": 22.4,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-iocommit09",
+   "bytes": 102985728,
+   "files": 2850,
+   "lastModifiedDaysAgo": 24.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/betaintegrated01-m1cockpit03",
+   "bytes": 101523456,
+   "files": 2375,
+   "lastModifiedDaysAgo": 24.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-metaval15",
+   "bytes": 99266560,
+   "files": 2473,
+   "lastModifiedDaysAgo": 24.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-nativeio04",
+   "bytes": 96669696,
+   "files": 2116,
+   "lastModifiedDaysAgo": 24.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/native88",
+   "bytes": 94859264,
+   "files": 1448,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-nativeio06",
+   "bytes": 93945856,
+   "files": 2940,
+   "lastModifiedDaysAgo": 24.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-clockorder08",
+   "bytes": 81031168,
+   "files": 1879,
+   "lastModifiedDaysAgo": 24.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-observer11",
+   "bytes": 79347712,
+   "files": 1812,
+   "lastModifiedDaysAgo": 24.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-release12",
+   "bytes": 65486848,
+   "files": 2675,
+   "lastModifiedDaysAgo": 24.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-nativeio07",
+   "bytes": 65134592,
+   "files": 2216,
+   "lastModifiedDaysAgo": 24.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": ".local/load19",
+   "bytes": 61284352,
+   "files": 681,
+   "lastModifiedDaysAgo": 39.4,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/update17",
+   "bytes": 61251584,
+   "files": 673,
+   "lastModifiedDaysAgo": 39.4,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaworkbench04",
+   "bytes": 59756544,
+   "files": 2124,
+   "lastModifiedDaysAgo": 27.8,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-observer05",
+   "bytes": 58077184,
+   "files": 1374,
+   "lastModifiedDaysAgo": 24.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/native86",
+   "bytes": 56008704,
+   "files": 957,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/cockpit85",
+   "bytes": 55382016,
+   "files": 1502,
+   "lastModifiedDaysAgo": 0.0,
+   "referencedByLiveSource": false,
+   "gitTracked": true,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/bench06",
+   "bytes": 54865920,
+   "files": 122,
+   "lastModifiedDaysAgo": 39.2,
+   "referencedByLiveSource": true,
+   "gitTracked": true,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/simstability03",
+   "bytes": 53919744,
+   "files": 1037,
+   "lastModifiedDaysAgo": 24.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/crew02-runtime",
+   "bytes": 52908032,
+   "files": 277,
+   "lastModifiedDaysAgo": 32.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "CANDIDATE_OFFLOAD_AFTER_VERIFIED_COPY"
+  },
+  {
+   "path": "evidence/native96",
+   "bytes": 51634176,
+   "files": 1029,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native98verify",
+   "bytes": 47939584,
+   "files": 615,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native91",
+   "bytes": 47202304,
+   "files": 1131,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native87",
+   "bytes": 44150784,
+   "files": 1801,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaworkbench05",
+   "bytes": 41357312,
+   "files": 781,
+   "lastModifiedDaysAgo": 27.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native84",
+   "bytes": 40833024,
+   "files": 675,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/herastore50",
+   "bytes": 40394752,
+   "files": 3671,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-ioadmit13",
+   "bytes": 38981632,
+   "files": 2046,
+   "lastModifiedDaysAgo": 24.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betarc01",
+   "bytes": 37957632,
+   "files": 4026,
+   "lastModifiedDaysAgo": 4.3,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "runtime/recipient",
+   "bytes": 34557952,
+   "files": 198,
+   "lastModifiedDaysAgo": 39.3,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native93",
+   "bytes": 34406400,
+   "files": 546,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/cockpit80",
+   "bytes": 34394112,
+   "files": 123,
+   "lastModifiedDaysAgo": 36.1,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native83",
+   "bytes": 33570816,
+   "files": 566,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/runtime-acceptance02",
+   "bytes": 33034240,
+   "files": 830,
+   "lastModifiedDaysAgo": 24.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/journal08",
+   "bytes": 32309248,
+   "files": 157,
+   "lastModifiedDaysAgo": 40.0,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native90",
+   "bytes": 31621120,
+   "files": 1926,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native92",
+   "bytes": 31088640,
+   "files": 1413,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/coach01",
+   "bytes": 29474816,
+   "files": 70,
+   "lastModifiedDaysAgo": 26.8,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native95",
+   "bytes": 29392896,
+   "files": 657,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/field01",
+   "bytes": 29335552,
+   "files": 1075,
+   "lastModifiedDaysAgo": 30.0,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/integration03-runtime",
+   "bytes": 28540928,
+   "files": 243,
+   "lastModifiedDaysAgo": 32.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/writerstage15",
+   "bytes": 26554368,
+   "files": 796,
+   "lastModifiedDaysAgo": 20.9,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betavideo03",
+   "bytes": 25649152,
+   "files": 186,
+   "lastModifiedDaysAgo": 26.3,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/receiver72",
+   "bytes": 24834048,
+   "files": 3557,
+   "lastModifiedDaysAgo": 36.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/recovery07",
+   "bytes": 24702976,
+   "files": 139,
+   "lastModifiedDaysAgo": 40.0,
+   "referencedByLiveSource": true,
+   "gitTracked": true,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native81-development01",
+   "bytes": 24059904,
+   "files": 188,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/auth73",
+   "bytes": 22646784,
+   "files": 6061,
+   "lastModifiedDaysAgo": 36.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native94",
+   "bytes": 21872640,
+   "files": 944,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/archive69",
+   "bytes": 20385792,
+   "files": 2781,
+   "lastModifiedDaysAgo": 36.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/hostisolate14",
+   "bytes": 20115456,
+   "files": 502,
+   "lastModifiedDaysAgo": 20.9,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/sim32-journal04",
+   "bytes": 19615744,
+   "files": 2729,
+   "lastModifiedDaysAgo": 38.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native79",
+   "bytes": 18616320,
+   "files": 264,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/cockpit82",
+   "bytes": 18104320,
+   "files": 2409,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/cockpit82-emulator04",
+   "bytes": 17915904,
+   "files": 167,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native97",
+   "bytes": 17903616,
+   "files": 1022,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "runtime/sitl",
+   "bytes": 17678336,
+   "files": 11,
+   "lastModifiedDaysAgo": 39.4,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaworkbench03",
+   "bytes": 17035264,
+   "files": 338,
+   "lastModifiedDaysAgo": 28.1,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/qgc02",
+   "bytes": 15540224,
+   "files": 74,
+   "lastModifiedDaysAgo": 40.2,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/qgc01",
+   "bytes": 15265792,
+   "files": 83,
+   "lastModifiedDaysAgo": 40.3,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/flight01",
+   "bytes": 15036416,
+   "files": 56,
+   "lastModifiedDaysAgo": 40.4,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-closure01",
+   "bytes": 14630912,
+   "files": 19,
+   "lastModifiedDaysAgo": 25.3,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/auto63",
+   "bytes": 14385152,
+   "files": 943,
+   "lastModifiedDaysAgo": 36.9,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native81",
+   "bytes": 13914112,
+   "files": 1905,
+   "lastModifiedDaysAgo": 35.9,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/rotate70",
+   "bytes": 13811712,
+   "files": 3270,
+   "lastModifiedDaysAgo": 36.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/heraswitch49",
+   "bytes": 13467648,
+   "files": 1328,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/navfix13",
+   "bytes": 11825152,
+   "files": 690,
+   "lastModifiedDaysAgo": 21.0,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/qgc03",
+   "bytes": 11821056,
+   "files": 84,
+   "lastModifiedDaysAgo": 40.2,
+   "referencedByLiveSource": true,
+   "gitTracked": true,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/handoff09",
+   "bytes": 11120640,
+   "files": 114,
+   "lastModifiedDaysAgo": 40.0,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "runtime/executions",
+   "bytes": 10948608,
+   "files": 458,
+   "lastModifiedDaysAgo": 39.5,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaops01",
+   "bytes": 10395648,
+   "files": 121,
+   "lastModifiedDaysAgo": 26.9,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/airspace35",
+   "bytes": 9953280,
+   "files": 426,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-compact10",
+   "bytes": 9703424,
+   "files": 1241,
+   "lastModifiedDaysAgo": 25.0,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/handoff71",
+   "bytes": 9498624,
+   "files": 1439,
+   "lastModifiedDaysAgo": 36.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/runtime-navigation12",
+   "bytes": 9494528,
+   "files": 501,
+   "lastModifiedDaysAgo": 22.9,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-native",
+   "bytes": 9347072,
+   "files": 571,
+   "lastModifiedDaysAgo": 24.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/geo14",
+   "bytes": 9228288,
+   "files": 195,
+   "lastModifiedDaysAgo": 39.5,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/runtime-nativeprepare10",
+   "bytes": 8880128,
+   "files": 381,
+   "lastModifiedDaysAgo": 23.0,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/runtime-transport15",
+   "bytes": 8024064,
+   "files": 470,
+   "lastModifiedDaysAgo": 14.2,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaintegrated01-m1mock",
+   "bytes": 7995392,
+   "files": 804,
+   "lastModifiedDaysAgo": 24.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betasim-g3-live",
+   "bytes": 7974912,
+   "files": 180,
+   "lastModifiedDaysAgo": 13.0,
+   "referencedByLiveSource": false,
+   "gitTracked": true,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/mapping51",
+   "bytes": 7942144,
+   "files": 590,
+   "lastModifiedDaysAgo": 37.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/sim32-perf01",
+   "bytes": 7897088,
+   "files": 224,
+   "lastModifiedDaysAgo": 38.9,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/simdrop77",
+   "bytes": 7622656,
+   "files": 183,
+   "lastModifiedDaysAgo": 36.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/simtrain52",
+   "bytes": 7344128,
+   "files": 46,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/vidlife12",
+   "bytes": 7323648,
+   "files": 584,
+   "lastModifiedDaysAgo": 21.2,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "runtime/betaintegrated01",
+   "bytes": 7323648,
+   "files": 18,
+   "lastModifiedDaysAgo": 15.4,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/key74",
+   "bytes": 7278592,
+   "files": 1200,
+   "lastModifiedDaysAgo": 36.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/beta06g3",
+   "bytes": 7176192,
+   "files": 1,
+   "lastModifiedDaysAgo": 30.3,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/visual56",
+   "bytes": 7004160,
+   "files": 51,
+   "lastModifiedDaysAgo": 37.2,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/heraui46",
+   "bytes": 6275072,
+   "files": 63,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-clockterm14",
+   "bytes": 6066176,
+   "files": 1035,
+   "lastModifiedDaysAgo": 24.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/integration03",
+   "bytes": 6066176,
+   "files": 122,
+   "lastModifiedDaysAgo": 32.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native89",
+   "bytes": 6041600,
+   "files": 140,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/simverify02",
+   "bytes": 6000640,
+   "files": 129,
+   "lastModifiedDaysAgo": 26.1,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/runtime-transport14",
+   "bytes": 5767168,
+   "files": 390,
+   "lastModifiedDaysAgo": 22.5,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/runtime-unification01",
+   "bytes": 5709824,
+   "files": 498,
+   "lastModifiedDaysAgo": 24.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/runtime-recovery08",
+   "bytes": 5656576,
+   "files": 439,
+   "lastModifiedDaysAgo": 23.1,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/hostdiag11",
+   "bytes": 5373952,
+   "files": 485,
+   "lastModifiedDaysAgo": 21.2,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native98",
+   "bytes": 5079040,
+   "files": 399,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/missionintegrated16",
+   "bytes": 4902912,
+   "files": 447,
+   "lastModifiedDaysAgo": 20.5,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/survey02",
+   "bytes": 4833280,
+   "files": 51,
+   "lastModifiedDaysAgo": 40.3,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaintegrated01-m1cockpit04",
+   "bytes": 4608000,
+   "files": 319,
+   "lastModifiedDaysAgo": 24.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/big02",
+   "bytes": 4546560,
+   "files": 80,
+   "lastModifiedDaysAgo": 31.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/hosthealth-ipc10",
+   "bytes": 4505600,
+   "files": 344,
+   "lastModifiedDaysAgo": 21.3,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/runtime-transport13",
+   "bytes": 4472832,
+   "files": 366,
+   "lastModifiedDaysAgo": 22.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/accept13",
+   "bytes": 4358144,
+   "files": 115,
+   "lastModifiedDaysAgo": 39.6,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/herarecover48",
+   "bytes": 4333568,
+   "files": 81,
+   "lastModifiedDaysAgo": 37.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/runtime-pipeline06",
+   "bytes": 4251648,
+   "files": 412,
+   "lastModifiedDaysAgo": 23.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betasimrc02",
+   "bytes": 4186112,
+   "files": 185,
+   "lastModifiedDaysAgo": 14.0,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native33",
+   "bytes": 4173824,
+   "files": 129,
+   "lastModifiedDaysAgo": 38.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/runtime-adbready09",
+   "bytes": 4083712,
+   "files": 329,
+   "lastModifiedDaysAgo": 23.1,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/journal68",
+   "bytes": 3977216,
+   "files": 564,
+   "lastModifiedDaysAgo": 36.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/phone07",
+   "bytes": 3940352,
+   "files": 643,
+   "lastModifiedDaysAgo": 31.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/endure20",
+   "bytes": 3907584,
+   "files": 44,
+   "lastModifiedDaysAgo": 39.0,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/operator01",
+   "bytes": 3846144,
+   "files": 995,
+   "lastModifiedDaysAgo": 32.9,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native44",
+   "bytes": 3604480,
+   "files": 136,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/simtrain52-plan",
+   "bytes": 3530752,
+   "files": 29,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/herapersist47",
+   "bytes": 3432448,
+   "files": 121,
+   "lastModifiedDaysAgo": 37.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/simtrain52-probe",
+   "bytes": 3334144,
+   "files": 18,
+   "lastModifiedDaysAgo": 37.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/pack15",
+   "bytes": 3276800,
+   "files": 99,
+   "lastModifiedDaysAgo": 39.5,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "runtime/datasets",
+   "bytes": 3178496,
+   "files": 6,
+   "lastModifiedDaysAgo": 39.3,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native29",
+   "bytes": 3137536,
+   "files": 84,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/simfeedback75",
+   "bytes": 3055616,
+   "files": 71,
+   "lastModifiedDaysAgo": 36.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/showcase78",
+   "bytes": 2957312,
+   "files": 38,
+   "lastModifiedDaysAgo": 36.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/dual67",
+   "bytes": 2883584,
+   "files": 46,
+   "lastModifiedDaysAgo": 36.8,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/aeris57",
+   "bytes": 2719744,
+   "files": 195,
+   "lastModifiedDaysAgo": 15.4,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/cyber65",
+   "bytes": 2654208,
+   "files": 39,
+   "lastModifiedDaysAgo": 36.9,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/heramcu45",
+   "bytes": 2596864,
+   "files": 40,
+   "lastModifiedDaysAgo": 37.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/runtime-repair03",
+   "bytes": 2555904,
+   "files": 262,
+   "lastModifiedDaysAgo": 24.1,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/workbench01",
+   "bytes": 2535424,
+   "files": 48,
+   "lastModifiedDaysAgo": 28.3,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/cockpit66",
+   "bytes": 2523136,
+   "files": 37,
+   "lastModifiedDaysAgo": 36.9,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/stream10",
+   "bytes": 2408448,
+   "files": 121,
+   "lastModifiedDaysAgo": 39.9,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/restore41-20261014",
+   "bytes": 2347008,
+   "files": 8,
+   "lastModifiedDaysAgo": 38.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/payload-gateway01",
+   "bytes": 2162688,
+   "files": 203,
+   "lastModifiedDaysAgo": 31.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/aproute28",
+   "bytes": 2109440,
+   "files": 99,
+   "lastModifiedDaysAgo": 39.1,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/restore125-20261015",
+   "bytes": 2088960,
+   "files": 9,
+   "lastModifiedDaysAgo": 36.9,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/workspace-review07",
+   "bytes": 2072576,
+   "files": 23,
+   "lastModifiedDaysAgo": 14.1,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/runtime-evidence05",
+   "bytes": 2039808,
+   "files": 189,
+   "lastModifiedDaysAgo": 23.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/coach02",
+   "bytes": 2027520,
+   "files": 100,
+   "lastModifiedDaysAgo": 27.1,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/review04",
+   "bytes": 1929216,
+   "files": 59,
+   "lastModifiedDaysAgo": 40.2,
+   "referencedByLiveSource": true,
+   "gitTracked": true,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/load19",
+   "bytes": 1863680,
+   "files": 92,
+   "lastModifiedDaysAgo": 39.4,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/crew02",
+   "bytes": 1769472,
+   "files": 167,
+   "lastModifiedDaysAgo": 32.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/flightsafety42",
+   "bytes": 1740800,
+   "files": 67,
+   "lastModifiedDaysAgo": 38.0,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native30",
+   "bytes": 1724416,
+   "files": 80,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/preflight43",
+   "bytes": 1724416,
+   "files": 65,
+   "lastModifiedDaysAgo": 38.0,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/profile05",
+   "bytes": 1708032,
+   "files": 67,
+   "lastModifiedDaysAgo": 40.2,
+   "referencedByLiveSource": true,
+   "gitTracked": true,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/cockpit85",
+   "bytes": 1683456,
+   "files": 28,
+   "lastModifiedDaysAgo": 35.1,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betasim-g3",
+   "bytes": 1679360,
+   "files": 180,
+   "lastModifiedDaysAgo": 0.0,
+   "referencedByLiveSource": false,
+   "gitTracked": true,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betasim-g3-life",
+   "bytes": 1646592,
+   "files": 120,
+   "lastModifiedDaysAgo": 10.0,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/apflight36",
+   "bytes": 1642496,
+   "files": 29,
+   "lastModifiedDaysAgo": 38.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/mavflight37",
+   "bytes": 1552384,
+   "files": 29,
+   "lastModifiedDaysAgo": 38.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/cyber64",
+   "bytes": 1536000,
+   "files": 6,
+   "lastModifiedDaysAgo": 36.9,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/simsitl76",
+   "bytes": 1470464,
+   "files": 60,
+   "lastModifiedDaysAgo": 36.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/firmware38",
+   "bytes": 1466368,
+   "files": 23,
+   "lastModifiedDaysAgo": 38.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/apstream40",
+   "bytes": 1454080,
+   "files": 16,
+   "lastModifiedDaysAgo": 38.1,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/flightadapter39",
+   "bytes": 1445888,
+   "files": 16,
+   "lastModifiedDaysAgo": 38.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/crew02-qa",
+   "bytes": 1441792,
+   "files": 130,
+   "lastModifiedDaysAgo": 32.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betasimrc01",
+   "bytes": 1437696,
+   "files": 35,
+   "lastModifiedDaysAgo": 14.1,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/transport26",
+   "bytes": 1433600,
+   "files": 61,
+   "lastModifiedDaysAgo": 39.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/native81",
+   "bytes": 1417216,
+   "files": 33,
+   "lastModifiedDaysAgo": 35.9,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native98accept",
+   "bytes": 1294336,
+   "files": 41,
+   "lastModifiedDaysAgo": 12.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/hera03",
+   "bytes": 1228800,
+   "files": 45,
+   "lastModifiedDaysAgo": 40.2,
+   "referencedByLiveSource": true,
+   "gitTracked": true,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/mission55",
+   "bytes": 1220608,
+   "files": 59,
+   "lastModifiedDaysAgo": 37.3,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/trust16",
+   "bytes": 1179648,
+   "files": 90,
+   "lastModifiedDaysAgo": 39.5,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/sitldiscovery41",
+   "bytes": 1175552,
+   "files": 32,
+   "lastModifiedDaysAgo": 38.1,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/survey01",
+   "bytes": 1175552,
+   "files": 41,
+   "lastModifiedDaysAgo": 40.4,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-nativeio03",
+   "bytes": 1167360,
+   "files": 172,
+   "lastModifiedDaysAgo": 25.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/update17",
+   "bytes": 1138688,
+   "files": 79,
+   "lastModifiedDaysAgo": 39.4,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/lifecycle12",
+   "bytes": 1126400,
+   "files": 77,
+   "lastModifiedDaysAgo": 39.9,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/resume11",
+   "bytes": 1110016,
+   "files": 68,
+   "lastModifiedDaysAgo": 39.9,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/operator01-qa",
+   "bytes": 1097728,
+   "files": 90,
+   "lastModifiedDaysAgo": 32.9,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/endure20-attempt01",
+   "bytes": 1040384,
+   "files": 80,
+   "lastModifiedDaysAgo": 39.3,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/resource18",
+   "bytes": 1036288,
+   "files": 90,
+   "lastModifiedDaysAgo": 39.4,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/ux01",
+   "bytes": 856064,
+   "files": 30,
+   "lastModifiedDaysAgo": 40.5,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/phone06",
+   "bytes": 839680,
+   "files": 48,
+   "lastModifiedDaysAgo": 31.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/integration03-lifecycle05",
+   "bytes": 819200,
+   "files": 58,
+   "lastModifiedDaysAgo": 32.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/hostdiag08",
+   "bytes": 794624,
+   "files": 7,
+   "lastModifiedDaysAgo": 30.0,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native24",
+   "bytes": 765952,
+   "files": 33,
+   "lastModifiedDaysAgo": 39.3,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-clockowner02",
+   "bytes": 753664,
+   "files": 73,
+   "lastModifiedDaysAgo": 25.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/endure20-attempt03",
+   "bytes": 729088,
+   "files": 42,
+   "lastModifiedDaysAgo": 39.3,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betasim-g3-gate",
+   "bytes": 708608,
+   "files": 78,
+   "lastModifiedDaysAgo": 12.7,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/endure20-attempt02",
+   "bytes": 708608,
+   "files": 68,
+   "lastModifiedDaysAgo": 39.3,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/autosurvey01",
+   "bytes": 688128,
+   "files": 157,
+   "lastModifiedDaysAgo": 15.3,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaandroid01",
+   "bytes": 675840,
+   "files": 40,
+   "lastModifiedDaysAgo": 14.2,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betasim-g3-reader",
+   "bytes": 671744,
+   "files": 45,
+   "lastModifiedDaysAgo": 12.7,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/hera02",
+   "bytes": 593920,
+   "files": 21,
+   "lastModifiedDaysAgo": 40.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaandroid02",
+   "bytes": 577536,
+   "files": 19,
+   "lastModifiedDaysAgo": 14.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/payload21",
+   "bytes": 577536,
+   "files": 19,
+   "lastModifiedDaysAgo": 39.3,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/transport25",
+   "bytes": 569344,
+   "files": 26,
+   "lastModifiedDaysAgo": 39.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaandroid05",
+   "bytes": 557056,
+   "files": 20,
+   "lastModifiedDaysAgo": 14.1,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-soak",
+   "bytes": 524288,
+   "files": 140,
+   "lastModifiedDaysAgo": 25.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/cockpit82",
+   "bytes": 503808,
+   "files": 14,
+   "lastModifiedDaysAgo": 35.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/integration03-qa",
+   "bytes": 495616,
+   "files": 64,
+   "lastModifiedDaysAgo": 32.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/repository-maintenance-20261026",
+   "bytes": 483328,
+   "files": 7,
+   "lastModifiedDaysAgo": 26.0,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-entry10",
+   "bytes": 479232,
+   "files": 81,
+   "lastModifiedDaysAgo": 25.3,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/endure27",
+   "bytes": 471040,
+   "files": 67,
+   "lastModifiedDaysAgo": 39.1,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/big01",
+   "bytes": 458752,
+   "files": 12,
+   "lastModifiedDaysAgo": 31.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/codebase-scan-20261026",
+   "bytes": 397312,
+   "files": 2,
+   "lastModifiedDaysAgo": 25.9,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/protocol22",
+   "bytes": 368640,
+   "files": 23,
+   "lastModifiedDaysAgo": 39.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/sim32-pacing01",
+   "bytes": 364544,
+   "files": 11,
+   "lastModifiedDaysAgo": 38.9,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaandroid03",
+   "bytes": 352256,
+   "files": 14,
+   "lastModifiedDaysAgo": 14.2,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/archive69",
+   "bytes": 323584,
+   "files": 40,
+   "lastModifiedDaysAgo": 36.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/native31",
+   "bytes": 319488,
+   "files": 19,
+   "lastModifiedDaysAgo": 39.0,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/auto63",
+   "bytes": 319488,
+   "files": 63,
+   "lastModifiedDaysAgo": 36.9,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaintegrated01-m0",
+   "bytes": 290816,
+   "files": 22,
+   "lastModifiedDaysAgo": 25.9,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/workbench02",
+   "bytes": 286720,
+   "files": 64,
+   "lastModifiedDaysAgo": 28.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-actual01",
+   "bytes": 278528,
+   "files": 4,
+   "lastModifiedDaysAgo": 25.3,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/big02-qa",
+   "bytes": 278528,
+   "files": 38,
+   "lastModifiedDaysAgo": 31.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/control06",
+   "bytes": 278528,
+   "files": 17,
+   "lastModifiedDaysAgo": 40.1,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/roadmap23",
+   "bytes": 266240,
+   "files": 11,
+   "lastModifiedDaysAgo": 39.3,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/hera01",
+   "bytes": 258048,
+   "files": 19,
+   "lastModifiedDaysAgo": 40.4,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/product-milestones",
+   "bytes": 225280,
+   "files": 17,
+   "lastModifiedDaysAgo": 32.9,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/stability16",
+   "bytes": 225280,
+   "files": 27,
+   "lastModifiedDaysAgo": 28.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/beta06-heartbeat13fix",
+   "bytes": 217088,
+   "files": 28,
+   "lastModifiedDaysAgo": 29.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaandroid04",
+   "bytes": 196608,
+   "files": 17,
+   "lastModifiedDaysAgo": 14.2,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/trust16",
+   "bytes": 196608,
+   "files": 48,
+   "lastModifiedDaysAgo": 39.1,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/receiver72",
+   "bytes": 188416,
+   "files": 26,
+   "lastModifiedDaysAgo": 36.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/integration03-bootstrap04",
+   "bytes": 180224,
+   "files": 24,
+   "lastModifiedDaysAgo": 32.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/phone06-qa",
+   "bytes": 180224,
+   "files": 25,
+   "lastModifiedDaysAgo": 31.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/handoff-h10",
+   "bytes": 176128,
+   "files": 39,
+   "lastModifiedDaysAgo": 19.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaandroid06",
+   "bytes": 151552,
+   "files": 12,
+   "lastModifiedDaysAgo": 14.1,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/plan-desktop.png",
+   "bytes": 147456,
+   "files": 1,
+   "lastModifiedDaysAgo": 40.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/simhand01",
+   "bytes": 147456,
+   "files": 29,
+   "lastModifiedDaysAgo": 26.1,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/fly-desktop.png",
+   "bytes": 126976,
+   "files": 1,
+   "lastModifiedDaysAgo": 40.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/plan-mobile.png",
+   "bytes": 126976,
+   "files": 1,
+   "lastModifiedDaysAgo": 40.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "runtime/sim32-pipe03-build",
+   "bytes": 126976,
+   "files": 2,
+   "lastModifiedDaysAgo": 38.5,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/handoff71",
+   "bytes": 110592,
+   "files": 22,
+   "lastModifiedDaysAgo": 36.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betasim-g3-command",
+   "bytes": 102400,
+   "files": 16,
+   "lastModifiedDaysAgo": 12.7,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/rotate70",
+   "bytes": 102400,
+   "files": 29,
+   "lastModifiedDaysAgo": 36.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/simdrop77",
+   "bytes": 98304,
+   "files": 12,
+   "lastModifiedDaysAgo": 36.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/runtime-nativeax11",
+   "bytes": 81920,
+   "files": 5,
+   "lastModifiedDaysAgo": 23.0,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/aproute28",
+   "bytes": 65536,
+   "files": 8,
+   "lastModifiedDaysAgo": 39.1,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/journal68",
+   "bytes": 65536,
+   "files": 6,
+   "lastModifiedDaysAgo": 36.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/beta06-heartbeat13sidecarfix",
+   "bytes": 57344,
+   "files": 4,
+   "lastModifiedDaysAgo": 29.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/flightsafety42",
+   "bytes": 49152,
+   "files": 6,
+   "lastModifiedDaysAgo": 38.0,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/transport26",
+   "bytes": 49152,
+   "files": 6,
+   "lastModifiedDaysAgo": 39.2,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/runtime-transport15-disposal-prep",
+   "bytes": 40960,
+   "files": 6,
+   "lastModifiedDaysAgo": 22.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/crew02",
+   "bytes": 32768,
+   "files": 9,
+   "lastModifiedDaysAgo": 32.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/preflight43",
+   "bytes": 32768,
+   "files": 4,
+   "lastModifiedDaysAgo": 38.0,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/simsitl76",
+   "bytes": 32768,
+   "files": 3,
+   "lastModifiedDaysAgo": 36.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/beta-campaign01",
+   "bytes": 28672,
+   "files": 2,
+   "lastModifiedDaysAgo": 25.9,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/browser-live-20261106",
+   "bytes": 28672,
+   "files": 4,
+   "lastModifiedDaysAgo": 15.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/future-rd-20261021",
+   "bytes": 28672,
+   "files": 1,
+   "lastModifiedDaysAgo": 31.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-prelaunch02",
+   "bytes": 24576,
+   "files": 5,
+   "lastModifiedDaysAgo": 25.3,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/beta06-port14fix",
+   "bytes": 20480,
+   "files": 3,
+   "lastModifiedDaysAgo": 29.3,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/sitldiscovery41",
+   "bytes": 16384,
+   "files": 2,
+   "lastModifiedDaysAgo": 38.1,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/betaintegrated01-cockpit05-clockdiag01",
+   "bytes": 12288,
+   "files": 2,
+   "lastModifiedDaysAgo": 25.3,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/rehearsal-events.json",
+   "bytes": 8192,
+   "files": 1,
+   "lastModifiedDaysAgo": 40.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/source-manifest.json",
+   "bytes": 8192,
+   "files": 1,
+   "lastModifiedDaysAgo": 40.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/integration03",
+   "bytes": 8192,
+   "files": 2,
+   "lastModifiedDaysAgo": 32.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/native31",
+   "bytes": 8192,
+   "files": 2,
+   "lastModifiedDaysAgo": 39.1,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/ui-main",
+   "bytes": 8192,
+   "files": 2,
+   "lastModifiedDaysAgo": 5.1,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/accept13-syntax-initial.txt",
+   "bytes": 4096,
+   "files": 1,
+   "lastModifiedDaysAgo": 39.6,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/browser-qa.json",
+   "bytes": 4096,
+   "files": 1,
+   "lastModifiedDaysAgo": 40.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/cockpit05-ui",
+   "bytes": 4096,
+   "files": 1,
+   "lastModifiedDaysAgo": 25.4,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/evidence-checks.json",
+   "bytes": 4096,
+   "files": 1,
+   "lastModifiedDaysAgo": 40.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/evidence-integrity.txt",
+   "bytes": 4096,
+   "files": 1,
+   "lastModifiedDaysAgo": 40.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/refinery-applicable-bites.txt",
+   "bytes": 4096,
+   "files": 1,
+   "lastModifiedDaysAgo": 40.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/refinery-bites.txt",
+   "bytes": 4096,
+   "files": 1,
+   "lastModifiedDaysAgo": 40.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/refinery-build.txt",
+   "bytes": 4096,
+   "files": 1,
+   "lastModifiedDaysAgo": 40.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/sot-baseline.txt",
+   "bytes": 4096,
+   "files": 1,
+   "lastModifiedDaysAgo": 40.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/sot-bites.txt",
+   "bytes": 4096,
+   "files": 1,
+   "lastModifiedDaysAgo": 40.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/sot-check.txt",
+   "bytes": 4096,
+   "files": 1,
+   "lastModifiedDaysAgo": 40.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/sot-gate.txt",
+   "bytes": 4096,
+   "files": 1,
+   "lastModifiedDaysAgo": 40.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/sot-status.txt",
+   "bytes": 4096,
+   "files": 1,
+   "lastModifiedDaysAgo": 40.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/survey-01.aeris.json",
+   "bytes": 4096,
+   "files": 1,
+   "lastModifiedDaysAgo": 40.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/syntax-check.txt",
+   "bytes": 4096,
+   "files": 1,
+   "lastModifiedDaysAgo": 40.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/truth-adapter.txt",
+   "bytes": 4096,
+   "files": 1,
+   "lastModifiedDaysAgo": 40.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "evidence/unit-tests.txt",
+   "bytes": 4096,
+   "files": 1,
+   "lastModifiedDaysAgo": 40.5,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/native-signing",
+   "bytes": 4096,
+   "files": 1,
+   "lastModifiedDaysAgo": 40.3,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/pack15",
+   "bytes": 4096,
+   "files": 1,
+   "lastModifiedDaysAgo": 39.5,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/betastability02",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/betavideo03",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/betaworkbench05",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/cockpit82-android",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/herapersist47",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/mapping51",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/missionbeta01",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/native30",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/native44",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/native81-android",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/native83",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/native83-android",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/native84",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/native84-android",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/native87",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/native87-android",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/native88",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/native88-android",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/native89-android",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/native91",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/native92",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/native93",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/native94",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/payload-gateway01",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/phone06",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/sim32",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/sim32-instrument01",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/sim32-pacing02",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": ".local/sim32-pipe03",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": false,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "runtime/qgc",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  },
+  {
+   "path": "runtime/test-executions",
+   "bytes": 0,
+   "files": 0,
+   "lastModifiedDaysAgo": null,
+   "referencedByLiveSource": true,
+   "gitTracked": false,
+   "proposal": "KEEP_ON_HOST"
+  }
+ ]
+}
