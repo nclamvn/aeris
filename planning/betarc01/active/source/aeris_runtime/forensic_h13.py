@@ -6,8 +6,17 @@ from .installclosure_h4 import safe_code_path,original_command,package_state
 from planning.betarc01.diagnostics.package_device01 import PACKAGE,PRIVATE,STAT,COLD
 def need(v,n):
  if not v:raise ValueError('FORENSIC_H10_'+n)
-def verify_capture(owner,proof):
- c=owner.case;r=c['device'].root;need(type(proof)is dict and set(proof)=={'forensicOnlyH10'},'PROOF');v=proof.get('forensicOnlyH10');need(type(v)is dict and owner.root.name==__import__('aeris_runtime.release_plan_h13',fromlist=['slot']).slot('forensic')and v.get('format')=='aeris-h10-forensic-raw-observation'and v.get('version')==1 and v.get('status')=='COMPLETE_ORIGINAL_CAPTURE_AWAITING_GENUINE_SDK_CLOSE_AND_INDEPENDENT_SEMANTICS'and v.get('candidateSHA256')==owner.digest and v.get('disposition')=='FORENSIC_NOT_QUALIFICATION_NOT_G1'and all(v.get(k)is False for k in('APKInstalled','ActivityStarted','APStarted','authorityRestorable','flightAcceptance','SDKQualificationClaimed','registrySemanticsChecked')),'EXACT_SCOPE');need(not any(k in v for k in('pendingTransactions','originalPrivateBytesConserved','registryHead','reconciliation')),'NO_SEMANTIC_CLAIMS');prep=json.loads(read_ref(r,v['preparationRef']));need(prep in read_receipts(r,'diagnostic')and prep.get('actualUID0')is True and prep.get('confirmation')=='READONLY_UID0_AND_SAME_KERNEL_BOOT_OBSERVED','ACTUAL_ROOT_PREPARATION');path=safe_code_path(v['baseAPK']);samples=v['samples'];need(type(samples)is list and len(samples)==2 and[s['offsetSeconds']for s in samples]==[0,30]and samples[1]['targetHostNs']-samples[0]['targetHostNs']==30_000_000_000,'FIXED_OBSERVATIONS');boots=[]
+def verify_capture(owner,proof,*,current08_historical=False,current10_historical=False):
+ from .release_plan_h13 import slot
+ need(not (current08_historical and current10_historical),'AMBIGUOUS_HISTORICAL_SCOPE')
+ expected_slot=slot('forensic')
+ if current08_historical:
+  expected_slot='m1105'
+  need(owner.digest=='9be2101b65340451f7e8642599201f68a4bb2508b8e3c398af9d7f6ca6e11b56','CURRENT08_EXACT_HISTORICAL_FORENSIC')
+ if current10_historical:
+  expected_slot='m1605'
+  need(owner.digest=='994f88fa1eeb5e744c42164ef87349a9896a7e6f161523a69b70af18598e3e0c','CURRENT10_EXACT_HISTORICAL_FORENSIC')
+ c=owner.case;r=c['device'].root;need(type(proof)is dict and set(proof)=={'forensicOnlyH10'},'PROOF');v=proof.get('forensicOnlyH10');need(type(v)is dict and owner.root.name==expected_slot and v.get('format')=='aeris-h10-forensic-raw-observation'and v.get('version')==1 and v.get('status')=='COMPLETE_ORIGINAL_CAPTURE_AWAITING_GENUINE_SDK_CLOSE_AND_INDEPENDENT_SEMANTICS'and v.get('candidateSHA256')==owner.digest and v.get('disposition')=='FORENSIC_NOT_QUALIFICATION_NOT_G1'and all(v.get(k)is False for k in('APKInstalled','ActivityStarted','APStarted','authorityRestorable','flightAcceptance','SDKQualificationClaimed','registrySemanticsChecked')),'EXACT_SCOPE');need(not any(k in v for k in('pendingTransactions','originalPrivateBytesConserved','registryHead','reconciliation')),'NO_SEMANTIC_CLAIMS');prep=json.loads(read_ref(r,v['preparationRef']));need(prep in read_receipts(r,'diagnostic')and prep.get('actualUID0')is True and prep.get('confirmation')=='READONLY_UID0_AND_SAME_KERNEL_BOOT_OBSERVED','ACTUAL_ROOT_PREPARATION');path=safe_code_path(v['baseAPK']);samples=v['samples'];need(type(samples)is list and len(samples)==2 and[s['offsetSeconds']for s in samples]==[0,30]and samples[1]['targetHostNs']-samples[0]['targetHostNs']==30_000_000_000,'FIXED_OBSERVATIONS');boots=[]
  for s in samples:
   refs=s['commandRefs']
   def cmd(k,args):return original_command(r,refs[k],args)[1]

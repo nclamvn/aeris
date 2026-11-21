@@ -5,7 +5,7 @@ Node loader checks every file module before load against this held graph.
 from pathlib import Path
 import hashlib,json,re
 from .paths import repository,PACKAGE_ROOT
-ALIASES={'planning/betarc01/runtime/product-companion-rc01.mjs':'planning/betarc01/active/companion.mjs','planning/nativejournal17/runtime/verified-loader.mjs':'planning/betarc01/node_alias_h9/verified-loader.mjs','planning/betasim-integrated01/product/raw-receiver.mjs':'planning/betarc01/tar_profile_h7/raw-receiver-h7.mjs','planning/nativejournal17/native-tar17.mjs':'planning/betarc01/tar_profile_h7/native-tar.mjs','planning/betasim-integrated01/product/native-tar.mjs':'planning/betarc01/tar_profile_h7/native-tar.mjs','planning/nativejournal17/native-cold17.mjs':'planning/betarc01/continuation_h13/native-cold-h13.mjs','pilot/apstream40/definitions.mjs':'pilot/field02/flight/vendor/apstream40-definitions.mjs'}
+ALIASES={'planning/betarc01/runtime/product-companion-rc01.mjs':'planning/betarc01/active/companion.mjs','planning/nativejournal17/runtime/verified-loader.mjs':'planning/betarc01/node_alias_h9/verified-loader.mjs','planning/betasim-integrated01/product/raw-receiver.mjs':'planning/betarc01/tar_profile_h7/raw-receiver-h7.mjs','planning/nativejournal17/native-tar17.mjs':'planning/betarc01/tar_profile_h7/native-tar.mjs','planning/betasim-integrated01/product/native-tar.mjs':'planning/betarc01/tar_profile_h7/native-tar.mjs','planning/nativejournal17/native-cold17.mjs':'planning/betarc01/active/native-current08.mjs','pilot/apstream40/definitions.mjs':'pilot/field02/flight/vendor/apstream40-definitions.mjs'}
 CONTRACT=PACKAGE_ROOT/'assets/product-input-closure.json'
 PATTERN=re.compile(r'''(?:\bfrom\s*|\bimport\s*\(\s*|\bimport\s*)(["'])([^"']+)\1''')
 def need(v,name):

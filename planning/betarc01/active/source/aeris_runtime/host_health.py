@@ -247,7 +247,7 @@ class HostHealth:
     with self.state_lock:self.inventory_inflight=started
     error=None
     with self.power_trace.span('inventory'):
-     value=self.budget.snapshot_inventory(self.inventory)
+     value=self.budget.live_inventory(self.inventory,trace=self.power_trace)
      try:self.check_inventory(value)
      except BaseException as e:error=e
     ended=time.monotonic_ns();row={'startedHostNs':started,'completedHostNs':ended,'counters':{k:v for k,v in value.items()if type(v)is int},'failure':None if error is None else _error(error)[:128]}

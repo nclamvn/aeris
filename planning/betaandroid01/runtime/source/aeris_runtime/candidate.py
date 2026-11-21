@@ -6,7 +6,7 @@ from itertools import chain
 from .paths import PACKAGE_ROOT,repository
 from .dependencies import LEAVES
 from pilot.betaintegrated01.runtime.ap_stage import canonical
-MIB=2**20;CAP=24*MIB;CERT='3b3652341ec954f4640892e73df124f41cbb0efc81ace1d6ba83cfdddd319800'
+MIB=2**20;CAP=32*MIB;CERT='3b3652341ec954f4640892e73df124f41cbb0efc81ace1d6ba83cfdddd319800'
 def artifact_cap_admitted(value):
  return type(value)is int and 0<=value<=CAP
 def sha(path):

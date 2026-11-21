@@ -9,6 +9,8 @@ def need(v,n):
  if not v:raise ValueError('FRESH_G1_'+n)
 def sha(b):return hashlib.sha256(b).hexdigest()
 def anchor():
+ from .integrated_release import enabled,genesis_anchor
+ if enabled():return genesis_anchor()
  r=repository();a=json.loads((PACKAGE_ROOT/'assets/fresh-g1-anchor.json').read_bytes())
  for name,h in a['sourcePins'].items():
   p=r/name;need(p.is_file()and not p.is_symlink()and sha(p.read_bytes())==h,'GENESIS_ORIGINAL_SHA:'+name)
@@ -85,4 +87,12 @@ def archive_check(owner,case,export,stage,*,deadline_ns,selected_closed=()):
  if stage=='final-close':
   need(proof['activeJournals']==2 and proof['archivedJournals']==0 and proof['counters']['reservedRecords']==proof['counters']['committedRecords']==0,'TWO_UNUSED_NO_INPUT_NO_ARCHIVE')
   path=owner.root/'reports/native-journal17-archive-proof.json';owner.budget.write('external_task',path,out);case['archiveProofRef17']={'path':str(path),'bytes':len(out),'sha256':sha(out)}
+  # The next cold archive owns no Activity. Its anchor is this release's
+  # original two-generation native close, never an older profile's receipt.
+  owner.write('native-storage-anchor-rc02.json',{'format':'aeris-fresh-release-storage-anchor','version':1,
+   'candidateSHA256':owner.digest,'APK_SHA256':owner.manifest['native']['APK_SHA256'],
+   'nativeSourceSHA256':owner.manifest['native']['sourceSHA256'],
+   'genesisAuthorizationSHA256':a['authorizationSHA256'],'registryHead':proof['registryHead'],
+   'nativeTARSHA256':export['sha256'],'archiveReceivers':[],'approvedSources':[],
+   'authorityRestorable':False})
  return proof

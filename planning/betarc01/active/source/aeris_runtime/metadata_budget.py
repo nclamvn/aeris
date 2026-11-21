@@ -154,6 +154,43 @@ class MetadataBudget:
      value={**value,'metadataAccountingUpperBoundAtScan':state['usedUpperBound']+LEDGER,'metadataAccountingWriteSequenceAtScan':state['writes']}
     self._deadline(started+2_000_000_000);return value
   except BaseException as error:self._inventory_fault(error,started);raise
+ def live_inventory(self,inventory,*,trace=None):
+  """Keep only the campaign-owned namespace census under publication lock.
+
+  This is a current-case cut plus independent external observations. Published
+  case allocations are paired with their exact ledger under the original lock.
+  Other trees never share that writer's authority and remain checked in full.
+  """
+  from .inventory import Inventory
+  started=time.monotonic_ns()
+  deadline=started+2_000_000_000
+  if type(inventory)is not Inventory or inventory.evidence!=self.evidence or self.root.name!='metadata-budget' or getattr(self.local,'publication',None)is not None:raise ValueError('EXACT_LIVE_CENSUS_ROOT')
+  cut=None
+  @contextmanager
+  def current_publication():
+   nonlocal cut
+   if cut is not None:raise RuntimeError('LIVE_CENSUS_CURRENT_CUT_ONCE')
+   with trace_span(trace,'barrier'),self._locked(deadline) as token:
+    token.check(inventory,deadline)
+    state=self._state();self._ready(state)
+    with inventory.publication_snapshot(token,deadline):yield
+    cut=(state['usedUpperBound'],state['writes'])
+  try:
+   with inventory.live_snapshot(self,deadline,current_publication):
+    value=inventory()
+   if cut is None:raise RuntimeError('LIVE_CENSUS_CURRENT_CUT_REQUIRED')
+   upper,sequence=cut
+   observed=value['metadataBytes']
+   if observed>upper+LEDGER:raise ValueError('UNACCOUNTED_OUT_OF_DOMAIN_METADATA_WRITER')
+   # A concurrent writer failure or ledger regression cannot publish an OK
+   # observation. Readiness still checks the full unchanged ledger envelope.
+   with self._locked(deadline):
+    state=self._state();self._ready(state)
+    delta=state['usedUpperBound']-upper
+    if delta<0 or state['writes']<sequence:raise ValueError('LIVE_CENSUS_LEDGER_REGRESSION')
+    self._deadline(deadline)
+   return {**value,'metadataAccountingUpperBoundAtScan':upper+LEDGER,'metadataAccountingWriteSequenceAtScan':sequence}
+  except BaseException as error:self._inventory_fault(error,started);raise
  def _state(self):
   with self._ledger_directory()as directory:
    fd=os.open('metadata-ledger.json',os.O_RDONLY|getattr(os,'O_NOFOLLOW',0),dir_fd=directory)

@@ -8,7 +8,7 @@ from .mission16 import SLOTS as NOMINAL_SLOTS
 from .paths import repository,PACKAGE_ROOT
 MIB=2**20
 # Retired execution roles remain finite retained storage, never new launch roles.
-RETAINED_ROLE_SLOTS=tuple(sorted(set(NOMINAL_SLOTS)|{'m1701','m1702','m1705','g109','m2001','m2002','m2101','m2102','m2201','m2202','m2301','m2302','g110','m2405'}))
+RETAINED_ROLE_SLOTS=tuple(sorted(set(NOMINAL_SLOTS)|set(('g111', 'g201', 'g202', 'g203', 'g204', 'g301', 'g302', 'g303', 'g304', 'g401', 'g402', 'm1103', 'm1104', 'm1905', 'm2301', 'm2302', 'm2505', 'r301', 'r302'))|{'m1701','m1702','m1705','g109','m2001','m2002','m2101','m2102','m2201','m2202','m2301','m2302','g110','m2405'}))
 class Inventory:
  def __init__(self,evidence,planning,avd,avd_baseline,*,native=None,artifact_root=None,preview=False):
   self._scan_local=threading.local();self.evidence=Path(evidence).resolve();self.planning=Path(planning).resolve();self.avd=Path(avd).resolve();self.native=native;self.baselinePersisted=not isinstance(avd_baseline,dict);self.baseline=dict(avd_baseline)if isinstance(avd_baseline,dict)else json.loads(Path(avd_baseline).read_bytes())
@@ -95,8 +95,11 @@ class Inventory:
   for p in prelude.iterdir()if prelude.exists()else[]:
    if p.name=='candidates'or p.name in RETAINED_ROLE_SLOTS or p in self.history:continue
    if p.is_symlink():raise ValueError('HOSTDIAG11_PRELUDE_SYMLINK')
-   if p.is_file()or p.name in('passive','qa','reports','before-hold02'):preludes.append(p)
+   if p.is_file()or p.name in('passive','qa','reports','before-hold02','release-rc02'):preludes.append(p)
    else:raise ValueError('HOSTDIAG11_UNDECLARED_PRELUDE_ROOT:'+p.name)
+  from .integrated_release import enabled,config
+  shared_names={s['slot']for s in config()['steps']}if enabled()else set()
+  shared_roots={self.evidence.parent/n for n in shared_names}
   current_publication=getattr(self._scan_local,'current_publication',None)
   for root in(self.evidence,*retained_roots,self.planning,*preludes):
    if root==self.evidence and self.preview and not root.exists():continue
@@ -127,7 +130,7 @@ class Inventory:
       if historical:history_export_sizes[name]=value.st_size
       else:exports.add(name);export_sizes[name]=value.st_size
       return
-     if historical:
+     if historical and root not in shared_roots:
       if key not in history_metadata_seen:history_metadata_seen.add(key);history_metadata+=physical
       return
      if is_candidate:return

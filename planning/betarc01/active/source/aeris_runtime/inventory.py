@@ -1,7 +1,7 @@
 """Explicit product-owned allocation ledger; no arbitrary path exclusion from metadata."""
 from pathlib import Path
 import json,time,stat,threading,os
-from contextlib import contextmanager
+from contextlib import contextmanager,nullcontext
 from .candidate import allocated_unique,walk_allocations,allocated_artifact_union,artifact_roots
 from . import policy
 from .mission16 import SLOTS as NOMINAL_SLOTS
@@ -39,9 +39,43 @@ class Inventory:
     if primary is None:raise
     primary.add_note('INVENTORY_EXIT_SECONDARY:'+type(secondary).__name__+':'+str(secondary)[:192])
    finally:self._scan_local.context=previous
+ @contextmanager
+ def live_snapshot(self,budget,deadline,current_publication):
+  from .metadata_budget import MetadataBudget
+  if type(budget)is not MetadataBudget or budget.evidence!=self.evidence or self.preview or type(deadline)is not int or getattr(self._scan_local,'context',None)is not None:raise ValueError('EXACT_LIVE_CENSUS_SCOPE')
+  self._scan_local.context=(None,deadline)
+  self._scan_local.current_publication=current_publication
+  try:yield
+  finally:
+   self._scan_local.context=None
+   self._scan_local.current_publication=None
  def _check_scan_deadline(self):
   context=getattr(self._scan_local,'context',None)
-  if context is not None:context[0].fast_check(context[1])
+  if context is None:return
+  token,deadline=context
+  if token is not None:token.fast_check(deadline)
+  elif time.monotonic_ns()>=deadline:raise TimeoutError('PUBLICATION_TOTAL_DEADLINE')
+ def _registered_domains(self,tree):
+  raw_roots=set();export_candidates=set()
+  registered=set()
+  for receipt in (tree/'attempts').glob('attempt-*-cases/case-*.json'):
+   self._check_scan_deadline()
+   if receipt.is_symlink()or not receipt.is_file()or receipt.stat().st_size>32768:raise ValueError('STORAGE_CASE_RECEIPT_BOUND')
+   value=json.loads(receipt.read_bytes());run=value['context']['run']
+   if type(run)is not str or Path(run).name!=run or run in ('.','..'):raise ValueError('STORAGE_REGISTERED_RUN')
+   registered.add(run)
+  cases=tree/'sessions'
+  if cases.exists():
+   for case in cases.iterdir():
+    self._check_scan_deadline()
+    if case.is_symlink()or not case.is_dir():raise ValueError('OWNED_SESSION_ROOT_TYPE')
+    if case.name not in registered:continue
+    for directory in(case/'raw',case/'simulation/AP-state'):
+     if directory.is_symlink()or directory.parent.is_symlink():raise ValueError('REGISTERED_RAW_ROOT_SYMLINK')
+     raw_roots.add(directory)
+    for filename in ('native-closed.tar','native-restart-metadata.tar','native-original-before-quarantine.tar','product-full-raw.tar.gz','native-journal17-after-migration.tar','native-journal17-after-first-close.tar'):
+     export_candidates.add(case/filename)
+  return raw_roots,export_candidates
  def __call__(self):
   self._check_scan_deadline()
   for root in self.history:
@@ -49,29 +83,9 @@ class Inventory:
   retained_roots=tuple(self.history)+tuple(self.evidence.parent/n for n in NOMINAL_SLOTS if n!=self.evidence.name and ((self.evidence.parent/n).exists()or(self.evidence.parent/n).is_symlink()))
   if any(q.is_symlink()or not q.is_dir()for q in retained_roots):raise ValueError('FINITE_RETAINED_STORAGE_ROOT_TYPE')
   owned=(self.evidence,*retained_roots)
-  raw=set();raw_roots=set();exports=set();export_candidates=set()
-  for tree in owned:
-   registered=set()
-   for receipt in (tree/'attempts').glob('attempt-*-cases/case-*.json'):
-    self._check_scan_deadline()
-    if receipt.is_symlink()or not receipt.is_file()or receipt.stat().st_size>32768:raise ValueError('STORAGE_CASE_RECEIPT_BOUND')
-    value=json.loads(receipt.read_bytes());run=value['context']['run']
-    if type(run)is not str or Path(run).name!=run or run in ('.','..'):raise ValueError('STORAGE_REGISTERED_RUN')
-    registered.add(run)
-   cases=tree/'sessions'
-   if cases.exists():
-    for case in cases.iterdir():
-     self._check_scan_deadline()
-     if case.is_symlink()or not case.is_dir():raise ValueError('OWNED_SESSION_ROOT_TYPE')
-     if case.name not in registered:continue
-     for directory in(case/'raw',case/'simulation/AP-state'):
-      if directory.is_symlink()or directory.parent.is_symlink():raise ValueError('REGISTERED_RAW_ROOT_SYMLINK')
-      raw_roots.add(directory)
-     for filename in ('native-closed.tar','native-restart-metadata.tar','native-original-before-quarantine.tar','product-full-raw.tar.gz','native-journal17-after-migration.tar','native-journal17-after-first-close.tar'):
-      export_candidates.add(case/filename)
+  raw=set();exports=set()
   # Exact original domains and independent inode sets, one fd-relative walk.
   metadata=0;seen=set();physical_seen=set();task_seen=set();all_storage_physical=0;task_tree_bytes=0;artifact=0;artifact_seen=set();export_sizes={};history_metadata=0;history_physical=0;raw_physical=0;history_raw_physical=0;history_export_sizes={};history_metadata_seen=set();history_physical_seen=set();history_raw_seen=set();candidate_root=str(self.artifact_root);candidate_prefix=candidate_root+os.sep
-  raw_prefixes=tuple(str(path)+os.sep for path in raw_roots);export_names={str(path)for path in export_candidates}
   # Finite task prelude inputs (passive probe, gates and Root receipts) are
   # actual metadata, even though they are outside the current case's s01 tree.
   prelude=self.evidence.parent
@@ -81,39 +95,43 @@ class Inventory:
    if p.is_symlink():raise ValueError('HOSTDIAG11_PRELUDE_SYMLINK')
    if p.is_file()or p.name in('passive','qa','reports','before-hold02'):preludes.append(p)
    else:raise ValueError('HOSTDIAG11_UNDECLARED_PRELUDE_ROOT:'+p.name)
+  current_publication=getattr(self._scan_local,'current_publication',None)
   for root in(self.evidence,*retained_roots,self.planning,*preludes):
    if root==self.evidence and self.preview and not root.exists():continue
-   tree_seen=set();root_name=str(root);evidence_tree=root==self.evidence
-   def visit(name,value):
-    nonlocal metadata,task_tree_bytes,artifact,history_metadata,history_physical,raw_physical,history_raw_physical,all_storage_physical
-    key=(value.st_dev,value.st_ino);physical=value.st_blocks*512
-    historical=root in retained_roots
-    if key not in physical_seen:physical_seen.add(key);all_storage_physical+=physical
-    if historical:
-     if key not in history_physical_seen:history_physical_seen.add(key);history_physical+=physical
-    elif key not in task_seen:task_seen.add(key);task_tree_bytes+=physical
-    is_candidate=name==candidate_root or name.startswith(candidate_prefix)
-    if evidence_tree and is_candidate and key not in artifact_seen:artifact_seen.add(key);artifact+=physical
-    if(name==root_name and stat.S_ISDIR(value.st_mode))or not stat.S_ISREG(value.st_mode):return
-    if raw_prefixes and name.startswith(raw_prefixes):
+   publication=current_publication() if root==self.evidence and current_publication is not None else nullcontext()
+   with publication:
+    raw_roots,export_candidates=self._registered_domains(root) if root in owned else ((),())
+    raw_prefixes=tuple(str(path)+os.sep for path in raw_roots);export_names={str(path)for path in export_candidates}
+    root_name=str(root);evidence_tree=root==self.evidence
+    def visit(name,value):
+     nonlocal metadata,task_tree_bytes,artifact,history_metadata,history_physical,raw_physical,history_raw_physical,all_storage_physical
+     key=(value.st_dev,value.st_ino);physical=value.st_blocks*512
+     historical=root in retained_roots
+     if key not in physical_seen:physical_seen.add(key);all_storage_physical+=physical
      if historical:
-      if key not in history_raw_seen:history_raw_seen.add(key);history_raw_physical+=physical
-     else:
-      if name not in raw:raw_physical+=physical
-      raw.add(name)
-     return
-    if name in export_names:
-     if historical:history_export_sizes[name]=value.st_size
-     else:exports.add(name);export_sizes[name]=value.st_size
-     return
-    if historical:
-     if key not in history_metadata_seen:history_metadata_seen.add(key);history_metadata+=physical
-     return
-    if is_candidate:return
-    if key not in seen:
-     seen.add(key);metadata+=physical
-
-   walk_allocations(root_name,visit,deadline_check=self._check_scan_deadline,symlink_error='ALLOCATION_LEDGER_SYMLINK')
+      if key not in history_physical_seen:history_physical_seen.add(key);history_physical+=physical
+     elif key not in task_seen:task_seen.add(key);task_tree_bytes+=physical
+     is_candidate=name==candidate_root or name.startswith(candidate_prefix)
+     if evidence_tree and is_candidate and key not in artifact_seen:artifact_seen.add(key);artifact+=physical
+     if(name==root_name and stat.S_ISDIR(value.st_mode))or not stat.S_ISREG(value.st_mode):return
+     if raw_prefixes and name.startswith(raw_prefixes):
+      if historical:
+       if key not in history_raw_seen:history_raw_seen.add(key);history_raw_physical+=physical
+      else:
+       if name not in raw:raw_physical+=physical
+       raw.add(name)
+      return
+     if name in export_names:
+      if historical:history_export_sizes[name]=value.st_size
+      else:exports.add(name);export_sizes[name]=value.st_size
+      return
+     if historical:
+      if key not in history_metadata_seen:history_metadata_seen.add(key);history_metadata+=physical
+      return
+     if is_candidate:return
+     if key not in seen:
+      seen.add(key);metadata+=physical
+    walk_allocations(root_name,visit,deadline_check=self._check_scan_deadline,symlink_error='ALLOCATION_LEDGER_SYMLINK')
   def artifact_physical_visit(name,value):
    nonlocal task_tree_bytes,all_storage_physical
    key=(value.st_dev,value.st_ino)

@@ -12,14 +12,21 @@ def digest(raw):return hashlib.sha256(raw).hexdigest()
 def original(path,maximum=131072):
  path=Path(path);need(path.is_absolute()and path.is_file()and not any(p.is_symlink()for p in[path,*path.parents])and path.stat().st_size<=maximum,'ORIGINAL_REGULAR_BOUND');raw=path.read_bytes();need(len(raw)<=maximum,'ORIGINAL_READ_BOUND');return raw
 def listener(raw,pid):
- try:lines=raw.decode('ascii').splitlines()
- except UnicodeError:raise RuntimeError('SDK_STOP05_LISTENER_ENCODING')
- need(len(lines)==4 and lines[0]=='p'+str(pid)and lines[1].startswith('c')and 1<len(lines[1])<=129 and re.fullmatch(r'f[0-9]+[rwu]?',lines[2])is not None and lines[3]=='n127.0.0.1:5582','EXACT_OWNED_LOOPBACK_LISTENER');return True
+ need(integer(pid,1)and type(raw)is bytes and 0<len(raw)<=2048 and raw.endswith(b'\n')and all(n==10 or 32<=n<=126 for n in raw),'LISTENER_PID_OR_TERMINATED_ASCII_BOUND')
+ lines=raw[:-1].decode('ascii').split('\n');need(len(lines)in(4,6)and all(lines)and lines[0]=='p'+str(pid)and lines[1].startswith('c')and 1<len(lines[1])<=129 and bool(lines[1][1:].strip()),'EXACT_OWNED_LOOPBACK_LISTENER');fds=set();addresses=set()
+ for i in range(2,len(lines),2):
+  fd=re.fullmatch(r'f(0|[1-9][0-9]{0,9})([rwu]?)',lines[i]);address=lines[i+1];need(fd is not None and int(fd[1])<2**31 and int(fd[1])not in fds and address in('n127.0.0.1:5582','n[::1]:5582')and address not in addresses,'EXACT_UNIQUE_LOOPBACK_FD_PAIR');fds.add(int(fd[1]));addresses.add(address)
+ need('n127.0.0.1:5582'in addresses,'REQUIRED_IPV4_CONSOLE_ROUTE');return True
 def bootstrap_boot(root,candidate):
  """Join an available existing SDK sample, never issue a bootstrap mutation."""
  path=Path(root).parent/'reports/coldboot-h13.json'
  from .release_plan_h13 import role_for_slot
  from .installclosure_h4 import original_command
+ from .paths import repository
+ if candidate=='9be2101b65340451f7e8642599201f68a4bb2508b8e3c398af9d7f6ca6e11b56'and Path(root)==repository()/'evidence/betarc01/m1105/guardian':
+  need(not path.exists(),'HISTORICAL_FORENSIC_HAS_NO_SDK_SAMPLE');return None
+ if candidate=='994f88fa1eeb5e744c42164ef87349a9896a7e6f161523a69b70af18598e3e0c'and Path(root)==repository()/'evidence/betarc01/m1605/guardian':
+  need(not path.exists(),'HISTORICAL_FORENSIC_HAS_NO_SDK_SAMPLE');return None
  name,role=role_for_slot(Path(root).parent.name)
  if name not in('sdk-first','sdk-second')and not path.exists():return None
  need(path.is_file(),'SDK_BOOT_ORIGINAL_REQUIRED')

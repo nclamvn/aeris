@@ -29,7 +29,8 @@ def verify_short(path,digest,manifest,candidate,repo):
  need(not any(v.is_symlink()for v in[p,*p.parents])and p.is_file()and p.resolve().is_relative_to(scope)and 0<p.stat().st_size<=32768,'SHORT_RECEIPT_BOUND_SCOPE')
  raw=p.read_bytes();need(len(raw)<=32768 and hashlib.sha256(raw).hexdigest()==digest,'SHORT_RECEIPT_SHA');v=_decode(raw)
  need(type(v)is dict and v.get('format')=='aeris-independent-missionintegrated16-short-acceptance'and type(v.get('version'))is int and v['version']==1 and v.get('status')=='ROOT_VERIFIED_NOMINAL_ANDROID_SITL_SHORT'and v.get('candidateSHA256')==candidate and v.get('profileId')=='WORKBENCH_SIM_V1'and v.get('simulationOnly')is True,'SHORT_IDENTITY')
- need(v.get('slot')in('g201','g202','g203','g204')and type(v.get('maximumSeconds'))is int and v['maximumSeconds']==180 and v.get('expectedFault')is False and v.get('recordingStatus')=='COMPLETE_RECORDING','SHORT_NOMINAL_NOT_DIAGNOSTIC')
+ from .integrated_release import enabled,roles
+ need(v.get('slot')in(tuple(r['slot']for r in roles().values()if r['kind']in('polygon','corridor'))if enabled()else('g201','g202','g203','g204'))and type(v.get('maximumSeconds'))is int and v['maximumSeconds']==180 and v.get('expectedFault')is False and v.get('recordingStatus')=='COMPLETE_RECORDING','SHORT_NOMINAL_NOT_DIAGNOSTIC')
  need(all(v.get(k)is True for k in('normalManagedClosed','actualSignedInput','videoPayload','SAFImport','allActorsClosed')),'SHORT_ACCEPTANCE_CLAIMS')
  need(v.get('commonBindings')==common_bindings(manifest),'SHORT_COMMON_IMMUTABLE_BINDINGS')
  context=v.get('context');from .lifecycle import Context

@@ -4,7 +4,12 @@ import hashlib,json,re,secrets,time
 from .metadata_budget import encoded
 from .rc01 import need,KINDS
 
-FAULTS={'g301':'LINK_LOSS','g302':'AP_REBOOT','g303':'NATIVE_RESTART','g304':'NATIVE_RESTART'}
+FAULT_KINDS={'link-loss':'LINK_LOSS','ap-reboot':'AP_REBOOT','native-restart':'NATIVE_RESTART'}
+def selected_fault(slot):
+ from .release_plan_h13 import role_for_slot
+ name,row=role_for_slot(slot)
+ need(row['driver']=='owner'and row['kind']in FAULT_KINDS and row['slot']==slot,'EXACT_SOURCE_HELD_FAULT_ROLE')
+ return row,FAULT_KINDS[row['kind']]
 def airborne(case,now):
  w=case['reader'].witness;h,p=w.h,w.p
  need(h is not None and p is not None and h['armed']is True and p['relativeAltitudeMm']>=3000,'ORIGINAL_CRC_AIRBORNE_BEFORE_FAULT')
@@ -12,7 +17,9 @@ def airborne(case,now):
  need(w.prefix is not None,'DURABLE_TRANSPORT_BEFORE_FAULT');return {'heartbeat':dict(h),'position':dict(p),'committedPrefix':dict(w.prefix)}
 def request(owner,case):
  """Only positively owned simulator paths, original request before effect."""
- owner.check();kind=FAULTS.get(owner.root.name);need(kind is not None and not case.get('faultRC01'),'ONE_EXPLICIT_SUPPORTED_FAULT');now=time.monotonic_ns();proof=airborne(case,now)
+ owner.check();role,kind=selected_fault(owner.root.name)
+ need(not case.get('faultRC01')and case.get('faultKindRC01')==role['kind']and case['context']['run']==role['run'],'ONE_EXPLICIT_SUPPORTED_FAULT')
+ now=time.monotonic_ns();proof=airborne(case,now)
  value={'format':'aeris-betarc01-original-fault-request','version':1,'kind':kind,'context':dict(case['context']),'candidateSHA256':owner.digest,'requestHostNs':now,'nonce':secrets.token_hex(16),'airborneOriginal':proof,'authorityRestorable':False,'expectedNormalMissionOutcome':False}
  owner.write('fault-original-request-rc01.json',value);case['faultRC01']={**value,'dispatched':False}
  if kind=='LINK_LOSS':

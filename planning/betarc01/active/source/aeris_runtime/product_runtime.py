@@ -102,7 +102,7 @@ class WorkbenchRuntime:
   from .release_plan_h13 import is_role,role_for_slot,ASSET
   value['releasePlanH13']={'assetSourcePath':ASSET,'assetSHA256':self.manifest['sourceSHA256'][ASSET],'role':role_for_slot(self.root.name)[0]}
   if is_role(self.root.name,'native-gate'):
-   from planning.betarc01.continuation_h13.anchor import state_descriptor
+   from .current_state10 import state_descriptor
    value['continuationH11']=state_descriptor()
   return value
  def start_writer(self):
@@ -210,6 +210,8 @@ class WorkbenchRuntime:
   c['companion']=None;writer=c['writer'].close();require_normal_writer_close(c['writer'],writer);scene=c['resources'].close_scene();native=c['native'].close();monitor=c['monitor'].close();c['monitorClosed']=True
   need(monitor.get('durablyDrained')is True,'NATIVE_MONITOR_NORMAL_DRAIN');c['closed']=True;c['phase']='NATIVE_MANAGED_CLOSED';c['admissionRevoked']=True
   result={'status':'NATIVE_ONLY_MANAGED_CLOSED_AWAITING_INDEPENDENT_ACCEPTANCE','companion':physical,'writer':writer,'scene':scene,'native':native,'monitor':monitor,'APStarted':False,'APGroundProven':False,'flightAcceptance':False,'authorityRestored':False}
+  from .navigation08 import export_into
+  result=export_into(result,c['device'])
   self.write('native17-case-closure.json',result);return result
  def close_maintenance(self):
   """Cold administration accepts positive no-monitor-actor closure only.

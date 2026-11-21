@@ -1,0 +1,86 @@
+{
+  "format": "aeris-open-fence13-builder-hold",
+  "version": 1,
+  "status": "JVM_MOCK_AND_DEX_BUILD_PASS",
+  "newFiles": [
+    {
+      "path": "planning/betarc01/active/experiments/open-fence13/LockProbe.java",
+      "bytes": 2740,
+      "sha256": "1ba60bcc44cd5debe845899988461903a1399af070e9161b67ef56f9fcf2fd48",
+      "mode": "0o644"
+    },
+    {
+      "path": "planning/betarc01/active/experiments/open-fence13/AndroidFence13.java",
+      "bytes": 6048,
+      "sha256": "48be848b565ca9df3d6e18df26298c54b113114e52ec94f26882ada4ab262eb4",
+      "mode": "0o644"
+    },
+    {
+      "path": "planning/betarc01/active/experiments/open-fence13/JvmFence13.java",
+      "bytes": 1913,
+      "sha256": "e3563a548957667a4726e8a7d0d0db03cb1d42be6cea609959594f77852fd508",
+      "mode": "0o644"
+    },
+    {
+      "path": "planning/betarc01/active/experiments/open-fence13/build-probe.sh",
+      "bytes": 765,
+      "sha256": "567dfb70d1be6225dc1f5fe232af6e5bc7f12035f7b3949c94ec43bfaf39bd07",
+      "mode": "0o644"
+    },
+    {
+      "path": "planning/betarc01/active/experiments/open-fence13/verify_capture.py",
+      "bytes": 4648,
+      "sha256": "b22870e56e9befda3ec8922aed69fe5d02af264ae6c9ed0343bc3e8ff31c194d",
+      "mode": "0o644"
+    },
+    {
+      "path": "planning/betarc01/active/experiments/open-fence13/test_probe.py",
+      "bytes": 6059,
+      "sha256": "2a2acb6b4f62a405642721bd96b1c11f9460092f65ce00be6a087110665fb998",
+      "mode": "0o644"
+    },
+    {
+      "path": "planning/betarc01/active/experiments/open-fence13/BUILDER-TEST01.log",
+      "bytes": 511,
+      "sha256": "115825760513ec4a4f771d0e509f8e275ab8a475729a6c436f05da7396f5b288",
+      "mode": "0o644"
+    },
+    {
+      "path": "planning/betarc01/active/experiments/open-fence13/fence13.jar",
+      "bytes": 5652,
+      "sha256": "81344f735ac9e0b8f286d026aad9d98eb6b033461c1791f6e259ad8c2377a00c",
+      "mode": "0o444"
+    },
+    {
+      "path": "planning/betarc01/active/experiments/open-fence13/BUILDER-NOTE.md",
+      "bytes": 2045,
+      "sha256": "ef2ebf68233acbcfb346ee9442286e0f2e99894d3256b90a40e6eb44304cf50d",
+      "mode": "0o644"
+    }
+  ],
+  "originalLockSources": [
+    {
+      "path": "native/nativejournal17/src/vn/rtr/aeris/mission/JournalGuard17.java",
+      "bytes": 7177,
+      "sha256": "c70ef7588d85ceef8240afc4161f5bf7f2e34de2c90d2e013c33732f9666f33d",
+      "mode": "0o644"
+    },
+    {
+      "path": "native/nativejournal17/src/vn/rtr/aeris/mission/JournalAndroidBoundary17.java",
+      "bytes": 4627,
+      "sha256": "6683ba68e1711d52ae6a62cbab30984d972516303ca0965f44470f8ed4b57cb4",
+      "mode": "0o644"
+    }
+  ],
+  "jdk": "cached Homebrew openjdk@17",
+  "d8": "cached Android build-tools/36.0.0",
+  "androidJar": "cached android-37.0",
+  "hostTestsPassed": 3,
+  "elapsedSeconds": 3.186,
+  "deterministicJarRepeat": true,
+  "fixtureDirectoriesRemaining": 0,
+  "deviceProbeExecuted": false,
+  "continuousRecoveryCustodyProven": false,
+  "archiveAuthorized": false,
+  "flightAuthorized": false
+}

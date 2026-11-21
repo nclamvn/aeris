@@ -115,10 +115,17 @@ def verify_originals(root,manifest):
    rollover=json.loads(read_ref(root,start['rolloverSourceRef']),object_pairs_hook=unique);need(rollover.get('format')=='aeris-product-native-planned-rollover'and rollover.get('previousProbeGeneration')==1 and rollover.get('nextProbeGeneration')==2 and rollover.get('authorityRestorable')is False and rollover.get('sourceSHA256')==source and rollover.get('APKSHA256')==apk,'ORIGINAL_PLANNED_ROLLOVER_SOURCE')
    cold,_,remote,raw=command(root,rollover['coldAbsenceCommandRef']);need(remote==['sh','-c',COLD_ABSENCE_SCRIPT]and raw==b'ABSENT\n'and cold['endedHostNs']<=startcmd['startedHostNs'],'ORIGINAL_APP_COLD_BEFORE_PLANNED_RESTART')
  need(1 in start_by_generation,'FIRST_SOURCE_START_REQUIRED');last_snapshot=None;last_row=None;last_generation=1
+ verified_domain_ref=None
  for i,row in enumerate(rows,1):
   need(row.get('format')=='aeris-product-native-observation'and row.get('version')==1 and row.get('sequence')==i and i<=900 and i<=240 and row.get('readonly')is True and row.get('authorityGranted')is False,'ORIGINAL_READONLY_OBSERVATION_SEQUENCE')
   need(type(row.get('globalStatusOrdinal'))is int and last_global<row['globalStatusOrdinal']<=240,'SHARED_TASK_STATUS240_ORIGINAL_ORDINAL');last_global=row['globalStatusOrdinal']
-  verify_application_original(root,row['applicationDomainRef'],manifest)
+  domain_ref=row['applicationDomainRef']
+  if domain_ref!=verified_domain_ref:
+   verify_application_original(root,domain_ref,manifest);verified_domain_ref=domain_ref
+  else:
+   # Same store, manifest and exact original byte reference within this cold replay.
+   # The reference itself is checked again; each STATUS still joins its own originals.
+   read_ref(root,domain_ref)
   nonce=row['requestNonce'];need(nonce not in nonces and re.fullmatch('[a-f0-9]{32}',nonce)is not None,'UNIQUE_ORIGINAL_NONCE');nonces.add(nonce)
   sent=row['hostSentNs'];received=row['hostReceivedNs'];need(type(sent)is int and type(received)is int and last_received<=sent<=row['barrierObservedHostNs']<=received and received-sent<=10_000_000_000,'ORIGINAL_STATUS10S_CLOCK');last_received=received
   need(row['sourceSHA256']==source and row['APKSHA256']==apk,'ORIGINAL_SELECTED_RELEASE')

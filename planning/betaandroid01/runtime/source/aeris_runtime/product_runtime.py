@@ -29,6 +29,16 @@ def need(v,name):
 def require_normal_writer_close(writer,receipt):
  need(type(receipt)is dict and receipt.get('closed')is True and receipt.get('failure')is None and receipt.get('observerFailure')is None and receipt.get('allRoleThreadsStopped')is True and receipt.get('threadStopped')is True and writer.failure is None and writer.observer_failure is None,'NORMAL_WRITER_DRAIN_AND_NO_HIDDEN_FAILURE')
 
+def maintenance_role(slot):
+ """Administrative role from the held release plan, never a name-prefix grant."""
+ from .release_plan_h13 import role_for_slot
+ name,row=role_for_slot(slot)
+ sdk=row['driver']=='sdk'and row['kind']=='sdk'and name in('sdk-first','sdk-second')
+ forensic=row['driver']=='forensic'and row['kind']=='forensic'and name in('forensic','fresh-install')
+ archive=row['driver']=='maintenance'and row['kind']in('unused','used')and row['newGenerations']==0
+ need(sdk or forensic or archive,'MAINTENANCE_EXACT_SOURCE_HELD_ROLE')
+ return name
+
 def event_original_files(root,candidate_sha):
  """Cold source references for the exact committed pre-export event prefix."""
  root=Path(root);journal=root/'reports/runtime-events.jsonl';need(journal.is_file()and not journal.is_symlink(),'EVENT_ORIGINAL_JOURNAL_REQUIRED');need(0<journal.stat().st_size<=128*8192,'EVENT_ORIGINAL_PREFIX_BOUND');raw=journal.read_bytes();need(0<len(raw)<=128*8192 and raw.endswith(b'\n'),'EVENT_ORIGINAL_PREFIX_BOUND');files=[journal];detail_bytes=0;last_host=0
@@ -50,7 +60,12 @@ class WorkbenchRuntime:
   from .check_metrics import CheckMetrics
   self.check_metrics=CheckMetrics()
  def write(self,name,value,*,closing=False):
-  raw=encoded(value);need(len(raw)<=(4096 if closing else 32768),'REPORT_SOURCE_BOUND');need(not closing or name=='owner-terminal.json','ONLY_OWNER_TERMINAL_CLOSURE_REPORT');return self.budget.write('closure'if closing else'external_task',self.root/'reports'/name,raw,closing=closing)
+  raw=encoded(value);need(len(raw)<=(4096 if closing else 32768),'REPORT_SOURCE_BOUND');need(not closing or name=='owner-terminal.json','ONLY_OWNER_TERMINAL_CLOSURE_REPORT');
+  result=self.budget.write('closure'if closing else'external_task',self.root/'reports'/name,raw,closing=closing)
+  if closing and self.closed and getattr(self,'guardian_close_result',{}).get('normalSDKAndGuardianExitZero')is True:
+   from .metadata_campaign import finalize
+   finalize(self)
+  return result
  def event(self,kind,detail=None):
   self.events+=1;need(self.events<=128,'EVENT128_BOUND');host_ns=time.monotonic_ns();name='runtime-event-%03d-detail.json'%self.events;context=None if getattr(self,'case',None)is None else dict(self.case['context'])
   payload={'format':'aeris-product-runtime-event-detail','version':1,'sequence':self.events,'kind':kind,'hostNs':host_ns,'context':context,'candidateSHA256':self.digest,'detail':detail};committed=self.write(name,payload)
@@ -61,6 +76,8 @@ class WorkbenchRuntime:
   need(os.getppid()==self.parent,'ROOT_PARENT_DIED_REVOKE_ADMISSION');need(time.monotonic_ns()<self.owner_deadline,'AUTONOMOUS_OWNER1800S_CLOSE_BEFORE_ROW_EXHAUSTION')
   if self.campaign:self.campaign.check()
  def bootstrap(self):
+  from .release_plan_h13 import require_runtime_package
+  require_runtime_package(self.manifest)
   from .pipeline_contract import require_closed_contract,artifact_cap_contract
   need(self.budget is None and not(self.root/'campaign-clock.json').exists(),'ONE_CAMPAIGN_NO_RESET');self.check_deadline();require_closed_contract();artifact_cap_contract(self.manifest)
   need(case_budget(__import__('shutil').disk_usage(self.repo).free,self.planned_seconds)['admitted']is True,'LIVE_SHORT_ADMISSION')
@@ -73,8 +90,8 @@ class WorkbenchRuntime:
   os.environ.update(AERIS_METADATA_BUDGET=str(self.budget.root),AERIS_RUNTIME_OWNER_PID=str(os.getpid()),AERIS_CANDIDATE_DIR=str(self.candidate),AERIS_CANDIDATE_SHA256=self.digest,AERIS_REPOSITORY_ROOT=str(self.repo),PYTHONPATH=str(self.candidate/'source')+os.pathsep+str(self.repo))
   need(hashlib.sha256(self.spec_path.read_bytes()).hexdigest()==self.specSHA256,'DECLARED_SPEC_BYTES_DRIFT_BEFORE_GUARDIAN')
   self.guardian=DiagnosticJob(self.budget,self.root/'diagnostics/guardian-process');argv=[sys.executable,'-P','-B','-m','aeris_runtime.emulator','--spec',str(self.spec_path),'--root',str(self.root/'guardian'),'--campaign',str(self.root/'campaign-clock.json'),'--evidence',str(self.root),'--planning',str(self.planning),'--avd-baseline',str(self.root/'avd-baseline.json'),'--artifact-root',str(self.artifacts),'--seconds',str(self.planned_seconds)]
-  if self.root.name=='m1905':
-   from planning.betaandroid01.fresh.guarded_transport import start_guardian
+  if __import__('aeris_runtime.release_plan_h13',fromlist=['is_role']).is_role(self.root.name,'fresh-install'):
+   from planning.betasimrc02.fresh.guarded_transport import start_guardian
    start_guardian(self,argv)
   else:self.guardian.start(argv)
   end=time.monotonic_ns()+60_000_000_000
@@ -108,6 +125,12 @@ class WorkbenchRuntime:
   if is_role(self.root.name,'native-gate'):
    from .fresh_qualification import state_descriptor
    value['continuationH11']=state_descriptor()
+  from .integrated_release import enabled,step
+  if enabled():
+   verifier='planning/betaandroid02/archive_index.py'if is_role(self.root.name,'native-gate')else'planning/betasimrc02/archive_index.py'
+   value['journalLifecycle17']['archiveVerifierSHA256']=self.manifest['productInputClosure']['pins'][verifier]
+   selected=step(self.root.name).get('corpus')
+   if selected:value['releaseCorpus']={'path':selected,'sha256':self.manifest['productInputClosure']['pins'][selected],'kind':step(self.root.name)['kind']}
   return value
  def start_writer(self):
   c=self.case;policy_path=self.candidate/'source/aeris_runtime/assets/media-engineering-selection.json';media_policy=json.loads(policy_path.read_bytes());need(media_policy=={'format':'aeris-explicit-media-profile-policy','version':1,'profileId':'VP8-720P30-V1','decision':'ROOT_L2_ENGINEERING_PROFILE_EXPLICIT_NOT_FALLBACK','requiredVideoForArm':True,'noAutomaticFallback':True},'SOURCE_EXPLICIT_MEDIA_ENGINEERING_POLICY')
@@ -221,9 +244,8 @@ class WorkbenchRuntime:
   """Cold administration accepts positive no-monitor-actor closure only.
   This is not a normal monitor drain, AP ground proof or flight acceptance.
   """
-  from .release_plan_h13 import role_for_slot
-  role_name=role_for_slot(self.root.name)[0]
-  c=self.case;need(c is not None and role_name in('sdk-first','sdk-second','unused-maintenance','used-maintenance','forensic','fresh-install')and not c['APStarted']and not c['resources'].children and c['companion']is None,'MAINTENANCE_EXACT_OWNED_COLD_SCOPE')
+  role_name=maintenance_role(self.root.name)
+  c=self.case;need(c is not None and not c['APStarted']and not c['resources'].children and c['companion']is None,'MAINTENANCE_EXACT_OWNED_COLD_SCOPE')
   proof=c.get('maintenanceRC01')
   if role_name=='fresh-install':
    from .fresh_contract import verify_fresh_cold_close

@@ -238,6 +238,9 @@ class MetadataBudget:
     from .inventory import Inventory
     if type(self.inventory)is not Inventory or self.inventory.evidence!=self.evidence.resolve()or not getattr(self.inventory,'baselinePersisted',False):raise ValueError('EXACT_ORIGINAL_INVENTORY_CAMPAIGN_ROOT_REQUIRED')
    current=self._scan_inventory(self.inventory,started,publication)if type(self.inventory)is Inventory else self.inventory();n=current['metadataBytes'];plan=observer_envelope();future=plan['totalFutureBytes'];reason=None
+   from .integrated_release import enabled as integrated_enabled
+   from .metadata_campaign import claim as release_claim,future_preview
+   if integrated_enabled():future=future_preview(self.evidence.name,n)['futureBytes']
    if type(n)is not int or n<0:raise ValueError('METADATA_TYPED_CURRENT_INVENTORY')
    if n+future>CAP:reason='METADATA_CURRENT_PLUS_SOURCE_ENVELOPES_AND_CLOSURE'
    if self.free()-future<10*2**30+256*MIB:reason='METADATA_DISK10GiB_PLUS256MiB'
@@ -249,6 +252,8 @@ class MetadataBudget:
     except BaseException as e:reason='WRITER_CONTRACT:'+str(e)
    value={'format':'aeris-metadata-budget','version':3,'entryInventory':current,'envelope':plan,'remaining':dict(OWNERS),'closureRemaining':CLOSURE,'closingOwners':dict(CLOSING_OWNERS),'failureRecords':0,'usedUpperBound':n,'admitted':reason is None,'refusal':reason,'writes':0,'counters':{k:0 for k in LIMITS},'mockOnly':self.mock,'evidenceRoot':str(self.evidence.resolve()),'budgetRoot':str(self.root.resolve()),'sourceIdentity':self.source_identity(),'inFlight':{},'leaseActors':{},'fileHighWater':{},'failed':None,'closed':False}
    if n+LEDGER>CAP or self.free()-LEDGER<10*2**30+256*MIB:raise ValueError('METADATA_UNDURABLE_ENTRY_CAPACITY')
+   if reason is None and integrated_enabled():
+    escrow=release_claim(self,n);value.update(remaining=dict(escrow['remaining']),closureRemaining=escrow['closureRemaining'],closingOwners=dict(escrow['closingOwners']),campaignFutureOtherBytes=escrow['futureOtherBytes'],releaseEscrow=escrow,campaignPriorExportBytes=escrow['priorExportBytes'],usedUpperBound=n+escrow['entryChargeBytes'])
    self._save(value);self._verified_identity=value['sourceIdentity']
    if reason:raise ValueError(reason)
    return value
@@ -262,7 +267,7 @@ class MetadataBudget:
   if state.get('mockOnly')and not self.mock:raise ValueError('MOCK_LEDGER_NOT_RUNTIME_AUTHORITY')
   if state.get('evidenceRoot')!=str(self.evidence.resolve())or state.get('budgetRoot')!=str(self.root.resolve()):raise ValueError('METADATA_OWNER_ROOT_IDENTITY')
   if not state['admitted']or state.get('closed')or state.get('failed')and not closing:raise ValueError('METADATA_REFUSED_OR_POISONED')
-  if state['usedUpperBound']+sum(state['remaining'].values())+sum(sum(v.values())for v in state.get('inFlight',{}).values())+state['closureRemaining']+LEDGER>CAP:raise ValueError('METADATA_LEDGER_SUM_CAP')
+  if state['usedUpperBound']+sum(state['remaining'].values())+sum(sum(v.values())for v in state.get('inFlight',{}).values())+state['closureRemaining']+LEDGER+state.get('campaignFutureOtherBytes',0)>CAP:raise ValueError('METADATA_LEDGER_SUM_CAP')
  def _path(self,path,owner=None,closing=False):
   path=Path(path).absolute()
   if '..'in path.parts or not path.is_relative_to(self.evidence)or any(p.is_symlink()for p in[path,*path.parents]):raise ValueError('METADATA_PATH_ESCAPE_OR_SYMLINK')
@@ -570,7 +575,7 @@ class MetadataBudget:
   if not registered:raise ValueError('EXPORT_CASE_NOT_REGISTERED_IN_ORIGINAL_INVENTORY')
   with self._locked():
    state=self._state();self._ready(state);exports=state.setdefault('exports',{});key=str(target.relative_to(self.evidence))
-   if key in exports or sum(v['reservedBytes']for v in exports.values())+maximum_bytes>192*MIB:raise ValueError('EXPORT192MiB_AGGREGATE_RESERVATION')
+   if key in exports or sum(v['reservedBytes']for v in exports.values())+state.get('campaignPriorExportBytes',0)+maximum_bytes>192*MIB:raise ValueError('EXPORT192MiB_AGGREGATE_RESERVATION')
    exports[key]={'reservedBytes':maximum_bytes,'closed':False};self._save(state);return exports[key]
  def finish_export(self,target):
   target=Path(target).absolute();key=str(target.relative_to(self.evidence))

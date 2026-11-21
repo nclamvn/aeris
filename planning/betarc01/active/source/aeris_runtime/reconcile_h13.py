@@ -8,7 +8,7 @@ from .once_reader import read_ref,read_receipts
 from .status15_reader import command
 from .installclosure_h4 import original_command,safe_code_path,package_state,STAT,COLD,PRIVATE
 from .reconcile_h7 import originals,rich_table
-from planning.betarc01.continuation_h13.anchor import reconcile,source_replay,verify_progress
+from .current_state10 import G108,G108_SESSION,reconcile,source_replay,verify_progress,forensic_prior
 from .release_plan_h13 import plan,role_for_slot,sdk_slots,case_root,role,slot
 
 def _normal_closure(root,candidate,*,measurement=False,manifest=None,adb=None):
@@ -49,13 +49,13 @@ def historical_measurement():
 
 def prior_for_role(name,candidate,manifest):
  need(name in('sdk-first','sdk-second'),'H13_SDK_ROLE');anchor=source_replay()['asset'];need(manifest['native']['APK_SHA256']==anchor['APKSHA256']and manifest['native']['sourceSHA256']==anchor['nativeSourceSHA256'],'H13_SAME_NATIVE_BEFORE_ACTORS')
- if name=='sdk-first':return historical_measurement()
+ if name=='sdk-first':return forensic_prior(manifest)
  from types import SimpleNamespace
  root=case_root('sdk-first');path=root/'reports/coldboot-h13.json';report=decode(path.read_bytes());need(report.get('candidateSHA256')==candidate,'H13_SECOND_REQUIRES_SAME_NEW_CANDIDATE_FIRST');api=root/'sessions'/role('sdk-first')['run']/'android-api';cmd,boot,_=original_command(api,report['samples'][-1]['commandRefs']['boot'],['cat','/proc/sys/kernel/random/boot_id']);adb=decode(read_ref(api,cmd['argvRef']))[0];owner=SimpleNamespace(repo=repository(),root=root,digest=candidate,manifest=manifest,case={'device':SimpleNamespace(root=api,adb=adb)});verify_sdk(owner,{'sdkOnlyH13':report});_normal_closure(root,candidate,manifest=manifest,adb=adb)
  return {'scope':'SAME_H13_FIRST_SDK_NORMAL_NOT_FLIGHT','slot':slot('sdk-first'),'candidateSHA256':candidate,'reportSHA256':sha(path.read_bytes()),'kernelBootUUID':boot.decode().strip(),'baseAPK':report['baseAPK'],'report':report,'qualification':False}
 
 def require_sdk_prerequisite(proof,name,candidate,manifest):
- prior=prior_for_role(name,candidate,manifest);expected={'format':'aeris-h13-root-sdk-prerequisite','version':1,'status':prior['scope'],'candidateSHA256':candidate,'role':name,'slot':slot(name),'selectedAPKSHA256':manifest['native']['APK_SHA256'],'priorSlot':prior['slot'],'priorCandidateSHA256':prior['candidateSHA256'],'priorReportSHA256':prior['reportSHA256'],'priorKernelBootUUID':prior['kernelBootUUID'],'priorWasMeasurement':name=='sdk-first','authorityRestorable':False};need(type(proof)is dict and set(proof)==set(expected)and all(type(proof[k])is type(v)and proof[k]==v for k,v in expected.items()),'H13_EXACT_SDK_ROOT_PREREQUISITE');return prior
+ prior=prior_for_role(name,candidate,manifest);expected={'format':'aeris-h13-root-sdk-prerequisite','version':1,'status':prior['scope'],'candidateSHA256':candidate,'role':name,'slot':slot(name),'selectedAPKSHA256':manifest['native']['APK_SHA256'],'priorSlot':prior['slot'],'priorCandidateSHA256':prior['candidateSHA256'],'priorReportSHA256':prior['reportSHA256'],'priorKernelBootUUID':prior['kernelBootUUID'],'priorWasMeasurement':False,'authorityRestorable':False};need(type(proof)is dict and set(proof)==set(expected)and all(type(proof[k])is type(v)and proof[k]==v for k,v in expected.items()),'H13_EXACT_SDK_ROOT_PREREQUISITE');return prior
 
 def require_qualification(path,digest,candidate):
  from types import SimpleNamespace
@@ -67,7 +67,7 @@ def require_qualification(path,digest,candidate):
  for name,prefix in(('sdk-first','sdkFirst'),('sdk-second','sdkSecond')):
   root=case_root(name);reportpath=root/'reports/coldboot-h13.json';report=decode(reportpath.read_bytes());api=root/'sessions'/role(name)['run']/'android-api';cmd,boot,_=original_command(api,report['samples'][-1]['commandRefs']['boot'],['cat','/proc/sys/kernel/random/boot_id']);adb=decode(read_ref(api,cmd['argvRef']))[0];owner=SimpleNamespace(repo=repository(),root=root,digest=candidate,manifest=manifest,case={'device':SimpleNamespace(root=api,adb=adb)});verify_sdk(owner,{'sdkOnlyH13':report});_normal_closure(root,candidate,manifest=manifest,adb=adb);boots.append(boot.decode().strip())
   expected.update({prefix+'Observation':reportpath,prefix+'Guardian':root/'guardian/closure.json',prefix+'SDKProcess':root/'diagnostics/guardian-process/close.json',prefix+'Private':root/'sessions'/role(name)['run']/'native-restart-metadata.tar'})
- need(boots[0]!=boots[1]and all(b!=plan()['historicalMeasurement']['bootUUID']for b in boots)and v.get('actualKernelBootUUIDs')==boots,'H13_ACTUAL_NEW_DISTINCT_BOOTS')
+ need(boots[0]!=boots[1]and all(b!=forensic_prior(manifest)['kernelBootUUID']for b in boots)and v.get('actualKernelBootUUIDs')==boots,'H13_ACTUAL_NEW_DISTINCT_BOOTS')
  refs=v.get('originalEvidence');need(type(refs)is list and len(refs)==len(expected)and{r.get('role')for r in refs}==set(expected),'H13_EXACT_PAIR_ORIGINAL_ROLES')
  for row in refs:
   need(type(row)is dict and set(row)=={'role','ref'}and Path(row['ref']['path'])==expected[row['role']],'H13_EXACT_PAIR_ORIGINAL_PATH');ref_file(row['ref'],maximum=64*2**20)
@@ -90,7 +90,22 @@ def verify_sdk(owner,proof):
 
 def resume_observation(store,proof,manifest):
  need(proof.get('format')=='aeris-h13-enrolled-readonly-resume'and proof.get('candidateSHA256')==sha(encoded(manifest).rstrip(b'\n'))and proof.get('APKSHA256')==manifest['native']['APK_SHA256']and proof.get('nativeSourceSHA256')==manifest['native']['sourceSHA256']and proof.get('installOrAdminDispatched')is False and proof.get('authorityRestorable')is False,'H11_RESUME_IDENTITY')
- before=command(store,proof['coldBeforeRef']);p=command(store,proof['installedPathRef']);h=command(store,proof['installedSHARef']);after=command(store,proof['coldAfterRef']);need(before[2]==after[2]==['sh','-c',COLD]and before[3]==after[3]==b'ABSENT\n'and p[2]==['pm','path',PACKAGE]and p[3].startswith(b'package:/')and h[2]==['sha256sum',p[3].decode().strip()[8:]]and h[3].decode().split()[0]==manifest['native']['APK_SHA256'],'H11_CURRENT_COLD_SELECTED_APK');backup=proof['backup'];cap=decode(read_ref(store,backup['captureReceiptRef']));need(cap in read_receipts(store,'diagnostic')and cap.get('captureComplete')is True and cap.get('failure')is None and cap.get('exit')==0 and cap.get('fullOriginalFiles')is True and cap.get('path')==backup['path']and cap.get('bytesRetained')==backup['bytes']and read_ref(store,cap['stderrRef'])==b''and decode(read_ref(store,cap['argvRef']))[1:]==['-s','emulator-5582','exec-out','run-as',PACKAGE,'tar','-cf','-','files'],'H11_ORIGINAL_CURRENT_TAR_CAPTURE');need(Path(backup['path'])==Path(store).parent/'native-restart-metadata.tar'and before[0]['endedHostNs']<=p[0]['startedHostNs']<=p[0]['endedHostNs']<=h[0]['startedHostNs']<=h[0]['endedHostNs']<=cap['startedHostNs']<=cap['finishedHostNs']<=after[0]['startedHostNs'],'H11_RESUME_CAPTURE_SOURCE_ORDER');return reconcile(backup['path'],backup['sha256'],source_candidate=proof['candidateSHA256'],native_apk_sha=manifest['native']['APK_SHA256'],native_source_sha=manifest['native']['sourceSHA256'])
+ before=command(store,proof['coldBeforeRef']);p=command(store,proof['installedPathRef']);h=command(store,proof['installedSHARef']);after=command(store,proof['coldAfterRef']);need(before[2]==after[2]==['sh','-c',COLD]and before[3]==after[3]==b'ABSENT\n'and p[2]==['pm','path',PACKAGE]and p[3].startswith(b'package:/')and h[2]==['sha256sum',p[3].decode().strip()[8:]]and h[3].decode().split()[0]==manifest['native']['APK_SHA256'],'H11_CURRENT_COLD_SELECTED_APK');backup=proof['backup'];cap=decode(read_ref(store,backup['captureReceiptRef']));need(cap in read_receipts(store,'diagnostic')and cap.get('captureComplete')is True and cap.get('failure')is None and cap.get('exit')==0 and cap.get('fullOriginalFiles')is True and cap.get('path')==backup['path']and cap.get('bytesRetained')==backup['bytes']and read_ref(store,cap['stderrRef'])==b''and decode(read_ref(store,cap['argvRef']))[1:]==['-s','emulator-5582','exec-out','run-as',PACKAGE,'tar','-cf','-','files'],'H11_ORIGINAL_CURRENT_TAR_CAPTURE');need(Path(backup['path'])==Path(store).parent/'native-restart-metadata.tar'and before[0]['endedHostNs']<=p[0]['startedHostNs']<=p[0]['endedHostNs']<=h[0]['startedHostNs']<=h[0]['endedHostNs']<=cap['startedHostNs']<=cap['finishedHostNs']<=after[0]['startedHostNs'],'H11_RESUME_CAPTURE_SOURCE_ORDER')
+ selected_reconcile=reconcile
+ if proof['candidateSHA256']=='9be2101b65340451f7e8642599201f68a4bb2508b8e3c398af9d7f6ca6e11b56':
+  need(Path(store)==repository()/'evidence/betarc01/g107/sessions/beta-rc01-native01/android-api','CURRENT08_EXACT_HISTORICAL_G107_DOMAIN_ONLY')
+  from .current_state08 import asset
+  original=asset();need(manifest==decode((repository()/'evidence/nativejournal17/candidates'/original['observedCandidateSHA256']/'candidate.json').read_bytes()),'CURRENT08_EXACT_ORIGINAL_HISTORICAL_MANIFEST')
+  for n,row in original['inputs'].items():
+   if n.startswith('evidence/betarc01/g107/'):
+    p=repository()/n;need(p.is_file()and not any(q.is_symlink()for q in[p,*p.parents])and p.stat().st_size==row['bytes']and sha(p.read_bytes())==row['sha256'],'CURRENT08_IMMUTABLE_G107_INPUT:'+n)
+  from planning.betarc01.continuation_h13.anchor import reconcile as selected_reconcile
+ elif proof['candidateSHA256']==G108:
+  need(Path(store)==repository()/G108_SESSION/'android-api','CURRENT10_EXACT_HISTORICAL_G108_DOMAIN_ONLY')
+  old_manifest=decode((repository()/'evidence/nativejournal17/candidates'/G108/'candidate.json').read_bytes())
+  need(manifest==old_manifest,'CURRENT10_EXACT_ORIGINAL_HISTORICAL_MANIFEST')
+  from .current_state08 import reconcile as selected_reconcile
+ return selected_reconcile(backup['path'],backup['sha256'],source_candidate=proof['candidateSHA256'],native_apk_sha=manifest['native']['APK_SHA256'],native_source_sha=manifest['native']['sourceSHA256'])
 
 def resume_existing(owner,case,*,deadline_ns):
  from .rc01 import generation_forecast

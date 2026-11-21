@@ -1,7 +1,8 @@
 """Bounded public Android bridge and explicitly authorized recovery08 development update."""
 from pathlib import Path
-import base64,contextlib,json,os,re,selectors,shlex,subprocess,time,hashlib,tarfile
+import base64,contextlib,json,os,re,selectors,shlex,subprocess,time,hashlib,tarfile,threading
 from .candidate import put
+from .metadata_budget import encoded
 _REAL_POPEN=subprocess.Popen
 from pilot.betaintegrated01.runtime.ap_stage import canonical
 def _capture_cleanup(primary,operations,errors):
@@ -71,6 +72,7 @@ class AndroidDevice:
    return state
   return self.budget.require_real_actor()
  def command(self,args,*,deadline_ns,maximum_bytes=131072,dispatch_deadline_ns=None):
+  if getattr(self,'_navigation08',None)is not None:raise ValueError('NAVIGATION08_NO_NESTED_COMMAND')
   self._check_budget_actor()
   if self.live_check is not None:self.live_check()
   if self.store is None:raise ValueError('EXPLICIT_ONCE_STORE_AND_BUDGET_REQUIRED')
@@ -80,12 +82,17 @@ class AndroidDevice:
   claims={'commands':2*(maximum_bytes+1)+argv_bound+32768,'command_receipts':1280+8192+(4096 if self.io_broker is not None and self.io_broker.accepts(args)else 0)}
   if dto:claims['dto']=maximum_bytes+1+8192
   with self.budget.operation(claims):return self._command(args,deadline_ns=deadline_ns,maximum_bytes=maximum_bytes,dispatch_deadline_ns=dispatch_deadline_ns)
- def _command(self,args,*,deadline_ns,maximum_bytes,dispatch_deadline_ns=None):
+ def _command(self,args,*,deadline_ns,maximum_bytes,dispatch_deadline_ns=None,_navigation08=None):
   install17_context=None
   if self.__class__.__name__=='AndroidDomain17'and args[:2]==['install','-r']:
    from .install17 import install_context17
    install17_context=install_context17(self,args,consume=True)
-  self.budget.tick('commands');self.sequence+=1
+  if _navigation08 is None:self.budget.tick('commands')
+  else:
+   from .navigation08 import PreparedNavigation
+   if type(_navigation08)is not PreparedNavigation or _navigation08.pid!=os.getpid()or _navigation08.thread!=threading.get_ident()or _navigation08.binding!=encoded(_navigation08.binding_provider())or self._navigation08 is not _navigation08 or _navigation08.device is not self or not _navigation08.consumed or not _navigation08.retained or tuple(args)!=_navigation08.args or dispatch_deadline_ns!=_navigation08.deadline or getattr(_navigation08,'entered',False)or not getattr(_navigation08,'retaining',False)or getattr(self.budget.local,'claim',None)!=_navigation08.lease:raise ValueError('NAVIGATION08_EXACT_PREPARED_CONSUMPTION')
+   _navigation08.entered=True
+  self.sequence+=1
   if self.sequence>3700:raise ValueError('DECLARED_CAMPAIGN3700_COMMAND_ENVELOPE')
   start=self.now()
   if start>=deadline_ns:raise TimeoutError('ANDROID_COMMAND_DEADLINE')
@@ -95,19 +102,24 @@ class AndroidDevice:
   argv_bound=8192 if (args[:3]==['shell','am','start']and len(args)==11)or(self.__class__.__name__=='AndroidDomain17'and len(args)==16 and args[:5]==['shell','am','broadcast','-a','vn.rtr.aeris.mission.JOURNAL_LIFECYCLE17'])else 1024 if args[:3]==['shell','am','broadcast']else 512
   if len(canonical(argv))>argv_bound:raise ValueError('ANDROID_SOURCE_ARGV_BOUND:'+str(argv_bound))
   # Reserve is already durable at entry, and every captured write is guarded.
-  self.budget.ensure('command_receipts',1280+8192)
-  self.budget.ensure('dto'if args[:4]==['shell','run-as',self.APPLICATION_PACKAGE,'cat']else'commands',maximum_bytes+1+8192)
+  from .stage_trace import span
+  trace=None if _navigation08 is None else _navigation08.trace
+  with span(trace,'disk_check'):
+   self.budget.ensure('command_receipts',1280+8192)
+   self.budget.ensure('dto'if args[:4]==['shell','run-as',self.APPLICATION_PACKAGE,'cat']else'commands',maximum_bytes+1+8192)
   sel=selectors.DefaultSelector();p=None;chunks={'stdout':bytearray(),'stderr':bytearray()};failure=None;complete=False;cleanup_errors=[];delivery_notice=None
   try:
-   if self.live_check is not None:self.live_check()
+   with span(trace,'health_read'):
+    if self.live_check is not None:self.live_check()
    if self.now()>=deadline_ns:raise TimeoutError('ANDROID_COMMAND_DEADLINE')
-   if dispatch_deadline_ns is not None:
-    tap=len(args)==5 and args[:3]==['shell','input','tap']and all(re.fullmatch('[0-9]{1,4}',v)for v in args[3:])
-    swipe=self.serial=='emulator-5582'and self.observer.tag=='AERIS_PRODUCT_STATUS'and len(args)==8 and args[:3]==['shell','input','swipe']and args[-1]=='250'and all(re.fullmatch('[0-9]{1,4}',v)for v in args[3:7])
-    if type(dispatch_deadline_ns)is not int or not(tap or swipe):raise ValueError('NAVIGATION_DISPATCH_DEADLINE_EXACT_TAP_OR_OWNED250MS_SWIPE')
-    start=self.now()
-    if start>=deadline_ns or start>dispatch_deadline_ns:raise TimeoutError('NAVIGATION_ACTUAL_DISPATCH200MS')
-   p=subprocess.Popen(argv,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+   with (span(None,'popen')if _navigation08 is None else _navigation08.phase('prePopen')):
+    if dispatch_deadline_ns is not None:
+     tap=len(args)==5 and args[:3]==['shell','input','tap']and all(re.fullmatch('[0-9]{1,4}',v)for v in args[3:])
+     swipe=self.serial=='emulator-5582'and self.observer.tag=='AERIS_PRODUCT_STATUS'and len(args)==8 and args[:3]==['shell','input','swipe']and args[-1]=='250'and all(re.fullmatch('[0-9]{1,4}',v)for v in args[3:7])
+     if type(dispatch_deadline_ns)is not int or not(tap or swipe):raise ValueError('NAVIGATION_DISPATCH_DEADLINE_EXACT_TAP_OR_OWNED250MS_SWIPE')
+     start=self.now()
+     if start>=deadline_ns or start>dispatch_deadline_ns:raise TimeoutError('NAVIGATION_ACTUAL_DISPATCH200MS')
+    p=subprocess.Popen(argv,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
    for name,stream in [('stdout',p.stdout),('stderr',p.stderr)]:os.set_blocking(stream.fileno(),False);sel.register(stream,selectors.EVENT_READ,name)
    while sel.get_map():
     if self.live_check is not None:self.live_check()

@@ -1,0 +1,97 @@
+{
+  "format": "aeris-open-recovery12-builder-hold",
+  "version": 1,
+  "status": "MOCK_BUILDER_PASS",
+  "runtimeAuthority": false,
+  "deviceAttestation": false,
+  "existingSourcesChanged": false,
+  "command": "cd planning/betarc01/active/experiments/open-recovery12 && python3 -B test_recovery.py",
+  "sourceAndTestPins": [
+    {
+      "path": "planning/betarc01/active/experiments/open-recovery12/TIP.md",
+      "bytes": 1726,
+      "sha256": "b3279d64606faf25f93e884973240cc8b20da06508ed780ae66268ddb6dbc5bb"
+    },
+    {
+      "path": "planning/betarc01/active/experiments/open-recovery12/ADR.md",
+      "bytes": 1375,
+      "sha256": "d1337044418a6b4d980e0be5fa611e160fd08eb9fc9b8f94c66b5f69a16d615e"
+    },
+    {
+      "path": "planning/betarc01/active/experiments/open-recovery12/recovery.py",
+      "bytes": 30374,
+      "sha256": "316b6b7fdbbb5eabc0fd129bb8b7fc80c32cf998b6d51d71e547e029d17abc05"
+    },
+    {
+      "path": "planning/betarc01/active/experiments/open-recovery12/test_recovery.py",
+      "bytes": 17137,
+      "sha256": "3f606744b3e9244a359c9c7522aaa62015e93e4fe9781f6ced02c6895826bade"
+    },
+    {
+      "path": "planning/betarc01/active/experiments/open-recovery12/BUILDER-TEST01.log",
+      "bytes": 1348,
+      "sha256": "84453cf4d4a259a7edde662011708ad26c2cd0b98fa35c17278bbefbf870b016"
+    }
+  ],
+  "inheritedVerifierPins": [
+    {
+      "path": "planning/betarc01/archive/archive_rc01.py",
+      "bytes": 18856,
+      "sha256": "2068e45f7f0d576717cf3aef526fceac404f9dc517d0f8c878bdbba9706d95ff"
+    },
+    {
+      "path": "planning/betarc01/archive/common_rc01.py",
+      "bytes": 8241,
+      "sha256": "7efbb7efc66ca9ed210426bd92a120f3238fcfaab1b830b1d53ba30d479306cf"
+    },
+    {
+      "path": "planning/betarc01/tar_profile_h7/reader.py",
+      "bytes": 8040,
+      "sha256": "1b623c494ab1250af2b40b421863c369dc0201cbab0bfab4403b2b2a09a5f4f2"
+    }
+  ],
+  "detachedFixtureOriginalPins": [
+    {
+      "path": "evidence/betarc01/g109/sessions/beta-rc01-native-metadata10/native-closed.tar",
+      "bytes": 297984,
+      "sha256": "b8b3ee3f8cf01f02f9f170a20482983d49222b498e370fece576a5ce110e83b8"
+    },
+    {
+      "path": "evidence/betarc01/g103/reports/native17-receiver-original.json",
+      "bytes": 3103,
+      "sha256": "18bec7f8f84751b362900e3c29247109222783124a2b20e26382910ca2dceb7d"
+    }
+  ],
+  "tests": {
+    "methodsPassed": 9,
+    "methodsFailed": 0,
+    "elapsedSeconds": 1.101,
+    "leftoverBuilderFixtures": 0,
+    "actualMockProcessCrashExit": 77,
+    "injectedFilesystemBoundaryFailures": 6
+  },
+  "mockBounds": {
+    "lockAdmissionNs": 100000000,
+    "attemptDeadlineNs": 2000000000,
+    "initialMockDeathWitnessMaxAgeNs": 250000000
+  },
+  "outcome": {
+    "disposition": "INTERRUPTED_PRESERVED",
+    "preservedOriginalJournalBytes": 23,
+    "preservedOriginalJournalSHA256": "1e8560dad385d661b9eddf40ddbfa048cf15c369f5175893eba2209254005048",
+    "maximumMockPreservationCredit": 1,
+    "originalRegistryDisposition": "OPEN",
+    "originalRegistryChanged": false,
+    "activeJournalQuotaStillCounted": true,
+    "archiveEligible": false,
+    "archiveAuthorized": false,
+    "authorityRestorable": false,
+    "flightAcceptance": false
+  },
+  "limits": [
+    "Mock producer and supervisor share a cooperative lock and persistent fence namespace.",
+    "Mock witness survives a sidecar-only rollback. Joint rollback of the sidecar and witness stores is unproven.",
+    "An externally remembered digest must come from a previously returned receipt. Hashing a visible COMMIT is not an authority grant.",
+    "Actual device death, exclusion, durability, key custody, and native integration were not established."
+  ]
+}

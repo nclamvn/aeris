@@ -26,6 +26,10 @@ def generation_forecast(active,slot,*,remaining_generations):
 
 def qualify_existing(owner,case,anchor_path,anchor_sha,node,*,remaining_generations):
  """PRESENT-only package observation, complete cold data replay before Activity."""
+ from .integrated_release import enabled
+ if enabled():
+  from .fresh_storage import qualify_existing as fresh_existing
+  return fresh_existing(owner,case,anchor_path,anchor_sha,node,remaining_generations=remaining_generations)
  need(not getattr(case['device'],'migration17_verified',False),'QUALIFY_ONCE_BEFORE_ACTIVITY');a=storage_anchor(anchor_path,anchor_sha,owner.manifest);case['native'].install_selected(owner.candidate,owner.digest,deadline_ns=time.monotonic_ns()+90_000_000_000)
  d=case['device'];auth=json.loads(__import__('aeris_runtime.once_reader',fromlist=['read_ref']).read_ref(d.root,case['native'].application_domain['authorizationRef']));backup=auth['existingNewDomainBackup'];need(auth['targetPackagePresenceClassification']=='PRESENT'and auth['noClearWipeRenameOrDelete']is True and auth['counterResetOrCreditRefund']is False,'GENUINE_PRESENT_WITHOUT_INSTALL')
  from planning.betarc01.tar_profile_h7.archive import verify_storage
@@ -38,6 +42,10 @@ def qualify_existing(owner,case,anchor_path,anchor_sha,node,*,remaining_generati
 
 def qualify_closed(owner,case,node):
  """Current originals are checked against all archive receipts before crypto."""
+ from .integrated_release import enabled
+ if enabled():
+  from .fresh_storage import qualify_closed as fresh_closed
+  return fresh_closed(owner,case,node)
  a=case['storageAnchorRC01'];export=case['native'].closed_export['export']
  from planning.betarc01.tar_profile_h7.archive import verify_storage
  selected=[x['snapshot']['input']['journal']['generation']for x in case['native'].archived_lifecycles]+[case['native'].closed_snapshot['input']['journal']['generation']]

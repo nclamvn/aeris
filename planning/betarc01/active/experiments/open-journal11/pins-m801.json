@@ -1,0 +1,34 @@
+{
+  "archiveReceivers": [
+    {
+      "bytes": 3103,
+      "path": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/g103/reports/native17-receiver-original.json",
+      "sha256": "18bec7f8f84751b362900e3c29247109222783124a2b20e26382910ca2dceb7d"
+    }
+  ],
+  "candidateSHA256": "5e3c5d69967e415867848208f76e8a9a5b5877a24f36497d2b825d3e64159810",
+  "captureOriginal": {
+    "bytes": 5245,
+    "path": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/m801/reports/forensic-capture-h10.json",
+    "sha256": "b82a0ff376335bb2c7a25b3e9a8fb2b0b7ab9b562f6b68bd080bff9e9007959c"
+  },
+  "expectedRegistryHead": "24ea17accae28334715d452d025ec7dbac51f7bf426de69ea1d549fe310b9588",
+  "format": "aeris-open-journal11-offline-input-pins",
+  "nativeAPKSHA256": "eed4ba7851897af3fb57cd29005a84df41e39a5d97b5ae510baf02321ddc5c17",
+  "nativeSourceSHA256": "c4e122d55248d59d2d606046557bfc47e3c58911da5f8bd314f8c1a7ae987af1",
+  "originalTar": {
+    "bytes": 250880,
+    "path": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/m801/sessions/beta-rc01-forensic-capture01/native-restart-metadata.tar",
+    "sha256": "3e08bb8f8c23296c5ef6f6f576523b5b293f9d857478c3463cf1fdcfe7adfceb"
+  },
+  "scope": "HISTORICAL_M801_OBSERVATION",
+  "sourceStores": [
+    {
+      "candidateSHA256": "3daf9d8d820f5df23e70ad88d361d4778eee8e72db0b7a624a64ec08887f0af5",
+      "run": "beta-rc01-native01",
+      "slot": "g105",
+      "storeSHA256": "1958868c5b01ce67bc8530caab4f1c2bef0329104e019dbab46c44cdc61acf59"
+    }
+  ],
+  "version": 1
+}

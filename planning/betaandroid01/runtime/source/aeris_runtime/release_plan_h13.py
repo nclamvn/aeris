@@ -27,8 +27,10 @@ _CACHE=None
 def plan():
  global _CACHE
  if _CACHE is None:
-  value=validate(json.loads((PACKAGE_ROOT/'assets/release-plan-h13.json').read_bytes()))
-  value['roles']=MappingProxyType({n:MappingProxyType(r)for n,r in value['roles'].items()});value['historicalMeasurement']=MappingProxyType(value['historicalMeasurement']);_CACHE=MappingProxyType(value)
+  from .integrated_release import enabled,compatible_plan
+  value=compatible_plan()if enabled()else validate(json.loads((PACKAGE_ROOT/'assets/release-plan-h13.json').read_bytes()))
+  if enabled():need(json.loads((PACKAGE_ROOT/'assets/release-plan-h13.json').read_bytes())==value,'INTEGRATED_NODE_PYTHON_ROLE_PROJECTION_DRIFT')
+  value['roles']=MappingProxyType({n:MappingProxyType(r)for n,r in value['roles'].items()});value['historicalMeasurement']=MappingProxyType(value.get('historicalMeasurement',{}));_CACHE=MappingProxyType(value)
  return _CACHE
 def role(name):
  p=plan();need(name in p['roles'],'UNKNOWN_ROLE');return dict(p['roles'][name])
@@ -39,9 +41,16 @@ def case_root(name):return repository()/'evidence/betarc01'/slot(name)
 def sdk_slots():return(slot('sdk-first'),slot('sdk-second'))
 def kinds():return{r['slot']:r['kind']for r in plan()['roles'].values()if r['driver']in('native','owner')}
 def durations():return{r['slot']:r['seconds']for r in plan()['roles'].values()}
-def is_role(slot_name,name):return slot_name==slot(name)
+def is_role(slot_name,name):return name in plan()['roles']and slot_name==slot(name)
+def require_runtime_package(manifest):
+ """Engineering code/mock packages cannot acquire actor execution permission."""
+ need(manifest.get('label')!='betasim-rc02-code-mock-hold','CODE_MOCK_PACKAGE_NOT_RUNTIME_QUALIFIED_NO_ACTORS')
 def require_execution(name,candidate,path,digest):
  """Future Root authorization only. This code/mock task creates no capsule."""
+ from .candidate import load
+ # Direct SDK/native/archive/flight entries also use this gate. Read the exact
+ # candidate identified by the argument; no CLI label or environment override.
+ require_runtime_package(load(repository()/'evidence/nativejournal17/candidates'/candidate,candidate))
  r=role(name);repo=repository();p=Path(path or'').absolute();need(path and digest and p.is_relative_to(repo/'evidence/betarc01')and p.is_file()and p.stat().st_size<=8192 and not any(q.is_symlink()for q in[p,*p.parents]),'ACTUAL_EXECUTION_NOT_AUTHORIZED_CODE_MOCK_ONLY')
  raw=p.read_bytes();need(hashlib.sha256(raw).hexdigest()==digest,'ROOT_EXECUTION_SHA');v=json.loads(raw)
  expected={'format':'aeris-h13-root-role-execution-authorization','version':1,'status':'ROOT_USER_RESUMED_ACTUAL_EXECUTION_HOST_QUALIFIED_ONE_FRESH_CASE','candidateSHA256':candidate,'role':name,'slot':r['slot'],'rolePlanSHA256':hashlib.sha256((PACKAGE_ROOT/'assets/release-plan-h13.json').read_bytes()).hexdigest(),'userResumedActualExecution':True,'automaticRetry':False,'authorityRestorable':False}

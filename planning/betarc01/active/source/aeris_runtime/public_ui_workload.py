@@ -1,7 +1,7 @@
 """Source-held Android UI driver. Read-only HTTP observations, genuine ADB events.
 No public/private flight POST, JavaScript injection or synthesized authority.
 """
-import base64,hashlib,json,math,re,time,urllib.request,urllib.parse,xml.etree.ElementTree as ET,zlib
+import base64,hashlib,json,math,os,threading,re,time,urllib.request,urllib.parse,xml.etree.ElementTree as ET,zlib
 ORIGIN='http://127.0.0.1:8896'
 def need(value,code):
  if not value:raise RuntimeError('PUBLIC_UI_'+code)
@@ -26,7 +26,14 @@ class PublicUIDriver:
   if path.startswith('/api/state?'):self.last_state_capture={'path':path,'startedNs':started,'receivedNs':ended,'raw':raw,'responseComplete':len(raw)<=max_bytes,'validated':False,'result':None}
   need(len(raw)<=max_bytes,'OBSERVATION_BYTE_BOUND');q=json.loads(raw);return q,started,ended,raw
  def event(self,kind,data):
-  self.events+=1;need(self.events<=128,'EVENT128_BOUND');self.owner.write('ui-workload-%03d.json'%self.events,{'format':'aeris-public-android-ui-observation','version':1,'sequence':self.events,'kind':kind,'rootHostNs':self.clock(),'run':self.case['context']['run'],'data':data,'flightAcceptance':False})
+  from .metadata_budget import encoded
+  self.events+=1;need(self.events<=128,'EVENT128_BOUND')
+  value={'format':'aeris-public-android-ui-observation','version':1,'sequence':self.events,'kind':kind,'rootHostNs':self.clock(),'run':self.case['context']['run'],'data':data,'flightAcceptance':False};diagnostic=getattr(self.device,'navigation08_diagnostic',None)
+  if diagnostic is not None:
+   summary={k:diagnostic.get(k)for k in('format','version','intent','globalCommandCreditSpent','consumed','cancelled','observation','failure','criticalSpans','criticalFields','criticalFailure','timingAuthority','wallMinusThreadCPU')};summary['stageRowsRetained']=False
+   if len(encoded({**value,'navigationDiagnostic':summary}))<=32768:value['navigationDiagnostic']=summary
+  if len(encoded(value))>32768 and 'preparation'in data:value['data']={k:v for k,v in data.items()if k!='preparation'}
+  self.owner.write('ui-workload-%03d.json'%self.events,value)
  def native(self,force=False):
   self.check();t=self.clock()
   if force or t>=self.next_native:
@@ -63,6 +70,10 @@ class PublicUIDriver:
   if len(encoded(body))>32768:
    for holder,source,maximum in[(body,original,16384 if state is None else 8192),*([]if state is None else[(body['lastState'],state_raw,8192)])]:
     holder.pop('originalResponseZlibBase64');prefix=source[:maximum];holder.update(originalEncoding='BASE64_INCOMPLETE_ORIGINAL_PREFIX',originalResponsePrefixBase64=base64.b64encode(prefix).decode(),retainedBytes=len(prefix),retainedSHA256=hashlib.sha256(prefix).hexdigest(),retainedCompleteOriginalResponse=False,omittedCapturedBytes=len(source)-len(prefix))
+  diagnostic=getattr(self.device,'navigation08_diagnostic',None)
+  if diagnostic is not None:
+   if len(encoded({**body,'navigationDiagnostic':diagnostic}))<=32768:body['navigationDiagnostic']=diagnostic
+   else:body['navigationDiagnostic']={'status':'NOT_RETAINED_EXISTING32K_BOUND','flightAcceptance':False}
   need(len(encoded(body))<=32768,'FINAL_ORIGINAL_UI_DIAGNOSTIC32K');self.failure_capture_ref=self.owner.persist_ui_failure(body);return self.failure_capture_ref
  def complete_action(self,kind):
   self.last_action_finished_ns=self.clock();self.last_action_kind=kind;self.last_action_ref=self.device.last_command_ref
@@ -98,11 +109,7 @@ class PublicUIDriver:
     if region and region.get('h',0)>100 and region.get('w',0)>100:
      x=region['x']+region['w']*.5;upper=region['y']+region['h']*.25;lower=region['y']+region['h']*.75;up=c.get('y',0)>region['y']+region['h']*.5
      def point(y):return geometry_point({'x':x,'y':y,'w':1,'h':1,'visible':True,'enabled':True},o['viewport'],self.geometry)
-     a=point(lower if up else upper);b=point(upper if up else lower);deadline=start+int((200-age)*1e6)
-     if not self.dispatch_headroom(start,age):
-      time.sleep(min(.55,max(.025,(525-age)/1000)));continue
-     self.event('SCROLL_ORIGINAL_OBSERVATION',{'target':key,'points':[a,b],'originalHTTPResponseZlibBase64':base64.b64encode(zlib.compress(raw)).decode(),'originalHTTPResponseBytes':len(raw),'observationSHA256':hashlib.sha256(raw).hexdigest(),'requestStartedNs':start,'receivedNs':received,'observationAgeMs':age,'actualDispatchDeadlineNs':deadline,'gestureDurationMs':250,'previousADBActionFinishedRootNs':self.last_action_finished_ns,'previousADBActionOriginalRef':self.last_action_ref,'serverObservationLowerRootNs':start-math.ceil(age*1_000_000),'causalScope':'SERVER_RECEIVED_DOM_OBSERVATION_PRE_POPEN_DISPATCH_NOT_MOTION_ATTESTATION'})
-     self.device.command(['shell','input','swipe',str(a[0]),str(a[1]),str(b[0]),str(b[1]),'250'],deadline_ns=self.clock()+3_000_000_000,dispatch_deadline_ns=deadline);self.complete_action('SCROLL');scrolls+=1;scrolled=True
+     if self._prepared_navigation(key,'swipe',end):scrolls+=1;scrolled=True
    # UI observations are emitted every500ms. Rechecking at25Hz neither makes
    # them fresher nor proves a newer touch. Wait toward the next ORIGINAL
    # emission; selection reserves100ms before evidence IO and dispatch still
@@ -117,15 +124,42 @@ class PublicUIDriver:
    if self.after_action(start,age)and age+(received-start)/1e6<=200 and predicate(o):return o
    time.sleep(min(.55,max(.025,(525-age)/1000)))
   raise TimeoutError('PUBLIC_UI_ORIGINAL_OBSERVATION_WAIT_'+description)
+ def navigation_binding(self):
+  return {'device':{'class':type(self.device).__module__+'.'+type(self.device).__qualname__,'root':str(self.device.root.absolute()),'adb':self.device.adb,'serial':self.device.serial,'PID':os.getpid(),'thread':threading.get_ident()},'candidateSHA256':self.owner.digest,'context':dict(self.case['context']),'nativeSourceSHA256':self.probe.source,'processEpoch':self.geometry_epoch,'viewEpoch':self.geometry_view_epoch,'geometry':self.geometry,'observer':self.probe.__class__.__name__}
+ def _prepared_navigation(self,key,kind,end):
+  from .navigation08 import prepare
+  binding=self.navigation_binding();intent=('TAP:'if kind=='tap'else'SCROLL:')+key
+  with prepare(self.device,intent,self.navigation_binding,kind)as credit:
+   while self.clock()<end:
+    with credit.phase('HTTP'):o,start,received,raw,age=self.observation()
+    c=o.get('controls',{}).get(key)
+    if not self.after_action(start,age)or not self.dispatch_headroom(start,age)or not c or not c.get('enabled'):
+     time.sleep(min(.55,max(.025,(525-age)/1000)));continue
+    if kind=='tap':
+     if not c.get('visible'):return False
+     point=geometry_point(c,o['viewport'],self.geometry);args=['shell','input','tap',*map(str,point)];extra={'point':point,'sourcePlatform':o['platform'],'sourceViewport':o['viewport'],'sourceTarget':c};event='TAP_ORIGINAL_OBSERVATION'
+    else:
+     if c.get('visible'):return False
+     r=o.get('scrollRegions',{}).get('panel')
+     if not r or r.get('h',0)<=100 or r.get('w',0)<=100:return False
+     up=c.get('y',0)>r['y']+r['h']*.5;x=r['x']+r['w']*.5
+     def point(f):return geometry_point({'x':x,'y':r['y']+r['h']*f,'w':1,'h':1,'visible':True,'enabled':True},o['viewport'],self.geometry)
+     a=point(.75 if up else .25);b=point(.25 if up else .75);args=['shell','input','swipe',*map(str,(*a,*b)),'250'];extra={'points':[a,b],'gestureDurationMs':250};event='SCROLL_ORIGINAL_OBSERVATION'
+    with credit.phase('encode'):
+     deadline=credit.select(intent=intent,binding=self.navigation_binding(),started=start,received=received,age=age,raw=raw,args=args);compressed=base64.b64encode(zlib.compress(raw)).decode();digest=hashlib.sha256(raw).hexdigest()
+    with credit.retain():
+     with credit.phase('retention'):
+      self.event(event,{'target':key,**extra,'originalHTTPResponseZlibBase64':compressed,'originalHTTPResponseBytes':len(raw),'observationSHA256':digest,'requestStartedNs':start,'receivedNs':received,'observationAgeMs':age,'actualDispatchDeadlineNs':deadline,'previousADBActionFinishedRootNs':self.last_action_finished_ns,'previousADBActionOriginalRef':self.last_action_ref,'serverObservationLowerRootNs':start-math.ceil(age*1_000_000),'causalScope':'SERVER_RECEIVED_DOM_OBSERVATION_NOT_CRYPTOGRAPHIC_MOTION_ATTESTATION','preparation':{'intent':intent,'lease':credit.lease,'globalCommandCreditSpent':credit.spent,'preparedHostNs':credit.created,'beforeFinalOriginalHTTP':credit.created<=start}})
+     credit.retained=True
+     credit.dispatch(args,intent=intent,binding=self.navigation_binding(),deadline_ns=self.clock()+3_000_000_000)
+    self.complete_action(intent);self.last_point=extra.get('point');return True
+   raise TimeoutError('PUBLIC_UI_PREPARED_TARGET_DEADLINE:'+key)
  def tap(self,key):
   need(not self.pointer,'UI_ACTION_WHILE_NATIVE_POINTER_ACTIVE');need(self.geometry is not None,'GEOMETRY_NOT_BOUND');end=self.clock()+8_000_000_000
-  while True:
-   remaining=end-self.clock();need(remaining>0,'TARGET_HEADROOM_DEADLINE');c,o,start,received,raw,age=self.target(key,seconds=remaining/1e9);x,y=geometry_point(c,o['viewport'],self.geometry);deadline=start+int((200-age)*1e6)
-   if self.dispatch_headroom(start,age):break
-  # Original UI observation retained before dispatch; slow evidence IO is not
-  # hidden by replacing its age. Device performs a second actual-dispatch guard.
-  self.event('TAP_ORIGINAL_OBSERVATION',{'target':key,'point':[x,y],'originalHTTPResponseZlibBase64':base64.b64encode(zlib.compress(raw)).decode(),'originalHTTPResponseBytes':len(raw),'sourcePlatform':o['platform'],'sourceViewport':o['viewport'],'sourceTarget':c,'observationSHA256':hashlib.sha256(raw).hexdigest(),'requestStartedNs':start,'receivedNs':received,'observationAgeMs':age,'actualDispatchDeadlineNs':deadline,'previousADBActionFinishedRootNs':self.last_action_finished_ns,'previousADBActionOriginalRef':self.last_action_ref,'serverObservationLowerRootNs':start-math.ceil(age*1_000_000),'causalScope':'SERVER_RECEIVED_DOM_OBSERVATION_NOT_CRYPTOGRAPHIC_MOTION_ATTESTATION'})
-  self.device.command(['shell','input','tap',str(x),str(y)],deadline_ns=self.clock()+3_000_000_000,dispatch_deadline_ns=deadline);self.complete_action('TAP:'+key);self.last_point=(x,y);return self.device.last_command_ref
+  while self.clock()<end:
+   self.target(key,seconds=max(.001,(end-self.clock())/1e9))
+   if self._prepared_navigation(key,'tap',end):return self.device.last_command_ref
+  raise TimeoutError('PUBLIC_UI_TARGET_HEADROOM_DEADLINE')
  def checked(self,key):
   c,*_=self.target(key)
   if not c.get('checked'):self.tap(key)
