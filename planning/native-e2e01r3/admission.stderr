@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "/Users/os/Downloads/AI technique/aeris/planning/betarc01/native-e2e01r3-supervisor.py", line 583, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/betarc01/native-e2e01r3-supervisor.py", line 573, in main
+    result = prepare(args, args.supervisor_sha)
+  File "/Users/os/Downloads/AI technique/aeris/planning/betarc01/native-e2e01r3-supervisor.py", line 316, in prepare
+    refused = inspect(SELECTED, launcher.BASE_PATH, manifest, seal, sources, allocated, policy,
+                      lambda: load(launcher.BUNDLE, SELECTED, launcher.BASE_PATH, manifest) == original,
+                      writer_consumer=no_writer, writer_preflight=on_screen,
+                      launcher=A7 / 'launcher.py', requested_role=args.role)
+  File "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01r3/runtime/polygon-capsule.zip!/aeris_runtime/admission_supervisor.py", line 123, in inspect
+    cold = _read_cut(inventory, role, handoff_owner=owner, registry_future=registry.REGISTRY_CHARGE)
+  File "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01r3/runtime/polygon-capsule.zip!/aeris_runtime/metadata_campaign.py", line 165, in _read_cut
+    fs=collect_cut(home,tuple((o,o.maximum)for o in obligations),lambda:inventory.cold_control_snapshot(paths),source=context.source)
+  File "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/obligation_reader.py", line 127, in collect_cut
+    before=read_all();actual=inventory();after=read_all()
+                             ~~~~~~~~~^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01r3/runtime/polygon-capsule.zip!/aeris_runtime/metadata_campaign.py", line 165, in <lambda>
+    fs=collect_cut(home,tuple((o,o.maximum)for o in obligations),lambda:inventory.cold_control_snapshot(paths),source=context.source)
+                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01r3/runtime/polygon-capsule.zip!/aeris_runtime/inventory.py", line 318, in cold_control_snapshot
+    result=self();return {**result,'metadataOriginals':dict(self._scan_local.cold_members)}
+  File "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01r3/runtime/polygon-capsule.zip!/aeris_runtime/inventory.py", line 339, in __call__
+    else:raise ValueError('HOSTDIAG11_UNDECLARED_PRELUDE_ROOT:'+p.name)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: HOSTDIAG11_UNDECLARED_PRELUDE_ROOT:m6801

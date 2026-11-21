@@ -1,0 +1,19 @@
+{
+  "actorsStarted": false,
+  "admission": false,
+  "apkAliasForecastBytes": 0,
+  "bootstrapLogicalBytes": 3228,
+  "bootstrapPhysicalForecastBytes": 4096,
+  "candidateLogicalBytes": 17642,
+  "candidateSHA256": "557965382eb930487daae8b3732043cc0b2e43431dab79792ae8581b17868522",
+  "capsRaised": false,
+  "deltaCount": 17,
+  "ownArtifactPhysicalForecastBytes": 28672,
+  "reason": "Whole-scope child_output unavailable: 2609152 required versus 2080768 remaining; deficit 528384 bytes; no cap or refund authorized.",
+  "reserveRequiredBytes": 5242880,
+  "sealed": false,
+  "sourceCount": 56,
+  "specPhysicalForecastBytes": 4096,
+  "status": "ASSEMBLED_IN_MEMORY_NOT_PUBLISHED",
+  "zipPhysicalForecastBytes": 20480
+}

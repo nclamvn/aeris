@@ -1,0 +1,32 @@
+{
+  "status": "PASS_INDEPENDENT_BOTH_COMMITTED_ALIAS_SETS",
+  "checks": [
+    {
+      "target": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/857da3743b79556e67cd56856c777bb14086206e03432884574e23f6354e266b/qa-gate.json",
+      "newIdentity": [
+        16777229,
+        130310758
+      ],
+      "nlink": 2,
+      "SHABytesModeMtimeExact": true,
+      "allForksChargeBytes": 57344
+    },
+    {
+      "target": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/c34bb696de7f9aca3cae21d76b09583b9f08fbaab4a388e9916f33e150058fcb/qa-gate.json",
+      "newIdentity": [
+        16777229,
+        130311228
+      ],
+      "nlink": 2,
+      "SHABytesModeMtimeExact": true,
+      "allForksChargeBytes": 57344
+    }
+  ],
+  "savingBytes": 73728,
+  "reserveBytes": 5242880,
+  "wholeSuccessorBoundBytes": 65536,
+  "remainingMarginBytes": 12288,
+  "fullBaseline": "ROOT_WRAPPER_POSTCOMMIT13583FILES_0MISSING0CHANGED_CONFIRMED_REPORT_NOT_REDUNDANTLY_REHASHED",
+  "BASEAndHistoricalReaderOutcomes": "ROOT_WRAPPER_UNCHANGED_CONFIRMED",
+  "actorsStarted": false
+}

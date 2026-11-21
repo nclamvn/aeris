@@ -1,0 +1,10 @@
+{
+  "status": "ORIGINAL_PROOF_PREPARED_NO_RIGHTS",
+  "failedLeasesHeld": 29,
+  "heldBytes": 4079872,
+  "proofFiles": 47,
+  "planCoLocated": true,
+  "planBytesSHA256": "1229676980fad1bc030db21b6c7cc04af7a5569688e5c2d594287c9edbd6ba65",
+  "matchesOldPlanBytes": true,
+  "refundBytes": 0
+}

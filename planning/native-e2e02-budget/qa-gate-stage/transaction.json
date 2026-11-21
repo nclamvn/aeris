@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/f8804d3a1aaee331b8309f0820427d785bc4fd5bc2e4e0e8a4a562f1df15cd96/qa-gate.json",
+    "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/objects/a76e677dbe069662ce946ade0316558476c6342e95a57554e355a40d87020454"
+  ],
+  "atime_ns": 1794046456078202177,
+  "bytes": 90138,
+  "chargedBytes": 94208,
+  "dev": 16777229,
+  "inode": 110073840,
+  "mode": 292,
+  "mtime_ns": 1794046453711396373,
+  "newChargedBytes": 57344,
+  "sha256": "a76e677dbe069662ce946ade0316558476c6342e95a57554e355a40d87020454",
+  "stagingPeakBytes": 151552,
+  "state": "ROLLED_BACK",
+  "target": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/f8804d3a1aaee331b8309f0820427d785bc4fd5bc2e4e0e8a4a562f1df15cd96/qa-gate.json"
+}

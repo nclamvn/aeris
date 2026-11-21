@@ -1,0 +1,69 @@
+{
+  "cases": [
+    {
+      "PASS": true,
+      "case": "commit-readback-restart",
+      "saving": 73728
+    },
+    {
+      "PASS": true,
+      "case": "interrupted-BACKUP-restart-rollback"
+    },
+    {
+      "PASS": true,
+      "case": "interrupted-REPLACED-restart-rollback"
+    },
+    {
+      "PASS": true,
+      "case": "interrupted-VERIFIED-restart-rollback"
+    },
+    {
+      "PASS": true,
+      "case": "multi-alias-BACKUP"
+    },
+    {
+      "PASS": true,
+      "case": "multi-alias-REPLACED"
+    },
+    {
+      "PASS": true,
+      "case": "multi-alias-ALIAS-0"
+    },
+    {
+      "PASS": true,
+      "case": "multi-alias-VERIFIED"
+    },
+    {
+      "PASS": true,
+      "case": "multi-alias-None"
+    },
+    {
+      "PASS": true,
+      "case": "refuse-writable",
+      "error": "TARGET_NOT_EXACT_READONLY_LINK_SET"
+    },
+    {
+      "PASS": true,
+      "case": "refuse-extra-link",
+      "error": "TARGET_NOT_EXACT_READONLY_LINK_SET"
+    },
+    {
+      "PASS": true,
+      "case": "refuse-symlink",
+      "error": "TARGET_PATH_SYMLINK"
+    },
+    {
+      "PASS": true,
+      "case": "refuse-source-drift",
+      "error": "PREIMAGE_DRIFT"
+    },
+    {
+      "PASS": true,
+      "case": "refuse-charge-drift",
+      "error": "STAGED_CHARGE_DRIFT"
+    }
+  ],
+  "scenarioCount": 14,
+  "scope": "REAL_APFS_FIXTURES_NO_RUNTIME_ACTORS",
+  "status": "PASS"
+}

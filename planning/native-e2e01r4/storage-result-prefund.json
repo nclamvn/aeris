@@ -1,0 +1,11 @@
+{
+  "status": "PASS_EXACT_SHARED_ENGINE_PREFUND_NO_CAP_INCREASE",
+  "baseBytes": 35876864,
+  "retainedAndReserveBytes": 6459392,
+  "headroomBytes": 20480,
+  "reserveBytes": 5242880,
+  "capBytes": 42356736,
+  "storageOptimizationsPerformedInR4": 0,
+  "commonEngineChargedInR3": true,
+  "unusedProfileSpecKnownSharedInodeRequired": true
+}

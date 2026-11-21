@@ -1,0 +1,16 @@
+{
+  "status": "PASS_REAL_WORKBENCHRUNTIME_OWNER_AND_REAL_APK_NO_ACTORS",
+  "actualOwnerClass": "<class 'aeris_runtime.product_runtime.WorkbenchRuntime'>",
+  "compatibilitySourceDir": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+  "selectedExecutableArchive": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01r4/runtime/polygon-capsule.zip",
+  "oldWrongPath": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/e23325f97829dc4905fce3f7f60d4a6b20fcb32083ea1b9e0367f3e3afa85e69/native.apk",
+  "correctPath": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01r4/runtime/e23325f97829dc4905fce3f7f60d4a6b20fcb32083ea1b9e0367f3e3afa85e69/native.apk",
+  "APKRealByteSHA": "6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f",
+  "originalFailureReproduced": true,
+  "realContractAndAPKReaderPass": true,
+  "ownerContextEntered": false,
+  "budgetCreated": false,
+  "guardianStarted": false,
+  "oldEvidenceSHAChanged": false,
+  "bootAndCertificateShapeFields": "SYNTHETIC_FOR_CONSTRUCTOR_ONLY_NOT_RUNTIME_QUALIFICATION"
+}

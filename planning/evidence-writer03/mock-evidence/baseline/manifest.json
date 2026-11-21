@@ -1,0 +1,41 @@
+{
+  "mockOnly": true,
+  "sourceIdentityIsFixture": true,
+  "files": [
+    {
+      "path": "guardian/normal-evidence.pack",
+      "bytes": 641,
+      "sha256": "b04231c2d3da15e6b543ee3ed55dec3ec665e6f6b312ec9996e3f416d8d45d59"
+    },
+    {
+      "path": "metadata-budget/metadata-ledger.json",
+      "bytes": 6115,
+      "sha256": "0c400aac00283345ed4721caed6bdd38bc270cf19b3dfd86d985b5dd79491b4f"
+    },
+    {
+      "path": "observer/diagnostic-62276/close.json",
+      "bytes": 1648,
+      "sha256": "61ce6aea366bcbb54699406dfee06c20fb86f1db2d935759c81dfb6f71bb39ee"
+    },
+    {
+      "path": "diagnostics/guardian-process/stdout",
+      "bytes": 25,
+      "sha256": "e365a12e5e5767c68213bf20dc62bcfb854ebea4a5cc6deef7bdf96fdc0e2361"
+    },
+    {
+      "path": "diagnostics/guardian-process/stderr",
+      "bytes": 25,
+      "sha256": "5846979f69ba4a754538e9755a642418441f683a5a4db9c76152cc761a07941b"
+    },
+    {
+      "path": "diagnostics/guardian-process/launch.json",
+      "bytes": 359,
+      "sha256": "d72dee1bd3f4fdb13fcf7ddb2ba810ccfda40536345e94b75265f720284f95f6"
+    },
+    {
+      "path": "observer/diagnostic-62276/stdout.raw",
+      "bytes": 21,
+      "sha256": "06e0d6c1674c8803277f0123725e17d82d10ab43f85263b230c24db74f440d75"
+    }
+  ]
+}

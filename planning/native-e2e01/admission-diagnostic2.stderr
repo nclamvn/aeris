@@ -1,0 +1,42 @@
+Traceback (most recent call last):
+  File "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/diagnose_admission2.py", line 18, in <module>
+    try:runpy.run_path(str(path),run_name='__main__')
+        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/os/Downloads/AI technique/aeris/planning/betarc01/native-e2e01-supervisor.py", line 583, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/betarc01/native-e2e01-supervisor.py", line 573, in main
+    result = prepare(args, args.supervisor_sha)
+  File "/Users/os/Downloads/AI technique/aeris/planning/betarc01/native-e2e01-supervisor.py", line 316, in prepare
+    refused = inspect(SELECTED, launcher.BASE_PATH, manifest, seal, sources, allocated, policy,
+                      lambda: load(launcher.BUNDLE, SELECTED, launcher.BASE_PATH, manifest) == original,
+                      writer_consumer=no_writer, writer_preflight=on_screen,
+                      launcher=A7 / 'launcher.py', requested_role=args.role)
+  File "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/admission_supervisor.py", line 201, in inspect
+    writer_preflight(role)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/betarc01/native-e2e01-supervisor.py", line 263, in on_screen
+    audit = preview_selected_runtime_receipt(SELECTED)
+  File "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/audit_receipt.py", line 63, in preview_selected_runtime_receipt
+    return _require_receipt(candidate, manifest)
+  File "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/audit_receipt.py", line 70, in _require_receipt
+    graph=validate(manifest['productInputClosure']);current=require_closed_contract();policy=boundary_contract()
+                                                            ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/pipeline_contract.py", line 156, in require_closed_contract
+    logical = materialize_writer_contract()
+  File "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/pipeline_contract.py", line 131, in materialize_writer_contract
+    'sites': sites(PACKAGE_ROOT, include_source_sha=False),
+             ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/pipeline_contract.py", line 33, in sites
+    enclosing=[v for v in ast.walk(tree)if isinstance(v,(ast.FunctionDef,ast.AsyncFunctionDef))and v.lineno<=node.lineno<=v.end_lineno]
+                                           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/diagnose_admission2.py", line 9, in track
+    def track(frame,event,arg):
+    
+  File "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/diagnose_admission2.py", line 13, in deadline
+    def deadline(*args):raise TimeoutError('DIAGNOSTIC_SOURCE_ONLY_85S_NO_ACTORS')
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: DIAGNOSTIC_SOURCE_ONLY_85S_NO_ACTORS

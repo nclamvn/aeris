@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/Users/os/Downloads/AI technique/aeris/planning/evidence-candidate04/build.py", line 148, in <module>
+    mod,base,header,source,raw,proof=prepare()
+                                     ~~~~~~~^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/evidence-candidate04/build.py", line 140, in prepare
+    _,resolved,_,_=mod.load(path,sha(raw),BASE_PATH,base)
+                   ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/evidence-candidate04/runtime/polygon_capsule.py", line 174, in load
+    return (*unpack(raw, expected, base, base_manifest), info.st_blocks * 512)
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/evidence-candidate04/runtime/polygon_capsule.py", line 162, in unpack
+    need(ACTORS <= resolved.keys() and {name: sha(data) for name, data in resolved.items()} == manifest['resolved'],
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         'COMPLETE_SELECTED_SOURCE_JOIN')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/evidence-candidate04/runtime/polygon_capsule.py", line 47, in need
+    raise ValueError('A0_' + code)
+ValueError: A0_COMPLETE_SELECTED_SOURCE_JOIN

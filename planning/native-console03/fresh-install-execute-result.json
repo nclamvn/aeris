@@ -1,0 +1,6 @@
+{
+  "processExit": 1,
+  "finishedHostNs": 45053188212375,
+  "automaticRetry": false,
+  "acceptance": "REQUIRES_TYPED_ORIGINAL_SOURCE_GATE_NOT_EXIT_ALONE"
+}

@@ -1,0 +1,76 @@
+{
+  "actorStarted": false,
+  "authorizationSHA256": "ca944e71f89141ddf1aab36ffdef2086101206d0ce145ba8495263c5e6b696dd",
+  "candidateSHA256": "e23325f97829dc4905fce3f7f60d4a6b20fcb32083ea1b9e0367f3e3afa85e69",
+  "host": {
+    "adminSourceSHA256": "b8aef64561775ac1f787b01b8d9ed76b74d22a152932aa9bc259ee3f7a94196f",
+    "admission": {
+      "actualFreeBytes": 62986739712,
+      "artifactWholeAdmitted": true,
+      "diskWholeAdmitted": true,
+      "metadataSourceInventoryAdmitted": true,
+      "scope": "SOURCE_VERIFIED_FIFTEEN_ROLE_MILESTONE"
+    },
+    "authorityRestorable": false,
+    "automaticRetry": false,
+    "candidateSHA256": "e23325f97829dc4905fce3f7f60d4a6b20fcb32083ea1b9e0367f3e3afa85e69",
+    "dispatchInputs": {
+      "acceptedShort": null,
+      "gates": [],
+      "image": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+      "node": "/usr/local/bin/node",
+      "oldFault": null,
+      "storage": null
+    },
+    "flightAcceptance": false,
+    "format": "aeris-betasim25-root-host-qualification",
+    "hostPower": {
+      "AC": true,
+      "batteryPercent": 47,
+      "raw": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=36438115)\t47%; charging; 1:04 remaining present: true\n"
+    },
+    "originalClosedPrefix": {
+      "authorityRestorable": false,
+      "candidateSHA256": "e23325f97829dc4905fce3f7f60d4a6b20fcb32083ea1b9e0367f3e3afa85e69",
+      "completed": 0,
+      "escrowSHA256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "role": "fresh-install",
+      "sourceIdentity": "8a350a5ec263428277bce612e4437a32f64874f0c448193514d493036a028e61"
+    },
+    "producer": {
+      "pid": 92221,
+      "start": "Tue Nov 17 13:46:20 2026"
+    },
+    "proofs": {
+      "SDK": {
+        "adb": "1811e253b21b12cbfda7201ebaf86c10e7ddcb5c606a7a81f7c82b4c429c2d3b",
+        "emulator": "5e2249e94368759aabd8fa942d2961cfef07b980a44639a2ec9b7ced3fbe2281",
+        "systemImage": "a2a5eccce9411da7a286c86f38d9cc2c9a071c8c52c6f350e0811a48975b591a",
+        "systemImageProperties": "d916d95dd126aa9e98f9a7af054a0d4c893cdaf7c8b009748c6b2dc8354b8d2b",
+        "userdataSeed": "30e14955ebf1352266dc2ff8067e68104607e750abb9d3b36582b8af909fcb58"
+      },
+      "auditSHA256": "81f5fbc8fab22c3a24c2f05e0566d31e51cc2d12370e99059fbce019bab7ff52",
+      "contractSHA256": "0c7ba67654b1931d4a1b8417b490814ca5bb7f34d368ce8ca8a4ab337f0e8f0c",
+      "diagnosticSHA256": "5f1f5a74f7be0bb5f7fef3e2d609b75b1e1b238cb4b4d2f967d2399ec73aabd2",
+      "profileSHA256": "582d6e7146eb155dda19190df04365e967d30b158a51d5455bf67f15e9f7fed1",
+      "rolePrograms": {
+        "fresh-install": "4dfc16c01c8ea887770229b6a8e4395d42b19eac6fbb29103ab35c16079ee01f",
+        "native-gate": "0842395e8bffaa5409a659b8199c0526080965caabcaebd1b6218ae53b1591dd",
+        "polygon": "8eefccc09bc3cbcf6b720234ecacecd8ebcce8a1834a9b3467245629d0e8be16",
+        "sdk-first": "4c0fc229ac07bfea888454483cccabf32c44ef4b7f074f0dd2726a557c37d16e",
+        "sdk-second": "4c0fc229ac07bfea888454483cccabf32c44ef4b7f074f0dd2726a557c37d16e",
+        "unused-maintenance": "b31d7ebfdd92973d0699cd5fcb6e78450cfa6df2b3a7c886e6b6227c768d2057"
+      },
+      "sixLocksVerified": true
+    },
+    "role": "fresh-install",
+    "rolePlanSHA256": "09fb9ee020bc0fa250eabd22f0091e2d466a84e3859af772b5f03ef907e608d4",
+    "selectedModuleOriginVerified": true,
+    "slot": "m7001",
+    "sourceIdentity": "8a350a5ec263428277bce612e4437a32f64874f0c448193514d493036a028e61",
+    "status": "SOURCE_AND_HOST_SCREEN_ONLY_RUNTIME_GATES_STILL_REQUIRED",
+    "supervisorSHA256": "96bb1f006b0dba84aafc7111f798846441507655bde7b12c50056827cfbb290b",
+    "version": 1
+  },
+  "registryPublished": false
+}

@@ -1,0 +1,20 @@
+{
+  "exit": 1,
+  "durationNs": 5083429792,
+  "argv": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "-I",
+    "-S",
+    "-B",
+    "/Users/os/Downloads/AI technique/aeris/planning/betarc01/capture10-supervisor.py",
+    "--role",
+    "fresh-install",
+    "--sha256",
+    "f9d92c2144fb0cda19a15ecf3bd6094780a6f7146d427a30a2472f753ca80e9b",
+    "--supervisor-sha",
+    "eca5dd87d9f315024d0cc16bbe7e08dd8524fbc7a3325dd7699600fda2251c3f"
+  ],
+  "execute": false,
+  "stdoutBytes": 0,
+  "stderrBytes": 2453
+}

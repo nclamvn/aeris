@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "/Users/os/Downloads/AI technique/aeris/planning/evidence-candidate04/inspect_drivers.py", line 17, in <module>
+    with redirect_stdout(StringIO())as output:receipt=inspect_driver(name,HERE/'polygon-capsule.zip',PIN,argv)
+                                                      ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/evidence-candidate04/runtime/polygon-capsule.zip!/aeris_runtime/runtime_zip.py", line 775, in inspect_driver
+    execute_driver_program(code, spec, command)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/evidence-candidate04/runtime/polygon-capsule.zip!/aeris_runtime/runtime_zip.py", line 753, in execute_driver_program
+    exec(code, {'__name__': '__main__', '__package__': spec.parent,
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                '__file__': spec.origin, '__spec__': spec, '__loader__': spec.loader,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                '__cached__': None, '__builtins__': __builtins__})
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/runtime-betasim25-repair02/fresh.py", line 93, in <module>
+  File "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/runtime-betasim25-repair02/fresh.py", line 17, in main
+    sys.path[:0] = [str(c / 'source'), str(R)]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/evidence-candidate04/runtime/polygon-capsule.zip!/aeris_runtime/runtime_zip.py", line 704, in bind_driver_paths
+    require(archive == archive_identity() and current().candidate == digest, 'EXACT_DRIVER_ARCHIVE')
+                                              ~~~~~~~^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/evidence-candidate04/runtime/polygon-capsule.zip!/aeris_runtime/polygon_admission.py", line 72, in current
+    require(type(_ACTIVE) is Selection and _ACTIVE.pid == os.getpid(), 'CURRENT_SELECTION_REQUIRED')
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/evidence-candidate04/runtime/polygon-capsule.zip!/aeris_runtime/polygon_admission.py", line 28, in require
+    raise ValueError('POLYGON_' + code)
+ValueError: POLYGON_CURRENT_SELECTION_REQUIRED

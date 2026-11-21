@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "tests": 12,
+  "cases": [
+    {
+      "case": "test_caught_capture_error_no_false_success",
+      "pass": true,
+      "suppressedExceptionCannotRetire": true
+    },
+    {
+      "case": "test_duplicate_registration_original_guard",
+      "pass": true,
+      "failedLeaseHeld": true
+    },
+    {
+      "case": "test_foreign_thread_cannot_use_active_capture",
+      "pass": true,
+      "foreignThreadRejected": true
+    },
+    {
+      "case": "test_ledger_release_failure_keeps_strong_capture",
+      "pass": true,
+      "undurableReleaseDoesNotRetire": true
+    },
+    {
+      "case": "test_native_readiness_content_reader_actual_command_path",
+      "pass": true,
+      "commands": 8,
+      "deviceClass": "AndroidDomain17",
+      "sourceBytesAndReceiptsSHAValidated": true,
+      "actualAndroid": false
+    },
+    {
+      "case": "test_nested_distinct_leases_retire_in_order",
+      "pass": true,
+      "nestedLeases": 2,
+      "orderedRetirement": true
+    },
+    {
+      "case": "test_nested_same_lease_reuses_source",
+      "pass": true,
+      "nestedEnrollments": 1
+    },
+    {
+      "case": "test_retired_capability_cannot_failure_write",
+      "pass": true,
+      "retiredCannotWrite": true
+    },
+    {
+      "case": "test_second_capture_same_live_lease_refused",
+      "pass": true,
+      "sameLeaseRefused": true
+    },
+    {
+      "case": "test_uncertain_root_readonly_confirmation_no_resend",
+      "pass": true,
+      "failedCaptureStillEnrolled": true,
+      "rootResent": false,
+      "existingCommandExceptionRefundSemanticsUnchanged": true
+    },
+    {
+      "case": "test_unconsumed_original_prevents_release",
+      "pass": true,
+      "unpublishedBytesNoRelease": true
+    },
+    {
+      "case": "test_unknown_write_keeps_lease_and_capability",
+      "pass": true,
+      "failedLeaseHeld": true,
+      "uncertainRetired": false
+    }
+  ],
+  "failures": 0,
+  "errors": 0,
+  "scope": "REAL_SELECTED_NATIVE_PREPARATION_COMMAND_CAPTURE_LEDGER_AND_OS_PIPES_WITH_SYNTHETIC_ADB",
+  "Android": "NOT_CHECKED",
+  "SITL": "NOT_CHECKED",
+  "guardChanged": false,
+  "temporaryFixturesRemoved": true
+}

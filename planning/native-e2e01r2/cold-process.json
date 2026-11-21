@@ -1,0 +1,475 @@
+{
+  "status": "PASS_TWO_FRESH_PROCESS_SOURCE_NO_AUTHORITY",
+  "observations": [
+    {
+      "baseBytes": 35876864,
+      "contract": {
+        "allOtherRuntimeGatesStillRequired": true,
+        "format": "aeris-source-closed-writer-contract",
+        "frozenLeafs": 16,
+        "futureBytes": 60686336,
+        "metadataBoundaryClosed": true,
+        "owners": 14,
+        "sites": 357,
+        "sourceFiles": 218,
+        "sourcePinsSHA256": "c5cad2a548458a8bfb1875f4c8cfd3d7af4831675603ccd9e6456ada88e14157",
+        "version": 4
+      },
+      "noActor": true,
+      "retained": [
+        {
+          "artifactBytes": 53248,
+          "diagnosticActualBytes": 16384,
+          "failedOwnerRefundBytes": 0,
+          "name": "a7",
+          "sha256": "14864504580ee7b1dc156f882b946dac00ee374e3d16895c3b53414baf20b85e",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 53248,
+          "diagnosticActualBytes": 16384,
+          "failedOwnerRefundBytes": 0,
+          "name": "a8",
+          "sha256": "762c57d46eaf15ede9bc6dc1a7da830f08d3b471a91e604a2f736146b27670a6",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 32768,
+          "diagnosticActualBytes": 16384,
+          "failedOwnerRefundBytes": 0,
+          "name": "a9",
+          "sha256": "8b466a64e6a32f6eda692240b2c4e9fb9027efda5d15bc7e2e7de5e50421e1b8",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 36864,
+          "diagnosticActualBytes": 0,
+          "failedOwnerRefundBytes": 0,
+          "name": "integrated02-v0",
+          "sha256": "de6bd86c63633bd3e2b1ea17d5f1d133a78791836ace262870af97d9b488ce85",
+          "spentAttempts": 0,
+          "status": "READONLY_SCHEMA_REFUSED_NO_RUNTIME_SLOT"
+        },
+        {
+          "artifactBytes": 36864,
+          "diagnosticActualBytes": 16384,
+          "failedOwnerRefundBytes": 0,
+          "name": "integrated02-r1",
+          "sha256": "5be822c706b1fced0083a07a8b5b5b5b9d9b0edaa4646f7ac223a9edee88cf87",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 40960,
+          "diagnosticActualBytes": 16384,
+          "failedOwnerRefundBytes": 0,
+          "name": "integrated02-r2",
+          "sha256": "a83f7c6983f7cf53bc44d9f5d7505489464458a968e8ee4066ea5c6e2c9c6cf2",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 45056,
+          "diagnosticActualBytes": 0,
+          "failedOwnerRefundBytes": 0,
+          "name": "evidence-candidate04",
+          "sha256": "016f9e9f9d5afde7efda8501631c421cd46a5ec7578649439c48bba4e3308fdf",
+          "spentAttempts": 0
+        },
+        {
+          "artifactBytes": 49152,
+          "diagnosticActualBytes": 16384,
+          "failedOwnerRefundBytes": 0,
+          "name": "artifact-storage06",
+          "sha256": "f5e5d77678c934a9773671d7a28a483b3ff30c8a9b4f10a70f2394070850b658",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 53248,
+          "diagnosticActualBytes": 16384,
+          "failedOwnerRefundBytes": 0,
+          "name": "lock-contract07",
+          "sha256": "6658d8f4a7760f2374e6cad9a1a6e4a91237b0270ad9b20491d9d63a27a0675b",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 57344,
+          "diagnosticActualBytes": 16384,
+          "failedOwnerRefundBytes": 0,
+          "name": "source-zip08",
+          "sha256": "714d0b505b3ab5791f2ed2755f731add44d1341a626dadfeb980794a68099b29",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 57344,
+          "diagnosticActualBytes": 16384,
+          "failedOwnerRefundBytes": 0,
+          "name": "inventory09",
+          "sha256": "d0dd9865aabd75bcbd5aeae5d68c60b94b19aace81f553d5b488ac35a9c54912",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 61440,
+          "diagnosticActualBytes": 0,
+          "failedOwnerRefundBytes": 0,
+          "name": "capture10",
+          "sha256": "f9d92c2144fb0cda19a15ecf3bd6094780a6f7146d427a30a2472f753ca80e9b",
+          "spentAttempts": 0
+        },
+        {
+          "artifactBytes": 65536,
+          "diagnosticActualBytes": 0,
+          "failedOwnerRefundBytes": 0,
+          "name": "package13",
+          "sha256": "507034f9d9e79130364bcf729da0333bca13c7603191ec4be2af78937b96e102",
+          "spentAttempts": 0
+        },
+        {
+          "artifactBytes": 65536,
+          "diagnosticActualBytes": 12288,
+          "failedOwnerRefundBytes": 0,
+          "name": "package13r1",
+          "sha256": "e1bc634004553431d7e5d45a5ebfde53669cc16838ecd23eb167ef40156cab43",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 65536,
+          "diagnosticActualBytes": 16384,
+          "failedOwnerRefundBytes": 0,
+          "name": "package13r2",
+          "sha256": "386b3997360e3168039dd04164035612afa26562e2cc5d771d5e972c3f532864",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 69632,
+          "diagnosticActualBytes": 12288,
+          "failedOwnerRefundBytes": 0,
+          "name": "hosthealth14",
+          "sha256": "3f95b917e41cf0d267d4e6ccda3f795de0cfdd8670fafd9a7144892ee2ba0067",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 69632,
+          "diagnosticActualBytes": 12288,
+          "failedOwnerRefundBytes": 0,
+          "name": "nativecockpit15",
+          "sha256": "50fb47c185b442eaefa1255a799fb6e2a422142568cdf19ff4f4f80abf05dcc1",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 69632,
+          "diagnosticActualBytes": 0,
+          "failedOwnerRefundBytes": 0,
+          "name": "nativecockpit15r1",
+          "sha256": "088065d8fc71caf9340a91031318475323e81f657eba38cb83933b874bbc0a0b",
+          "spentAttempts": 0
+        },
+        {
+          "artifactBytes": 81920,
+          "diagnosticActualBytes": 0,
+          "failedOwnerRefundBytes": 0,
+          "name": "native-e2e01",
+          "sha256": "2f6945fbb9db7185860e35e9180fa1c40620958dc43694c6741f4c984cec0675",
+          "spentAttempts": 0
+        },
+        {
+          "artifactBytes": 49152,
+          "diagnosticActualBytes": 0,
+          "failedOwnerRefundBytes": 0,
+          "name": "native-e2e01r1",
+          "sha256": "3700fffa8d024097de492b705bf26734c9849b6ec20c5a721a369456be8cea9e",
+          "spentAttempts": 0
+        }
+      ],
+      "source": {
+        "aeris_runtime/admission_supervisor.py": "b8aef64561775ac1f787b01b8d9ed76b74d22a152932aa9bc259ee3f7a94196f",
+        "aeris_runtime/ap_supervisor.py": "9f69449d2e1bca6cbb6d52191d051d43ec05bd6717f204a1d5316a9e869853ea",
+        "aeris_runtime/assets/failed-owner-previous-plan.json": "3a21c88d65850aadfc711d803664308c2bcad60ef12e4d27b879188aaa20bd60",
+        "aeris_runtime/assets/failed-owner-previous-proof.json": "286802ddfe22e3f8ba7380e3b6861287bf3d0fdeab876f7c380176c3f5298251",
+        "aeris_runtime/assets/failed-owner-proof.json": "a8c380bde10e8c0e9b0b53c37a548323de4ef70682358b9144310f0cc6fc1d2e",
+        "aeris_runtime/assets/integrated-release.json": "ce2a57e010d1dda82273df76c8ee2dfda389c216bbfd61a91f1a30709695fd08",
+        "aeris_runtime/assets/pipeline-writer-pins.json": "c5cad2a548458a8bfb1875f4c8cfd3d7af4831675603ccd9e6456ada88e14157",
+        "aeris_runtime/assets/release-plan-h13.json": "9a29eb83a3816ae626065e53f9ebc76f1ccaafa47eeb68a659649dd9550ca76e",
+        "aeris_runtime/audit_receipt.py": "2b002afda95cd60e45daedf88c9af08213c798a61a330917c9bab8c6eddad811",
+        "aeris_runtime/avd_gate.py": "0530b6530df3eb4fa6a40d09b0c60611349d6e3b20b90dae7f42b393b4a8cb81",
+        "aeris_runtime/backend.py": "2a13450c811082e1580270603f43bcc52328a416adf1c9864fd36c443143b42d",
+        "aeris_runtime/campaign.py": "cc4e7b24082c998a63c92d4cd128d169e1d70438be14ab4c4970f0ed909cbfcd",
+        "aeris_runtime/control_publications.py": "b50f49a6e25b0b75f1e77994a4da2848a4a6101a2507640f4c53258fa5e7c9d8",
+        "aeris_runtime/diagnostic_job.py": "483046e12506f7c6f9220aa3b5b863cc2bd380f8956ecaf10153a66ba317006d",
+        "aeris_runtime/emulator.py": "9a89a9019a260b803cd250a58d9432b7bf68404440005009e680d3dd740a428e",
+        "aeris_runtime/escrow_codec.py": "cfe3d2a18b14349d14cedf91eb3f5e39e5eeeb4dd3056939f7290c5ce2e6e8ca",
+        "aeris_runtime/evidence_ownership.py": "54c0d104b9ac4a00be47547bf13c1ca40eba5280e17c62f2c5f4eb99ed2f073d",
+        "aeris_runtime/failed_owner.py": "9f442fc61920e774211af62d33fa4b2f03ced78ad6a171f01425320c5ff09fd1",
+        "aeris_runtime/failed_owner_previous.py": "62c348dcaa92c24101b853bfdea7860b019c97473d071e5e891e328a3f0239c4",
+        "aeris_runtime/fence_component.py": "ce93452e767576fa365321cb4263a93af7d00e0ac56de3f233dcda12b968260e",
+        "aeris_runtime/fresh_transport.py": "4d69e5b8581a7a4631d123cc20cbfe26a0cecf332b600173f1a940184b95aee5",
+        "aeris_runtime/handoff_registry.py": "40a262cd79dc6e1453cd0a3a0f1755cba8e419d761b1fd33120da459d19d72ef",
+        "aeris_runtime/history_bridge.py": "269c9a249f9d82d6b0921f2658c6a37d8fd0c2b0994f388ea475d22e3de8861b",
+        "aeris_runtime/host_health.py": "928eaf6f7900a349e616cdafc52e6b8b31adefaf52c11692bc6bcd9fd3580994",
+        "aeris_runtime/identity.py": "887a910a8ad7e5342452d64656bda01a5e5d34af8d34417b12a400fed3c5463d",
+        "aeris_runtime/integrated_release.py": "19a705379d6c0b550a819bb292db0eb0fe426c51b20401607dd51eabac899283",
+        "aeris_runtime/inventory.py": "4fca3b2a8d4c899179f83664e56ab0e026d65ec5ab514fb9d01a478827e0ed2b",
+        "aeris_runtime/launch.py": "cb0c4d8efb5e23a35aaaad3ee906ee7d3ef556969c608cfc87151cf7741fb12b",
+        "aeris_runtime/launch_namespace.py": "f31bd387e07f909952130e783ea2f42bbe66eb3505f8d293a6e3dbc2ca30db78",
+        "aeris_runtime/metadata_budget.py": "a4bc0ffc376d3d03ffb23817f1c19badf22550864bc7b95b58d30142b6502c49",
+        "aeris_runtime/metadata_campaign.py": "95e24ee62c8486fc11acbfd12aea985cb56a5dcdd22288e1e6b5fc799b9a5dc6",
+        "aeris_runtime/once_store.py": "7cef021e9740de89e9eed950625184b2e911943ceaf65360021a3f356159324f",
+        "aeris_runtime/pipeline_contract.py": "341ad05bb23b34e0dad9676811bb04ba2c828b599bf67f87fee1c5b5cfc209f2",
+        "aeris_runtime/polygon_admission.py": "b435f99c515ea43e650d4f2265062c28dc1931e70d9a3fa1ac03a414f31af1e1",
+        "aeris_runtime/prepared_admission.py": "39eeb750e76844dd74bd0f4f08fde206f952d382cc1d89afeb6f10d6d35b0005",
+        "aeris_runtime/preview10.py": "9fbf559b3bb298d9cf1a3da0a24e5ef3e072e39d4a3dcf62bfa0534a35767f1f",
+        "aeris_runtime/product_runtime.py": "65cffe8a6677efc90e5509168de7b66609cbe6834d479650b424646b850949d4",
+        "aeris_runtime/raw_console_io.py": "26ae9fe9b24babac7c3491ea9e9a71baca61102bda57e146386f1c200db4d8c8",
+        "aeris_runtime/raw_retention.py": "d373d51c55063a77a19ea74a86b07d281360d0144c2fc80dbbdaacf21a7eb52a",
+        "aeris_runtime/release_plan_h13.py": "37114c885671a70957595fda4ada8db43bf447c1de065a7798e50de053f11581",
+        "aeris_runtime/resource_model.py": "0e4d4ae971dd42b9e781c473b768522d4b915a20a459845b9cd5ce243b57f028",
+        "aeris_runtime/resources.py": "ade3e89679854638087c93ea7ff01419e915cd10c3657a36c9ad91541a157b6b",
+        "aeris_runtime/runtime_zip.py": "49d3b22a64f900a2b9154d3bb1909740ac48df3f90dc2c93e66d91344c429411",
+        "aeris_runtime/sdk_shutdown05.py": "af262e4a6850a3737e9778b6ebc9310aecea6d49236b6a7083eea08191c52e87",
+        "aeris_runtime/selected_history.py": "7ad857e1319db1469411f94bb0e465714f0470805728448208dfa6ee330187ab",
+        "aeris_runtime/startup_budget.py": "4df0608d9e218d7bafdd0b07920e792038f3885ec99a34e98094d8b4d327fff4",
+        "aeris_runtime/storage_profile.py": "e7b037d9a9863854a324cde08795feebfa8ae707e95da9ebe2ebb805022a254c",
+        "aeris_runtime/writer_contract_adapter.py": "061a62567be1db466e4cf02aef06a0513c4f48b5bb6946357883ee26fa5e7f35",
+        "avd-index.ini": "26fd7b4ac906917aee6a8e186cafd5b4d9bd4f7616a9998d5b88fe33a9e94d3f",
+        "emulator-spec.json": "ee27253d0100a9a058121b0bb4274d1932262728f4f125c1a317cf714e03e3de",
+        "node/companion.mjs": "7c9c978f9bbb759cf2a6a00c16f27c3e2c2fbc0760e035000e151d21e80166e6",
+        "node/node-fence.mjs": "410c749c3f78ef490cba982f8526b29ec21c6c806eb92f86ceaaead6014168dd",
+        "node/zip-ingress.mjs": "c81a6daba34851457bceade7d30b5f0d28255876655107b07c01ed67944c42ef"
+      }
+    },
+    {
+      "baseBytes": 35876864,
+      "contract": {
+        "allOtherRuntimeGatesStillRequired": true,
+        "format": "aeris-source-closed-writer-contract",
+        "frozenLeafs": 16,
+        "futureBytes": 60686336,
+        "metadataBoundaryClosed": true,
+        "owners": 14,
+        "sites": 357,
+        "sourceFiles": 218,
+        "sourcePinsSHA256": "c5cad2a548458a8bfb1875f4c8cfd3d7af4831675603ccd9e6456ada88e14157",
+        "version": 4
+      },
+      "noActor": true,
+      "retained": [
+        {
+          "artifactBytes": 53248,
+          "diagnosticActualBytes": 16384,
+          "failedOwnerRefundBytes": 0,
+          "name": "a7",
+          "sha256": "14864504580ee7b1dc156f882b946dac00ee374e3d16895c3b53414baf20b85e",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 53248,
+          "diagnosticActualBytes": 16384,
+          "failedOwnerRefundBytes": 0,
+          "name": "a8",
+          "sha256": "762c57d46eaf15ede9bc6dc1a7da830f08d3b471a91e604a2f736146b27670a6",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 32768,
+          "diagnosticActualBytes": 16384,
+          "failedOwnerRefundBytes": 0,
+          "name": "a9",
+          "sha256": "8b466a64e6a32f6eda692240b2c4e9fb9027efda5d15bc7e2e7de5e50421e1b8",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 36864,
+          "diagnosticActualBytes": 0,
+          "failedOwnerRefundBytes": 0,
+          "name": "integrated02-v0",
+          "sha256": "de6bd86c63633bd3e2b1ea17d5f1d133a78791836ace262870af97d9b488ce85",
+          "spentAttempts": 0,
+          "status": "READONLY_SCHEMA_REFUSED_NO_RUNTIME_SLOT"
+        },
+        {
+          "artifactBytes": 36864,
+          "diagnosticActualBytes": 16384,
+          "failedOwnerRefundBytes": 0,
+          "name": "integrated02-r1",
+          "sha256": "5be822c706b1fced0083a07a8b5b5b5b9d9b0edaa4646f7ac223a9edee88cf87",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 40960,
+          "diagnosticActualBytes": 16384,
+          "failedOwnerRefundBytes": 0,
+          "name": "integrated02-r2",
+          "sha256": "a83f7c6983f7cf53bc44d9f5d7505489464458a968e8ee4066ea5c6e2c9c6cf2",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 45056,
+          "diagnosticActualBytes": 0,
+          "failedOwnerRefundBytes": 0,
+          "name": "evidence-candidate04",
+          "sha256": "016f9e9f9d5afde7efda8501631c421cd46a5ec7578649439c48bba4e3308fdf",
+          "spentAttempts": 0
+        },
+        {
+          "artifactBytes": 49152,
+          "diagnosticActualBytes": 16384,
+          "failedOwnerRefundBytes": 0,
+          "name": "artifact-storage06",
+          "sha256": "f5e5d77678c934a9773671d7a28a483b3ff30c8a9b4f10a70f2394070850b658",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 53248,
+          "diagnosticActualBytes": 16384,
+          "failedOwnerRefundBytes": 0,
+          "name": "lock-contract07",
+          "sha256": "6658d8f4a7760f2374e6cad9a1a6e4a91237b0270ad9b20491d9d63a27a0675b",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 57344,
+          "diagnosticActualBytes": 16384,
+          "failedOwnerRefundBytes": 0,
+          "name": "source-zip08",
+          "sha256": "714d0b505b3ab5791f2ed2755f731add44d1341a626dadfeb980794a68099b29",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 57344,
+          "diagnosticActualBytes": 16384,
+          "failedOwnerRefundBytes": 0,
+          "name": "inventory09",
+          "sha256": "d0dd9865aabd75bcbd5aeae5d68c60b94b19aace81f553d5b488ac35a9c54912",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 61440,
+          "diagnosticActualBytes": 0,
+          "failedOwnerRefundBytes": 0,
+          "name": "capture10",
+          "sha256": "f9d92c2144fb0cda19a15ecf3bd6094780a6f7146d427a30a2472f753ca80e9b",
+          "spentAttempts": 0
+        },
+        {
+          "artifactBytes": 65536,
+          "diagnosticActualBytes": 0,
+          "failedOwnerRefundBytes": 0,
+          "name": "package13",
+          "sha256": "507034f9d9e79130364bcf729da0333bca13c7603191ec4be2af78937b96e102",
+          "spentAttempts": 0
+        },
+        {
+          "artifactBytes": 65536,
+          "diagnosticActualBytes": 12288,
+          "failedOwnerRefundBytes": 0,
+          "name": "package13r1",
+          "sha256": "e1bc634004553431d7e5d45a5ebfde53669cc16838ecd23eb167ef40156cab43",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 65536,
+          "diagnosticActualBytes": 16384,
+          "failedOwnerRefundBytes": 0,
+          "name": "package13r2",
+          "sha256": "386b3997360e3168039dd04164035612afa26562e2cc5d771d5e972c3f532864",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 69632,
+          "diagnosticActualBytes": 12288,
+          "failedOwnerRefundBytes": 0,
+          "name": "hosthealth14",
+          "sha256": "3f95b917e41cf0d267d4e6ccda3f795de0cfdd8670fafd9a7144892ee2ba0067",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 69632,
+          "diagnosticActualBytes": 12288,
+          "failedOwnerRefundBytes": 0,
+          "name": "nativecockpit15",
+          "sha256": "50fb47c185b442eaefa1255a799fb6e2a422142568cdf19ff4f4f80abf05dcc1",
+          "spentAttempts": 1
+        },
+        {
+          "artifactBytes": 69632,
+          "diagnosticActualBytes": 0,
+          "failedOwnerRefundBytes": 0,
+          "name": "nativecockpit15r1",
+          "sha256": "088065d8fc71caf9340a91031318475323e81f657eba38cb83933b874bbc0a0b",
+          "spentAttempts": 0
+        },
+        {
+          "artifactBytes": 81920,
+          "diagnosticActualBytes": 0,
+          "failedOwnerRefundBytes": 0,
+          "name": "native-e2e01",
+          "sha256": "2f6945fbb9db7185860e35e9180fa1c40620958dc43694c6741f4c984cec0675",
+          "spentAttempts": 0
+        },
+        {
+          "artifactBytes": 49152,
+          "diagnosticActualBytes": 0,
+          "failedOwnerRefundBytes": 0,
+          "name": "native-e2e01r1",
+          "sha256": "3700fffa8d024097de492b705bf26734c9849b6ec20c5a721a369456be8cea9e",
+          "spentAttempts": 0
+        }
+      ],
+      "source": {
+        "aeris_runtime/admission_supervisor.py": "b8aef64561775ac1f787b01b8d9ed76b74d22a152932aa9bc259ee3f7a94196f",
+        "aeris_runtime/ap_supervisor.py": "9f69449d2e1bca6cbb6d52191d051d43ec05bd6717f204a1d5316a9e869853ea",
+        "aeris_runtime/assets/failed-owner-previous-plan.json": "3a21c88d65850aadfc711d803664308c2bcad60ef12e4d27b879188aaa20bd60",
+        "aeris_runtime/assets/failed-owner-previous-proof.json": "286802ddfe22e3f8ba7380e3b6861287bf3d0fdeab876f7c380176c3f5298251",
+        "aeris_runtime/assets/failed-owner-proof.json": "a8c380bde10e8c0e9b0b53c37a548323de4ef70682358b9144310f0cc6fc1d2e",
+        "aeris_runtime/assets/integrated-release.json": "ce2a57e010d1dda82273df76c8ee2dfda389c216bbfd61a91f1a30709695fd08",
+        "aeris_runtime/assets/pipeline-writer-pins.json": "c5cad2a548458a8bfb1875f4c8cfd3d7af4831675603ccd9e6456ada88e14157",
+        "aeris_runtime/assets/release-plan-h13.json": "9a29eb83a3816ae626065e53f9ebc76f1ccaafa47eeb68a659649dd9550ca76e",
+        "aeris_runtime/audit_receipt.py": "2b002afda95cd60e45daedf88c9af08213c798a61a330917c9bab8c6eddad811",
+        "aeris_runtime/avd_gate.py": "0530b6530df3eb4fa6a40d09b0c60611349d6e3b20b90dae7f42b393b4a8cb81",
+        "aeris_runtime/backend.py": "2a13450c811082e1580270603f43bcc52328a416adf1c9864fd36c443143b42d",
+        "aeris_runtime/campaign.py": "cc4e7b24082c998a63c92d4cd128d169e1d70438be14ab4c4970f0ed909cbfcd",
+        "aeris_runtime/control_publications.py": "b50f49a6e25b0b75f1e77994a4da2848a4a6101a2507640f4c53258fa5e7c9d8",
+        "aeris_runtime/diagnostic_job.py": "483046e12506f7c6f9220aa3b5b863cc2bd380f8956ecaf10153a66ba317006d",
+        "aeris_runtime/emulator.py": "9a89a9019a260b803cd250a58d9432b7bf68404440005009e680d3dd740a428e",
+        "aeris_runtime/escrow_codec.py": "cfe3d2a18b14349d14cedf91eb3f5e39e5eeeb4dd3056939f7290c5ce2e6e8ca",
+        "aeris_runtime/evidence_ownership.py": "54c0d104b9ac4a00be47547bf13c1ca40eba5280e17c62f2c5f4eb99ed2f073d",
+        "aeris_runtime/failed_owner.py": "9f442fc61920e774211af62d33fa4b2f03ced78ad6a171f01425320c5ff09fd1",
+        "aeris_runtime/failed_owner_previous.py": "62c348dcaa92c24101b853bfdea7860b019c97473d071e5e891e328a3f0239c4",
+        "aeris_runtime/fence_component.py": "ce93452e767576fa365321cb4263a93af7d00e0ac56de3f233dcda12b968260e",
+        "aeris_runtime/fresh_transport.py": "4d69e5b8581a7a4631d123cc20cbfe26a0cecf332b600173f1a940184b95aee5",
+        "aeris_runtime/handoff_registry.py": "40a262cd79dc6e1453cd0a3a0f1755cba8e419d761b1fd33120da459d19d72ef",
+        "aeris_runtime/history_bridge.py": "269c9a249f9d82d6b0921f2658c6a37d8fd0c2b0994f388ea475d22e3de8861b",
+        "aeris_runtime/host_health.py": "928eaf6f7900a349e616cdafc52e6b8b31adefaf52c11692bc6bcd9fd3580994",
+        "aeris_runtime/identity.py": "887a910a8ad7e5342452d64656bda01a5e5d34af8d34417b12a400fed3c5463d",
+        "aeris_runtime/integrated_release.py": "19a705379d6c0b550a819bb292db0eb0fe426c51b20401607dd51eabac899283",
+        "aeris_runtime/inventory.py": "4fca3b2a8d4c899179f83664e56ab0e026d65ec5ab514fb9d01a478827e0ed2b",
+        "aeris_runtime/launch.py": "cb0c4d8efb5e23a35aaaad3ee906ee7d3ef556969c608cfc87151cf7741fb12b",
+        "aeris_runtime/launch_namespace.py": "f31bd387e07f909952130e783ea2f42bbe66eb3505f8d293a6e3dbc2ca30db78",
+        "aeris_runtime/metadata_budget.py": "a4bc0ffc376d3d03ffb23817f1c19badf22550864bc7b95b58d30142b6502c49",
+        "aeris_runtime/metadata_campaign.py": "95e24ee62c8486fc11acbfd12aea985cb56a5dcdd22288e1e6b5fc799b9a5dc6",
+        "aeris_runtime/once_store.py": "7cef021e9740de89e9eed950625184b2e911943ceaf65360021a3f356159324f",
+        "aeris_runtime/pipeline_contract.py": "341ad05bb23b34e0dad9676811bb04ba2c828b599bf67f87fee1c5b5cfc209f2",
+        "aeris_runtime/polygon_admission.py": "b435f99c515ea43e650d4f2265062c28dc1931e70d9a3fa1ac03a414f31af1e1",
+        "aeris_runtime/prepared_admission.py": "39eeb750e76844dd74bd0f4f08fde206f952d382cc1d89afeb6f10d6d35b0005",
+        "aeris_runtime/preview10.py": "9fbf559b3bb298d9cf1a3da0a24e5ef3e072e39d4a3dcf62bfa0534a35767f1f",
+        "aeris_runtime/product_runtime.py": "65cffe8a6677efc90e5509168de7b66609cbe6834d479650b424646b850949d4",
+        "aeris_runtime/raw_console_io.py": "26ae9fe9b24babac7c3491ea9e9a71baca61102bda57e146386f1c200db4d8c8",
+        "aeris_runtime/raw_retention.py": "d373d51c55063a77a19ea74a86b07d281360d0144c2fc80dbbdaacf21a7eb52a",
+        "aeris_runtime/release_plan_h13.py": "37114c885671a70957595fda4ada8db43bf447c1de065a7798e50de053f11581",
+        "aeris_runtime/resource_model.py": "0e4d4ae971dd42b9e781c473b768522d4b915a20a459845b9cd5ce243b57f028",
+        "aeris_runtime/resources.py": "ade3e89679854638087c93ea7ff01419e915cd10c3657a36c9ad91541a157b6b",
+        "aeris_runtime/runtime_zip.py": "49d3b22a64f900a2b9154d3bb1909740ac48df3f90dc2c93e66d91344c429411",
+        "aeris_runtime/sdk_shutdown05.py": "af262e4a6850a3737e9778b6ebc9310aecea6d49236b6a7083eea08191c52e87",
+        "aeris_runtime/selected_history.py": "7ad857e1319db1469411f94bb0e465714f0470805728448208dfa6ee330187ab",
+        "aeris_runtime/startup_budget.py": "4df0608d9e218d7bafdd0b07920e792038f3885ec99a34e98094d8b4d327fff4",
+        "aeris_runtime/storage_profile.py": "e7b037d9a9863854a324cde08795feebfa8ae707e95da9ebe2ebb805022a254c",
+        "aeris_runtime/writer_contract_adapter.py": "061a62567be1db466e4cf02aef06a0513c4f48b5bb6946357883ee26fa5e7f35",
+        "avd-index.ini": "26fd7b4ac906917aee6a8e186cafd5b4d9bd4f7616a9998d5b88fe33a9e94d3f",
+        "emulator-spec.json": "ee27253d0100a9a058121b0bb4274d1932262728f4f125c1a317cf714e03e3de",
+        "node/companion.mjs": "7c9c978f9bbb759cf2a6a00c16f27c3e2c2fbc0760e035000e151d21e80166e6",
+        "node/node-fence.mjs": "410c749c3f78ef490cba982f8526b29ec21c6c806eb92f86ceaaead6014168dd",
+        "node/zip-ingress.mjs": "c81a6daba34851457bceade7d30b5f0d28255876655107b07c01ed67944c42ef"
+      }
+    }
+  ],
+  "bootIdentityBound": true,
+  "runtimeAdmission": false
+}

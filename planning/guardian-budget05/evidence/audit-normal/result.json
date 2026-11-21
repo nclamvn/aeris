@@ -1,0 +1,18 @@
+{
+  "case": "audit-normal",
+  "conservationVerified": true,
+  "durationNs": 71083292,
+  "fundingDebits": {
+    "monitor": 0
+  },
+  "guardianPID": 87555,
+  "leaseHeld": false,
+  "logicalBytes": 368,
+  "mockOnly": true,
+  "parentReceiptNormal": true,
+  "pass": true,
+  "phase": "LIVE",
+  "rootPID": 87552,
+  "rows": 16,
+  "sha256": "7d253f42666c8ac6b5e613a926fd7be042736d121a76c358eb5ea0aa9eaba35e"
+}

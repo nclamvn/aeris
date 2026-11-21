@@ -1,0 +1,13 @@
+{
+  "sameSourceExceptDocumentedCatalogueText": true,
+  "changedTextOnlyModules": [
+    "startup_budget.py"
+  ],
+  "sourceFiles": {
+    "emulator.py": "83cc2ca932235b641145be87c883977c32741c73237d3028b789a50c01bc0933",
+    "host_health.py": "149612814fd6ad847997382ced44eac1f2001a3a0b7e590827556ddbb68c0768",
+    "startup_budget.py": "4df0608d9e218d7bafdd0b07920e792038f3885ec99a34e98094d8b4d327fff4",
+    "storage_profile.py": "09d28cfd9f347f0015332c04beb55d289a254bf386c609711e010424359c1fe6",
+    "metadata_budget.py": "9ea836318b3f8ac3709d2df8e7398f921accf81e9d52664b35000fb8aafd49f6"
+  }
+}

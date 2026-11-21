@@ -1,0 +1,59 @@
+{
+  "androidStarted": false,
+  "imageExpected": "sha256:e27f0236daf88218a8a76a2c58c4c185e36fbc0c67e05d12ca5af9292f442f84",
+  "imageMatched": true,
+  "imageObserved": "sha256:e27f0236daf88218a8a76a2c58c4c185e36fbc0c67e05d12ca5af9292f442f84",
+  "newAVDCreated": false,
+  "originalAVDIndexIsHistorical": true,
+  "prerequisites": {
+    "adb": {
+      "bytes": 18844128,
+      "expectedSHA256": "1811e253b21b12cbfda7201ebaf86c10e7ddcb5c606a7a81f7c82b4c429c2d3b",
+      "matched": true,
+      "regular": true,
+      "sha256": "1811e253b21b12cbfda7201ebaf86c10e7ddcb5c606a7a81f7c82b4c429c2d3b",
+      "stable": true
+    },
+    "avdIndex": {
+      "bytes": 166,
+      "expectedSHA256": "da89e7b25109badb59f48d33b0baebe77905f5c2319fbf8642182d2fd759b84e",
+      "matched": true,
+      "regular": true,
+      "sha256": "da89e7b25109badb59f48d33b0baebe77905f5c2319fbf8642182d2fd759b84e",
+      "stable": true
+    },
+    "emulator": {
+      "bytes": 9178208,
+      "expectedSHA256": "5e2249e94368759aabd8fa942d2961cfef07b980a44639a2ec9b7ced3fbe2281",
+      "matched": true,
+      "regular": true,
+      "sha256": "5e2249e94368759aabd8fa942d2961cfef07b980a44639a2ec9b7ced3fbe2281",
+      "stable": true
+    },
+    "systemImage": {
+      "bytes": 4306501632,
+      "expectedSHA256": "a2a5eccce9411da7a286c86f38d9cc2c9a071c8c52c6f350e0811a48975b591a",
+      "matched": true,
+      "regular": true,
+      "sha256": "a2a5eccce9411da7a286c86f38d9cc2c9a071c8c52c6f350e0811a48975b591a",
+      "stable": true
+    },
+    "systemImageProperties": {
+      "bytes": 373,
+      "expectedSHA256": "d916d95dd126aa9e98f9a7af054a0d4c893cdaf7c8b009748c6b2dc8354b8d2b",
+      "matched": true,
+      "regular": true,
+      "sha256": "d916d95dd126aa9e98f9a7af054a0d4c893cdaf7c8b009748c6b2dc8354b8d2b",
+      "stable": true
+    },
+    "userdataSeed": {
+      "bytes": 1048576,
+      "expectedSHA256": "30e14955ebf1352266dc2ff8067e68104607e750abb9d3b36582b8af909fcb58",
+      "matched": true,
+      "regular": true,
+      "sha256": "30e14955ebf1352266dc2ff8067e68104607e750abb9d3b36582b8af909fcb58",
+      "stable": true
+    }
+  },
+  "sitlStarted": false
+}

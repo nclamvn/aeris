@@ -1,0 +1,17 @@
+{
+  "active": {
+    "entryMetadataBytes": 43089920,
+    "ownerPID": 49655,
+    "slot": "m5401",
+    "sourceIdentity": "894b7f3c4bf8de9be6c0fe6ae1b71c4aa7bbf3ab81054f764ea214c919efe984"
+  },
+  "actorStarted": false,
+  "authorityRestored": false,
+  "candidateSHA256": "a83f7c6983f7cf53bc44d9f5d7505489464458a968e8ee4066ea5c6e2c9c6cf2",
+  "completed": 0,
+  "error": "POLYGON_CHAIN_UNCLEAN_OR_FOREIGN_ESCROW",
+  "escrowSHA256": "2a13072212cd32bd2812f420d36fd90120cec1dd0a23c89d96809cff38795e63",
+  "role": "sdk-first",
+  "stateVersions": 2,
+  "status": "NEXT_ROLE_CORRECTLY_REFUSED"
+}

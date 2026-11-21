@@ -1,0 +1,178 @@
+{
+  "format": "aeris-independent-source-qualification",
+  "version": 1,
+  "candidateSHA256": "b2efcc484696e60b45a69db85201d1f57a5d0860bee938b92455b58e0d045e7e",
+  "candidatePath": "planning/native-console03/runtime/polygon-capsule.zip",
+  "readyForAdmission": true,
+  "actorsStarted": false,
+  "runtimeActorsStarted": false,
+  "actorLaunchApproved": false,
+  "scope": "ELIGIBLE_FOR_READ_ONLY_REAL_HOST_ADMISSION; ALL_REAL_GUARDS_MUST_PASS_BEFORE_ACTORS",
+  "actualSealedChecks": [
+    "real WorkbenchRuntime selected ZIP/BASE separation and APK SHA/Contract",
+    "actual production install gate stale/duplicate refusal with proof-read mock only",
+    "avd_gate.rehearse and spec nlink1/new profile absent",
+    "all six actual transformed driver inspect programs under actual six predecessor fences, no writer permit",
+    "actual predecessor verification preserves45uncertainleases/refund0",
+    "actual source close_guardian/retention ordering with explicit old-IO boundary mocks"
+  ],
+  "componentFaultEvidence": {
+    "rawModuleSHA256": "866f53e045e6fcb26a8accb7d64372ef828191992b8aa9dd72de92ac1a95e712",
+    "tenCaseFaultSourceSHA256": "1bd990ddbe6b33d32a6a3bb701963887a73c77b1642f516118b5485260a066c8",
+    "priorFaultSourceReuse": "Exact-byte proof shows only added prelaunch actualGuardian enrollment check; drain/write/close/read bytes identical",
+    "cases": [
+      "empty",
+      "500KiB incompressible",
+      "500KiB+1 overflow",
+      "SDK exit7",
+      "short write",
+      "zero write",
+      "fsync EIO",
+      "200ms fsync deadline",
+      "reference publication failure",
+      "sameSHA replacement inode"
+    ],
+    "finalSourceTargeted": [
+      "Root reserve refusal before any lease/raw path/Popen",
+      "genuine child PID/PPID/DiagnosticJob enrollment and normal capture",
+      "duplicate reservation does not mint second lease",
+      "actual raw reader + SDK normal_close Guardian/SDK PID negatives; old original-receipt IO mocked, positive only reaches guestSync gate"
+    ],
+    "testOnlySeams": [
+      "mock budget source_identity",
+      "mock campaign metadata_root",
+      "synthetic OS DiagnosticJob/pipe producers",
+      "injected IO failures"
+    ],
+    "metadataObserved": {
+      "consoleGuardianMaximumDebitsBytes": 8192,
+      "bindingMaxLogicalBytes": 2813,
+      "ledgerMaxLogicalBytes": 7916,
+      "ledgerMaxPhysicalBytes": 8192,
+      "originalAndPendingExistingSourceBoundBytes": 131072,
+      "pendingPeakDirectlyMeasured": false
+    }
+  },
+  "preservedLimits": {
+    "hostHealthMs": 100,
+    "writerMs": 200,
+    "inputFreshnessMs": 250,
+    "inventorySeconds": 2,
+    "consoleLogicalMaximumBytes": 512000,
+    "SDKRawClaimBytesPerRole": 528384,
+    "SDKReferenceMetadataLeaseBytes": 8192,
+    "metadataBytes": 105906176,
+    "artifactReserveBytes": 5242880,
+    "artifactCapBytes": 42356736,
+    "diskFloorBytes": 10737418240,
+    "speedup": 1,
+    "catchupCapMs": 500,
+    "dropFrames": false,
+    "fsyncBeforeSensor": true
+  },
+  "oldEvidence": {
+    "uncertainLeases": 45,
+    "quarantineBytes": 6563842,
+    "refundBytes": 0,
+    "oldCandidatesAndENDUREUnchanged": true
+  },
+  "limitations": [
+    "No Android/native UI/SITL executed by this qualification",
+    "No real SDK process-stop, host boot or guest storage qualification from component mocks",
+    "Pending ledger peak not directly measured; unchanged original/pending64KiB-each source bound enforced",
+    "No 10-minute beta acceptance",
+    "Real host admission, exact supervisor authority, slot creation, physical process/clock/disk/power guards remain mandatory"
+  ],
+  "evidence": [
+    {
+      "path": "planning/native-console03-qa/sealed-consumers-result.json",
+      "sha256": "6b04f072c140c3a52d57266c070c53f65b82358dc6fb7b9f9a505a515098ce47",
+      "bytes": 11649
+    },
+    {
+      "path": "planning/native-console03-qa/close-order-result.json",
+      "sha256": "2439eb327773c9360015f679acb9e5d7c652cbee577b32fdcd15cbb68ac510f4",
+      "bytes": 1379
+    },
+    {
+      "path": "planning/native-console03-qa/fixed-source-fault-matrix.json",
+      "sha256": "c329490a8f40316cd305452f47b14a17ec7db19bc76cd0b49d405151d9c8cd5d",
+      "bytes": 3627
+    },
+    {
+      "path": "planning/native-console03-qa/early-boundary-exact-delta.json",
+      "sha256": "72ddea424eb7953cdd65ffd56ab4e67a06ad52ae8a2a27a6f102d739ba938fdb",
+      "bytes": 524
+    },
+    {
+      "path": "planning/native-console03-qa/prelaunch-owner-result.json",
+      "sha256": "0c3d84d70c7379352008c0a317af83e942d9c2adbcec77c4bb24d890065395c4",
+      "bytes": 417
+    },
+    {
+      "path": "planning/native-console03-qa/metadata-envelope-result.json",
+      "sha256": "b0349fa6320e8ac96ee0b0d9644d7810dc39001ba543eb3a9f322f2779936a95",
+      "bytes": 5149
+    },
+    {
+      "path": "planning/native-console03-qa/fault-duplicate.json",
+      "sha256": "59aadcec3a7a38a36b026e4005773514444c2a9030808ede940e041782eb9b81",
+      "bytes": 4175
+    },
+    {
+      "path": "planning/native-console03-qa/fault-reader.json",
+      "sha256": "fa009b24e4df59ee9b4b1799a451353b0481328a559e23f180624ce7dba03b90",
+      "bytes": 4341
+    },
+    {
+      "path": "planning/native-console03-qa/final-review.json",
+      "sha256": "7e75be0bf59a8d522f7f88b78b7eab0d30a88168d892ba8d1f23d50296fe7917",
+      "bytes": 1956
+    },
+    {
+      "path": "planning/native-console03-qa/two-stage-post-independent.json",
+      "sha256": "e06f35c46d633ca790dba14d8f159a6312009d4c5b109cdc40a9f30ad463b7fc",
+      "bytes": 1101
+    },
+    {
+      "path": "planning/native-console03-qa/raw-suballocation-v2-independent.json",
+      "sha256": "5c4fe1c778867f0114d4165bf923e4ccd74084bc0ee8e676dd036fc4caaa88d3",
+      "bytes": 1088
+    },
+    {
+      "path": "planning/native-console03-budget/final-sealed-budget.json",
+      "sha256": "991de46fc374ce2fec853236d252852550b6cebe8ae81c7b2ed0fcedb85ddfab",
+      "bytes": 16662
+    },
+    {
+      "path": "planning/native-console03-qa/supervisor-ingress-result.json",
+      "sha256": "d857a2884f0e9ba5f053e1652eaf3fa59e3aa26d704c00e9633465ab3d91c689",
+      "bytes": 7753
+    },
+    {
+      "path": "planning/native-console03/supervisor-path-repair.json",
+      "sha256": "6b0e238e7f7320b8f36285cb655d71daa21d040eaaa469337f1726c0ad0ed05c",
+      "bytes": 1196
+    },
+    {
+      "path": "planning/native-console03/release-lock-before-supervisor-path.json",
+      "sha256": "b8ad59d583d2eebb3f3141acc1c2a286daebab346684d03d3fae0e69dbff6530",
+      "bytes": 12127
+    },
+    {
+      "path": "planning/native-console03/release-lock.json",
+      "sha256": "bb2036b02de155bdb9e97c3178f8c385c301b447d9dd6df33ba9634f6a22fcaf",
+      "bytes": 12135
+    }
+  ],
+  "externalSupervisorEntry": {
+    "path": "planning/betarc01/native-console03-specfix-supervisor.py",
+    "sha256": "2280db09c8e83b91407ed12e9b67c70c28b702360f1dda1100203d33b1a954fa",
+    "actualMainCLIIngress": "PASS_SELF_PIN_THEN_EXPECTED_PRE_AUTHORITY_DENIAL",
+    "fullAdmission": "REQUIRES_NEW_READ_ONLY_SCREEN",
+    "pathRepairClassification": "EXTERNAL_LAUNCHER_PATH_MISMATCH_BEFORE_ACTORS_NOT_CANDIDATE_PAYLOAD_BUG",
+    "preservedBeforePathFix": "planning/native-console03/SOURCE-QUALIFICATION-before-supervisor-path.json",
+    "sealedCandidateChanged": false,
+    "guardChanged": false
+  }
+}

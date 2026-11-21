@@ -1,0 +1,94 @@
+{
+  "AndroidSITL": "NOT_CHECKED",
+  "C4ReleaseTupleUnchanged": true,
+  "ENDUREHistoryModified": false,
+  "actorAuthorityIssued": false,
+  "artifactFreeForNewCandidateBytes": 0,
+  "candidateWritten": false,
+  "capsRaised": false,
+  "codecChanged": false,
+  "consoleOrAuditLimitsLowered": false,
+  "failedQuarantineBytes": 2285824,
+  "failedQuarantineCount": 14,
+  "guardianMarginBytes": 44800,
+  "guardianRegularAvailableBytes": 1601280,
+  "guardianRegularRequiredBytes": 1556480,
+  "historicalChanged": [],
+  "historicalExpected": 13583,
+  "historicalMissing": {},
+  "minimumNewZIPAllocatedBytes": 28672,
+  "mockCasesPassed": 9,
+  "oldFailureLogsUnchanged": true,
+  "oldTopLevelConstantsPreservedExceptExplicitFundingProfileAndProducerCatalogue": {
+    "emulator.py": true,
+    "host_health.py": true,
+    "metadata_budget.py": true,
+    "startup_budget.py": true
+  },
+  "predecessorProofFilesMatched": 33,
+  "refundedBytes": 0,
+  "retainedMockReplay": [
+    {
+      "case": "audit-full-failure",
+      "committedMembersDecoded": 2
+    },
+    {
+      "case": "audit-normal",
+      "committedMembersDecoded": 2
+    },
+    {
+      "case": "console-failure",
+      "committedMembersDecoded": 2
+    },
+    {
+      "case": "console-normal",
+      "committedMembersDecoded": 2
+    },
+    {
+      "case": "console-underfunded",
+      "committedMembersDecoded": 2
+    },
+    {
+      "case": "foreign",
+      "committedMembersDecoded": 1
+    },
+    {
+      "case": "foreign-after-eof",
+      "committedMembersDecoded": 2
+    },
+    {
+      "case": "stage",
+      "committedMembersDecoded": 4
+    },
+    {
+      "case": "stage-normal-drain",
+      "committedMembersDecoded": 4
+    }
+  ],
+  "reviewIndependent": false,
+  "source": {
+    "emulator.py": {
+      "bytes": 29303,
+      "sha256": "83cc2ca932235b641145be87c883977c32741c73237d3028b789a50c01bc0933"
+    },
+    "host_health.py": {
+      "bytes": 61963,
+      "sha256": "149612814fd6ad847997382ced44eac1f2001a3a0b7e590827556ddbb68c0768"
+    },
+    "metadata_budget.py": {
+      "bytes": 128365,
+      "sha256": "9ea836318b3f8ac3709d2df8e7398f921accf81e9d52664b35000fb8aafd49f6"
+    },
+    "startup_budget.py": {
+      "bytes": 11172,
+      "sha256": "4df0608d9e218d7bafdd0b07920e792038f3885ec99a34e98094d8b4d327fff4"
+    },
+    "storage_profile.py": {
+      "bytes": 6313,
+      "sha256": "09d28cfd9f347f0015332c04beb55d289a254bf386c609711e010424359c1fe6"
+    }
+  },
+  "status": "SOURCE_MOCK_AND_GUARDIAN_FEASIBILITY_PASS_EXECUTION_NOT_ADMITTED",
+  "temporaryDirectoriesRemaining": [],
+  "timingGuardsChanged": false
+}

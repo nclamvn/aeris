@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    {
+      "chargedBytes": 94208,
+      "inode": 110073840,
+      "nlink": 2,
+      "path": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/f8804d3a1aaee331b8309f0820427d785bc4fd5bc2e4e0e8a4a562f1df15cd96/qa-gate.json",
+      "sha256": "a76e677dbe069662ce946ade0316558476c6342e95a57554e355a40d87020454"
+    },
+    {
+      "chargedBytes": 94208,
+      "inode": 110073840,
+      "nlink": 2,
+      "path": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/objects/a76e677dbe069662ce946ade0316558476c6342e95a57554e355a40d87020454",
+      "sha256": "a76e677dbe069662ce946ade0316558476c6342e95a57554e355a40d87020454"
+    }
+  ],
+  "failureCause": "persistent artifact cap incorrectly applied at mixed-alias REPLACED checkpoint",
+  "oldStagePreserved": true,
+  "oldState": "ROLLED_BACK",
+  "status": "ROLLED_BACK_ORIGINAL_INODE_VERIFIED"
+}

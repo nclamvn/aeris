@@ -1,0 +1,1 @@
+{"status": "MOCK_SCOPE_AND_BUDGET_PASS_NO_AUTHORITY", "roles": ["fresh-install", "sdk-first", "sdk-second", "native-gate", "unused-maintenance", "polygon"], "guardianWholeNeedBytes": 536576, "guardianAvailableBytes": 1523456, "failedLeaseCount": 29}

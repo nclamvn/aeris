@@ -1,0 +1,1 @@
+{"captureComplete": true, "case": "failed-close", "guardianPID": 62314, "leaseHeld": true, "packBytes": 640, "pass": true, "phase": "FAILURE_DRAIN", "receiptExit": 7, "rootPID": 62313, "usedUpperBound": 77824}

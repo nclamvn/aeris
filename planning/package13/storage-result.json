@@ -1,0 +1,94 @@
+{
+  "actorAuthority": false,
+  "afterBytes": 36425728,
+  "artifactCapBytes": 42356736,
+  "beforeBytes": 36532224,
+  "capsRaised": false,
+  "failedLeaseRefundBytes": 0,
+  "headroomBytes": 110592,
+  "oldLogicalFilesChanged": false,
+  "oldManifestFlagsAndInodesChanged": true,
+  "protectedFilesChecked": 13583,
+  "reserveBytes": 5242880,
+  "savedBytes": 106496,
+  "skipped": [],
+  "status": "PASS",
+  "transactions": [
+    {
+      "checkpoints": [
+        {
+          "actualArtifactBytes": 42352640,
+          "artifactCapBytes": 42356736,
+          "phase": "BACKUP"
+        },
+        {
+          "actualArtifactBytes": 42299392,
+          "artifactCapBytes": 42356736,
+          "phase": "REPLACED"
+        },
+        {
+          "actualArtifactBytes": 42299392,
+          "artifactCapBytes": 42356736,
+          "phase": "VERIFIED"
+        }
+      ],
+      "oldValidationOutcomePreserved": "PREEXISTING_NOT_QUALIFIED",
+      "preexistingFailure": "ValueError:PRODUCT_INPUT_EXACT_TRANSITIVE_GRAPH_OR_ASSET_DRIFT",
+      "transaction": {
+        "aliases": [
+          "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/caa3cf46a8cb6cc7f4169269c6d003e0979288c61632d69acc8675631e61d000/candidate.json"
+        ],
+        "atime_ns": 1794228558316233092,
+        "bytes": 126799,
+        "chargedBytes": 126976,
+        "dev": 16777231,
+        "inode": 112568080,
+        "mode": 292,
+        "mtime_ns": 1794228557792887182,
+        "newChargedBytes": 73728,
+        "sha256": "02beb5d148e506140ffd8d497cd5cd2c457c3ce6ee6c1290ab39924ff2a676ae",
+        "stagingPeakBytes": 200704,
+        "state": "COMMITTED",
+        "target": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/caa3cf46a8cb6cc7f4169269c6d003e0979288c61632d69acc8675631e61d000/candidate.json"
+      }
+    },
+    {
+      "checkpoints": [
+        {
+          "actualArtifactBytes": 42299392,
+          "artifactCapBytes": 42356736,
+          "phase": "BACKUP"
+        },
+        {
+          "actualArtifactBytes": 42246144,
+          "artifactCapBytes": 42356736,
+          "phase": "REPLACED"
+        },
+        {
+          "actualArtifactBytes": 42246144,
+          "artifactCapBytes": 42356736,
+          "phase": "VERIFIED"
+        }
+      ],
+      "oldValidationOutcomePreserved": "PREEXISTING_NOT_QUALIFIED",
+      "preexistingFailure": "ValueError:PRODUCT_INPUT_EXACT_TRANSITIVE_GRAPH_OR_ASSET_DRIFT",
+      "transaction": {
+        "aliases": [
+          "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/b9a8bc16477948e9b4f7480ffa092a42b57c6f8f07116c79c52ce5266a16cb56/candidate.json"
+        ],
+        "atime_ns": 1794190587114526479,
+        "bytes": 123261,
+        "chargedBytes": 126976,
+        "dev": 16777231,
+        "inode": 111777164,
+        "mode": 292,
+        "mtime_ns": 1794186312862276327,
+        "newChargedBytes": 73728,
+        "sha256": "8bdbea961fe263561edc420ca073c762a86339cd28f71c6b32d5a1e630d6f763",
+        "stagingPeakBytes": 200704,
+        "state": "COMMITTED",
+        "target": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/b9a8bc16477948e9b4f7480ffa092a42b57c6f8f07116c79c52ce5266a16cb56/candidate.json"
+      }
+    }
+  ]
+}

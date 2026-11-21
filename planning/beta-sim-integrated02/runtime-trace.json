@@ -1,0 +1,1365 @@
+{
+  "candidateSHA256": "8b466a64e6a32f6eda692240b2c4e9fb9027efda5d15bc7e2e7de5e50421e1b8",
+  "coldProjection": {
+    "actorAuthorityGranted": false,
+    "actualBytes": 42930176,
+    "admitted": true,
+    "blockers": [],
+    "capBytes": 105906176,
+    "capacityFits": true,
+    "emergencyRemainingBytes": 958464,
+    "format": "aeris-unified-resource-cut",
+    "inventoryCutSHA256": "046de8c7a3ecc8516fde4b53caf34a0fe81383ba66736bb10a64d87b560e1cf0",
+    "obligations": [
+      {
+        "futureBytes": 4096,
+        "id": "control:fresh-install:host",
+        "status": "MATERIALIZED"
+      },
+      {
+        "futureBytes": 0,
+        "id": "control:fresh-install:authorization",
+        "status": "MATERIALIZED"
+      },
+      {
+        "futureBytes": 0,
+        "id": "control:fresh-install:audit-handoff",
+        "status": "MATERIALIZED"
+      },
+      {
+        "futureBytes": 0,
+        "id": "control:fresh-install:audit-consumed",
+        "status": "MATERIALIZED"
+      },
+      {
+        "futureBytes": 8192,
+        "id": "control:sdk-first:host",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:sdk-first:authorization",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:sdk-first:audit-handoff",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:sdk-first:audit-consumed",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 8192,
+        "id": "control:sdk-second:host",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:sdk-second:authorization",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:sdk-second:audit-handoff",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:sdk-second:audit-consumed",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 8192,
+        "id": "control:native-gate:host",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:native-gate:authorization",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:native-gate:audit-handoff",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:native-gate:audit-consumed",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 8192,
+        "id": "control:unused-maintenance:host",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:unused-maintenance:authorization",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:unused-maintenance:audit-handoff",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:unused-maintenance:audit-consumed",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 8192,
+        "id": "control:polygon:host",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:polygon:authorization",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:polygon:audit-handoff",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:polygon:audit-consumed",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 8192,
+        "id": "control:corridor:host",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:corridor:authorization",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:corridor:audit-handoff",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:corridor:audit-consumed",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 8192,
+        "id": "control:polygon-1:host",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:polygon-1:authorization",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:polygon-1:audit-handoff",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:polygon-1:audit-consumed",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 8192,
+        "id": "control:archive-auto-first:host",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:archive-auto-first:authorization",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:archive-auto-first:audit-handoff",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:archive-auto-first:audit-consumed",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 8192,
+        "id": "control:polygon-2:host",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:polygon-2:authorization",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:polygon-2:audit-handoff",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:polygon-2:audit-consumed",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 8192,
+        "id": "control:polygon-3:host",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:polygon-3:authorization",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:polygon-3:audit-handoff",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:polygon-3:audit-consumed",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 8192,
+        "id": "control:corridor-1:host",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:corridor-1:authorization",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:corridor-1:audit-handoff",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:corridor-1:audit-consumed",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 8192,
+        "id": "control:archive-auto-second:host",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:archive-auto-second:authorization",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:archive-auto-second:audit-handoff",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:archive-auto-second:audit-consumed",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 8192,
+        "id": "control:corridor-2:host",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:corridor-2:authorization",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:corridor-2:audit-handoff",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:corridor-2:audit-consumed",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 8192,
+        "id": "control:corridor-3:host",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:corridor-3:authorization",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:corridor-3:audit-handoff",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:corridor-3:audit-consumed",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 8192,
+        "id": "control:archive-auto-third:host",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:archive-auto-third:authorization",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:archive-auto-third:audit-handoff",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:archive-auto-third:audit-consumed",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 8192,
+        "id": "control:link-loss:host",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:link-loss:authorization",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:link-loss:audit-handoff",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:link-loss:audit-consumed",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 8192,
+        "id": "control:ap-reboot:host",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:ap-reboot:authorization",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:ap-reboot:audit-handoff",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:ap-reboot:audit-consumed",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 8192,
+        "id": "control:ap-observation:host",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:ap-observation:authorization",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:ap-observation:audit-handoff",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:ap-observation:audit-consumed",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 8192,
+        "id": "control:native-restart:host",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:native-restart:authorization",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:native-restart:audit-handoff",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:native-restart:audit-consumed",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 8192,
+        "id": "control:integrated:host",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:integrated:authorization",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:integrated:audit-handoff",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "control:integrated:audit-consumed",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:0",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:0",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:1",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:1",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:2",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:2",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:3",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:3",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:4",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:4",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:5",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:5",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:6",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:6",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:7",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:7",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:8",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:8",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:9",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:9",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:10",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:10",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:11",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:11",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:12",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:12",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:13",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:13",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:14",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:14",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:15",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:15",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:16",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:16",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:17",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:17",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:18",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:18",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:19",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:19",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:20",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:20",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:21",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:21",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:22",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:22",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:23",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:23",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:24",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:24",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:25",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:25",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:26",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:26",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:27",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:27",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:28",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:28",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:29",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:29",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:30",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:30",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:31",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:31",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:32",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:32",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:33",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:33",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:34",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:34",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:35",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:35",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:36",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:36",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:37",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:37",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:38",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:38",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:39",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:39",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:40",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:40",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:41",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:41",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "state:42",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "commit:42",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 4096,
+        "id": "escrow-lock",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 65536,
+        "id": "ledger:m5201",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 65536,
+        "id": "ledger:m5202",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 65536,
+        "id": "ledger:m5203",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 65536,
+        "id": "ledger:r915",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 65536,
+        "id": "ledger:m5204",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 65536,
+        "id": "ledger:r916",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 65536,
+        "id": "ledger:r902",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 65536,
+        "id": "ledger:r903",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 65536,
+        "id": "ledger:m5005",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 65536,
+        "id": "ledger:r904",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 65536,
+        "id": "ledger:r905",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 65536,
+        "id": "ledger:r906",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 65536,
+        "id": "ledger:m5006",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 65536,
+        "id": "ledger:r907",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 65536,
+        "id": "ledger:r908",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 65536,
+        "id": "ledger:m5007",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 65536,
+        "id": "ledger:r909",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 65536,
+        "id": "ledger:r910",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 65536,
+        "id": "ledger:m5008",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 65536,
+        "id": "ledger:r911",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 65536,
+        "id": "ledger:r912",
+        "status": "UNPUBLISHED"
+      },
+      {
+        "futureBytes": 65536,
+        "id": "ledger-pending-window",
+        "status": "UNPUBLISHED"
+      }
+    ],
+    "projectedBytes": 105349120,
+    "regularHeldBytes": 2240512,
+    "regularRemainingBytes": 57008128,
+    "unfulfilledFileBytes": 2211840,
+    "version": 1
+  },
+  "deadlineNs": 2000000000,
+  "inventorySubstitution": false,
+  "measurement": "REAL_HOST_READONLY_NO_ACTORS_NO_LEDGER_WRITES",
+  "preparedNamespaceNodes": 20057,
+  "producerPermitGranted": false,
+  "profileInstrumentedForAttributionOnly": [
+    {
+      "calls": 1,
+      "cumulativeSeconds": 1.2342405,
+      "file": "/Users/os/Downloads/AI technique/aeris/planning/beta-clean-01/a9/polygon-capsule.zip!/aeris_runtime/inventory.py",
+      "function": "__call__",
+      "line": 316,
+      "selfSeconds": 0.012194066
+    },
+    {
+      "calls": 519,
+      "cumulativeSeconds": 0.619419128,
+      "file": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/candidate.py",
+      "function": "walk_allocations",
+      "line": 250,
+      "selfSeconds": 0.002230207
+    },
+    {
+      "calls": 1666,
+      "cumulativeSeconds": 0.59474296,
+      "file": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/candidate.py",
+      "function": "descend",
+      "line": 262,
+      "selfSeconds": 0.038888161000000004
+    },
+    {
+      "calls": 486,
+      "cumulativeSeconds": 0.402276668,
+      "file": "/Users/os/Downloads/AI technique/aeris/planning/beta-clean-01/a9/polygon-capsule.zip!/aeris_runtime/inventory.py",
+      "function": "artifact_read_owner",
+      "line": 130,
+      "selfSeconds": 0.0025260250000000003
+    },
+    {
+      "calls": 5822,
+      "cumulativeSeconds": 0.396789182,
+      "file": "/Users/os/Downloads/AI technique/aeris/planning/beta-clean-01/a9/polygon-capsule.zip!/aeris_runtime/inventory.py",
+      "function": "<genexpr>",
+      "line": 133,
+      "selfSeconds": 0.0017251270000000001
+    },
+    {
+      "calls": 5337,
+      "cumulativeSeconds": 0.39527826400000005,
+      "file": "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py",
+      "function": "is_relative_to",
+      "line": 498,
+      "selfSeconds": 0.005407884
+    },
+    {
+      "calls": 5468,
+      "cumulativeSeconds": 0.37851119800000005,
+      "file": "<frozen _collections_abc>",
+      "function": "__contains__",
+      "line": 1025,
+      "selfSeconds": 0.02185221
+    },
+    {
+      "calls": 1,
+      "cumulativeSeconds": 0.32845191700000004,
+      "file": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/candidate.py",
+      "function": "allocated_artifact_union",
+      "line": 350,
+      "selfSeconds": 0.001043925
+    },
+    {
+      "calls": 57613,
+      "cumulativeSeconds": 0.290307056,
+      "file": "<frozen _collections_abc>",
+      "function": "__iter__",
+      "line": 1015,
+      "selfSeconds": 0.018324430000000003
+    },
+    {
+      "calls": 57469,
+      "cumulativeSeconds": 0.271982626,
+      "file": "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py",
+      "function": "__getitem__",
+      "line": 63,
+      "selfSeconds": 0.044509602
+    },
+    {
+      "calls": 385228,
+      "cumulativeSeconds": 0.264634183,
+      "file": "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py",
+      "function": "__eq__",
+      "line": 217,
+      "selfSeconds": 0.137032701
+    },
+    {
+      "calls": 7045,
+      "cumulativeSeconds": 0.199629034,
+      "file": "/Users/os/Downloads/AI technique/aeris/planning/beta-clean-01/a9/polygon-capsule.zip!/aeris_runtime/inventory.py",
+      "function": "visit",
+      "line": 366,
+      "selfSeconds": 0.047178699000000004
+    },
+    {
+      "calls": 782892,
+      "cumulativeSeconds": 0.177949312,
+      "file": "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py",
+      "function": "_str_normcase",
+      "line": 198,
+      "selfSeconds": 0.09936323200000001
+    },
+    {
+      "calls": 52722,
+      "cumulativeSeconds": 0.17000742300000002,
+      "file": "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py",
+      "function": "_from_parsed_parts",
+      "line": 269,
+      "selfSeconds": 0.023435507
+    },
+    {
+      "calls": 12533,
+      "cumulativeSeconds": 0.15629800400000002,
+      "file": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/candidate.py",
+      "function": "visit",
+      "line": 355,
+      "selfSeconds": 0.01300624
+    },
+    {
+      "calls": 12533,
+      "cumulativeSeconds": 0.13626553400000002,
+      "file": "/Users/os/Downloads/AI technique/aeris/planning/beta-clean-01/a9/polygon-capsule.zip!/aeris_runtime/inventory.py",
+      "function": "artifact_physical_visit",
+      "line": 397,
+      "selfSeconds": 0.021791766
+    },
+    {
+      "calls": 52772,
+      "cumulativeSeconds": 0.122388939,
+      "file": "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py",
+      "function": "_from_parsed_string",
+      "line": 276,
+      "selfSeconds": 0.014133062
+    },
+    {
+      "calls": 57507,
+      "cumulativeSeconds": 0.120876407,
+      "file": "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py",
+      "function": "with_segments",
+      "line": 157,
+      "selfSeconds": 0.032679855
+    },
+    {
+      "calls": 19231,
+      "cumulativeSeconds": 0.116647177,
+      "file": "~",
+      "function": "<method 'stat' of 'posix.DirEntry' objects>",
+      "line": 0,
+      "selfSeconds": 0.116647177
+    },
+    {
+      "calls": 75793,
+      "cumulativeSeconds": 0.109128999,
+      "file": "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py",
+      "function": "__str__",
+      "line": 251,
+      "selfSeconds": 0.028358062000000003
+    },
+    {
+      "calls": 14788,
+      "cumulativeSeconds": 0.090596231,
+      "file": "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py",
+      "function": "__hash__",
+      "line": 210,
+      "selfSeconds": 0.012396094000000002
+    },
+    {
+      "calls": 72179,
+      "cumulativeSeconds": 0.084165694,
+      "file": "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py",
+      "function": "__init__",
+      "line": 135,
+      "selfSeconds": 0.051305821
+    },
+    {
+      "calls": 828,
+      "cumulativeSeconds": 0.07149989300000001,
+      "file": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/paths.py",
+      "function": "repository",
+      "line": 4,
+      "selfSeconds": 0.003482129
+    },
+    {
+      "calls": 25203,
+      "cumulativeSeconds": 0.070149505,
+      "file": "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py",
+      "function": "drive",
+      "line": 341,
+      "selfSeconds": 0.023402429000000002
+    },
+    {
+      "calls": 251745,
+      "cumulativeSeconds": 0.057156966000000003,
+      "file": "~",
+      "function": "<built-in method builtins.len>",
+      "line": 0,
+      "selfSeconds": 0.037001814
+    },
+    {
+      "calls": 596482,
+      "cumulativeSeconds": 0.048257492000000006,
+      "file": "~",
+      "function": "<built-in method builtins.isinstance>",
+      "line": 0,
+      "selfSeconds": 0.048257492000000006
+    },
+    {
+      "calls": 1,
+      "cumulativeSeconds": 0.043741417000000005,
+      "file": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/input_roles10.py",
+      "function": "inputs",
+      "line": 12,
+      "selfSeconds": 0.002400268
+    },
+    {
+      "calls": 8726,
+      "cumulativeSeconds": 0.03701725,
+      "file": "~",
+      "function": "<built-in method posix.lstat>",
+      "line": 0,
+      "selfSeconds": 0.029030441
+    },
+    {
+      "calls": 1672,
+      "cumulativeSeconds": 0.036725448,
+      "file": "~",
+      "function": "<built-in method posix.open>",
+      "line": 0,
+      "selfSeconds": 0.036725448
+    },
+    {
+      "calls": 71200,
+      "cumulativeSeconds": 0.034370177,
+      "file": "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py",
+      "function": "_format_parsed_parts",
+      "line": 261,
+      "selfSeconds": 0.020159216
+    },
+    {
+      "calls": 19259,
+      "cumulativeSeconds": 0.032702219000000005,
+      "file": "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py",
+      "function": "_parse_path",
+      "line": 281,
+      "selfSeconds": 0.016365428
+    },
+    {
+      "calls": 8810,
+      "cumulativeSeconds": 0.031882318,
+      "file": "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py",
+      "function": "__fspath__",
+      "line": 190,
+      "selfSeconds": 0.002879361
+    },
+    {
+      "calls": 3806,
+      "cumulativeSeconds": 0.030378802000000003,
+      "file": "~",
+      "function": "<built-in method posix.stat>",
+      "line": 0,
+      "selfSeconds": 0.011724749000000001
+    },
+    {
+      "calls": 843,
+      "cumulativeSeconds": 0.030016301000000002,
+      "file": "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py",
+      "function": "resolve",
+      "line": 932,
+      "selfSeconds": 0.000901938
+    },
+    {
+      "calls": 1822,
+      "cumulativeSeconds": 0.029253079,
+      "file": "~",
+      "function": "<built-in method posix.scandir>",
+      "line": 0,
+      "selfSeconds": 0.029253079
+    }
+  ],
+  "stages": [
+    {
+      "cpuNs": 672676000,
+      "stage": "candidate_full_validation",
+      "wallNs": 933313250
+    },
+    {
+      "cpuNs": 207579000,
+      "stage": "a9_zip_load",
+      "wallNs": 233409833
+    },
+    {
+      "cpuNs": 3558605000,
+      "stage": "selected_context",
+      "wallNs": 4542795250
+    },
+    {
+      "cpuNs": 11587000,
+      "stage": "read_predecessor",
+      "wallNs": 16119542
+    },
+    {
+      "cpuNs": 218000,
+      "stage": "observe_real_avd_baseline",
+      "wallNs": 215208
+    },
+    {
+      "cpuNs": 11653000,
+      "stage": "real_inventory_construct",
+      "wallNs": 17253959
+    },
+    {
+      "cpuNs": 629107000,
+      "stage": "real_cold_cut_with_inventory",
+      "wallNs": 670918541
+    },
+    {
+      "cpuNs": 20701000,
+      "stage": "real_cold_originals_recheck",
+      "wallNs": 21527584
+    },
+    {
+      "cpuNs": 510000,
+      "stage": "real_cold_projection_recompute",
+      "wallNs": 510083
+    },
+    {
+      "cpuNs": 33804000,
+      "stage": "real_source_epoch",
+      "wallNs": 34959709
+    },
+    {
+      "cpuNs": 1901000,
+      "stage": "real_fence_recheck",
+      "wallNs": 1908167
+    },
+    {
+      "cpuNs": 1436000,
+      "stage": "real_registry_recheck",
+      "wallNs": 1990250
+    },
+    {
+      "cpuNs": 2665000,
+      "stage": "real_future_preview",
+      "wallNs": 2774875
+    },
+    {
+      "cpuNs": 1331000,
+      "stage": "real_startup_require_budget",
+      "wallNs": 1368833
+    },
+    {
+      "cpuNs": 420000,
+      "stage": "real_normal_writer_qualification",
+      "wallNs": 420375
+    },
+    {
+      "cpuNs": 638236000,
+      "stage": "real_scan_under_2s",
+      "wallNs": 751126959
+    },
+    {
+      "cpuNs": 1871384000,
+      "stage": "prepared_cold_inventory_namespace_bracket",
+      "wallNs": 2518050125
+    },
+    {
+      "cpuNs": 431847000,
+      "stage": "prepared_commit_consume_under_2s",
+      "wallNs": 457559167
+    }
+  ]
+}

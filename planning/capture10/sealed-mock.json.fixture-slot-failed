@@ -1,0 +1,12 @@
+{
+  "status": "FAIL",
+  "tests": 12,
+  "cases": [],
+  "failures": 0,
+  "errors": 12,
+  "scope": "REAL_SELECTED_NATIVE_PREPARATION_COMMAND_CAPTURE_LEDGER_AND_OS_PIPES_WITH_SYNTHETIC_ADB",
+  "Android": "NOT_CHECKED",
+  "SITL": "NOT_CHECKED",
+  "guardChanged": false,
+  "temporaryFixturesRemoved": true
+}

@@ -1,0 +1,57 @@
+{
+  "status": "VERIFIED_PREPARATION_NOT_ACTOR_ADMISSION",
+  "candidateSHA256": "088065d8fc71caf9340a91031318475323e81f657eba38cb83933b874bbc0a0b",
+  "APK_SHA256": "6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f",
+  "nativePackage": "vn.rtr.aeris.betasim09",
+  "views": [
+    "plan",
+    "preflight",
+    "fly",
+    "review"
+  ],
+  "nextRole": "fresh-install",
+  "roles": [
+    [
+      "fresh-install",
+      "m6501",
+      180
+    ],
+    [
+      "sdk-first",
+      "m6502",
+      180
+    ],
+    [
+      "sdk-second",
+      "m6503",
+      180
+    ],
+    [
+      "native-gate",
+      "r981",
+      180
+    ],
+    [
+      "unused-maintenance",
+      "m6504",
+      180
+    ],
+    [
+      "polygon",
+      "r982",
+      180
+    ]
+  ],
+  "completedEscrowRoles": 0,
+  "artifactBytesIncludingReserve": 42303488,
+  "artifactCapBytes": 42356736,
+  "reserveBytes": 5242880,
+  "actualFreeBytes": 19654246400,
+  "requiredStageFreeBytes": 23115535360,
+  "diskPrecheckFits": false,
+  "fullAdmissionPerformed": false,
+  "emulatorStartedByInspect": false,
+  "allNativeScreensRuntimeAccepted": false,
+  "automaticRetry": false,
+  "additionalGateProofRequired": false
+}

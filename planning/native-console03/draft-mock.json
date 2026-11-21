@@ -1,0 +1,46 @@
+{
+  "APKActorsStarted": false,
+  "AndroidStarted": false,
+  "admissionBlockers": {
+    "fresh-install": [],
+    "native-gate": [],
+    "polygon": [],
+    "sdk-first": [],
+    "sdk-second": [],
+    "unused-maintenance": []
+  },
+  "admittedAllRoles": true,
+  "failureCases": 2,
+  "guardianAvailableBytes": 1437440,
+  "guardianMarginBytes": 851712,
+  "guardianNeededBytes": 585728,
+  "latestFailedEscrowSHA256": "32b07b6228b6e68d45dbede87a17faf5bd7f9664594f8d566a18142ac042d0e9",
+  "latestFailedLedgerSHA256": "8eeb5141d74dce07927052ad10a18081ba9dc8b410ad73d38c2abce39ede5a57",
+  "locks": 6,
+  "quarantineBytes": 6563842,
+  "quarantineCount": 45,
+  "refundBytes": 0,
+  "retainedCurrentMetadataSlots": [
+    "m6801",
+    "m7001"
+  ],
+  "retainedR4ArtifactBytes": 20480,
+  "roles": [
+    "fresh-install",
+    "sdk-first",
+    "sdk-second",
+    "native-gate",
+    "unused-maintenance",
+    "polygon"
+  ],
+  "slots": [
+    "m7201",
+    "m7202",
+    "m7203",
+    "r995",
+    "m7204",
+    "r996"
+  ],
+  "sourceOnlyNotSealed": true,
+  "status": "MOCK_SOURCE_BUDGET_NOT_ACTOR_ADMISSION"
+}

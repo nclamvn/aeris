@@ -1,0 +1,29 @@
+{
+  "actorStarted": false,
+  "actualAndroidAcceptance": false,
+  "actualSITLAcceptance": false,
+  "candidateSHA256": "a83f7c6983f7cf53bc44d9f5d7505489464458a968e8ee4066ea5c6e2c9c6cf2",
+  "counterScopeClarified": "PER_DECLARED_ROLE_AS_CONTINUATION_HISTORICAL_COUNTERS_PRESERVED",
+  "evidence": {
+    "authorization.json": "ab137f6a88e3f0846dc21cfbd3b127d7a44b6389c0fadec1f27be308425ae20e",
+    "baseline-after.json": "d87020cd65a599244bad1af17fc6262ea7bb8481dd414b50297475a50efa58d8",
+    "failed-owner-sealed-proof.json": "286802ddfe22e3f8ba7380e3b6861287bf3d0fdeab876f7c380176c3f5298251",
+    "r2-budget-authorized.json": "82aba1f635d222849f047f68eb87341cf692e7dd98ee03c8df0faebc95d12085",
+    "r2-counter-proof.json": "879df5372d33d990f33cf1db82f4dc87f857cc9ff8e0d9b71a09c10ec4eb90ff",
+    "r2-ingress-qualification.json": "3835ae4d6099ac70018a0f107dac40f725e2ee3a646608da9d25fb3797e91066",
+    "r2-lifecycle-proof.json": "6d9cf7e73f47442af14f75480004086e522aa84bf995fada74f7d9074eb9d4fe",
+    "r2-supervisor-screen.json": "8dc524048ed1ffb19ee22f6b3cf83ce933335ac678f70d80b5f50843733a1d68",
+    "r2-targeted-final.json": "087a2aae892916dbc5c36fb05517678a689b45f17bbde161875d304e5941e757",
+    "release-lock-r2.json": "7f1dae6fa622f8f6188c0741d022fc11428d4aea15376d481a37b74e2b14003e"
+  },
+  "maximumVersions": 3,
+  "quarantineBytes": 1400832,
+  "quarantineCount": 8,
+  "refundedBytes": 0,
+  "remainingRepairVersions": 0,
+  "reviewer": "SAME_AUTHOR_SOURCE_AND_REAL_READONLY_SUPERVISOR_VERIFICATION",
+  "runtimeRegistryPublished": false,
+  "sourceCounterCeilingsChanged": false,
+  "status": "G0_PASSED_OPEN_G1_THROUGH_GUARDED_SUPERVISOR",
+  "timingAndSafetyGuardsChanged": false
+}

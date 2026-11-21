@@ -1,0 +1,24 @@
+{
+  "actorStarted": false,
+  "actualCampaignZIPAttemptExercised": true,
+  "boundaries": "HOST_INVENTORY_FIXTURE_REAL_COMPONENT_IO_ACTUAL_ZIP_CODE_WITH_RETAINED_BASE_READ_SEAM",
+  "candidateSHA256": "a83f7c6983f7cf53bc44d9f5d7505489464458a968e8ee4066ea5c6e2c9c6cf2",
+  "cases": [
+    "valid",
+    "bad-auth",
+    "ledger-tampered",
+    "producer-exit-before-close"
+  ],
+  "earlierTimeoutRetained": "r2-targeted-ledger-tampered.stderr",
+  "logs": {
+    "r2-bootstrap-mock-final.log": "ef0cb905cd48d8fd1d27f040d69b8f2bb08a2ecc5aea400437d55e8b26cd1185",
+    "r2-ledger-traced.stdout": "51e6d63f312e8867e13881062418de08c0b50e04ef3ab7a5c2e22a842e48075c",
+    "r2-producer-traced.stdout": "ec1da9b239a171b871cb58b3d0c3c1ad0ef43d34d9a0db5022c0f0171c931992",
+    "r2-targeted-bad-auth.stdout": "c3eb7bac328fafc891052808186afba18c1b845de67265ac61b2729b5e61b7e7"
+  },
+  "scenarios": 4,
+  "sealedCandidateAcceptance": false,
+  "sourceIdentity": "894b7f3c4bf8de9be6c0fe6ae1b71c4aa7bbf3ab81054f764ea214c919efe984",
+  "status": "PASS",
+  "traceAfter30Seconds": "NOT_TRIGGERED_IN_ISOLATED_SUCCESSFUL_RERUN"
+}

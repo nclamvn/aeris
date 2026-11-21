@@ -1,0 +1,32 @@
+{
+  "status": "PARTIAL_NOT_READY",
+  "userOutcomeAchieved": false,
+  "hostReenrollmentImplementedAndObserved": true,
+  "actualAndroidInstallAttempts": 2,
+  "actualActivityOpenAccepted": false,
+  "actualNativeMissionOrSAFAccepted": false,
+  "SDKColdBootQualifications": 0,
+  "fullBetaTenMinuteAccepted": false,
+  "originalProtectedFilesVerified": 13583,
+  "missing": 0,
+  "changedSHA": 0,
+  "artifactBudget": {
+    "status": "CURRENT_ARTIFACT_CAP_FULL",
+    "baseBytes": 35876864,
+    "retainedBytes": 1216512,
+    "currentOwnBytes": 20480,
+    "reservedBytes": 5242880,
+    "totalBytes": 42356736,
+    "capBytes": 42356736,
+    "remainingUnreservedBytes": 0,
+    "noCapIncrease": true,
+    "reserveConsumed": false,
+    "admissionOrRuntimeAuthority": false
+  },
+  "knownMockGap": "mock owner used archive path whereas actual WorkbenchRuntime.candidate is compatibility directory",
+  "repairVerifiedWithActualOwner": "PASS_REAL_WORKBENCHRUNTIME_OWNER_AND_REAL_APK_NO_ACTORS",
+  "repairPackagedAndRuntimeVerified": false,
+  "independentReviewer": false,
+  "haltedNoAutomaticRetry": true,
+  "guardRelaxations": []
+}

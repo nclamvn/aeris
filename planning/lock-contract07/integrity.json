@@ -1,0 +1,277 @@
+{
+  "APStarted": false,
+  "AndroidSITLShort": "NOT_CHECKED_G1_FAILED",
+  "ENDUREHistoryModified": false,
+  "SDKColdBoot": "NOT_CHECKED",
+  "actualDriverInspectOnlyPassed": 15,
+  "artifactCapBytes": 42356736,
+  "artifactMarginBytes": 81920,
+  "artifactProjectedBytes": 42274816,
+  "artifactReserveBytes": 5242880,
+  "automaticRetry": false,
+  "candidateSHA256": "6658d8f4a7760f2374e6cad9a1a6e4a91237b0270ad9b20491d9d63a27a0675b",
+  "capsRaised": false,
+  "closedPipelineContract": {
+    "allOtherRuntimeGatesStillRequired": true,
+    "format": "aeris-source-closed-writer-contract",
+    "frozenLeafs": 16,
+    "futureBytes": 60686336,
+    "metadataBoundaryClosed": true,
+    "owners": 14,
+    "sites": 355,
+    "sourceFiles": 219,
+    "sourcePinsSHA256": "ee56a426179288847da95100cfa8d4f1617b8ae1660d142d2d9add0f0abb5878",
+    "version": 4
+  },
+  "emulatorStarted": false,
+  "failedLeaseRefundBytes": 0,
+  "failureDrainSemanticAuditAccepted": false,
+  "failureDrainSemanticAuditError": "ValueError:HOST_AUDIT_EXACT_OWNED_PATH",
+  "failureEvidenceFiles": {
+    "evidence/betarc01/m5701/avd-baseline.json": {
+      "bytes": 401,
+      "mode": 384,
+      "sha256": "741617ecab5f763fe1e29a549bdeca1c8259a6329bc0c77e3d7c0495df23fb36"
+    },
+    "evidence/betarc01/m5701/campaign-attempt-01.json": {
+      "bytes": 399,
+      "mode": 384,
+      "sha256": "25e2bf86fb5177ceee1c2b9dbea215af4177a9357e45fbc984ec7de6d3a11d66"
+    },
+    "evidence/betarc01/m5701/campaign-clock.json": {
+      "bytes": 123,
+      "mode": 384,
+      "sha256": "c26bec9f0a427289b0795148f879a3d59c46e47798fcf84445a1bb989285c323"
+    },
+    "evidence/betarc01/m5701/diagnostics/guardian-process/launch.json": {
+      "bytes": 508,
+      "mode": 384,
+      "sha256": "b99babad2faf39eb36a49601d6ab84638ffeef27ae1ecb535918bb36c322eefd"
+    },
+    "evidence/betarc01/m5701/diagnostics/guardian-process/stderr": {
+      "bytes": 0,
+      "mode": 384,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/betarc01/m5701/diagnostics/guardian-process/stdout": {
+      "bytes": 0,
+      "mode": 384,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/betarc01/m5701/guardian/failure.json": {
+      "bytes": 961,
+      "mode": 384,
+      "sha256": "e4eade6ad85398a91d206217e24b03ef59ca56c81a4e6f0f242bdc0a9bc5c136"
+    },
+    "evidence/betarc01/m5701/guardian/normal-evidence.pack": {
+      "bytes": 9465,
+      "mode": 384,
+      "sha256": "f342eec009aacd5d7cc6b433fb619caf3c162274b8ab5c83b1c162ccd6861447"
+    },
+    "evidence/betarc01/m5701/metadata-budget/failure-000227.json": {
+      "bytes": 863,
+      "mode": 384,
+      "sha256": "6f0f94d16affef54af9eee4627b18b92fb77bc3b6ac18f9a9ecf362028764cae"
+    },
+    "evidence/betarc01/m5701/metadata-budget/failure-000231.json": {
+      "bytes": 313,
+      "mode": 384,
+      "sha256": "b4222f5342643450de2a21c5d757d52c4cfdbe0f11b810f6bb20c2d4caf56759"
+    },
+    "evidence/betarc01/m5701/metadata-budget/metadata-ledger.json": {
+      "bytes": 21087,
+      "mode": 384,
+      "sha256": "59269ba74e4ac292268c84f4dae736713f8d0536c78acc9886c141b7ae9307ee"
+    },
+    "evidence/betarc01/m5701/metadata-budget/metadata-ledger.lock": {
+      "bytes": 0,
+      "mode": 384,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/betarc01/m5701/observer/diagnostic-10198/close.json": {
+      "bytes": 1645,
+      "mode": 384,
+      "sha256": "0a637628fbcbd265a261865d3cbe75d0f02a91fa7c147cbfb6ea236e6908eb95"
+    },
+    "evidence/betarc01/m5701/observer/diagnostic-10198/stdout.raw": {
+      "bytes": 435,
+      "mode": 384,
+      "sha256": "c11933ce58f9c190c589ab189a81c51c19a03a4b025750db21f17422f3dea3aa"
+    },
+    "evidence/betarc01/m5701/reports/fresh-pre-guardian.json": {
+      "bytes": 1910,
+      "mode": 384,
+      "sha256": "d1c4898f4625db5dde4cefe5e99e3e6ed7ce5da51b8196d3c147d228a91dea98"
+    },
+    "evidence/betarc01/m5701/reports/host-disk-attribution.bin": {
+      "bytes": 56136,
+      "mode": 384,
+      "sha256": "2fb7ab0ae9755e76c4c53cf53b188632a4472ecd57a497dbf716f2f2b774c53b"
+    },
+    "evidence/betarc01/m5701/reports/owner-error.txt": {
+      "bytes": 976,
+      "mode": 384,
+      "sha256": "f4c358977f41341dc844f82cee550e29712479c5bf630ae19431cf1e5428fe67"
+    },
+    "evidence/betarc01/m5701/reports/owner-terminal.json": {
+      "bytes": 2255,
+      "mode": 384,
+      "sha256": "e6790e2a18aa0907b1e995579f0587fef61c6ac2914acb180b49ca36ff46650a"
+    },
+    "evidence/betarc01/reports/lock-contract07-fresh-install-audit-consumed.json": {
+      "bytes": 535,
+      "mode": 420,
+      "sha256": "0eb9e81e99779c73f0ff5f08c672b790e1d9980a91ec0ba3461e9bbf2e6191a6"
+    },
+    "evidence/betarc01/reports/lock-contract07-fresh-install-audit-handoff.json": {
+      "bytes": 1213,
+      "mode": 420,
+      "sha256": "03dec616cb075cc5be7a519c4ad68dbdfb0d4df05d95064793959daecb2ea865"
+    },
+    "evidence/betarc01/reports/lock-contract07-fresh-install-authorization01.json": {
+      "bytes": 662,
+      "mode": 420,
+      "sha256": "e284d2264aa8a0fd2286652c782e6f81e79499124f5fbc65eef7e0ce30cfaefb"
+    },
+    "evidence/betarc01/reports/lock-contract07-fresh-install-host01.json": {
+      "bytes": 3687,
+      "mode": 420,
+      "sha256": "de6a50ca2ee22fa256d6564551ce6bf2cd3619032d97e647d22ff93463d5dee9"
+    },
+    "evidence/betarc01/reports/lock-contract07-supervisor.control": {
+      "bytes": 461,
+      "mode": 384,
+      "sha256": "c301bd80d6812732be710cf2d9751701627df9681593dfc327398cc0ec26aaf1"
+    },
+    "evidence/betarc01/reports/lock-contract07-supervisor.stderr": {
+      "bytes": 4975,
+      "mode": 384,
+      "sha256": "9420adebacbc297722f3a305ec3f72f86aa96658655d815e606d9d8971d4421b"
+    },
+    "evidence/betarc01/reports/lock-contract07-supervisor.stdout": {
+      "bytes": 0,
+      "mode": 384,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/betarc01/reports/lock-contract07-supervisor.terminal": {
+      "bytes": 580,
+      "mode": 384,
+      "sha256": "75464b8f17a10174dd14bf519e109154421cab4855b6a6fe3460c4e15bffea4c"
+    }
+  },
+  "guardsChanged": false,
+  "historicalMissing": 0,
+  "historicalPlaintextChanges": 0,
+  "innerFailure": "FileNotFoundError:[Errno 2] No such file or directory: '/Users/os/Downloads/AI technique/aeris/planning/lock-contract07/runtime/polygon-capsule.zip!/aeris_runtime/emulator.py'",
+  "metadataCapBytes": 105906176,
+  "mockInputs": "Proof/asset/repository injected in fixtures only; real protected six-lock case has no fixture override. OS PIDs/FDs/flock/pipe are real. No actor permit in mocks.",
+  "newAPK": false,
+  "newFailedLeaseBytes": 360448,
+  "newFailedLeasesHeld": 4,
+  "normalCloseAccepted": false,
+  "oldCandidateAreaFilesSHA256Checked": 125,
+  "oldCandidatesChangedLogicalBytes": false,
+  "oldFailedLeaseBytes": 2560256,
+  "oldFailedLeasesHeld": 16,
+  "originalAuditBytesProducedAndCommitted": 9912,
+  "outerFailure": "PRODUCT_RUNTIME_GUARDIAN_DIED_BEFORE_ENDPOINT",
+  "ownedRunProcessesAbsent": true,
+  "predecessorProofFilesMatch": 32,
+  "protectedFilesChecked": 13583,
+  "realAdmission": "PASS",
+  "realRootGuardianFenceAndAttach": "PASS_VERIFIED_BY_GUARDIAN_PACK_WRITER_AND_ADB_AUDIT_RECORDS",
+  "realSlot": "m5701",
+  "requirementCoverage": {
+    "admission": "PASS",
+    "conditionalAndroidSITLShort": "NOT_CHECKED_PREREQUISITE_FAILED",
+    "oneSixLockContract": "PASS",
+    "predecessorLeasePreservation": "PASS",
+    "realTwoProcessMock": "PASS",
+    "sealedManifestPins": "PASS"
+  },
+  "runtimeQualification": "FAILED_BEFORE_EMULATOR_START",
+  "sameAuthorVerify": true,
+  "sealedTwoProcessCasesPassed": 10,
+  "sourceContract": {
+    "assetSHA256": "bc954645bff02be295ae5b25012b9597a6b15684ba9a6b0c96186682daaf1208",
+    "locks": [
+      {
+        "blocks": 0,
+        "ctimeNs": 1794387171676191256,
+        "dev": 16777231,
+        "ino": 117891132,
+        "mode": 33152,
+        "mtimeNs": 1794387171676130214,
+        "nlink": 1,
+        "path": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/m4701/metadata-budget/metadata-ledger.lock",
+        "size": 0
+      },
+      {
+        "blocks": 0,
+        "ctimeNs": 1794387172603422292,
+        "dev": 16777231,
+        "ino": 117891168,
+        "mode": 33152,
+        "mtimeNs": 1794387172603392125,
+        "nlink": 1,
+        "path": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/release-runtime-betasim25/lock",
+        "size": 0
+      },
+      {
+        "blocks": 0,
+        "ctimeNs": 1794400029531462460,
+        "dev": 16777231,
+        "ino": 118784847,
+        "mode": 33152,
+        "mtimeNs": 1794400029531410585,
+        "nlink": 1,
+        "path": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/m4801/metadata-budget/metadata-ledger.lock",
+        "size": 0
+      },
+      {
+        "blocks": 0,
+        "ctimeNs": 1794400031528912551,
+        "dev": 16777231,
+        "ino": 118784852,
+        "mode": 33152,
+        "mtimeNs": 1794400031528883134,
+        "nlink": 1,
+        "path": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/release-runtime-betasim25-repair01/lock",
+        "size": 0
+      },
+      {
+        "blocks": 0,
+        "ctimeNs": 1794814292367362375,
+        "dev": 16777231,
+        "ino": 129073251,
+        "mode": 33152,
+        "mtimeNs": 1794814292367305125,
+        "nlink": 1,
+        "path": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/m5601/metadata-budget/metadata-ledger.lock",
+        "size": 0
+      },
+      {
+        "blocks": 0,
+        "ctimeNs": 1794814295334471137,
+        "dev": 16777231,
+        "ino": 129074310,
+        "mode": 33152,
+        "mtimeNs": 1794814295334443137,
+        "nlink": 1,
+        "path": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/release-runtime-artifact-storage06/lock",
+        "size": 0
+      }
+    ],
+    "planSHA256": "e267ff0317c63dc731bd9e7f5e197b532d0ec9efafec7cc989c96bb45e038953",
+    "predecessorCandidateSHA256": "f5e5d77678c934a9773671d7a28a483b3ff30c8a9b4f10a70f2394070850b658",
+    "predecessorEscrowSHA256": "df6537c37810e768f6cb0e8a4d5d7aac947915244e972cf0bcf097b67c15e5c9",
+    "predecessorLedgerSHA256": "22f932ffe3cdd7d734b3173a2a78a2edf6cfa056bcf473d94a9410a347fa6e90",
+    "proofSHA256": "a0585922cb471b7d4fe3ccae5d736c1838aee3af1ad1755051f8b71864a37ece",
+    "version": 1
+  },
+  "status": "LOCK_CONTRACT_VERIFIED_REAL_GUARDIAN_ATTACHED_RUNTIME_G1_FAILED",
+  "supervisorOriginalHostProof": {
+    "path": "evidence/betarc01/reports/lock-contract07-fresh-install-host01.json",
+    "sha256": "de6a50ca2ee22fa256d6564551ce6bf2cd3619032d97e647d22ff93463d5dee9"
+  }
+}

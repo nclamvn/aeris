@@ -1,0 +1,53 @@
+{
+  "actorAuthority": false,
+  "candidateSHA256": "f5e5d77678c934a9773671d7a28a483b3ff30c8a9b4f10a70f2394070850b658",
+  "cases": [
+    {
+      "case": "console-normal",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "case": "console-failure",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "case": "console-underfunded",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "case": "audit-normal",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "case": "audit-full-failure",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "case": "stage",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "case": "stage-normal-drain",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "case": "foreign",
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "case": "foreign-after-eof",
+      "exit": 0,
+      "pass": true
+    }
+  ],
+  "scope": "SEALED_ZIP_REAL_OS_PRODUCERS_MOCK_SOURCE_IDENTITY_AND_INVENTORY",
+  "status": "PASS"
+}

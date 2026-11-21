@@ -1,0 +1,41 @@
+{
+  "mockOnly": true,
+  "sourceIdentityIsFixture": true,
+  "files": [
+    {
+      "path": "guardian/normal-evidence.pack",
+      "bytes": 493,
+      "sha256": "23bbf36cbd3780594435b723a954fd25609a255ea534241f258b5f0a5df1c856"
+    },
+    {
+      "path": "metadata-budget/metadata-ledger.json",
+      "bytes": 5848,
+      "sha256": "7a4e0af83c326c2839872dbcf7f846782be283c8ca8e45acfaa79798e4f3dd52"
+    },
+    {
+      "path": "sessions/root-guardian/host-queries/identity-01.json",
+      "bytes": 644,
+      "sha256": "06d8f38af715e911b22794faba49ee203e5d59d25d3cf24b6c5f91fae275e671"
+    },
+    {
+      "path": "observer/diagnostic-62333/close.json",
+      "bytes": 1518,
+      "sha256": "60ae93e15115d18cf31991b5de932adbd97b6f21c26c58aabc8b8cc2d79ded9c"
+    },
+    {
+      "path": "diagnostics/guardian-process/stdout",
+      "bytes": 25,
+      "sha256": "e365a12e5e5767c68213bf20dc62bcfb854ebea4a5cc6deef7bdf96fdc0e2361"
+    },
+    {
+      "path": "diagnostics/guardian-process/stderr",
+      "bytes": 25,
+      "sha256": "5846979f69ba4a754538e9755a642418441f683a5a4db9c76152cc761a07941b"
+    },
+    {
+      "path": "diagnostics/guardian-process/launch.json",
+      "bytes": 363,
+      "sha256": "95dd07a9ce2e9eb821166a8c081889d27d657f095506185f31eb48a99f79c2c9"
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "candidateSHA256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5",
+  "guardians": [
+    {
+      "actorStarted": false,
+      "candidateSHA256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5",
+      "locksHeld": 6,
+      "parentPID": 6326,
+      "role": "fresh-install",
+      "selectedSource": {
+        "apkSHA256": "6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f",
+        "baseSHA256": "99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+        "sha256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5"
+      }
+    },
+    {
+      "actorStarted": false,
+      "candidateSHA256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5",
+      "locksHeld": 6,
+      "parentPID": 6326,
+      "role": "sdk-first",
+      "selectedSource": {
+        "apkSHA256": "6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f",
+        "baseSHA256": "99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+        "sha256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5"
+      }
+    },
+    {
+      "actorStarted": false,
+      "candidateSHA256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5",
+      "locksHeld": 6,
+      "parentPID": 6326,
+      "role": "sdk-second",
+      "selectedSource": {
+        "apkSHA256": "6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f",
+        "baseSHA256": "99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+        "sha256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5"
+      }
+    },
+    {
+      "actorStarted": false,
+      "candidateSHA256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5",
+      "locksHeld": 6,
+      "parentPID": 6326,
+      "role": "native-gate",
+      "selectedSource": {
+        "apkSHA256": "6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f",
+        "baseSHA256": "99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+        "sha256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5"
+      }
+    },
+    {
+      "actorStarted": false,
+      "candidateSHA256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5",
+      "locksHeld": 6,
+      "parentPID": 6326,
+      "role": "unused-maintenance",
+      "selectedSource": {
+        "apkSHA256": "6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f",
+        "baseSHA256": "99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+        "sha256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5"
+      }
+    },
+    {
+      "actorStarted": false,
+      "candidateSHA256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5",
+      "locksHeld": 6,
+      "parentPID": 6326,
+      "role": "polygon",
+      "selectedSource": {
+        "apkSHA256": "6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f",
+        "baseSHA256": "99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+        "sha256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5"
+      }
+    }
+  ],
+  "drivers": [
+    {
+      "candidateSHA256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5",
+      "apkSHA256": "6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f",
+      "basePath": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+      "role": "fresh-install",
+      "slot": "m5001",
+      "sourceSHA256": "9bdc04a917e05d4152568fb8b20c59b418a32adc091295f559213b5971943f22",
+      "programSHA256": "4ded716aa681dd64e7ff002c10a6c6866af2c7b45c3d2b6b0a419fe86b9dcf47",
+      "sourcePath": "planning/betasimrc02/runtime-betasim25-repair02/fresh.py",
+      "argvSHA256": "ea3027ee0ec3c700da12a1781f472833e9d313bdfb33ed70cf560280f9c8cfda",
+      "actorStarted": false
+    },
+    {
+      "candidateSHA256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5",
+      "apkSHA256": "6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f",
+      "basePath": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+      "role": "sdk-first",
+      "slot": "m5002",
+      "sourceSHA256": "34e205479e3e67c96bb4367056fb7494f0b661be5b5f02635e9fc51586cfaa30",
+      "programSHA256": "3a61d03748687d53dd9660ba2c44c3a7816368a6e83105b6121182ef03c806ca",
+      "sourcePath": "planning/betaandroid02/runtime/sdk.py",
+      "argvSHA256": "d05af518fe3555009aa3d54781e3092b7ffd36d6e9764833d45eaa1e8f4f2af9",
+      "actorStarted": false
+    },
+    {
+      "candidateSHA256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5",
+      "apkSHA256": "6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f",
+      "basePath": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+      "role": "sdk-second",
+      "slot": "m5003",
+      "sourceSHA256": "34e205479e3e67c96bb4367056fb7494f0b661be5b5f02635e9fc51586cfaa30",
+      "programSHA256": "3a61d03748687d53dd9660ba2c44c3a7816368a6e83105b6121182ef03c806ca",
+      "sourcePath": "planning/betaandroid02/runtime/sdk.py",
+      "argvSHA256": "1f2dee79c7edfdca3526e533b4eb5e433a5b30b9fe9ffbb91fc5da4136b18d99",
+      "actorStarted": false
+    },
+    {
+      "candidateSHA256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5",
+      "apkSHA256": "6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f",
+      "basePath": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+      "role": "native-gate",
+      "slot": "r900",
+      "sourceSHA256": "7a8eba76038c2db643be3bd01fd2fc4dae2b2f2cee1fdd247ca2ffad644597c7",
+      "programSHA256": "b7ac3fcbf52361bf860c5a49022711b8621351e49ee65b99e8c77c7aff088cca",
+      "sourcePath": "planning/betaandroid02/runtime/native.py",
+      "argvSHA256": "4d91bcffa6a70f363810148273cfbeb2f34bb7bae9d39c4bec51016398b9dac5",
+      "actorStarted": false
+    },
+    {
+      "candidateSHA256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5",
+      "apkSHA256": "6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f",
+      "basePath": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+      "role": "unused-maintenance",
+      "slot": "m5004",
+      "sourceSHA256": "6e72a679123d8b367583e4bf415b063947224c9abd91b93882813481ce0259b4",
+      "programSHA256": "7218b846560a1a55d448e460ba318c92486107bbc5d992c643d9187cb29f725f",
+      "sourcePath": "planning/betasimrc02/runtime/archive.py",
+      "argvSHA256": "0de3178ef94501d5431bda2220ca5f5d8506ae2c7d8d0baeb85efafb982aefcc",
+      "actorStarted": false
+    },
+    {
+      "candidateSHA256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5",
+      "apkSHA256": "6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f",
+      "basePath": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+      "role": "polygon",
+      "slot": "r901",
+      "sourceSHA256": "d1631b7d22a5ba0bd7563cdc2168ed632f4e3a192fdfb38ade85fbb4f5c8a723",
+      "programSHA256": "bae05d289ee25518e2a487e8eae194a65e7d77255dd1fcff14e41db9891f36f3",
+      "sourcePath": "planning/betasimrc02/g3live/owner.py",
+      "argvSHA256": "5626f3d2dea4904a0a520969d64a2a53ff8aa24f6a90b589289e62ce1c3862ac",
+      "actorStarted": false
+    }
+  ],
+  "mockClosedPrefix": [
+    {
+      "role": "fresh-install",
+      "completed": 0,
+      "candidateSHA256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5",
+      "sourceIdentity": "0e6fead7911a8f8d5bb6e859978d7c6f5c4f5ce4687568f082c1c883791c1490",
+      "escrowSHA256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "authorityRestorable": false
+    },
+    {
+      "role": "sdk-first",
+      "completed": 1,
+      "candidateSHA256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5",
+      "sourceIdentity": "0e6fead7911a8f8d5bb6e859978d7c6f5c4f5ce4687568f082c1c883791c1490",
+      "escrowSHA256": "6d52cf79468af88a71dcbcf1abbd40b9e91f82e178d3de28cd28c4e23342f1d7",
+      "authorityRestorable": false
+    },
+    {
+      "role": "sdk-second",
+      "completed": 2,
+      "candidateSHA256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5",
+      "sourceIdentity": "0e6fead7911a8f8d5bb6e859978d7c6f5c4f5ce4687568f082c1c883791c1490",
+      "escrowSHA256": "e1fa5008bd6a8f29b2b580634c62fc00dd0ff35c688543fda2ac07b28720b892",
+      "authorityRestorable": false
+    },
+    {
+      "role": "native-gate",
+      "completed": 3,
+      "candidateSHA256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5",
+      "sourceIdentity": "0e6fead7911a8f8d5bb6e859978d7c6f5c4f5ce4687568f082c1c883791c1490",
+      "escrowSHA256": "455f9bb656f1024b72cc64ac31453ed0160bc00130f019808cb0101f59b563d7",
+      "authorityRestorable": false
+    },
+    {
+      "role": "unused-maintenance",
+      "completed": 4,
+      "candidateSHA256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5",
+      "sourceIdentity": "0e6fead7911a8f8d5bb6e859978d7c6f5c4f5ce4687568f082c1c883791c1490",
+      "escrowSHA256": "c561ec7054132f98488ea7802d957111d80194238cc607a9b0f24c672f4a2e27",
+      "authorityRestorable": false
+    },
+    {
+      "role": "polygon",
+      "completed": 5,
+      "candidateSHA256": "4f32ab8c97b57f2d8e8bc50a4e2bf103fa9ab8df7613c214066b1cd8cdd0e7a5",
+      "sourceIdentity": "0e6fead7911a8f8d5bb6e859978d7c6f5c4f5ce4687568f082c1c883791c1490",
+      "escrowSHA256": "cd3e6aa8d975bba947b2db8d79731ebb143b5af2b5f7ec4a39e58eb6f6f28fef",
+      "authorityRestorable": false
+    }
+  ],
+  "nodeBoundary": {
+    "legacyDirectoryExit": 0,
+    "selectedZIPExit": 1,
+    "selectedZIPRefusal": "PRODUCT_LOADER_H9_R2_LOGICAL_MANIFEST_SHA",
+    "companionStarted": false
+  },
+  "rawResourceBoundary": "CANDIDATE_DIGEST_SCHEMA",
+  "runtimeAuthorityGranted": false
+}

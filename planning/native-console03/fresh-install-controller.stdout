@@ -1,0 +1,24 @@
+{
+  "candidateSHA256": "b2efcc484696e60b45a69db85201d1f57a5d0860bee938b92455b58e0d045e7e",
+  "captureComplete": true,
+  "controllerPID": 20551,
+  "kind": "result",
+  "raw": {
+    "stderr": {
+      "bytes": 6663,
+      "offset": 0,
+      "sha256": "c55d862600c792c3a9852f3717bc300a4ee2522f6429ecccb3765d0378ebebfe"
+    },
+    "stdout": {
+      "bytes": 0,
+      "offset": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "role": "fresh-install",
+  "rootExit": 1,
+  "rootPID": 20899,
+  "status": "FAILED_STOP_NO_RETRY_NOT_ACCEPTANCE",
+  "supervisorSHA256": "2280db09c8e83b91407ed12e9b67c70c28b702360f1dda1100203d33b1a954fa",
+  "wrapperFailure": null
+}

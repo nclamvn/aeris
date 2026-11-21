@@ -1,0 +1,1 @@
+{"status": "CANDIDATE_SEALED_ADMISSION_REFUSED", "candidateSHA256": "016f9e9f9d5afde7efda8501631c421cd46a5ec7578649439c48bba4e3308fdf", "historicalExpected": 13583, "guardianShortfallBytes": 581888, "newSealedMockCasesPassed": 4, "actualDriverInspectOnlyPassed": 15, "AndroidSITL": "NOT_CHECKED"}

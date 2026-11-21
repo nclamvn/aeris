@@ -1,0 +1,11 @@
+{
+  "case": "foreign-after-eof",
+  "conservationVerified": true,
+  "durationNs": 57753750,
+  "guardianPID": 87587,
+  "leaseHeld": true,
+  "mockOnly": true,
+  "parentReceiptNormal": false,
+  "pass": true,
+  "rootPID": 87586
+}

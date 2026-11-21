@@ -1,0 +1,71 @@
+{
+  "actorLaunched": false,
+  "authorizedRole": "fresh-install",
+  "consumedSHA256": "16cfdd7163ab8543e67bed337d9712556cc70d01e6361f4ea39c38632fff11ac",
+  "handoffSHA256": "fc3fddf39f21159de7c9f1ae53fc01610c98ba0de4cc2a2a5d9741d8afe3ceb4",
+  "hostScreen": {
+    "actorAuthorityGranted": false,
+    "artifactProjectedBytes": 41943040,
+    "blockers": [],
+    "candidateSHA256": "14864504580ee7b1dc156f882b946dac00ee374e3d16895c3b53414baf20b85e",
+    "diskFreeBytes": 45551591424,
+    "diskRequiredBytes": 23115535360,
+    "inventoryCutSHA256": "f411efb93b5686f430169269bdfbb48c23c855922b532594bf383a692822fe0d",
+    "lineage": {
+      "escrowSHA256": "83f192b8c9387aef884e93395c41aa50061e2229b916a5046f028bfa4e1aec67",
+      "ledgerSHA256": "7ea4ea4ee8b1f5449eac3ff09a5d45d0d103e60565b6984a6c8c7a72fb91cfda",
+      "quarantineBytes": 1150976,
+      "quarantineCount": 7,
+      "quarantineSHA256": "8fe719c6acb14f725eb68f9dc6653c2d4b12f0adf7548184f21927480a33deee",
+      "refundBytes": 0,
+      "version": 3
+    },
+    "locksHeld": 6,
+    "metadataProjectedBytes": 105365504,
+    "power": {
+      "AC": true,
+      "batteryPercent": 100
+    },
+    "registryPublished": false,
+    "retainedPIDsAbsent": [
+      74467,
+      75529,
+      77490,
+      77849,
+      77999
+    ],
+    "selectedRoles": [
+      "fresh-install",
+      "sdk-first",
+      "sdk-second",
+      "native-gate",
+      "unused-maintenance",
+      "polygon"
+    ],
+    "status": "ADMISSION_SCREEN_PASSED",
+    "writerHandoffInProcess": {
+      "candidateSHA256": "14864504580ee7b1dc156f882b946dac00ee374e3d16895c3b53414baf20b85e",
+      "diagnosticBoundBytes": 151552,
+      "failedLeaseCreditBytes": 0,
+      "inventoryCutSHA256": "f411efb93b5686f430169269bdfbb48c23c855922b532594bf383a692822fe0d",
+      "pid": 22337,
+      "role": "fresh-install",
+      "slot": "m5001",
+      "sourceIdentity": "e31496209be1dec49da8a14a20d676c62ba513124730e67a8014fad140f15416"
+    }
+  },
+  "materializedControlOriginals": 4,
+  "mode": "tamper",
+  "phase": "CONSUMED",
+  "productionSlotOpened": false,
+  "registrySHA256": "5b9365173a7acf590cb63073f79ffc7f86db2ae3e726f1e17a0afaea1c5c8da0",
+  "remainingRolesDeniedWithoutClose": [
+    "sdk-first",
+    "sdk-second",
+    "native-gate",
+    "unused-maintenance",
+    "polygon"
+  ],
+  "scope": "DISPOSABLE_REGISTRY_REAL_HOST_AND_SIX_LOCKS",
+  "tamperRejected": true
+}

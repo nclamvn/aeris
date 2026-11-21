@@ -1,0 +1,107 @@
+{
+  "OSCommandsDispatched": false,
+  "actorAuthority": false,
+  "postPrimeLimitUpperBytes": 20480,
+  "preparationOperationUpperBytes": 32768,
+  "profile": {
+    "auditAcquisitionPermits": 64,
+    "auditWindowBytes": 98304,
+    "coalesceMaximumNs": 250000000,
+    "encodedBudgetImpliesMissionAcceptance": false,
+    "format": "aeris-enforced-normal-storage-profile",
+    "fundingPurposeByMember": {
+      "closure.json": "lifecycle",
+      "console.txt": "child_output",
+      "health-audit.bin": "monitor",
+      "phase-timing.json": "lifecycle"
+    },
+    "guardianActivePeakBytes": 241664,
+    "guardianPhaseReservedBytes": {
+      "final-records-after-producers-closed": {
+        "cleanup": 65536,
+        "normalClose": 139264
+      },
+      "launch-query": {
+        "cleanup": 65536,
+        "normalClose": 139264,
+        "power": 16384,
+        "query": 20480
+      },
+      "launch-record": {
+        "cleanup": 65536,
+        "normalClose": 139264,
+        "power": 16384,
+        "recordStaging": 8192
+      },
+      "live": {
+        "cleanup": 65536,
+        "normalClose": 139264,
+        "power": 16384,
+        "query": 20480
+      },
+      "preparation": {
+        "cleanup": 65536,
+        "normalClose": 139264,
+        "query": 32768
+      },
+      "primed-admission": {
+        "cleanup": 65536,
+        "normalClose": 139264,
+        "power": 16384,
+        "recordStaging": 12288
+      }
+    },
+    "guardianRoleAllocatedBytes": {
+      "ap-observation": 49152,
+      "ap-reboot": 98304,
+      "archive-auto-first": 49152,
+      "archive-auto-second": 49152,
+      "archive-auto-third": 49152,
+      "corridor": 122880,
+      "fresh-install": 65536,
+      "integrated": 393216,
+      "link-loss": 98304,
+      "native-gate": 131072,
+      "native-restart": 98304,
+      "polygon": 122880,
+      "sdk-first": 65536,
+      "sdk-second": 65536,
+      "unused-maintenance": 49152
+    },
+    "id": "SIM_BETA_STORAGE_V1",
+    "maxBatchRows": 8,
+    "memberLogicalBytes": {
+      "adb-server-setup.json": 2048,
+      "admission.json": 8192,
+      "closure.json": 131072,
+      "console.txt": 512000,
+      "guest-sync-h4.json": 8192,
+      "health-audit.bin": 2080768,
+      "launch.json": 4096,
+      "phase-timing.json": 131072,
+      "power-helper-close.json": 8192,
+      "power-helper-launch.json": 8192,
+      "queries.jsonl": 8192,
+      "query-output.raw": 65536
+    },
+    "originalLogicalAuditBytes": 2097152,
+    "originalOuterAuditRows": 512,
+    "otherOwnerSourceHoldsBytes": {
+      "child_output": 528384,
+      "lifecycle": 135168,
+      "monitor": 98304
+    },
+    "rawFallbackNotCompressionCredit": true,
+    "sourceSHA256": "65f641000a623fdfb309a55e781fa999aabbbaae665df9207eb65cee1bced810",
+    "version": 1
+  },
+  "runtimeQueryClaims": [
+    {
+      "guardian": 16512
+    },
+    {
+      "guardian": 12544
+    }
+  ],
+  "status": "PASS"
+}

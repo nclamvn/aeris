@@ -1,0 +1,62 @@
+{
+  "cases": [
+    {
+      "SDKSpawnSeamReached": false,
+      "admissionWritten": false,
+      "case": "baseline",
+      "emulatorStarted": false,
+      "failure": "FileNotFoundError:[Errno 2] No such file or directory: '/Users/os/Downloads/AI technique/aeris/planning/lock-contract07/runtime/polygon-capsule.zip!/aeris_runtime/emulator.py'",
+      "guardConstantsChanged": false,
+      "mockOnly": true,
+      "pass": true,
+      "sourceSHA256": "9a89a9019a260b803cd250a58d9432b7bf68404440005009e680d3dd740a428e",
+      "status": "EXPECTED_REFUSAL"
+    },
+    {
+      "SDKSpawnSeamReached": true,
+      "admissionWritten": true,
+      "case": "patched",
+      "emulatorStarted": false,
+      "failure": "MockStopAtSDKSpawn:EXPECTED_SEAM_NO_EMULATOR",
+      "guardConstantsChanged": false,
+      "mockOnly": true,
+      "pass": true,
+      "sourceSHA256": "9a89a9019a260b803cd250a58d9432b7bf68404440005009e680d3dd740a428e",
+      "status": "STARTUP_ADMISSION_AND_FAILURE_DIAGNOSTIC_SOURCE_HASH_VERIFIED"
+    },
+    {
+      "SDKSpawnSeamReached": false,
+      "admissionWritten": false,
+      "case": "bad-loader",
+      "emulatorStarted": false,
+      "failure": "ValueError:POLYGON_EXECUTED_MODULE_ORIGIN:emulator",
+      "guardConstantsChanged": false,
+      "mockOnly": true,
+      "pass": true,
+      "sourceSHA256": "9a89a9019a260b803cd250a58d9432b7bf68404440005009e680d3dd740a428e",
+      "status": "EXPECTED_REFUSAL"
+    },
+    {
+      "SDKSpawnSeamReached": false,
+      "admissionWritten": false,
+      "case": "bad-predicate",
+      "emulatorStarted": false,
+      "failure": "ValueError:POLYGON_EXECUTED_WRITER_PREDICATE:emulator",
+      "guardConstantsChanged": false,
+      "mockOnly": true,
+      "pass": true,
+      "sourceSHA256": "9a89a9019a260b803cd250a58d9432b7bf68404440005009e680d3dd740a428e",
+      "status": "EXPECTED_REFUSAL"
+    }
+  ],
+  "emulatorStarted": false,
+  "mockSeams": [
+    "actor authority check for mock budget",
+    "campaign clock",
+    "power/health/ADB",
+    "SDK spawn boundary",
+    "inventory/source identity"
+  ],
+  "realGuardianRunControlFlow": true,
+  "status": "PASS"
+}

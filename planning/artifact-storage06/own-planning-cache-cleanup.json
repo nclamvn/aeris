@@ -1,0 +1,15 @@
+{
+  "files": [
+    {
+      "path": "planning/evidence-candidate04/runtime/__pycache__/polygon_capsule.cpython-314.pyc",
+      "sha256": "e7519f2367a6b1732959fddb69c979698cdc755963d1e4779fbd8b8b1762839f",
+      "bytes": 25003
+    },
+    {
+      "path": "planning/guardian-budget05/__pycache__/selected.cpython-314.pyc",
+      "sha256": "8996bca11afc3b6312cc46ed5dfcbc60f47914656822b982222db7f0cbb53b69",
+      "bytes": 2880
+    }
+  ],
+  "reason": "Only pyc created by this task at the recorded import timestamp"
+}

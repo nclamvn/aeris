@@ -1,0 +1,31 @@
+{
+  "admissionPassed": true,
+  "androidStarted": false,
+  "auditConsumedSHA256": "eb3a8275b1d8a789602c95f84ca2171818d63a188903d4fa9ad905ed3175fdcc",
+  "authorizationSHA256": "0c05db24198268ba2f4f8c1ccfeae789b8e921bc4ecf7225e027414b37656552",
+  "candidateSHA256": "762c57d46eaf15ede9bc6dc1a7da830f08d3b471a91e604a2f736146b27670a6",
+  "controllerPID": 63755,
+  "directoryFixture": {
+    "ancestorDeviceInodeModeStable": true,
+    "directoryLinkCountAfter": 3,
+    "directoryLinkCountBefore": 2,
+    "nextSlotAbsent": true,
+    "reproducesRejectedComparison": true
+  },
+  "escrowCreated": false,
+  "firstBlocker": "POLYGON_FRESH_NAMESPACE_DRIFT",
+  "hostQualificationSHA256": "5ad8e9f7ec598aaf9b6f006ff5fe59798a4938f381aa47f14c4c1383dcc5b7ed",
+  "laterRoleAuthorityIssued": false,
+  "m5101Opened": true,
+  "metadataLedgerCreated": false,
+  "physicalDiagnosticBytes": 16384,
+  "productionStepsCompleted": 0,
+  "profileConfigured": true,
+  "registrySHA256": "4950a003f4c49ee25f027101e75324835587329b5271c58168b2ccdd700ec1d7",
+  "rootExit": 1,
+  "rootPID": 63936,
+  "sitlStarted": false,
+  "slot": "m5101",
+  "stderrSHA256": "8c4014ccfcb91c325ce058ad6f9011d80d6ea169566c5dece0db4304f9a6c72f",
+  "terminalSHA256": "ec3df3a8607fbf48cf257a4a7f69b009a812fd13e083fb948309f3435c53deeb"
+}

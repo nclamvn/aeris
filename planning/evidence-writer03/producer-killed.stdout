@@ -1,0 +1,1 @@
+{"captureComplete": true, "case": "producer-killed", "guardianPID": 62352, "leaseHeld": true, "packBytes": 493, "pass": true, "phase": "FAILURE_DRAIN", "receiptExit": -9, "rootPID": 62351, "usedUpperBound": 73728}

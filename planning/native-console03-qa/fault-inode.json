@@ -1,0 +1,108 @@
+{
+  "scope": "ACTUAL_DIAGNOSTIC_ENROLLMENT_WITH_MOCK_BUDGET_AND_SYNTHETIC_OS_CHILDREN",
+  "Android": false,
+  "SDK": false,
+  "SITL": false,
+  "authority": false,
+  "mockOnly": true,
+  "worker": {
+    "scope": "ACTUAL_ENROLLED_MOCK_COMPONENT_SYNTHETIC_CONSOLE_ONLY",
+    "status": "PASS_ENROLLED_ACTUAL_CAPTURE_SMOKE",
+    "fault": "inode",
+    "capture": {
+      "stdout": {
+        "format": "AERIS_SDK_RAW_CONSOLE_V1",
+        "version": 1,
+        "path": "/Users/os/Downloads/AI technique/aeris/planning/native-console03-qa/.enrolled-st1pna58/m7201/guardian-sdk-raw/console.raw",
+        "logicalPath": "/Users/os/Downloads/AI technique/aeris/planning/native-console03-qa/.enrolled-st1pna58/m7201/guardian/console.txt",
+        "storageLayout": "AERIS_SDK_RAW_CONSOLE_V1",
+        "bytes": 8192,
+        "sha256": "331e51a1db88f85665957ed48b8effafb6555879b4a78da2d28895e82605dc1b",
+        "maximumBytes": 512000,
+        "allocatedBytes": 16384,
+        "bindingNonce": "2fd521ec9be615e2de3f1c7fae0c8076",
+        "sourceIdentity": "1111111111111111111111111111111111111111111111111111111111111111",
+        "candidateSHA256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "slot": "m7201",
+        "parentPID": 16633,
+        "producerPID": 16637,
+        "captureComplete": true,
+        "failure": null,
+        "EOF": true,
+        "observedBytes": 8192,
+        "observedSHA256": "331e51a1db88f85665957ed48b8effafb6555879b4a78da2d28895e82605dc1b",
+        "committedBytes": 8192,
+        "committedSHA256": "331e51a1db88f85665957ed48b8effafb6555879b4a78da2d28895e82605dc1b",
+        "pendingWrite": null,
+        "normalCloseQualified": true,
+        "leaseReleased": false,
+        "SDKExit": 0,
+        "logicalReference": {
+          "format": "aeris-logical-member-prefix",
+          "version": 2,
+          "context": {
+            "profile": "SIM_BETA_STORAGE_V1",
+            "role": "fresh-install",
+            "case": "m7201",
+            "sourceSHA256": "1111111111111111111111111111111111111111111111111111111111111111",
+            "owner": "guardian"
+          },
+          "member": "console.txt",
+          "throughSequence": 2,
+          "physicalBytes": 662,
+          "physicalSHA256": "e70fad5d0d036b594f1fc969525fefe2988acd32d34279cabfc60e73a7eee413",
+          "logicalBytes": 1103,
+          "logicalSHA256": "8da16b68132cc2309e0b8eff0abdf95bf615dd2ec5dd08e4b6b424cec7f5d03d",
+          "memberSealed": true,
+          "failureOnly": false
+        }
+      }
+    },
+    "guardianPackWriter": {
+      "pid": 16633,
+      "parentPID": 16628,
+      "lease": "117284f9a97c5d5b",
+      "sourceIdentity": "1111111111111111111111111111111111111111111111111111111111111111",
+      "instance": "8eb40fedb4d50fab1eb3d7e45841b6d6"
+    },
+    "sourceSHA256": "1bd990ddbe6b33d32a6a3bb701963887a73c77b1642f516118b5485260a066c8",
+    "metadataFacts": {
+      "bindingLogicalBytes": 2760,
+      "ledgerLogicalBytes": 7661,
+      "ledgerPhysicalBytes": 8192,
+      "ledgerEachHardCapBytes": 65536,
+      "originalAndPendingSourceEnvelopeBytes": 131072,
+      "pendingPeak": "NOT_MEASURED;unchanged_save_enforces_each64KiB",
+      "consoleFundingDebits": {
+        "guardian": 8192
+      },
+      "SDKRawMetadataLeaseClaimBytes": 8192,
+      "SDKRawMetadataLeaseStillHeld": false
+    }
+  },
+  "status": "PASS_ACTUAL_ENROLLED_SMOKE",
+  "diagnosticClosure": {
+    "format": "aeris-diagnostic-child-close",
+    "version": 3,
+    "pid": 16633,
+    "exit": 0,
+    "startedHostNs": 44200399408583,
+    "finishedHostNs": 44204359105916,
+    "capture": {
+      "stdout": {
+        "path": "/Users/os/Downloads/AI technique/aeris/planning/native-console03-qa/.enrolled-st1pna58/m7201/diagnostics/guardian-process/stdout",
+        "bytes": 2567,
+        "captureComplete": true,
+        "failure": null
+      },
+      "stderr": {
+        "path": "/Users/os/Downloads/AI technique/aeris/planning/native-console03-qa/.enrolled-st1pna58/m7201/diagnostics/guardian-process/stderr",
+        "bytes": 0,
+        "captureComplete": true,
+        "failure": null
+      }
+    },
+    "noAuthorityDischarge": true
+  },
+  "remainingMockLeases": 0
+}

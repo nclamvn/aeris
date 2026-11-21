@@ -1,0 +1,102 @@
+{
+  "cases": [
+    {
+      "case": "COMMIT",
+      "checkpointTrace": [
+        {
+          "artifactBytes": 57344,
+          "cap": 61440,
+          "phase": "BACKUP"
+        },
+        {
+          "artifactBytes": 12288,
+          "cap": 61440,
+          "phase": "REPLACED"
+        },
+        {
+          "artifactBytes": 12288,
+          "cap": 61440,
+          "phase": "VERIFIED"
+        }
+      ],
+      "compressedBytes": 12288,
+      "headroomBytes": 4096,
+      "oldBytes": 57344,
+      "pass": true,
+      "runtimeAuthority": false
+    },
+    {
+      "case": "BACKUP",
+      "checkpointTrace": [
+        {
+          "artifactBytes": 57344,
+          "cap": 61440,
+          "phase": "BACKUP"
+        }
+      ],
+      "compressedBytes": 12288,
+      "headroomBytes": 4096,
+      "oldBytes": 57344,
+      "pass": true,
+      "runtimeAuthority": false
+    },
+    {
+      "case": "REPLACED",
+      "checkpointTrace": [
+        {
+          "artifactBytes": 57344,
+          "cap": 61440,
+          "phase": "BACKUP"
+        },
+        {
+          "artifactBytes": 12288,
+          "cap": 61440,
+          "phase": "REPLACED"
+        }
+      ],
+      "compressedBytes": 12288,
+      "headroomBytes": 4096,
+      "oldBytes": 57344,
+      "pass": true,
+      "runtimeAuthority": false
+    },
+    {
+      "case": "VERIFIED",
+      "checkpointTrace": [
+        {
+          "artifactBytes": 57344,
+          "cap": 61440,
+          "phase": "BACKUP"
+        },
+        {
+          "artifactBytes": 12288,
+          "cap": 61440,
+          "phase": "REPLACED"
+        },
+        {
+          "artifactBytes": 12288,
+          "cap": 61440,
+          "phase": "VERIFIED"
+        }
+      ],
+      "compressedBytes": 12288,
+      "headroomBytes": 4096,
+      "oldBytes": 57344,
+      "pass": true,
+      "runtimeAuthority": false
+    },
+    {
+      "case": "STAGED_BYTES",
+      "checkpointTrace": [],
+      "compressedBytes": 12288,
+      "headroomBytes": 4096,
+      "oldBytes": 57344,
+      "pass": true,
+      "runtimeAuthority": false
+    }
+  ],
+  "guardChanges": false,
+  "oldLogicalBytesPreserved": true,
+  "scratchRemaining": [],
+  "status": "PASS"
+}

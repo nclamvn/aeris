@@ -1,0 +1,42 @@
+{
+  "removedFiles": [
+    {
+      "path": "planning/artifact-storage06/stage-alias-pins/compressed",
+      "sha256": "86cfa6c3aa81f066d436dedf435e6058b0d8e85bc62a0d95ac5d2e380dfbeab9",
+      "allocatedBytes": 53248,
+      "reason": "Owned uncommitted compression probe only; source originals untouched"
+    },
+    {
+      "path": "planning/artifact-storage06/stage-probe-1/compressed",
+      "sha256": "23a89756c3236bb198bdb9bb8cad15ee67fba6837f424b51b758ea7a70fa6bd2",
+      "allocatedBytes": 40960,
+      "reason": "Owned uncommitted compression probe only; source originals untouched"
+    },
+    {
+      "path": "planning/artifact-storage06/stage-probe-3/compressed",
+      "sha256": "68bdc88a87e6fce89def0edb315fa6e30d58a851e57c3fb634612b2d3b616f88",
+      "allocatedBytes": 40960,
+      "reason": "Owned uncommitted compression probe only; source originals untouched"
+    },
+    {
+      "path": "planning/artifact-storage06/stage-probe-61/compressed",
+      "sha256": "1067e0b2cd2404781dd8724768e6176baae9a3bbceb26ec86f6bf5fa3cbae55e",
+      "allocatedBytes": 24576,
+      "reason": "Owned uncommitted compression probe only; source originals untouched"
+    },
+    {
+      "path": "planning/artifact-storage06/stage-probe-62/compressed",
+      "sha256": "c08f1b7248f851ceb4f494d0c199eb62d693dbb523ad79f3616a08120153a567",
+      "allocatedBytes": 28672,
+      "reason": "Owned uncommitted compression probe only; source originals untouched"
+    },
+    {
+      "path": "planning/artifact-storage06/stage-probe-64/compressed",
+      "sha256": "2d28f8689f7b20443eb19115a390481c379dffa972e4aea705dd23cf69450e3b",
+      "allocatedBytes": 28672,
+      "reason": "Owned uncommitted compression probe only; source originals untouched"
+    }
+  ],
+  "historicalFilesRemoved": 0,
+  "rollbackManifestsRetained": true
+}

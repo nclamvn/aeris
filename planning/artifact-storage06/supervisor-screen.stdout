@@ -1,0 +1,85 @@
+{
+  "actorStarted": false,
+  "authorizationSHA256": "99fbdc763747df8db93570609df51a627ec605a6ed13453b8d73fcf163be4b32",
+  "candidateSHA256": "f5e5d77678c934a9773671d7a28a483b3ff30c8a9b4f10a70f2394070850b658",
+  "host": {
+    "adminSourceSHA256": "702601257a1d16c3d4f7521172a8fdc7ddf785daf3f9bad4d41796bbb85fa962",
+    "admission": {
+      "actualFreeBytes": 45313708032,
+      "artifactWholeAdmitted": true,
+      "diskWholeAdmitted": true,
+      "metadataSourceInventoryAdmitted": true,
+      "scope": "SOURCE_VERIFIED_FIFTEEN_ROLE_MILESTONE"
+    },
+    "authorityRestorable": false,
+    "automaticRetry": false,
+    "candidateSHA256": "f5e5d77678c934a9773671d7a28a483b3ff30c8a9b4f10a70f2394070850b658",
+    "dispatchInputs": {
+      "acceptedShort": null,
+      "gates": [],
+      "image": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+      "node": "/usr/local/bin/node",
+      "oldFault": null,
+      "storage": null
+    },
+    "flightAcceptance": false,
+    "format": "aeris-betasim25-root-host-qualification",
+    "hostPower": {
+      "AC": true,
+      "batteryPercent": 100,
+      "raw": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=23593059)\t100%; charged; 0:00 remaining present: true\n"
+    },
+    "originalClosedPrefix": {
+      "authorityRestorable": false,
+      "candidateSHA256": "f5e5d77678c934a9773671d7a28a483b3ff30c8a9b4f10a70f2394070850b658",
+      "completed": 0,
+      "escrowSHA256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "role": "fresh-install",
+      "sourceIdentity": "6c4419d3bc730180b5e1b85e91aece4204967cea78c46030f2e73259b5ec9d9b"
+    },
+    "producer": {
+      "pid": 98581,
+      "start": "Mon Nov 16 14:25:43 2026"
+    },
+    "proofs": {
+      "SDK": {
+        "adb": "1811e253b21b12cbfda7201ebaf86c10e7ddcb5c606a7a81f7c82b4c429c2d3b",
+        "emulator": "5e2249e94368759aabd8fa942d2961cfef07b980a44639a2ec9b7ced3fbe2281",
+        "systemImage": "a2a5eccce9411da7a286c86f38d9cc2c9a071c8c52c6f350e0811a48975b591a",
+        "systemImageProperties": "d916d95dd126aa9e98f9a7af054a0d4c893cdaf7c8b009748c6b2dc8354b8d2b",
+        "userdataSeed": "30e14955ebf1352266dc2ff8067e68104607e750abb9d3b36582b8af909fcb58"
+      },
+      "auditSHA256": "2a5cc95f999b09b72dc83a553984c6b0d2296fa3d2508ce2e9c12a187d1805de",
+      "contractSHA256": "96cf36ee34354607719b3bf6179c38791aa6fda172af8934555260e8f18c0ef6",
+      "diagnosticSHA256": "5f1f5a74f7be0bb5f7fef3e2d609b75b1e1b238cb4b4d2f967d2399ec73aabd2",
+      "profileSHA256": "8164a9b8320f1a86522ac0a1d26ac5adad426091a7d4f2537aab36db8dabf5cf",
+      "rolePrograms": {
+        "ap-observation": "96be5d578f3284286d82050398d0b9ffa4921a901f6f8e27d5b89dafa81c7020",
+        "ap-reboot": "8eefccc09bc3cbcf6b720234ecacecd8ebcce8a1834a9b3467245629d0e8be16",
+        "archive-auto-first": "b31d7ebfdd92973d0699cd5fcb6e78450cfa6df2b3a7c886e6b6227c768d2057",
+        "archive-auto-second": "b31d7ebfdd92973d0699cd5fcb6e78450cfa6df2b3a7c886e6b6227c768d2057",
+        "archive-auto-third": "b31d7ebfdd92973d0699cd5fcb6e78450cfa6df2b3a7c886e6b6227c768d2057",
+        "corridor": "8eefccc09bc3cbcf6b720234ecacecd8ebcce8a1834a9b3467245629d0e8be16",
+        "fresh-install": "4dfc16c01c8ea887770229b6a8e4395d42b19eac6fbb29103ab35c16079ee01f",
+        "integrated": "8eefccc09bc3cbcf6b720234ecacecd8ebcce8a1834a9b3467245629d0e8be16",
+        "link-loss": "8eefccc09bc3cbcf6b720234ecacecd8ebcce8a1834a9b3467245629d0e8be16",
+        "native-gate": "0842395e8bffaa5409a659b8199c0526080965caabcaebd1b6218ae53b1591dd",
+        "native-restart": "8eefccc09bc3cbcf6b720234ecacecd8ebcce8a1834a9b3467245629d0e8be16",
+        "polygon": "8eefccc09bc3cbcf6b720234ecacecd8ebcce8a1834a9b3467245629d0e8be16",
+        "sdk-first": "4c0fc229ac07bfea888454483cccabf32c44ef4b7f074f0dd2726a557c37d16e",
+        "sdk-second": "4c0fc229ac07bfea888454483cccabf32c44ef4b7f074f0dd2726a557c37d16e",
+        "unused-maintenance": "b31d7ebfdd92973d0699cd5fcb6e78450cfa6df2b3a7c886e6b6227c768d2057"
+      },
+      "sixLocksVerified": true
+    },
+    "role": "fresh-install",
+    "rolePlanSHA256": "6ecc29f4463928c856769b0aa9593abe16bd0858acc9b41ce94db523defa04fa",
+    "selectedModuleOriginVerified": true,
+    "slot": "m5601",
+    "sourceIdentity": "6c4419d3bc730180b5e1b85e91aece4204967cea78c46030f2e73259b5ec9d9b",
+    "status": "SOURCE_AND_HOST_SCREEN_ONLY_RUNTIME_GATES_STILL_REQUIRED",
+    "supervisorSHA256": "64c82365caa07619cb5c0b723f2000a0ece914278c0a2173fdd87d03ea624756",
+    "version": 1
+  },
+  "registryPublished": false
+}

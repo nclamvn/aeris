@@ -1,0 +1,11 @@
+{
+  "mockOnly": true,
+  "sourceIdentityIsFixture": true,
+  "files": [
+    {
+      "path": "metadata-budget/metadata-ledger.json",
+      "bytes": 4111,
+      "sha256": "d3abe0189d39db8b7e048eba1727f0ae2e2b203d0ee0857594ef133569e46093"
+    }
+  ]
+}

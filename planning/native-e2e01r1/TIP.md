@@ -1,0 +1,1 @@
+NATIVE-E2E01 R1: same six roles, current-host binding unchanged. Direct immutable predecessor 2f6945f. Optimize exact writer-site enumeration. No guards or caps raised. Candidate 0 timeout, all historical bytes retained. Seal only after equivalence and lifetime budget pass.

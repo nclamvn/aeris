@@ -1,0 +1,257 @@
+{
+  "diagnosticOnly": true,
+  "durationSeconds": 85.01070366699423,
+  "calls": [
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/candidate.py",
+      "function": "check",
+      "count": 100368
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/candidate.py",
+      "function": "visit",
+      "count": 100280
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/handoff_registry.py",
+      "function": "<genexpr>",
+      "count": 44314
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/product_inputs.py",
+      "function": "<genexpr>",
+      "count": 34392
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/inventory.py",
+      "function": "_check_scan_deadline",
+      "count": 22115
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/inventory.py",
+      "function": "check",
+      "count": 20648
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/inventory.py",
+      "function": "visit",
+      "count": 19940
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/member_pack.py",
+      "function": "_need",
+      "count": 17096
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/launcher.py",
+      "function": "current_charge",
+      "count": 14742
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/candidate.py",
+      "function": "<genexpr>",
+      "count": 13119
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/inventory.py",
+      "function": "artifact_physical_visit",
+      "count": 12535
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/product_inputs.py",
+      "function": "need",
+      "count": 9522
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/integrated_release.py",
+      "function": "need",
+      "count": 8206
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/inventory.py",
+      "function": "<genexpr>",
+      "count": 7757
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/cleanup.py",
+      "function": "cleanup",
+      "count": 6580
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/candidate.py",
+      "function": "<lambda>",
+      "count": 6260
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/product_inputs.py",
+      "function": "<lambda>",
+      "count": 6174
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/failed_owner_previous.py",
+      "function": "<genexpr>",
+      "count": 5958
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/candidate.py",
+      "function": "descend",
+      "count": 4832
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon_capsule.py",
+      "function": "need",
+      "count": 4498
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/escrow_codec.py",
+      "function": "need",
+      "count": 4352
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/product_inputs.py",
+      "function": "safe",
+      "count": 4032
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/handoff_registry.py",
+      "function": "<lambda>",
+      "count": 3756
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/product_inputs.py",
+      "function": "digest",
+      "count": 3054
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/runtime-betasim25-repair02/lifecycle.py",
+      "function": "<genexpr>",
+      "count": 2955
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/escrow_codec.py",
+      "function": "<genexpr>",
+      "count": 2816
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/beta-clean-01/a8/polygon_capsule.py",
+      "function": "need",
+      "count": 2676
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/artifact_storage.py",
+      "function": "_checked",
+      "count": 2628
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/escrow_codec.py",
+      "function": "integer",
+      "count": 1802
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/inventory.py",
+      "function": "<lambda>",
+      "count": 1769
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/inventory.py",
+      "function": "descend",
+      "count": 1740
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/input_roles10.py",
+      "function": "<genexpr>",
+      "count": 1672
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/pipeline_contract.py",
+      "function": "<lambda>",
+      "count": 1660
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/artifact_storage.py",
+      "function": "_fd_key",
+      "count": 1620
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/betasimrc02/runtime-betasim25-repair02/lifecycle.py",
+      "function": "need",
+      "count": 1600
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/launcher.py",
+      "function": "host_file_identity",
+      "count": 1517
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/failed_owner_previous.py",
+      "function": "need",
+      "count": 1499
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/writer_contract_adapter.py",
+      "function": "included",
+      "count": 1488
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/paths.py",
+      "function": "repository",
+      "count": 1475
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/launch_namespace.py",
+      "function": "directory_identity",
+      "count": 1422
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/launch_namespace.py",
+      "function": "entry_identity",
+      "count": 1392
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/fence_component.py",
+      "function": "<genexpr>",
+      "count": 1364
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/resource_model.py",
+      "function": "need",
+      "count": 1330
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/fence_component.py",
+      "function": "_need",
+      "count": 1221
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/launch_namespace.py",
+      "function": "scan_identity",
+      "count": 1168
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/writer_contract_adapter.py",
+      "function": "records",
+      "count": 1148
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/handoff_registry.py",
+      "function": "_read",
+      "count": 1099
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/artifact_storage.py",
+      "function": "aligned",
+      "count": 1080
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/escrow_codec.py",
+      "function": "take",
+      "count": 1020
+    },
+    {
+      "source": "/Users/os/Downloads/AI technique/aeris/planning/native-e2e01/runtime/polygon-capsule.zip!/aeris_runtime/pipeline_contract.py",
+      "function": "<genexpr>",
+      "count": 925
+    }
+  ],
+  "slotCreated": false
+}

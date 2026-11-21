@@ -1,0 +1,26 @@
+{
+  "artifactCapBytes": 42356736,
+  "atomicAfterBytes": 42246144,
+  "oldArtifactBytes": 42274816,
+  "reservedBytes": 5242880,
+  "stagingBytes": 94208,
+  "stagingCapBytes": 2097152,
+  "status": "PREFUNDED_ATOMIC_SINGLE_LINK",
+  "transaction": {
+    "aliases": [
+      "/Users/os/Downloads/AI technique/aeris/evidence/betasim-integrated01/candidates/0d7d786666e502f9371860186eab5b98d7177dc31824d94bb3709fdc25e91f98/candidate.json"
+    ],
+    "atime_ns": 1793428708949655411,
+    "bytes": 60196,
+    "chargedBytes": 61440,
+    "dev": 16777229,
+    "inode": 104277300,
+    "mode": 292,
+    "mtime_ns": 1793428679022221377,
+    "newChargedBytes": 32768,
+    "sha256": "32654689cf44228debb3be4e5c058c42f0f60d69aa4f40eb58fccd4a673a87b1",
+    "stagingPeakBytes": 94208,
+    "state": "PREPARED",
+    "target": "/Users/os/Downloads/AI technique/aeris/evidence/betasim-integrated01/candidates/0d7d786666e502f9371860186eab5b98d7177dc31824d94bb3709fdc25e91f98/candidate.json"
+  }
+}

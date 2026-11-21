@@ -1,0 +1,150 @@
+{
+  "scope": "ACTUAL_DIAGNOSTIC_ENROLLMENT_WITH_MOCK_BUDGET_AND_SYNTHETIC_OS_CHILDREN",
+  "Android": false,
+  "SDK": false,
+  "SITL": false,
+  "authority": false,
+  "mockOnly": true,
+  "worker": {
+    "scope": "ACTUAL_ENROLLED_MOCK_COMPONENT_SYNTHETIC_CONSOLE_ONLY",
+    "status": "PASS_EXPECTED_INCOMPLETE_CAPTURE",
+    "fault": "exit7",
+    "capture": {
+      "stdout": {
+        "format": "AERIS_SDK_RAW_CONSOLE_V1",
+        "version": 1,
+        "path": "/Users/os/Downloads/AI technique/aeris/planning/native-console03-qa/.enrolled-lq6mruza/m7201/guardian-sdk-raw/console.raw",
+        "logicalPath": "/Users/os/Downloads/AI technique/aeris/planning/native-console03-qa/.enrolled-lq6mruza/m7201/guardian/console.txt",
+        "storageLayout": "AERIS_SDK_RAW_CONSOLE_V1",
+        "bytes": 8192,
+        "sha256": "331e51a1db88f85665957ed48b8effafb6555879b4a78da2d28895e82605dc1b",
+        "maximumBytes": 512000,
+        "allocatedBytes": 16384,
+        "bindingNonce": "4f8ac52f5eb9ead91ebcadc23c4d3be9",
+        "sourceIdentity": "1111111111111111111111111111111111111111111111111111111111111111",
+        "candidateSHA256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "slot": "m7201",
+        "parentPID": 16335,
+        "producerPID": 16384,
+        "captureComplete": false,
+        "failure": "FAILURE_OR_INCOMPLETE_CAPTURE",
+        "EOF": true,
+        "observedBytes": 8192,
+        "observedSHA256": "331e51a1db88f85665957ed48b8effafb6555879b4a78da2d28895e82605dc1b",
+        "committedBytes": 8192,
+        "committedSHA256": "331e51a1db88f85665957ed48b8effafb6555879b4a78da2d28895e82605dc1b",
+        "pendingWrite": null,
+        "normalCloseQualified": false,
+        "leaseReleased": false,
+        "SDKExit": 7,
+        "logicalReference": {
+          "context": {
+            "case": "m7201",
+            "owner": "guardian",
+            "profile": "SIM_BETA_STORAGE_V1",
+            "role": "fresh-install",
+            "sourceSHA256": "1111111111111111111111111111111111111111111111111111111111111111"
+          },
+          "failureOnly": true,
+          "format": "aeris-logical-member-prefix",
+          "logicalBytes": 1132,
+          "logicalSHA256": "aa72ba4dc3038020322c7cfcdb720e0a632ccbedad6046a1360df879663e616a",
+          "member": "console.txt",
+          "memberSealed": false,
+          "physicalBytes": 640,
+          "physicalSHA256": "2ab52f7dc6b940ae92b3e98ffae9b87f0a2bd92e18ea38abf3c994ca3c83e543",
+          "throughSequence": 1,
+          "version": 2
+        }
+      }
+    },
+    "guardianPackWriter": {
+      "pid": 16335,
+      "parentPID": 16265,
+      "lease": "49efd10518a831fa",
+      "sourceIdentity": "1111111111111111111111111111111111111111111111111111111111111111",
+      "instance": "dbbca2c3cca01958d9669daebdc45e07"
+    },
+    "sourceSHA256": "1bd990ddbe6b33d32a6a3bb701963887a73c77b1642f516118b5485260a066c8",
+    "metadataFacts": {
+      "bindingLogicalBytes": 2789,
+      "ledgerLogicalBytes": 7894,
+      "ledgerPhysicalBytes": 8192,
+      "ledgerEachHardCapBytes": 65536,
+      "originalAndPendingSourceEnvelopeBytes": 131072,
+      "pendingPeak": "NOT_MEASURED;unchanged_save_enforces_each64KiB",
+      "consoleFundingDebits": {
+        "guardian": 8192
+      },
+      "SDKRawMetadataLeaseClaimBytes": 8192,
+      "SDKRawMetadataLeaseStillHeld": true
+    }
+  },
+  "status": "PASS_ACTUAL_ENROLLED_SMOKE",
+  "diagnosticClosure": {
+    "format": "aeris-diagnostic-child-failed-close",
+    "version": 1,
+    "pid": 16335,
+    "exit": 0,
+    "startedHostNs": 44131904356916,
+    "finishedHostNs": 44140895480875,
+    "capture": {
+      "stdout": {
+        "captureLayout": "VERIFIED_NORMAL_PREFIX_AND_EMERGENCY_SUFFIX",
+        "bytes": 2593,
+        "captureComplete": true,
+        "failure": null,
+        "normalPrefixRef": {
+          "path": "diagnostics/guardian-process/stdout",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "verified": true,
+          "observedFileBytes": 0,
+          "uncertainExtraBytes": 0
+        },
+        "emergencySuffixRef": {
+          "path": "observer/diagnostic-16335/stdout.raw",
+          "bytes": 2593,
+          "sha256": "5d9bb77013d517d527ecd93f8c6e8826647f379c3c5ffe32f5e59b178f7f5880"
+        },
+        "normalWriteRefusal": null,
+        "observedBytes": 2593,
+        "observedSHA256": "5d9bb77013d517d527ecd93f8c6e8826647f379c3c5ffe32f5e59b178f7f5880",
+        "logicalSHA256": "5d9bb77013d517d527ecd93f8c6e8826647f379c3c5ffe32f5e59b178f7f5880",
+        "uncertainNormalIO": false
+      },
+      "stderr": {
+        "captureLayout": "VERIFIED_NORMAL_PREFIX_AND_EMERGENCY_SUFFIX",
+        "bytes": 0,
+        "captureComplete": true,
+        "failure": null,
+        "normalPrefixRef": {
+          "path": "diagnostics/guardian-process/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "verified": true,
+          "observedFileBytes": 0,
+          "uncertainExtraBytes": 0
+        },
+        "emergencySuffixRef": null,
+        "normalWriteRefusal": null,
+        "observedBytes": 0,
+        "observedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "logicalSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "uncertainNormalIO": false
+      }
+    },
+    "captureFailure": null,
+    "failureDrain": true,
+    "normalCloseQualified": false,
+    "leaseReleased": false,
+    "pendingLease": "49efd10518a831fa",
+    "noAuthorityDischarge": true,
+    "failureReceiptRef": {
+      "path": "observer/diagnostic-16335/close.json",
+      "bytes": 1644,
+      "sha256": "710f01e72e7221f678db3ac21922308114d2668ec9b611c8cf2f4ac37aacdf10"
+    }
+  },
+  "remainingMockLeases": 2
+}

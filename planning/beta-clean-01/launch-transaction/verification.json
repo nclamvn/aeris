@@ -1,0 +1,424 @@
+{
+  "a8SHA256": "762c57d46eaf15ede9bc6dc1a7da830f08d3b471a91e604a2f736146b27670a6",
+  "cases": [
+    {
+      "actorStarted": false,
+      "auditConsumedSHA256": "a9c5833632739fc869c2cd1d4b8b3f557418ac25f4fce1ac5f21949d2ccef14e",
+      "checkpoints": [
+        "authorization-validated",
+        "writer-received",
+        "audit-consumed",
+        "profile-and-slot-created",
+        "owner-revalidation",
+        "owner-revalidation",
+        "ledger-and-baseline-durable",
+        "normal-drain-ledger-and-escrow-closed"
+      ],
+      "coldObserver": {
+        "authorityRestorable": false,
+        "candidateSHA256": "762c57d46eaf15ede9bc6dc1a7da830f08d3b471a91e604a2f736146b27670a6",
+        "completed": 1,
+        "escrowSHA256": "64bc3f810e1b1bd4644f7d3bbfca4236e9cf47411136d695b122c1df9e88b0c0",
+        "refusedForeignCandidate": "POLYGON_CHAIN_CANDIDATE_ROLE",
+        "refusedForeignSource": "POLYGON_CHAIN_UNCLEAN_OR_FOREIGN_ESCROW",
+        "refusedSkip": "POLYGON_EXACT_NEXT_ROLE",
+        "role": "sdk-first",
+        "sourceIdentity": "1ba4971d82b1922de6145e95740ed27af507560529be73200b24259430eb77a3"
+      },
+      "fixtureOnly": true,
+      "fixtureRemoved": true,
+      "ledgerSHA256": "e3f455222fedae1051402e4f7b9aadc81c60a6305090134f26b138682ba08864",
+      "nextSlot": "m5102",
+      "producerPID": 74863,
+      "refusals": {
+        "active-escrow": "POLYGON_CHAIN_UNCLEAN_OR_FOREIGN_ESCROW",
+        "double-consume": "POLYGON_CURRENT_SELECTION_AND_ONE_CONSUMER",
+        "duplicate-auth": "H13_PLAN_ONE_FRESH_ATTEMPT_NO_RETRY",
+        "early-successor": "POLYGON_EXACT_NEXT_ROLE",
+        "ended-writer": "POLYGON_WRITER_EPOCH_ENDED",
+        "no-permit-after-transfer": "POLYGON_SAME_SUPERVISOR_WRITER_REQUIRED",
+        "producer-still-alive": "POLYGON_CHAIN_PREDECESSOR_PROCESS_STILL_PRESENT",
+        "wrong-candidate": "POLYGON_EXECUTION_CANDIDATE_JOIN",
+        "wrong-writer-role": "POLYGON_SAME_SUPERVISOR_WRITER_REQUIRED"
+      },
+      "registrySHA256": "ce3ee9ef710ac28b5d8d0d698a76c59ea6f509909f5489acff16c1b67712917d",
+      "scenario": "valid",
+      "slot": "m5101",
+      "sourceIdentity": "1ba4971d82b1922de6145e95740ed27af507560529be73200b24259430eb77a3",
+      "terminalSHA256": "43caa2697e7fb8c8a8cad647ccd362bcb561096fe38ec06cf41727533e20b170"
+    },
+    {
+      "actorStarted": false,
+      "auditConsumedSHA256": "50b2265f88df28515305e5793588e824b56c09f9ca8a2b551073e2dabf85c7b1",
+      "checkpoints": [
+        "authorization-validated",
+        "writer-received",
+        "audit-consumed",
+        "profile-and-slot-created"
+      ],
+      "coldObserver": {
+        "refused": "POLYGON_EXACT_NEXT_ROLE"
+      },
+      "fixtureOnly": true,
+      "fixtureRemoved": true,
+      "linkCounts": [
+        4,
+        5
+      ],
+      "nextSlot": "m5102",
+      "producerPID": 74865,
+      "refusals": {
+        "double-consume": "POLYGON_CURRENT_SELECTION_AND_ONE_CONSUMER",
+        "early-successor": "POLYGON_EXACT_NEXT_ROLE",
+        "transaction": "POLYGON_FRESH_NAMESPACE_DRIFT",
+        "wrong-candidate": "POLYGON_EXECUTION_CANDIDATE_JOIN",
+        "wrong-writer-role": "POLYGON_SAME_SUPERVISOR_WRITER_REQUIRED"
+      },
+      "registrySHA256": "0818c8055e8cd2ba630c05c996dfa63c47092b2c0de26deee0158675500fb655",
+      "scenario": "original-a8",
+      "slot": "m5101",
+      "sourceIdentity": "1ba4971d82b1922de6145e95740ed27af507560529be73200b24259430eb77a3"
+    },
+    {
+      "actorStarted": false,
+      "checkpoints": [],
+      "coldObserver": {
+        "refused": "POLYGON_EXACT_NEXT_ROLE"
+      },
+      "fixtureOnly": true,
+      "fixtureRemoved": true,
+      "nextSlot": "m5102",
+      "producerPID": 74864,
+      "refusals": {
+        "transaction": "H13_PLAN_ROOT_EXECUTION_SHA"
+      },
+      "scenario": "bad-auth",
+      "slot": "m5101",
+      "sourceIdentity": "1ba4971d82b1922de6145e95740ed27af507560529be73200b24259430eb77a3"
+    },
+    {
+      "actorStarted": false,
+      "auditConsumedSHA256": "e2b712370dc112138a48b1e2094ac00bf38c505618e53d42fcb2233326b30cd9",
+      "checkpoints": [
+        "authorization-validated",
+        "writer-received",
+        "audit-consumed",
+        "profile-and-slot-created"
+      ],
+      "coldObserver": {
+        "refused": "POLYGON_EXACT_NEXT_ROLE"
+      },
+      "fixtureOnly": true,
+      "fixtureRemoved": true,
+      "nextSlot": "m5102",
+      "producerPID": 74874,
+      "refusals": {
+        "double-consume": "POLYGON_CURRENT_SELECTION_AND_ONE_CONSUMER",
+        "early-successor": "POLYGON_EXACT_NEXT_ROLE",
+        "transaction": "NAMESPACE_UNDECLARED_OR_REPLACED_ENTRY",
+        "wrong-candidate": "POLYGON_EXECUTION_CANDIDATE_JOIN",
+        "wrong-writer-role": "POLYGON_SAME_SUPERVISOR_WRITER_REQUIRED"
+      },
+      "registrySHA256": "df2493845f6588e6a8fb11df17eaeb86348b8d8135d15df5fbc6dd0023728963",
+      "scenario": "extra-sibling",
+      "slot": "m5101",
+      "sourceIdentity": "1ba4971d82b1922de6145e95740ed27af507560529be73200b24259430eb77a3"
+    },
+    {
+      "actorStarted": false,
+      "auditConsumedSHA256": "d26bebafa0dc76e2c6d2c2bf1c63c6e549fb122144d9e1e86f961c941cf30140",
+      "checkpoints": [
+        "authorization-validated",
+        "writer-received",
+        "audit-consumed",
+        "profile-and-slot-created"
+      ],
+      "coldObserver": {
+        "refused": "POLYGON_EXACT_NEXT_ROLE"
+      },
+      "fixtureOnly": true,
+      "fixtureRemoved": true,
+      "nextSlot": "m5102",
+      "producerPID": 75135,
+      "refusals": {
+        "double-consume": "POLYGON_CURRENT_SELECTION_AND_ONE_CONSUMER",
+        "early-successor": "POLYGON_EXACT_NEXT_ROLE",
+        "transaction": "NAMESPACE_UNDECLARED_OR_REPLACED_ENTRY",
+        "wrong-candidate": "POLYGON_EXECUTION_CANDIDATE_JOIN",
+        "wrong-writer-role": "POLYGON_SAME_SUPERVISOR_WRITER_REQUIRED"
+      },
+      "registrySHA256": "7fa259262fe78be4b2ad1685cab8f83ad7a342b110bfe3ed17337bd3b280189f",
+      "scenario": "next-slot-alias",
+      "slot": "m5101",
+      "sourceIdentity": "1ba4971d82b1922de6145e95740ed27af507560529be73200b24259430eb77a3"
+    },
+    {
+      "actorStarted": false,
+      "auditConsumedSHA256": "fc32c2bed46d1178701e7691fc84542a5155cbf47c766533f622de3b5f27b49c",
+      "checkpoints": [
+        "authorization-validated",
+        "writer-received",
+        "audit-consumed",
+        "profile-and-slot-created"
+      ],
+      "coldObserver": {
+        "refused": "POLYGON_EXACT_NEXT_ROLE"
+      },
+      "fixtureOnly": true,
+      "fixtureRemoved": true,
+      "nextSlot": "m5102",
+      "producerPID": 75140,
+      "refusals": {
+        "double-consume": "POLYGON_CURRENT_SELECTION_AND_ONE_CONSUMER",
+        "early-successor": "POLYGON_EXACT_NEXT_ROLE",
+        "transaction": "NAMESPACE_PARENT_REPLACED",
+        "wrong-candidate": "POLYGON_EXECUTION_CANDIDATE_JOIN",
+        "wrong-writer-role": "POLYGON_SAME_SUPERVISOR_WRITER_REQUIRED"
+      },
+      "registrySHA256": "0eb0c162db91c4cbe110db4e1ed7021a4b25d545cc5db333e8fddf1e4ac6bb24",
+      "scenario": "replace-parent",
+      "slot": "m5101",
+      "sourceIdentity": "1ba4971d82b1922de6145e95740ed27af507560529be73200b24259430eb77a3"
+    },
+    {
+      "actorStarted": false,
+      "aliasInjected": true,
+      "auditConsumedSHA256": "934192204f89a929f58153d0758528eddd9f5b5760695f0a260d52ee96feb7c9",
+      "checkpoints": [
+        "authorization-validated",
+        "writer-received",
+        "audit-consumed",
+        "profile-and-slot-created"
+      ],
+      "coldObserver": {
+        "refused": "POLYGON_EXACT_NEXT_ROLE"
+      },
+      "fixtureOnly": true,
+      "fixtureRemoved": true,
+      "nextSlot": "m5102",
+      "producerPID": 75264,
+      "refusals": {
+        "double-consume": "POLYGON_CURRENT_SELECTION_AND_ONE_CONSUMER",
+        "early-successor": "POLYGON_EXACT_NEXT_ROLE",
+        "transaction": "NAMESPACE_PARENT_ALIAS_OR_MISSING",
+        "wrong-candidate": "POLYGON_EXECUTION_CANDIDATE_JOIN",
+        "wrong-writer-role": "POLYGON_SAME_SUPERVISOR_WRITER_REQUIRED"
+      },
+      "registrySHA256": "879549e2842b5ab385aa992709abcb5a765900400e3d89648f41005236db53f8",
+      "scenario": "parent-alias",
+      "slot": "m5101",
+      "sourceIdentity": "1ba4971d82b1922de6145e95740ed27af507560529be73200b24259430eb77a3"
+    },
+    {
+      "actorStarted": false,
+      "auditConsumedSHA256": "333053b5b8debca46c239b5bfc3798ad3ae905aa8e2a216ec6f20e1449bf3d65",
+      "checkpoints": [
+        "authorization-validated",
+        "writer-received",
+        "audit-consumed",
+        "profile-and-slot-created"
+      ],
+      "coldObserver": {
+        "refused": "POLYGON_EXACT_NEXT_ROLE"
+      },
+      "fixtureOnly": true,
+      "fixtureRemoved": true,
+      "nextSlot": "m5102",
+      "producerPID": 75480,
+      "refusals": {
+        "double-consume": "POLYGON_CURRENT_SELECTION_AND_ONE_CONSUMER",
+        "early-successor": "POLYGON_EXACT_NEXT_ROLE",
+        "transaction": "NAMESPACE_UNDECLARED_OR_REPLACED_ENTRY",
+        "wrong-candidate": "POLYGON_EXECUTION_CANDIDATE_JOIN",
+        "wrong-writer-role": "POLYGON_SAME_SUPERVISOR_WRITER_REQUIRED"
+      },
+      "registrySHA256": "94ffd711ad1824695ed4a9e7e98c6a36d79666d3274f704a2abde38a8dc048f2",
+      "scenario": "replace-owned-slot",
+      "slot": "m5101",
+      "sourceIdentity": "1ba4971d82b1922de6145e95740ed27af507560529be73200b24259430eb77a3"
+    },
+    {
+      "actorStarted": false,
+      "auditConsumedSHA256": "ee6e6bf4c7d44f1eb56115c4e9c8ea683498f79b982ad11531039e081adbadc5",
+      "checkpoints": [
+        "authorization-validated",
+        "writer-received",
+        "audit-consumed",
+        "profile-and-slot-created"
+      ],
+      "coldObserver": {
+        "refused": "POLYGON_EXACT_NEXT_ROLE"
+      },
+      "fixtureOnly": true,
+      "fixtureRemoved": true,
+      "nextSlot": "m5102",
+      "producerPID": 75482,
+      "refusals": {
+        "double-consume": "POLYGON_CURRENT_SELECTION_AND_ONE_CONSUMER",
+        "early-successor": "POLYGON_EXACT_NEXT_ROLE",
+        "transaction": "NAMESPACE_UNDECLARED_OR_REPLACED_ENTRY",
+        "wrong-candidate": "POLYGON_EXECUTION_CANDIDATE_JOIN",
+        "wrong-writer-role": "POLYGON_SAME_SUPERVISOR_WRITER_REQUIRED"
+      },
+      "registrySHA256": "923be40d3570bf4d30c0a91d4e96dd0c8648ae5bf0f7057526bae7189bda7284",
+      "scenario": "audit-marker-tampered",
+      "slot": "m5101",
+      "sourceIdentity": "1ba4971d82b1922de6145e95740ed27af507560529be73200b24259430eb77a3"
+    },
+    {
+      "actorStarted": false,
+      "auditConsumedSHA256": "aaa2ada850bd279f09c016e4280a5e28a22d731689caf20480f5b3500fc8458b",
+      "checkpoints": [
+        "authorization-validated",
+        "writer-received",
+        "audit-consumed",
+        "profile-and-slot-created",
+        "owner-revalidation",
+        "owner-revalidation",
+        "ledger-and-baseline-durable",
+        "normal-drain-ledger-and-escrow-closed"
+      ],
+      "coldObserver": {
+        "refused": "INTEGRATED_RELEASE_ESCROW_CLOSED_TERMINAL_SHA"
+      },
+      "fixtureOnly": true,
+      "fixtureRemoved": true,
+      "ledgerSHA256": "25ad516685cd3c2de4442af3f1aa4201e06406927055d40077342caeb2a57515",
+      "nextSlot": "m5102",
+      "producerPID": 75504,
+      "refusals": {
+        "active-escrow": "POLYGON_CHAIN_UNCLEAN_OR_FOREIGN_ESCROW",
+        "double-consume": "POLYGON_CURRENT_SELECTION_AND_ONE_CONSUMER",
+        "duplicate-auth": "H13_PLAN_ONE_FRESH_ATTEMPT_NO_RETRY",
+        "early-successor": "POLYGON_EXACT_NEXT_ROLE",
+        "ended-writer": "POLYGON_WRITER_EPOCH_ENDED",
+        "no-permit-after-transfer": "POLYGON_SAME_SUPERVISOR_WRITER_REQUIRED",
+        "producer-still-alive": "POLYGON_CHAIN_PREDECESSOR_PROCESS_STILL_PRESENT",
+        "wrong-candidate": "POLYGON_EXECUTION_CANDIDATE_JOIN",
+        "wrong-writer-role": "POLYGON_SAME_SUPERVISOR_WRITER_REQUIRED"
+      },
+      "registrySHA256": "3f9c6e5df59f7d874c5427ad4f9e2e1bd3a97cfba0354c38890af8c266ac6430",
+      "scenario": "closure-tampered",
+      "slot": "m5101",
+      "sourceIdentity": "1ba4971d82b1922de6145e95740ed27af507560529be73200b24259430eb77a3",
+      "terminalSHA256": "43caa2697e7fb8c8a8cad647ccd362bcb561096fe38ec06cf41727533e20b170"
+    },
+    {
+      "actorStarted": false,
+      "auditConsumedSHA256": "7f22dc1865dc8434e6ab9e49257fcc4cb0c0e76d22df8867358d994217c5f308",
+      "checkpoints": [
+        "authorization-validated",
+        "writer-received",
+        "audit-consumed",
+        "profile-and-slot-created",
+        "owner-revalidation",
+        "owner-revalidation",
+        "ledger-and-baseline-durable",
+        "normal-drain-ledger-and-escrow-closed"
+      ],
+      "coldObserver": {
+        "refused": "INTEGRATED_RELEASE_ESCROW_CLOSED_LEDGER_SHA"
+      },
+      "fixtureOnly": true,
+      "fixtureRemoved": true,
+      "ledgerSHA256": "a3e01396ddd2b9282df0533b2d4f89c7369dc1f8f87e08fba7e4a01a29404102",
+      "nextSlot": "m5102",
+      "producerPID": 75534,
+      "refusals": {
+        "active-escrow": "POLYGON_CHAIN_UNCLEAN_OR_FOREIGN_ESCROW",
+        "double-consume": "POLYGON_CURRENT_SELECTION_AND_ONE_CONSUMER",
+        "duplicate-auth": "H13_PLAN_ONE_FRESH_ATTEMPT_NO_RETRY",
+        "early-successor": "POLYGON_EXACT_NEXT_ROLE",
+        "ended-writer": "POLYGON_WRITER_EPOCH_ENDED",
+        "no-permit-after-transfer": "POLYGON_SAME_SUPERVISOR_WRITER_REQUIRED",
+        "producer-still-alive": "POLYGON_CHAIN_PREDECESSOR_PROCESS_STILL_PRESENT",
+        "wrong-candidate": "POLYGON_EXECUTION_CANDIDATE_JOIN",
+        "wrong-writer-role": "POLYGON_SAME_SUPERVISOR_WRITER_REQUIRED"
+      },
+      "registrySHA256": "23a14f142075da56b980132aa21fe8898bd84f597169857bdc7ad14903ef3307",
+      "scenario": "ledger-tampered",
+      "slot": "m5101",
+      "sourceIdentity": "1ba4971d82b1922de6145e95740ed27af507560529be73200b24259430eb77a3",
+      "terminalSHA256": "43caa2697e7fb8c8a8cad647ccd362bcb561096fe38ec06cf41727533e20b170"
+    },
+    {
+      "actorStarted": false,
+      "auditConsumedSHA256": "0d9acc12289e2caffac023efcf3b8b00fcd5d410de82c4b446b208f2bcc6641d",
+      "checkpoints": [
+        "authorization-validated",
+        "writer-received",
+        "audit-consumed",
+        "profile-and-slot-created",
+        "owner-revalidation",
+        "owner-revalidation",
+        "ledger-and-baseline-durable",
+        "normal-drain-ledger-and-escrow-closed"
+      ],
+      "coldObserver": {
+        "refused": "INTEGRATED_RELEASE_ESCROW_CLOSED_NO_PENDING_VERSION"
+      },
+      "fixtureOnly": true,
+      "fixtureRemoved": true,
+      "ledgerSHA256": "ea430277201071d28edab8a5689f1f037c9f1ae06c897ef15efa29f3e1a211c1",
+      "nextSlot": "m5102",
+      "producerPID": 75536,
+      "refusals": {
+        "active-escrow": "POLYGON_CHAIN_UNCLEAN_OR_FOREIGN_ESCROW",
+        "double-consume": "POLYGON_CURRENT_SELECTION_AND_ONE_CONSUMER",
+        "duplicate-auth": "H13_PLAN_ONE_FRESH_ATTEMPT_NO_RETRY",
+        "early-successor": "POLYGON_EXACT_NEXT_ROLE",
+        "ended-writer": "POLYGON_WRITER_EPOCH_ENDED",
+        "no-permit-after-transfer": "POLYGON_SAME_SUPERVISOR_WRITER_REQUIRED",
+        "producer-still-alive": "POLYGON_CHAIN_PREDECESSOR_PROCESS_STILL_PRESENT",
+        "wrong-candidate": "POLYGON_EXECUTION_CANDIDATE_JOIN",
+        "wrong-writer-role": "POLYGON_SAME_SUPERVISOR_WRITER_REQUIRED"
+      },
+      "registrySHA256": "ad630d460050d78e6c830a68393a5c41513a2d71e70c10f0c583036af5966bc3",
+      "scenario": "pending-ledger",
+      "slot": "m5101",
+      "sourceIdentity": "1ba4971d82b1922de6145e95740ed27af507560529be73200b24259430eb77a3",
+      "terminalSHA256": "43caa2697e7fb8c8a8cad647ccd362bcb561096fe38ec06cf41727533e20b170"
+    },
+    {
+      "actorStarted": false,
+      "auditConsumedSHA256": "56deaf339f1a02f4d820f07e2f477bf4a36fb9b30f4f1134e6a767e9dbcadd01",
+      "checkpoints": [
+        "authorization-validated",
+        "writer-received",
+        "audit-consumed",
+        "profile-and-slot-created",
+        "owner-revalidation",
+        "owner-revalidation",
+        "ledger-and-baseline-durable"
+      ],
+      "coldObserver": {
+        "refused": "POLYGON_CHAIN_UNCLEAN_OR_FOREIGN_ESCROW"
+      },
+      "fixtureOnly": true,
+      "fixtureRemoved": true,
+      "nextSlot": "m5102",
+      "producerPID": 75598,
+      "refusals": {
+        "active-escrow": "POLYGON_CHAIN_UNCLEAN_OR_FOREIGN_ESCROW",
+        "double-consume": "POLYGON_CURRENT_SELECTION_AND_ONE_CONSUMER",
+        "duplicate-auth": "H13_PLAN_ONE_FRESH_ATTEMPT_NO_RETRY",
+        "early-successor": "POLYGON_EXACT_NEXT_ROLE",
+        "ended-writer": "POLYGON_WRITER_EPOCH_ENDED",
+        "no-permit-after-transfer": "POLYGON_SAME_SUPERVISOR_WRITER_REQUIRED",
+        "wrong-candidate": "POLYGON_EXECUTION_CANDIDATE_JOIN",
+        "wrong-writer-role": "POLYGON_SAME_SUPERVISOR_WRITER_REQUIRED"
+      },
+      "registrySHA256": "c15bdcab4e01b24ba91702ac68cf43ac7a93944619be5286db51f31bcd0b046b",
+      "scenario": "producer-exit-before-close",
+      "slot": "m5101",
+      "sourceIdentity": "1ba4971d82b1922de6145e95740ed27af507560529be73200b24259430eb77a3"
+    }
+  ],
+  "errors": {},
+  "productionLaunches": 0,
+  "status": "PASS_NAMESPACE_TRANSACTION",
+  "suiteSHA256": {
+    "namespace.py": "3d5e1a1b0a19edccf595efc69f102e1dfa26909c4d5c9abcae544fa76c726416",
+    "test_transaction.py": "43dc21b575d50e519cb39b1a5d548ba0e99e1430f47ebd04560e542e0b3d7b85"
+  }
+}

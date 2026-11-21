@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "/Users/os/Downloads/AI technique/aeris/evidence/runtime-transport15-atomic-prep/candidates/6282764a046da99db330ffd2c93e52ebd0a57f48b6a1e42d1a6b83c1e230f897/source/aeris_runtime/candidate.py",
+    "/Users/os/Downloads/AI technique/aeris/evidence/runtime-transport15-atomic-prep/candidates/objects/49f24ed0608d06b013c56f9c7b85637e54e39af4f88b7be21ae4e3b79e9f47b4"
+  ],
+  "atime_ns": 1793332252224355739,
+  "bytes": 32676,
+  "chargedBytes": 32768,
+  "dev": 16777231,
+  "inode": 103662054,
+  "mode": 292,
+  "mtime_ns": 1793332252075789128,
+  "newChargedBytes": 24576,
+  "sha256": "49f24ed0608d06b013c56f9c7b85637e54e39af4f88b7be21ae4e3b79e9f47b4",
+  "stagingPeakBytes": 57344,
+  "state": "PREPARED",
+  "target": "/Users/os/Downloads/AI technique/aeris/evidence/runtime-transport15-atomic-prep/candidates/6282764a046da99db330ffd2c93e52ebd0a57f48b6a1e42d1a6b83c1e230f897/source/aeris_runtime/candidate.py"
+}

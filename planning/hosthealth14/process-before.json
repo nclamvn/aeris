@@ -1,0 +1,1480 @@
+{
+  "status": "FAIL",
+  "patched": false,
+  "scope": "TWO_REAL_OS_PROCESSES_SELECTED_IPC_FULL_REAL_READONLY_INVENTORY_SYNTHETIC_HEALTH",
+  "client": {
+    "queries": 590,
+    "failures": [
+      {
+        "start": 1037755181833625,
+        "end": 1037755338955666,
+        "pass": false,
+        "error": "TimeoutError:timed out"
+      },
+      {
+        "start": 1037755401632791,
+        "end": 1037755576228750,
+        "pass": false,
+        "error": "TimeoutError:timed out"
+      },
+      {
+        "start": 1037755595090958,
+        "end": 1037755696033375,
+        "pass": false,
+        "error": "TimeoutError:timed out"
+      },
+      {
+        "start": 1037755702021666,
+        "end": 1037755806114083,
+        "pass": false,
+        "error": "TimeoutError:timed out"
+      }
+    ],
+    "maxNs": 174595959
+  },
+  "inventory": [
+    {
+      "n": 0,
+      "pass": true,
+      "wallNs": 914711291,
+      "metadataBytes": 44019712,
+      "artifactBytes": 36327424
+    },
+    {
+      "n": 1,
+      "pass": true,
+      "wallNs": 675043500,
+      "metadataBytes": 44019712,
+      "artifactBytes": 36327424
+    },
+    {
+      "n": 2,
+      "pass": true,
+      "wallNs": 673549584,
+      "metadataBytes": 44019712,
+      "artifactBytes": 36327424
+    },
+    {
+      "n": 3,
+      "pass": true,
+      "wallNs": 958300791,
+      "metadataBytes": 44019712,
+      "artifactBytes": 36327424
+    },
+    {
+      "n": 4,
+      "pass": true,
+      "wallNs": 1272291292,
+      "metadataBytes": 44019712,
+      "artifactBytes": 36327424
+    },
+    {
+      "n": 5,
+      "pass": true,
+      "wallNs": 849827833,
+      "metadataBytes": 44019712,
+      "artifactBytes": 36327424
+    }
+  ],
+  "collections": [
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037752152123708,
+      "end": 1037752152247541
+    },
+    {
+      "generation": 0,
+      "collected": 294,
+      "uncollectable": 0,
+      "start": 1037752227373125,
+      "end": 1037752230218208
+    },
+    {
+      "generation": 0,
+      "collected": 392,
+      "uncollectable": 0,
+      "start": 1037752334226041,
+      "end": 1037752334275500
+    },
+    {
+      "generation": 0,
+      "collected": 462,
+      "uncollectable": 0,
+      "start": 1037752402171000,
+      "end": 1037752402217583
+    },
+    {
+      "generation": 0,
+      "collected": 1764,
+      "uncollectable": 0,
+      "start": 1037752412100833,
+      "end": 1037752412287750
+    },
+    {
+      "generation": 0,
+      "collected": 1596,
+      "uncollectable": 0,
+      "start": 1037752422973583,
+      "end": 1037752423139250
+    },
+    {
+      "generation": 0,
+      "collected": 1946,
+      "uncollectable": 0,
+      "start": 1037752430153291,
+      "end": 1037752430334083
+    },
+    {
+      "generation": 0,
+      "collected": 698,
+      "uncollectable": 0,
+      "start": 1037752445107541,
+      "end": 1037752445214791
+    },
+    {
+      "generation": 0,
+      "collected": 40,
+      "uncollectable": 0,
+      "start": 1037752456168333,
+      "end": 1037752456306458
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037752465664708,
+      "end": 1037752465761791
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037752475607000,
+      "end": 1037752475750375
+    },
+    {
+      "generation": 1,
+      "collected": 136,
+      "uncollectable": 0,
+      "start": 1037752491551958,
+      "end": 1037752493939250
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037752507902500,
+      "end": 1037752508035625
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037752516278750,
+      "end": 1037752516373916
+    },
+    {
+      "generation": 0,
+      "collected": 13,
+      "uncollectable": 0,
+      "start": 1037752526357333,
+      "end": 1037752526476208
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037752535137041,
+      "end": 1037752535247750
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037752547774208,
+      "end": 1037752547887583
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037752557965333,
+      "end": 1037752558120375
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037752569445250,
+      "end": 1037752569577583
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037752583977541,
+      "end": 1037752584459291
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037752600369541,
+      "end": 1037752600536041
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037752614380375,
+      "end": 1037752614512416
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037752623794583,
+      "end": 1037752623954458
+    },
+    {
+      "generation": 1,
+      "collected": 66,
+      "uncollectable": 0,
+      "start": 1037752635158958,
+      "end": 1037752637810250
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037752650279458,
+      "end": 1037752650403208
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037752659878208,
+      "end": 1037752660016000
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037752678412041,
+      "end": 1037752678558916
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037752695123625,
+      "end": 1037752695256666
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037752711169583,
+      "end": 1037752711375958
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037752734448666,
+      "end": 1037752734570750
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037752746676916,
+      "end": 1037752746797625
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037752760773416,
+      "end": 1037752760888250
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037752773721500,
+      "end": 1037752773851875
+    },
+    {
+      "generation": 0,
+      "collected": 114,
+      "uncollectable": 0,
+      "start": 1037753069769416,
+      "end": 1037753071201958
+    },
+    {
+      "generation": 0,
+      "collected": 376,
+      "uncollectable": 0,
+      "start": 1037753120630083,
+      "end": 1037753120747166
+    },
+    {
+      "generation": 1,
+      "collected": 448,
+      "uncollectable": 0,
+      "start": 1037753167415666,
+      "end": 1037753170580583
+    },
+    {
+      "generation": 0,
+      "collected": 868,
+      "uncollectable": 0,
+      "start": 1037753205188125,
+      "end": 1037753205265833
+    },
+    {
+      "generation": 0,
+      "collected": 1862,
+      "uncollectable": 0,
+      "start": 1037753214453416,
+      "end": 1037753214930250
+    },
+    {
+      "generation": 0,
+      "collected": 1512,
+      "uncollectable": 0,
+      "start": 1037753226795708,
+      "end": 1037753226944250
+    },
+    {
+      "generation": 0,
+      "collected": 1918,
+      "uncollectable": 0,
+      "start": 1037753233040583,
+      "end": 1037753233229708
+    },
+    {
+      "generation": 0,
+      "collected": 165,
+      "uncollectable": 0,
+      "start": 1037753251232125,
+      "end": 1037753251355583
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037753262608750,
+      "end": 1037753262730750
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037753274987666,
+      "end": 1037753275102625
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037753289049416,
+      "end": 1037753289302458
+    },
+    {
+      "generation": 0,
+      "collected": 13,
+      "uncollectable": 0,
+      "start": 1037753304292125,
+      "end": 1037753304483125
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037753315223583,
+      "end": 1037753315340958
+    },
+    {
+      "generation": 0,
+      "collected": 13,
+      "uncollectable": 0,
+      "start": 1037753325829125,
+      "end": 1037753325930125
+    },
+    {
+      "generation": 1,
+      "collected": 134,
+      "uncollectable": 0,
+      "start": 1037753336626583,
+      "end": 1037753337849125
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037753348330708,
+      "end": 1037753348444458
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037753359084000,
+      "end": 1037753359183750
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037753369106083,
+      "end": 1037753369220708
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037753379930541,
+      "end": 1037753380120208
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037753389650333,
+      "end": 1037753389769500
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037753399395833,
+      "end": 1037753399539250
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037753411072875,
+      "end": 1037753411167708
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037753422580291,
+      "end": 1037753422775000
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037753433781833,
+      "end": 1037753433900041
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037753442893791,
+      "end": 1037753443006625
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037753451516625,
+      "end": 1037753451638083
+    },
+    {
+      "generation": 1,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037753459936208,
+      "end": 1037753462075208
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037753470449083,
+      "end": 1037753470596625
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037753478953000,
+      "end": 1037753479055750
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037753492570916,
+      "end": 1037753492691208
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037753503285791,
+      "end": 1037753503409166
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037753514535291,
+      "end": 1037753514646791
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037753525339708,
+      "end": 1037753525444583
+    },
+    {
+      "generation": 0,
+      "collected": 100,
+      "uncollectable": 0,
+      "start": 1037753741416708,
+      "end": 1037753741627875
+    },
+    {
+      "generation": 0,
+      "collected": 378,
+      "uncollectable": 0,
+      "start": 1037753781565791,
+      "end": 1037753781614625
+    },
+    {
+      "generation": 0,
+      "collected": 448,
+      "uncollectable": 0,
+      "start": 1037753832032958,
+      "end": 1037753832093541
+    },
+    {
+      "generation": 0,
+      "collected": 770,
+      "uncollectable": 0,
+      "start": 1037753862887875,
+      "end": 1037753862951375
+    },
+    {
+      "generation": 0,
+      "collected": 1960,
+      "uncollectable": 0,
+      "start": 1037753869282291,
+      "end": 1037753869482875
+    },
+    {
+      "generation": 1,
+      "collected": 1512,
+      "uncollectable": 0,
+      "start": 1037753883188750,
+      "end": 1037753885732666
+    },
+    {
+      "generation": 0,
+      "collected": 1932,
+      "uncollectable": 0,
+      "start": 1037753892235458,
+      "end": 1037753892467291
+    },
+    {
+      "generation": 0,
+      "collected": 207,
+      "uncollectable": 0,
+      "start": 1037753909856500,
+      "end": 1037753909984625
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037753920171750,
+      "end": 1037753920302000
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037753929446958,
+      "end": 1037753929540083
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037753937852375,
+      "end": 1037753937984666
+    },
+    {
+      "generation": 0,
+      "collected": 13,
+      "uncollectable": 0,
+      "start": 1037753950419541,
+      "end": 1037753950537083
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037753958501833,
+      "end": 1037753958611166
+    },
+    {
+      "generation": 0,
+      "collected": 13,
+      "uncollectable": 0,
+      "start": 1037753967820125,
+      "end": 1037753967931916
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037753978749625,
+      "end": 1037753978875416
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037753991540666,
+      "end": 1037753991703583
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754001585166,
+      "end": 1037754001713583
+    },
+    {
+      "generation": 1,
+      "collected": 132,
+      "uncollectable": 0,
+      "start": 1037754011183333,
+      "end": 1037754013056541
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037754023935875,
+      "end": 1037754024078833
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754035948208,
+      "end": 1037754036059583
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037754047274916,
+      "end": 1037754047396291
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754056228666,
+      "end": 1037754056374875
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037754066185208,
+      "end": 1037754066321916
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037754075881875,
+      "end": 1037754076001791
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037754085495666,
+      "end": 1037754085595833
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754094537416,
+      "end": 1037754094625291
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754105495375,
+      "end": 1037754105625333
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754118422333,
+      "end": 1037754118537958
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754131342375,
+      "end": 1037754131455041
+    },
+    {
+      "generation": 1,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037754146247833,
+      "end": 1037754148155791
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754164441166,
+      "end": 1037754164575416
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754177927875,
+      "end": 1037754178368500
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754196628708,
+      "end": 1037754196768666
+    },
+    {
+      "generation": 0,
+      "collected": 100,
+      "uncollectable": 0,
+      "start": 1037754424045791,
+      "end": 1037754425339916
+    },
+    {
+      "generation": 0,
+      "collected": 378,
+      "uncollectable": 0,
+      "start": 1037754477435916,
+      "end": 1037754477491750
+    },
+    {
+      "generation": 0,
+      "collected": 448,
+      "uncollectable": 0,
+      "start": 1037754529307375,
+      "end": 1037754529363208
+    },
+    {
+      "generation": 0,
+      "collected": 812,
+      "uncollectable": 0,
+      "start": 1037754560777333,
+      "end": 1037754560849750
+    },
+    {
+      "generation": 0,
+      "collected": 1918,
+      "uncollectable": 0,
+      "start": 1037754570478333,
+      "end": 1037754570715125
+    },
+    {
+      "generation": 0,
+      "collected": 1442,
+      "uncollectable": 0,
+      "start": 1037754584167541,
+      "end": 1037754584315041
+    },
+    {
+      "generation": 0,
+      "collected": 1960,
+      "uncollectable": 0,
+      "start": 1037754589904875,
+      "end": 1037754590134666
+    },
+    {
+      "generation": 0,
+      "collected": 193,
+      "uncollectable": 0,
+      "start": 1037754609336833,
+      "end": 1037754609506041
+    },
+    {
+      "generation": 1,
+      "collected": 124,
+      "uncollectable": 0,
+      "start": 1037754620304625,
+      "end": 1037754622801416
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037754636606125,
+      "end": 1037754636725250
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754649089416,
+      "end": 1037754649511125
+    },
+    {
+      "generation": 0,
+      "collected": 13,
+      "uncollectable": 0,
+      "start": 1037754666834291,
+      "end": 1037754666990416
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754678385791,
+      "end": 1037754678490291
+    },
+    {
+      "generation": 0,
+      "collected": 13,
+      "uncollectable": 0,
+      "start": 1037754690873208,
+      "end": 1037754691064208
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754701373583,
+      "end": 1037754701489458
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037754711870166,
+      "end": 1037754712028666
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754721708625,
+      "end": 1037754721848500
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037754734233333,
+      "end": 1037754734376125
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037754744381208,
+      "end": 1037754744567541
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754754671166,
+      "end": 1037754754790250
+    },
+    {
+      "generation": 1,
+      "collected": 92,
+      "uncollectable": 0,
+      "start": 1037754765514166,
+      "end": 1037754769242083
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754779903000,
+      "end": 1037754780001083
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037754788169791,
+      "end": 1037754788288291
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037754796988958,
+      "end": 1037754797085875
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037754807616666,
+      "end": 1037754807879083
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754816118875,
+      "end": 1037754816208791
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754823662375,
+      "end": 1037754823767916
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754831713416,
+      "end": 1037754831792833
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754841138208,
+      "end": 1037754841258916
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037754851562500,
+      "end": 1037754851727958
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754861398250,
+      "end": 1037754861510500
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754871229250,
+      "end": 1037754871379500
+    },
+    {
+      "generation": 1,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037754881660375,
+      "end": 1037754883609833
+    },
+    {
+      "generation": 2,
+      "collected": 143527,
+      "uncollectable": 0,
+      "start": 1037755397342166,
+      "end": 1037755866905708
+    },
+    {
+      "generation": 0,
+      "collected": 336,
+      "uncollectable": 0,
+      "start": 1037755936739375,
+      "end": 1037755936791000
+    },
+    {
+      "generation": 0,
+      "collected": 448,
+      "uncollectable": 0,
+      "start": 1037755982866833,
+      "end": 1037755982919583
+    },
+    {
+      "generation": 0,
+      "collected": 616,
+      "uncollectable": 0,
+      "start": 1037756014554041,
+      "end": 1037756014600750
+    },
+    {
+      "generation": 0,
+      "collected": 1820,
+      "uncollectable": 0,
+      "start": 1037756021903333,
+      "end": 1037756022110583
+    },
+    {
+      "generation": 0,
+      "collected": 1484,
+      "uncollectable": 0,
+      "start": 1037756031773333,
+      "end": 1037756031917666
+    },
+    {
+      "generation": 0,
+      "collected": 2016,
+      "uncollectable": 0,
+      "start": 1037756037796916,
+      "end": 1037756038037125
+    },
+    {
+      "generation": 0,
+      "collected": 417,
+      "uncollectable": 0,
+      "start": 1037756053231458,
+      "end": 1037756053385166
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037756064223458,
+      "end": 1037756064369500
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037756073773875,
+      "end": 1037756073954500
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037756084535375,
+      "end": 1037756084683916
+    },
+    {
+      "generation": 0,
+      "collected": 13,
+      "uncollectable": 0,
+      "start": 1037756097303375,
+      "end": 1037756097477625
+    },
+    {
+      "generation": 1,
+      "collected": 136,
+      "uncollectable": 0,
+      "start": 1037756110613291,
+      "end": 1037756111637416
+    },
+    {
+      "generation": 0,
+      "collected": 13,
+      "uncollectable": 0,
+      "start": 1037756122824541,
+      "end": 1037756122986041
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037756135361458,
+      "end": 1037756135515958
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037756145278458,
+      "end": 1037756145442416
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037756158107041,
+      "end": 1037756158264750
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037756168683958,
+      "end": 1037756168933916
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037756182234458,
+      "end": 1037756182415916
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037756192809375,
+      "end": 1037756192963750
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037756202992458,
+      "end": 1037756203185541
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037756214951291,
+      "end": 1037756215087208
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037756226286458,
+      "end": 1037756226483708
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037756236042208,
+      "end": 1037756236194500
+    },
+    {
+      "generation": 1,
+      "collected": 53,
+      "uncollectable": 0,
+      "start": 1037756249381750,
+      "end": 1037756251959666
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037756262454416,
+      "end": 1037756262580500
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037756272878166,
+      "end": 1037756273065666
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037756284777375,
+      "end": 1037756285064958
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037756296674958,
+      "end": 1037756296817500
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037756308674875,
+      "end": 1037756308870625
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037756320566666,
+      "end": 1037756320764458
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037756333410958,
+      "end": 1037756333637833
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037756345502958,
+      "end": 1037756345667708
+    },
+    {
+      "generation": 0,
+      "collected": 114,
+      "uncollectable": 0,
+      "start": 1037756656553083,
+      "end": 1037756658913833
+    },
+    {
+      "generation": 0,
+      "collected": 364,
+      "uncollectable": 0,
+      "start": 1037756698450208,
+      "end": 1037756698506125
+    },
+    {
+      "generation": 0,
+      "collected": 448,
+      "uncollectable": 0,
+      "start": 1037756745352958,
+      "end": 1037756745414791
+    },
+    {
+      "generation": 1,
+      "collected": 854,
+      "uncollectable": 0,
+      "start": 1037756781343666,
+      "end": 1037756783960750
+    },
+    {
+      "generation": 0,
+      "collected": 1904,
+      "uncollectable": 0,
+      "start": 1037756790823583,
+      "end": 1037756791022083
+    },
+    {
+      "generation": 0,
+      "collected": 1512,
+      "uncollectable": 0,
+      "start": 1037756807395916,
+      "end": 1037756807546125
+    },
+    {
+      "generation": 0,
+      "collected": 1932,
+      "uncollectable": 0,
+      "start": 1037756813028750,
+      "end": 1037756813220708
+    },
+    {
+      "generation": 0,
+      "collected": 151,
+      "uncollectable": 0,
+      "start": 1037756842016125,
+      "end": 1037756842141625
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037756864924291,
+      "end": 1037756865095041
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037756896321541,
+      "end": 1037756896440291
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037756926249416,
+      "end": 1037756926375083
+    },
+    {
+      "generation": 0,
+      "collected": 13,
+      "uncollectable": 0,
+      "start": 1037756975312500,
+      "end": 1037756975447000
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037756986563333,
+      "end": 1037756986702291
+    },
+    {
+      "generation": 0,
+      "collected": 13,
+      "uncollectable": 0,
+      "start": 1037756998427791,
+      "end": 1037756998538875
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037757016370625,
+      "end": 1037757016521375
+    },
+    {
+      "generation": 1,
+      "collected": 160,
+      "uncollectable": 0,
+      "start": 1037757033115416,
+      "end": 1037757039399833
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037757058108458,
+      "end": 1037757058280875
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037757073704291,
+      "end": 1037757073867375
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037757083072916,
+      "end": 1037757083199291
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037757094998916,
+      "end": 1037757095117708
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037757107770416,
+      "end": 1037757108158250
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037757120741208,
+      "end": 1037757120876833
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037757131894541,
+      "end": 1037757132023375
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037757142748083,
+      "end": 1037757143099416
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037757153074541,
+      "end": 1037757153177083
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037757164853125,
+      "end": 1037757164962125
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037757179703791,
+      "end": 1037757179833250
+    },
+    {
+      "generation": 1,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037757191071250,
+      "end": 1037757193343750
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037757208769791,
+      "end": 1037757208902166
+    },
+    {
+      "generation": 0,
+      "collected": 27,
+      "uncollectable": 0,
+      "start": 1037757231448333,
+      "end": 1037757231587791
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037757242492416,
+      "end": 1037757242616541
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037757257960541,
+      "end": 1037757258087000
+    },
+    {
+      "generation": 0,
+      "collected": 0,
+      "uncollectable": 0,
+      "start": 1037757269456083,
+      "end": 1037757269595000
+    }
+  ],
+  "maxCollectionNs": 469563542,
+  "failedServerRows": [],
+  "automaticGCEnabled": true,
+  "GCThresholds": [
+    2000,
+    10,
+    10
+  ],
+  "GCPolicyChanged": false,
+  "scratchRemoved": true,
+  "actorsStarted": false,
+  "deadlineNs": 100000000,
+  "causalityLimit": "Controls reproduce the retention mechanism; historical m6201 lacked GC events"
+}

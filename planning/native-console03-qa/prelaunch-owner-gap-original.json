@@ -1,0 +1,12 @@
+{
+  "status": "ROOT_ONLY_RESERVATION_ACCEPTED_GAP",
+  "sourceSHA256": "1bd990ddbe6b33d32a6a3bb701963887a73c77b1642f516118b5485260a066c8",
+  "accepted": true,
+  "error": null,
+  "beforeLeaseCount": 0,
+  "afterLeaseCount": 1,
+  "rawPathCreated": true,
+  "SDKProducerStarted": false,
+  "fixture": "ACTUAL_MOCK_METADATA_BUDGET_ROOT_NOT_GUARDIAN_CHILD",
+  "guardPatched": false
+}

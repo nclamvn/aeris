@@ -1,0 +1,283 @@
+{
+  "actorAuthority": false,
+  "caseCount": 10,
+  "cases": [
+    {
+      "case": "real-six-locks",
+      "pass": true,
+      "provenance": "REAL_PROTECTED_LOCKS_UNSEALED_SOURCE_NO_AUTHORITY",
+      "result": {
+        "accepted": true,
+        "actorAuthority": false,
+        "childPID": 7574,
+        "contract": {
+          "assetSHA256": "bc954645bff02be295ae5b25012b9597a6b15684ba9a6b0c96186682daaf1208",
+          "locks": [
+            {
+              "blocks": 0,
+              "ctimeNs": 1794387171676191256,
+              "dev": 16777231,
+              "ino": 117891132,
+              "mode": 33152,
+              "mtimeNs": 1794387171676130214,
+              "nlink": 1,
+              "path": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/m4701/metadata-budget/metadata-ledger.lock",
+              "size": 0
+            },
+            {
+              "blocks": 0,
+              "ctimeNs": 1794387172603422292,
+              "dev": 16777231,
+              "ino": 117891168,
+              "mode": 33152,
+              "mtimeNs": 1794387172603392125,
+              "nlink": 1,
+              "path": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/release-runtime-betasim25/lock",
+              "size": 0
+            },
+            {
+              "blocks": 0,
+              "ctimeNs": 1794400029531462460,
+              "dev": 16777231,
+              "ino": 118784847,
+              "mode": 33152,
+              "mtimeNs": 1794400029531410585,
+              "nlink": 1,
+              "path": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/m4801/metadata-budget/metadata-ledger.lock",
+              "size": 0
+            },
+            {
+              "blocks": 0,
+              "ctimeNs": 1794400031528912551,
+              "dev": 16777231,
+              "ino": 118784852,
+              "mode": 33152,
+              "mtimeNs": 1794400031528883134,
+              "nlink": 1,
+              "path": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/release-runtime-betasim25-repair01/lock",
+              "size": 0
+            },
+            {
+              "blocks": 0,
+              "ctimeNs": 1794814292367362375,
+              "dev": 16777231,
+              "ino": 129073251,
+              "mode": 33152,
+              "mtimeNs": 1794814292367305125,
+              "nlink": 1,
+              "path": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/m5601/metadata-budget/metadata-ledger.lock",
+              "size": 0
+            },
+            {
+              "blocks": 0,
+              "ctimeNs": 1794814295334471137,
+              "dev": 16777231,
+              "ino": 129074310,
+              "mode": 33152,
+              "mtimeNs": 1794814295334443137,
+              "nlink": 1,
+              "path": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/release-runtime-artifact-storage06/lock",
+              "size": 0
+            }
+          ],
+          "planSHA256": "e267ff0317c63dc731bd9e7f5e197b532d0ec9efafec7cc989c96bb45e038953",
+          "predecessorCandidateSHA256": "f5e5d77678c934a9773671d7a28a483b3ff30c8a9b4f10a70f2394070850b658",
+          "predecessorEscrowSHA256": "df6537c37810e768f6cb0e8a4d5d7aac947915244e972cf0bcf097b67c15e5c9",
+          "predecessorLedgerSHA256": "22f932ffe3cdd7d734b3173a2a78a2edf6cfa056bcf473d94a9410a347fa6e90",
+          "proofSHA256": "a0585922cb471b7d4fe3ccae5d736c1838aee3af1ad1755051f8b71864a37ece",
+          "version": 1
+        },
+        "lockCount": 6,
+        "parentPID": 7561
+      }
+    },
+    {
+      "case": "fixture-six-locks",
+      "pass": true,
+      "provenance": "REAL_OS_FIXTURE_WITH_EXPLICIT_MOCK_PROOF_AND_ASSET",
+      "result": {
+        "accepted": true,
+        "actorAuthority": false,
+        "childPID": 7580,
+        "contract": {
+          "assetSHA256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "locks": [
+            {
+              "blocks": 0,
+              "ctimeNs": 1794815504688008743,
+              "dev": 16777231,
+              "ino": 129106703,
+              "mode": 33188,
+              "mtimeNs": 1794815504687987409,
+              "nlink": 1,
+              "path": "/Users/os/Downloads/AI technique/aeris/planning/lock-contract07/.lock07-zrsjj37s/source/lock0",
+              "size": 0
+            },
+            {
+              "blocks": 0,
+              "ctimeNs": 1794815504688096285,
+              "dev": 16777231,
+              "ino": 129106704,
+              "mode": 33188,
+              "mtimeNs": 1794815504688074326,
+              "nlink": 1,
+              "path": "/Users/os/Downloads/AI technique/aeris/planning/lock-contract07/.lock07-zrsjj37s/source/lock1",
+              "size": 0
+            },
+            {
+              "blocks": 0,
+              "ctimeNs": 1794815504688164993,
+              "dev": 16777231,
+              "ino": 129106705,
+              "mode": 33188,
+              "mtimeNs": 1794815504688143243,
+              "nlink": 1,
+              "path": "/Users/os/Downloads/AI technique/aeris/planning/lock-contract07/.lock07-zrsjj37s/source/lock2",
+              "size": 0
+            },
+            {
+              "blocks": 0,
+              "ctimeNs": 1794815504688227869,
+              "dev": 16777231,
+              "ino": 129106706,
+              "mode": 33188,
+              "mtimeNs": 1794815504688205577,
+              "nlink": 1,
+              "path": "/Users/os/Downloads/AI technique/aeris/planning/lock-contract07/.lock07-zrsjj37s/source/lock3",
+              "size": 0
+            },
+            {
+              "blocks": 0,
+              "ctimeNs": 1794815504688496495,
+              "dev": 16777231,
+              "ino": 129106711,
+              "mode": 33188,
+              "mtimeNs": 1794815504688472662,
+              "nlink": 1,
+              "path": "/Users/os/Downloads/AI technique/aeris/planning/lock-contract07/.lock07-zrsjj37s/evidence/betarc01/mock07/metadata-budget/metadata-ledger.lock",
+              "size": 0
+            },
+            {
+              "blocks": 0,
+              "ctimeNs": 1794815504688604412,
+              "dev": 16777231,
+              "ino": 129106713,
+              "mode": 33188,
+              "mtimeNs": 1794815504688581996,
+              "nlink": 1,
+              "path": "/Users/os/Downloads/AI technique/aeris/planning/lock-contract07/.lock07-zrsjj37s/evidence/betarc01/release-runtime-mock07/lock",
+              "size": 0
+            }
+          ],
+          "planSHA256": "40f9c379e5e14684ea48286c382dff008ded7064b8e17be6121ff69048350443",
+          "predecessorCandidateSHA256": "f5e5d77678c934a9773671d7a28a483b3ff30c8a9b4f10a70f2394070850b658",
+          "predecessorEscrowSHA256": "df6537c37810e768f6cb0e8a4d5d7aac947915244e972cf0bcf097b67c15e5c9",
+          "predecessorLedgerSHA256": "22f932ffe3cdd7d734b3173a2a78a2edf6cfa056bcf473d94a9410a347fa6e90",
+          "proofSHA256": "f8f098ef0a2cf0bd256761a2965e4eee67361df0124e3195a9ecb5ec2f9673eb",
+          "version": 1
+        },
+        "lockCount": 6,
+        "parentPID": 7561
+      }
+    },
+    {
+      "case": "stale-pair",
+      "pass": true,
+      "provenance": "REAL_OS_FIXTURE_WITH_EXPLICIT_MOCK_PROOF_AND_ASSET",
+      "result": {
+        "accepted": false,
+        "actorAuthority": false,
+        "childPID": 7587,
+        "error": "ValueError:POLYGON_GUARDIAN_EXACT_PARENT_AND_SIX_LOCKS",
+        "parentPID": 7561
+      }
+    },
+    {
+      "case": "wrong-parent",
+      "pass": true,
+      "provenance": "REAL_OS_FIXTURE_WITH_EXPLICIT_MOCK_PROOF_AND_ASSET",
+      "result": {
+        "accepted": false,
+        "actorAuthority": false,
+        "childPID": 7589,
+        "error": "ValueError:POLYGON_GUARDIAN_EXACT_PARENT_AND_SIX_LOCKS",
+        "parentPID": 7561
+      }
+    },
+    {
+      "case": "wrong-order",
+      "pass": true,
+      "provenance": "REAL_OS_FIXTURE_WITH_EXPLICIT_MOCK_PROOF_AND_ASSET",
+      "result": {
+        "accepted": false,
+        "actorAuthority": false,
+        "childPID": 7605,
+        "error": "ValueError:POLYGON_GUARDIAN_EXACT_PARENT_AND_SIX_LOCKS",
+        "parentPID": 7561
+      }
+    },
+    {
+      "case": "missing-fd",
+      "pass": true,
+      "provenance": "REAL_OS_FIXTURE_WITH_EXPLICIT_MOCK_PROOF_AND_ASSET",
+      "result": {
+        "accepted": false,
+        "actorAuthority": false,
+        "childPID": 7608,
+        "error": "OSError:[Errno 9] Bad file descriptor",
+        "parentPID": 7561
+      }
+    },
+    {
+      "case": "replaced-inode",
+      "pass": true,
+      "provenance": "REAL_OS_FIXTURE_WITH_EXPLICIT_MOCK_PROOF_AND_ASSET",
+      "result": {
+        "accepted": false,
+        "actorAuthority": false,
+        "childPID": 7609,
+        "error": "FenceError:FENCE_LOCK_FD_IDENTITY",
+        "parentPID": 7561
+      }
+    },
+    {
+      "case": "supervisor-eof",
+      "pass": true,
+      "provenance": "REAL_OS_FIXTURE_WITH_EXPLICIT_MOCK_PROOF_AND_ASSET",
+      "result": {
+        "accepted": false,
+        "actorAuthority": false,
+        "childPID": 7613,
+        "error": "FenceError:FENCE_SUPERVISOR_EOF",
+        "parentPID": 7561
+      }
+    },
+    {
+      "case": "invalid-proof",
+      "pass": true,
+      "provenance": "REAL_OS_FIXTURE_WITH_EXPLICIT_MOCK_PROOF_AND_ASSET",
+      "result": {
+        "accepted": false,
+        "actorAuthority": false,
+        "childPID": 7617,
+        "error": "ValueError:FAILED_OWNER_FENCE_SOURCE_PREDECESSOR_SCOPE",
+        "parentPID": 7561
+      }
+    },
+    {
+      "case": "busy-lock",
+      "pass": true,
+      "provenance": "REAL_OS_FIXTURE_WITH_EXPLICIT_MOCK_PROOF_AND_ASSET",
+      "result": {
+        "accepted": false,
+        "actorAuthority": false,
+        "childPID": 7618,
+        "error": "FenceError:FENCE_LOCK_BUSY_OR_NOT_INHERITED",
+        "parentPID": 7561
+      }
+    }
+  ],
+  "realProcessParentPID": 7561,
+  "status": "PASS",
+  "twoRealProcesses": true
+}

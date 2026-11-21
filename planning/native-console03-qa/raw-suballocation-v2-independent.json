@@ -1,0 +1,32 @@
+{
+  "status": "PASS_CONSERVATIVE_SOURCE_CASE_COUNT_CAPACITY_ONLY",
+  "sealedSource": "557965382eb930487daae8b3732043cc0b2e43431dab79792ae8581b17868522",
+  "correctionToPriorProof": "Reserve two AP cases permitted by actual MetadataBudget cases counter, not only nominal single case",
+  "sourceCasesHardCounter": 2,
+  "campaignCaseReceiptFallbackBound": 4,
+  "counterChain": [
+    "real WorkbenchRuntime.create_case",
+    "Campaign.case -> budget.tick(cases) before receipt",
+    "MetadataBudget LIMITS cases=2"
+  ],
+  "normal": {
+    "APCases": 2,
+    "SDKSlots": 6,
+    "requiredBytes": 279651584,
+    "existingSixLaneBytes": 829443840,
+    "slackBytes": 549792256
+  },
+  "includingMaximumTwoRepairSlots": {
+    "APCases": 6,
+    "SDKSlots": 8,
+    "requiredBytes": 833670912,
+    "existingEightLaneBytes": 1105925120,
+    "slackBytes": 272254208
+  },
+  "repairActorsAuthorized": false,
+  "rawSuballocationImplemented": false,
+  "metadata8KiBFunding": "REQUIRES_ACTUAL_COMPONENT_AND_LEDGER_PENDING_PROOF",
+  "oldFailedLeaseCredit": 0,
+  "guardChanged": false,
+  "actorsStarted": false
+}

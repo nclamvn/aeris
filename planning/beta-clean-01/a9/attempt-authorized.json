@@ -1,0 +1,55 @@
+{
+  "admissionPassed": true,
+  "androidStarted": false,
+  "auditConsumedSHA256": "1c529d8ad49d20ad4dbff1a3085da6688010d8e8beb3879c9292462cd5aeb74e",
+  "candidateSHA256": "8b466a64e6a32f6eda692240b2c4e9fb9027efda5d15bc7e2e7de5e50421e1b8",
+  "capture": {
+    "control": {
+      "bytes": 460,
+      "physicalBytes": 4096,
+      "sha256": "60067cb1f4970fcab4e14ffa027bbf87037450a19b8a5752125e96703ec8c192"
+    },
+    "stderr": {
+      "bytes": 6523,
+      "physicalBytes": 8192,
+      "sha256": "8edad28c7e2aa332302499693bd42827ed4d6dd138258b868bee1d3a9cec69e5"
+    },
+    "stdout": {
+      "bytes": 0,
+      "physicalBytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "terminal": {
+      "bytes": 579,
+      "physicalBytes": 4096,
+      "sha256": "7b1c90092bb97a8cc59eee0fd24e2cc6cd52cbad7c3e48220e8b72989fcfdedf"
+    }
+  },
+  "completedRoles": 0,
+  "controllerPIDAbsent": true,
+  "diagnosticAttemptSpent": true,
+  "diagnosticPhysicalBytes": 16384,
+  "escrowCreated": false,
+  "failure": "PUBLICATION_TOTAL_DEADLINE",
+  "laterSlotsAbsent": [
+    "m5202",
+    "m5203",
+    "r915",
+    "m5204",
+    "r916"
+  ],
+  "ledgerCreated": false,
+  "phase": "ESCROW_CLAIM_BEFORE_CREATION",
+  "profileConfigured": true,
+  "registrySHA256": "fdddd73ea854f5721c8998efaa20b69b2f5680e01f3b9e2d9b6720caf1ad7fd3",
+  "retry": false,
+  "rootExit": 1,
+  "rootPID": 3453,
+  "rootPIDAbsent": true,
+  "sdkFirstColdRefusal": "POLYGON_EXACT_NEXT_ROLE",
+  "sitlStarted": false,
+  "slot": "m5201",
+  "slotFiles": [
+    "metadata-budget/metadata-ledger.lock"
+  ]
+}

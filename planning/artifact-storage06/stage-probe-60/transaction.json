@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "/Users/os/Downloads/AI technique/aeris/evidence/betasim-integrated01/candidates/924d3c6e658f1a89243827f578c9f7d25d1cab79439585a5df843c2a1412b6b4/source/aeris_runtime/android.py",
+    "/Users/os/Downloads/AI technique/aeris/evidence/betasim-integrated01/candidates/objects/15c5efc23025bd92715d265f8d1e51b076c2e20b96f3461c06ad11c197118979"
+  ],
+  "atime_ns": 1793408326617723796,
+  "bytes": 59408,
+  "chargedBytes": 61440,
+  "dev": 16777231,
+  "inode": 104006341,
+  "mode": 292,
+  "mtime_ns": 1793408326231447198,
+  "newChargedBytes": 28672,
+  "sha256": "15c5efc23025bd92715d265f8d1e51b076c2e20b96f3461c06ad11c197118979",
+  "stagingPeakBytes": 90112,
+  "state": "ROLLED_BACK",
+  "target": "/Users/os/Downloads/AI technique/aeris/evidence/betasim-integrated01/candidates/924d3c6e658f1a89243827f578c9f7d25d1cab79439585a5df843c2a1412b6b4/source/aeris_runtime/android.py"
+}

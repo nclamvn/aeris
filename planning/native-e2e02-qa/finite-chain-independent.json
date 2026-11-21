@@ -1,0 +1,22 @@
+{
+  "status": "PASS_DRAFT_FINITE_CHAIN_READONLY_NO_AUTHORITY",
+  "checks": [
+    {
+      "slot": "m6801",
+      "verification": "ACTUAL_FILES_ESCROW_REGISTRY_CAPTURE_CLOSURE_COUNTERS_PIDS",
+      "files": 44
+    },
+    {
+      "slot": "m7001",
+      "verification": "ACTUAL_FILES_ESCROW_REGISTRY_CAPTURE_CLOSURE_COUNTERS_PIDS",
+      "files": 44
+    }
+  ],
+  "quarantineCount": 45,
+  "quarantineBytes": 6563842,
+  "refundBytes": 0,
+  "writerAcquired": false,
+  "actorsStarted": false,
+  "sealedCandidate": "NOT_YET",
+  "oldEvidenceMutation": false
+}

@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "-I",
+    "-S",
+    "-B",
+    "/Users/os/Downloads/AI technique/aeris/planning/betarc01/package13r1-supervisor.py",
+    "--role",
+    "fresh-install",
+    "--sha256",
+    "e1bc634004553431d7e5d45a5ebfde53669cc16838ecd23eb167ef40156cab43",
+    "--supervisor-sha",
+    "2c0ea548f936254ecdaa010d4117d5e3a9c97590c7f4ff7956b9b8be2843cbd1"
+  ],
+  "exit": 0,
+  "durationNs": 45882767125,
+  "execute": false
+}

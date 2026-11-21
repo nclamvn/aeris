@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "case": "symlink",
+      "error": "ValueError:CANDIDATE_SYMLINK",
+      "pass": true,
+      "visitedPrefixEntries": 3
+    },
+    {
+      "case": "visitor-io-error",
+      "error": "FileNotFoundError:MOCK_DISAPPEARING_ENTRY_NO_SUPPRESSION",
+      "pass": true,
+      "visitedPrefixEntries": 3
+    },
+    {
+      "case": "directory-replacement",
+      "error": "RuntimeError:ALLOCATION_DIRECTORY_CHANGED",
+      "pass": true,
+      "visitedPrefixEntries": 2
+    },
+    {
+      "case": "deadline",
+      "error": "TimeoutError:MOCK_ORIGINAL_DEADLINE",
+      "pass": true,
+      "visitedPrefixEntries": 2
+    }
+  ],
+  "fdLeaks": 0,
+  "fixtureOnly": true,
+  "historicalFilesChanged": false,
+  "status": "PASS"
+}

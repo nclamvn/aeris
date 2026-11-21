@@ -1,0 +1,1 @@
+{"admissionStageReservation": 12288, "case": "stage-normal-drain", "closureFunding": {"lifecycle": 20480}, "conservationVerified": true, "durationNs": 74531542, "guardianPID": 98416, "mockOnly": true, "parentReceiptNormal": true, "pass": true, "rootPID": 98415}

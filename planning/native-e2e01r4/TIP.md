@@ -1,0 +1,1 @@
+NATIVE-E2E01 R4: source-held failed current-generation footprint is finite and remains CURRENT metadata; never put m6801 in retained-storage roots or discount its bytes. Same APK asset ABI, 40 frozen leases, six latest-owner kernel locks, caps and reserve. Real namespace inventory must pass before actor.

@@ -1,0 +1,59 @@
+{
+  "status": "PASS_AGGREGATE_CAPACITY_PROOF_ONLY_NOT_IMPLEMENTATION_OR_ADMISSION",
+  "sealedSource": "557965382eb930487daae8b3732043cc0b2e43431dab79792ae8581b17868522",
+  "roles": {
+    "fresh-install": {
+      "driver": "forensic",
+      "slot": "m7101",
+      "seconds": 180
+    },
+    "sdk-first": {
+      "driver": "sdk",
+      "slot": "m7102",
+      "seconds": 180
+    },
+    "sdk-second": {
+      "driver": "sdk",
+      "slot": "m7103",
+      "seconds": 180
+    },
+    "native-gate": {
+      "driver": "native",
+      "slot": "r993",
+      "seconds": 180
+    },
+    "unused-maintenance": {
+      "driver": "maintenance",
+      "slot": "m7104",
+      "seconds": 180
+    },
+    "polygon": {
+      "driver": "owner",
+      "slot": "r994",
+      "seconds": 180
+    }
+  },
+  "APOwnerRoles": [
+    "polygon"
+  ],
+  "existingShortAPRawLaneBytes": 138240640,
+  "sixCampaignAPRawLanesBytes": 829443840,
+  "fullPolygonAPRawReservedBytes": 138240640,
+  "SDKPerRoleConservativeRawBoundBytes": 528384,
+  "SDKAllSixRolesRawBoundBytes": 3170304,
+  "combinedMaximumBytes": 141410944,
+  "existingSixLaneSlackBytes": 688032896,
+  "repairLanesConsumed": 0,
+  "oldFailedLeaseCredit": 0,
+  "metadataPayloadReclassificationImplemented": false,
+  "requiredBeforeActor": [
+    "source-held exact slot/raw-domain declarations",
+    "actual prePopen raw reservation and disk check",
+    "full500KiB output plus directories and pending allocations inside528384bound",
+    "metadata references remain in original metadata pools",
+    "Inventory/HostHealth/coldcut/closure/readers same domain",
+    "no uncertain failure refunds"
+  ],
+  "guardChanged": false,
+  "actorsStarted": false
+}

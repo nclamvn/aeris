@@ -1,0 +1,708 @@
+{
+  "candidatePath": "planning/native-console03/runtime/polygon-capsule.zip",
+  "candidateSHA256": "b2efcc484696e60b45a69db85201d1f57a5d0860bee938b92455b58e0d045e7e",
+  "causalAssessment": {
+    "confirmed": [
+      "Admit establishes one two-second metadata-entry publication deadline.",
+      "metadata_campaign.claim forwards that same token deadline to Escrow.claim.",
+      "The exception occurs after source/cold model recomputation and original recheck, before escrow creation/read/claim commit.",
+      "claim synchronously invokes bound_candidate -> selected_candidate -> runtime_candidate inside the same entry boundary.",
+      "runtime_candidate repeats full frozen-base and selected-ZIP verification/decoding/compilation.",
+      "The raw SDK console reserve/capture code was not reached: bootstrap failed before constructing or starting Guardian."
+    ],
+    "nextInvestigationOnly": "Instrument finite entry phases in a new isolated code/mock scope, with bound_candidate cold hydration kept distinct from bounded claim commit. Do not increase guard or reopen consumed slot.",
+    "notProven": [
+      "Which exact synchronous substage exhausted the actual attempt deadline.",
+      "That the raw-plan cost caused this overrun.",
+      "That the whole attempt duration of180.406seconds represents a role/campaign timeout.",
+      "That fsync, host scheduler or disk was the dominant actual cause."
+    ],
+    "plausibleButNotProven": [
+      "Full runtime_candidate read consumed roughly0.90\u20130.98seconds in the separate read-only probe and competes with other entry work.",
+      "PreparedAdmission.consume source/namespace revalidation plus subsequent model/original checks may exhaust the remaining two-second envelope."
+    ]
+  },
+  "disposition": {
+    "ENDUREChanged": false,
+    "SITLAccepted": false,
+    "actorsStartedByDiagnosis": false,
+    "betaAccepted": false,
+    "candidateChanged": false,
+    "guardChanged": false,
+    "newCandidateCreated": false,
+    "old45LeasesRefunded": false,
+    "realSourceHostAdmissionPassed": true,
+    "runtimeAccepted": false,
+    "slotRetry": false
+  },
+  "failure": {
+    "actualAttemptElapsedSecondsReportedByRoot": 180.405867542,
+    "actualDeadlineNs": null,
+    "actualElapsedAtThrowNs": null,
+    "actualStartNs": null,
+    "attemptElapsedDoesNotProveCause": true,
+    "caller": "MetadataBudget.admit_with_baseline -> admit -> metadata_campaign.claim -> Escrow.claim",
+    "deadlineMeaning": "METADATA_ENTRY_2_SECONDS",
+    "guardNotEquivalentTo": "Writer200ms, freshness250ms, or role180s",
+    "message": "PUBLICATION_TOTAL_DEADLINE",
+    "sourceDeadlineNs": 2000000000,
+    "throwSite": "aeris_runtime/metadata_campaign.py:383",
+    "type": "TimeoutError"
+  },
+  "format": "aeris-bounded-postfailure-diagnosis",
+  "measuredReadOnlyProbe": {
+    "actorsStarted": false,
+    "initialSealedSelectionNs": 3055033834,
+    "ledgerWrites": false,
+    "registryConsumed": false,
+    "samplesNs": {
+      "actual_runtime_candidate_full_base_zip_read": [
+        982101792,
+        898632375
+      ],
+      "config": [
+        40209,
+        53708,
+        45250
+      ],
+      "escrow_future_plan": [
+        13959042,
+        90250,
+        48917
+      ],
+      "raw_plan": [
+        35924042,
+        124708,
+        118542
+      ]
+    },
+    "scope": "ACTUAL_SEALED_API_MICROBENCH_NOT_REAL_CLAIM_ATTRIBUTION",
+    "totalNs": 5106885667
+  },
+  "observedAtUTC": "2026-11-17T08:14:11.437881+00:00",
+  "originalCapture": {
+    "captureComplete": true,
+    "role": "fresh-install",
+    "rootExit": 1,
+    "stderr": {
+      "allocatedBytes": 8192,
+      "bytes": 6663,
+      "inode": 130359785,
+      "mode": 384,
+      "path": "evidence/betarc01/reports/native-console03-supervisor.stderr",
+      "sha256": "c55d862600c792c3a9852f3717bc300a4ee2522f6429ecccb3765d0378ebebfe"
+    },
+    "terminal": {
+      "allocatedBytes": 4096,
+      "bytes": 582,
+      "inode": 130375547,
+      "mode": 384,
+      "path": "evidence/betarc01/reports/native-console03-supervisor.terminal",
+      "sha256": "e632fa65da29627f3a3edb00049d24652d49db4cf2aa79f7d2ed8d68ece02671"
+    }
+  },
+  "preservedFailedAttempt": {
+    "APKInstallReached": false,
+    "APReached": false,
+    "ActivityReached": false,
+    "SDKEmulatorLaunchReached": false,
+    "baselineExists": false,
+    "campaignClockExists": false,
+    "caseMembership": {
+      "metadata-budget/metadata-ledger.lock": {
+        "allocatedBytes": 0,
+        "bytes": 0,
+        "inode": 130373973,
+        "mode": 384,
+        "path": "evidence/betarc01/m7201/metadata-budget/metadata-ledger.lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "escrowRootExists": false,
+    "guardianExists": false,
+    "metadataLedgerExists": false,
+    "newSDKRawReservationReached": false,
+    "producerAbsence": {
+      "20543": "ABSENT",
+      "20551": "ABSENT",
+      "20899": "ABSENT"
+    },
+    "profileFiles": [
+      {
+        "allocatedBytes": 4096,
+        "bytes": 164,
+        "inode": 130370926,
+        "mode": 420,
+        "path": ".local/betaintegrated01/betasim-runtime-native-console03/avd/aeris-beta-m1.ini",
+        "sha256": "ef842f49a268d590ef50cf82825e9d147bd623984070c25b8f21c99bf43bbde4"
+      },
+      {
+        "allocatedBytes": 4096,
+        "bytes": 569,
+        "inode": 130370925,
+        "mode": 420,
+        "path": ".local/betaintegrated01/betasim-runtime-native-console03/avd/aeris-beta-m1.avd/config.ini",
+        "sha256": "5853287c042350cc12aa03637948e8982ed13118c50638d89784af1f1221805e"
+      }
+    ],
+    "registryBoundSupervisor": {
+      "locksSHA256": "458b089289012968e5c279fea6125c72da1c9c893124d70ea09921a961fb2623",
+      "pid": 20899,
+      "start": "Tue Nov 17 15:05:36 2026"
+    },
+    "registryEpoch": "5ae84f7a10ae627c006eec6ceb40af393bbb5733175bb5addf40c2cd5aa71203",
+    "registryFiles": {
+      "COMMITTED.json": {
+        "allocatedBytes": 4096,
+        "bytes": 902,
+        "inode": 130370844,
+        "mode": 420,
+        "path": "evidence/betarc01/reports/native-console03-ownership/COMMITTED.json",
+        "sha256": "76507bab2757ace344f87141a9b665dee8070616901712311a522209bdbddbed"
+      },
+      "PREPARED.json": {
+        "allocatedBytes": 4096,
+        "bytes": 1988,
+        "inode": 130370834,
+        "mode": 420,
+        "path": "evidence/betarc01/reports/native-console03-ownership/PREPARED.json",
+        "sha256": "417fc09a05aee1bb0fcb4f49448ae54e9aeda675361c216a1f020d93854235f1"
+      },
+      "SEALED.json": {
+        "allocatedBytes": 4096,
+        "bytes": 815,
+        "inode": 130370843,
+        "mode": 420,
+        "path": "evidence/betarc01/reports/native-console03-ownership/SEALED.json",
+        "sha256": "8049eeea7be339f2975c28f0fd358aeb19340e22a1b720c2ec50c8d414d93985"
+      },
+      "lock": {
+        "allocatedBytes": 0,
+        "bytes": 0,
+        "inode": 130370829,
+        "mode": 384,
+        "path": "evidence/betarc01/reports/native-console03-ownership/lock",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "registryPhase": "COMMITTED",
+    "sdkRawExists": false
+  },
+  "sourceLineExcerpts": {
+    "aeris_runtime/integrated_release.py:66": {
+      "firstLine": 66,
+      "lastLine": 71,
+      "lines": [
+        {
+          "line": 66,
+          "text": "def bound_candidate():"
+        },
+        {
+          "line": 67,
+          "text": " from .runtime_zip import archive_identity,selected_candidate"
+        },
+        {
+          "line": 68,
+          "text": " from .polygon_admission import current"
+        },
+        {
+          "line": 69,
+          "text": " selection=current()"
+        },
+        {
+          "line": 70,
+          "text": " base,manifest,_=selected_candidate(archive_identity(),selection.candidate)"
+        },
+        {
+          "line": 71,
+          "text": " return base,selection.candidate,manifest"
+        }
+      ],
+      "moduleSHA256": "b27602ae9d4080d0cd3c1f7ae046a24b19bcbfb94784e6f3df226d381bb46781"
+    },
+    "aeris_runtime/metadata_budget.py:317": {
+      "firstLine": 317,
+      "lastLine": 320,
+      "lines": [
+        {
+          "line": 317,
+          "text": " def admit(self):"
+        },
+        {
+          "line": 318,
+          "text": "  from .inventory import Inventory"
+        },
+        {
+          "line": 319,
+          "text": "  started=time.monotonic_ns()"
+        },
+        {
+          "line": 320,
+          "text": "  with self._locked(started+2_000_000_000)as publication:"
+        }
+      ],
+      "moduleSHA256": "6e5dd0d8fe29b16e84ba56ee94b9756e7505f2b825ac709837e8f8a4ba55b524"
+    },
+    "aeris_runtime/metadata_budget.py:363": {
+      "firstLine": 363,
+      "lastLine": 365,
+      "lines": [
+        {
+          "line": 363,
+          "text": "   if reason is None and integrated_enabled():"
+        },
+        {
+          "line": 364,
+          "text": "    escrow=release_claim(self,n,cold_cut=cold_preview['coldCut']);value.update(remaining=dict(escrow['remaining']),closureRemaining=escrow['closureRemaining'],closingOwners=dict(escrow['closingOwners']),campaignFutureOtherBytes=escrow['futureOtherBytes'],releaseEscrow=escrow,campaignPriorExportBytes=escrow['priorExportBytes'],usedUpperBound=n+escrow['entryChargeBytes'])"
+        },
+        {
+          "line": 365,
+          "text": "   seeded=reason is None and self.handoff is not None and self.handoff.seed_ledger(self,value,value.get('releaseEscrow'))"
+        }
+      ],
+      "moduleSHA256": "6e5dd0d8fe29b16e84ba56ee94b9756e7505f2b825ac709837e8f8a4ba55b524"
+    },
+    "aeris_runtime/metadata_budget.py:425": {
+      "firstLine": 425,
+      "lastLine": 437,
+      "lines": [
+        {
+          "line": 425,
+          "text": "  if not self.mock:"
+        },
+        {
+          "line": 426,
+          "text": "   from .metadata_campaign import read_cut"
+        },
+        {
+          "line": 427,
+          "text": "   from .release_plan_h13 import role_for_slot"
+        },
+        {
+          "line": 428,
+          "text": "   # Create the original zero-allocation lock before observing the namespace."
+        },
+        {
+          "line": 429,
+          "text": "   # This remains a bounded cold operation with no actor or ledger authority."
+        },
+        {
+          "line": 430,
+          "text": "   with self._locked(time.monotonic_ns()+2_000_000_000):"
+        },
+        {
+          "line": 431,
+          "text": "    if self.state_path.exists():raise ValueError('METADATA_ONE_ENTRY_NO_RESET')"
+        },
+        {
+          "line": 432,
+          "text": "   from .prepared_admission import prepare"
+        },
+        {
+          "line": 433,
+          "text": "   cap=self._baseline_claim"
+        },
+        {
+          "line": 434,
+          "text": "   cap.prepared=prepare(self,lambda:read_cut(self.inventory,role_for_slot(self.evidence.name)[0]),"
+        },
+        {
+          "line": 435,
+          "text": "                        self._baseline_source_epoch,cold_deadline_ns=time.monotonic_ns()+30_000_000_000)"
+        },
+        {
+          "line": 436,
+          "text": "   cap.cold=cap.prepared.cold;cap.epoch=cap.prepared.source_epoch"
+        },
+        {
+          "line": 437,
+          "text": "  self.admit()"
+        }
+      ],
+      "moduleSHA256": "6e5dd0d8fe29b16e84ba56ee94b9756e7505f2b825ac709837e8f8a4ba55b524"
+    },
+    "aeris_runtime/metadata_campaign.py:353": {
+      "firstLine": 353,
+      "lastLine": 384,
+      "lines": [
+        {
+          "line": 353,
+          "text": " def claim(self,slot,current,identity,*,inventory=None,cold_cut=None,deadline_ns=None,handoff=None):"
+        },
+        {
+          "line": 354,
+          "text": "  from .metadata_budget import OWNERS,CLOSURE,CLOSING_OWNERS,LEDGER,CAP"
+        },
+        {
+          "line": 355,
+          "text": "  from .integrated_release import roles"
+        },
+        {
+          "line": 356,
+          "text": "  from .startup_budget import require_budget"
+        },
+        {
+          "line": 357,
+          "text": "  from .resource_model import project_funding"
+        },
+        {
+          "line": 358,
+          "text": "  names=[name for name,row in roles().items()if row['slot']==slot]"
+        },
+        {
+          "line": 359,
+          "text": "  need(len(names)==1,'ESCROW_DECLARED_STARTUP_ROLE')"
+        },
+        {
+          "line": 360,
+          "text": "  authority=None"
+        },
+        {
+          "line": 361,
+          "text": "  from .handoff_registry import configured"
+        },
+        {
+          "line": 362,
+          "text": "  if not self.mock and configured():"
+        },
+        {
+          "line": 363,
+          "text": "   from .handoff_registry import require_permit"
+        },
+        {
+          "line": 364,
+          "text": "   require_permit(handoff,self.root.parent/slot/'metadata-budget')"
+        },
+        {
+          "line": 365,
+          "text": "  if handoff is not None:"
+        },
+        {
+          "line": 366,
+          "text": "   from .handoff_registry import require_permit"
+        },
+        {
+          "line": 367,
+          "text": "   require_permit(handoff,self.root.parent/slot/'metadata-budget')"
+        },
+        {
+          "line": 368,
+          "text": "  if not self.mock:"
+        },
+        {
+          "line": 369,
+          "text": "   from .paths import repository"
+        },
+        {
+          "line": 370,
+          "text": "   from .obligation_reader import snapshot_from_cut,recheck_cut_originals"
+        },
+        {
+          "line": 371,
+          "text": "   cold=cold_cut if cold_cut is not None else read_cut(inventory,names[0],expected_current=current)"
+        },
+        {
+          "line": 372,
+          "text": "   _require_issued_cold(cold)"
+        },
+        {
+          "line": 373,
+          "text": "   need(type(cold)is ColdCut and cold.pid==os.getpid()and cold.thread==threading.get_ident()and cold.root==str(self.root)and cold.role==names[0]and cold.source_only is False,'ESCROW_EXACT_PROCESS_COLD_CUT')"
+        },
+        {
+          "line": 374,
+          "text": "   need(cold['sourceIdentity']==identity and cold['candidateSHA256']==self.release and cold['planSHA256']==self.plan_sha and cold['currentBytes']==current,'ESCROW_COLD_SOURCE_ROLE_CURRENT')"
+        },
+        {
+          "line": 375,
+          "text": "   selected_state=cold['state'];owner=cold.get('fundingOwner')"
+        },
+        {
+          "line": 376,
+          "text": "   if handoff is not None:handoff.check()"
+        },
+        {
+          "line": 377,
+          "text": "   check=snapshot_from_cut(cold['catalogue'],cold['filesystemCut'],owner,cold['observations'],expected_current=current)"
+        },
+        {
+          "line": 378,
+          "text": "   need(check==cold['cut']and check.admitted,'ESCROW_COLD_RECOMPUTED_MODEL')"
+        },
+        {
+          "line": 379,
+          "text": "   recheck_cut_originals(repository(),cold['catalogue'],cold['filesystemCut'])"
+        },
+        {
+          "line": 380,
+          "text": "   authority=cold['authorityHoldBlocks']"
+        },
+        {
+          "line": 381,
+          "text": "   if deadline_ns is not None:"
+        },
+        {
+          "line": 382,
+          "text": "    need(type(deadline_ns)is int,'ESCROW_TYPED_ENTRY_DEADLINE')"
+        },
+        {
+          "line": 383,
+          "text": "    if time.monotonic_ns()>=deadline_ns:raise TimeoutError('PUBLICATION_TOTAL_DEADLINE')"
+        },
+        {
+          "line": 384,
+          "text": "  prior=self.read()[0]if self.root.exists()else None"
+        }
+      ],
+      "moduleSHA256": "95e24ee62c8486fc11acbfd12aea985cb56a5dcdd22288e1e6b5fc799b9a5dc6"
+    },
+    "aeris_runtime/metadata_campaign.py:485": {
+      "firstLine": 485,
+      "lastLine": 490,
+      "lines": [
+        {
+          "line": 485,
+          "text": "def claim(budget,current,*,cold_cut=None):"
+        },
+        {
+          "line": 486,
+          "text": " if not enabled():return None"
+        },
+        {
+          "line": 487,
+          "text": " from .integrated_release import bound_candidate"
+        },
+        {
+          "line": 488,
+          "text": " h='0'*64 if budget.mock else bound_candidate()[1];v=config()"
+        },
+        {
+          "line": 489,
+          "text": " need(budget.evidence.parent==metadata_root().parent,'ESCROW_OWNED_CASE_PARENT')"
+        },
+        {
+          "line": 490,
+          "text": " return Escrow(metadata_root(),h,v,mock=budget.mock).claim(budget.evidence.name,current,budget.source_identity(),inventory=budget.inventory,cold_cut=cold_cut,deadline_ns=getattr(getattr(budget.local,'publication',None),'deadline',None),handoff=getattr(budget,'handoff',None))"
+        }
+      ],
+      "moduleSHA256": "95e24ee62c8486fc11acbfd12aea985cb56a5dcdd22288e1e6b5fc799b9a5dc6"
+    },
+    "aeris_runtime/product_runtime.py:279": {
+      "firstLine": 279,
+      "lastLine": 305,
+      "lines": [
+        {
+          "line": 279,
+          "text": "  require_budget(role_name) # No AVD baseline, ledger, profile or child before this proof."
+        },
+        {
+          "line": 280,
+          "text": "  need(case_budget(__import__('shutil').disk_usage(self.repo).free,self.planned_seconds)['admitted']is True,'LIVE_SHORT_ADMISSION')"
+        },
+        {
+          "line": 281,
+          "text": "  from .input_roles10 import inputs"
+        },
+        {
+          "line": 282,
+          "text": "  inputs(verify_hashes=True)"
+        },
+        {
+          "line": 283,
+          "text": "  if self.candidate_archive is not None and role_name=='fresh-install':"
+        },
+        {
+          "line": 284,
+          "text": "   from .avd_gate import verify_selected_pre_guardian"
+        },
+        {
+          "line": 285,
+          "text": "   verify_selected_pre_guardian(self)"
+        },
+        {
+          "line": 286,
+          "text": "  admission=self.claim_baseline()"
+        },
+        {
+          "line": 287,
+          "text": "  require_budget_after_baseline(role_name,self.budget)"
+        },
+        {
+          "line": 288,
+          "text": "  self.campaign=Campaign.create(self.root/'campaign-clock.json',self.budget)"
+        },
+        {
+          "line": 289,
+          "text": "  self.attempt=self.campaign.attempt(self.candidate_archive or self.candidate,self.digest)"
+        },
+        {
+          "line": 290,
+          "text": "  from .darwin_disk11 import HostDiskObserver,fixed_paths"
+        },
+        {
+          "line": 291,
+          "text": "  self.disk_observer=HostDiskObserver(self.repo,fixed_paths(self.spec),candidate=self.digest,source=self.manifest['sourceSHA256']['aeris_runtime/darwin_disk11.py'],budget=self.budget);self.disk_observer.start()"
+        },
+        {
+          "line": 292,
+          "text": "  os.environ.update(AERIS_METADATA_BUDGET=str(self.budget.root),AERIS_RUNTIME_OWNER_PID=str(os.getpid()),AERIS_CANDIDATE_DIR=str(self.candidate),AERIS_CANDIDATE_SHA256=self.digest,AERIS_REPOSITORY_ROOT=str(self.repo),PYTHONPATH=str(self.candidate/'source')+os.pathsep+str(self.repo))"
+        },
+        {
+          "line": 293,
+          "text": "  need(hashlib.sha256(self.spec_path.read_bytes()).hexdigest()==self.specSHA256,'DECLARED_SPEC_BYTES_DRIFT_BEFORE_GUARDIAN')"
+        },
+        {
+          "line": 294,
+          "text": "  self.guardian=DiagnosticJob(self.budget,self.root/'diagnostics/guardian-process');argv=[sys.executable,'-P','-B','-m','aeris_runtime.emulator','--spec',str(self.spec_path),'--root',str(self.root/'guardian'),'--campaign',str(self.root/'campaign-clock.json'),'--evidence',str(self.root),'--planning',str(self.planning),'--avd-baseline',str(self.root/'avd-baseline.json'),'--artifact-root',str(self.artifacts),'--seconds',str(self.planned_seconds)]"
+        },
+        {
+          "line": 295,
+          "text": "  if self.candidate_archive is not None:"
+        },
+        {
+          "line": 296,
+          "text": "   from .runtime_zip import guardian_args"
+        },
+        {
+          "line": 297,
+          "text": "   argv=guardian_args(self)"
+        },
+        {
+          "line": 298,
+          "text": "  if __import__('aeris_runtime.release_plan_h13',fromlist=['is_role']).is_role(self.root.name,'fresh-install'):"
+        },
+        {
+          "line": 299,
+          "text": "   from importlib import import_module"
+        },
+        {
+          "line": 300,
+          "text": "   if self.candidate_archive is not None:"
+        },
+        {
+          "line": 301,
+          "text": "    from .fresh_transport import start_guardian"
+        },
+        {
+          "line": 302,
+          "text": "   else:"
+        },
+        {
+          "line": 303,
+          "text": "    start_guardian=import_module('planning.betasimrc02.runtime-betasim25-repair02.bootstrap.guarded_transport').start_guardian"
+        },
+        {
+          "line": 304,
+          "text": "   start_guardian(self,argv)"
+        },
+        {
+          "line": 305,
+          "text": "  else:self.guardian.start(argv)"
+        }
+      ],
+      "moduleSHA256": "65cffe8a6677efc90e5509168de7b66609cbe6834d479650b424646b850949d4"
+    },
+    "aeris_runtime/runtime_zip.py:21": {
+      "firstLine": 21,
+      "lastLine": 41,
+      "lines": [
+        {
+          "line": 21,
+          "text": "def runtime_candidate(path, digest, loader):"
+        },
+        {
+          "line": 22,
+          "text": "    from polygon_capsule import BASE, load, need"
+        },
+        {
+          "line": 23,
+          "text": "    from polygon_capsule import load_base"
+        },
+        {
+          "line": 24,
+          "text": "    from .paths import repository"
+        },
+        {
+          "line": 25,
+          "text": ""
+        },
+        {
+          "line": 26,
+          "text": "    archive = Path(path).absolute()"
+        },
+        {
+          "line": 27,
+          "text": "    base = repository() / 'evidence/nativejournal17/candidates' / BASE"
+        },
+        {
+          "line": 28,
+          "text": "    prefix = str(archive) + '!/aeris_runtime/'"
+        },
+        {
+          "line": 29,
+          "text": "    need(getattr(loader, 'path', '') == prefix + 'product_runtime.py',"
+        },
+        {
+          "line": 30,
+          "text": "         'WORKBENCH_EXECUTED_ARCHIVE_ORIGIN')"
+        },
+        {
+          "line": 31,
+          "text": "    import sys"
+        },
+        {
+          "line": 32,
+          "text": "    frozen = load_base(base, linux_ap=sys.platform == 'linux')"
+        },
+        {
+          "line": 33,
+          "text": "    seal, source, _, _ = load(archive, digest, base, frozen)"
+        },
+        {
+          "line": 34,
+          "text": "    need(loader.source == source"
+        },
+        {
+          "line": 35,
+          "text": "         and loader.get_data(loader.path) == source['aeris_runtime/product_runtime.py'],"
+        },
+        {
+          "line": 36,
+          "text": "         'WORKBENCH_EXECUTED_ARCHIVE_BYTES')"
+        },
+        {
+          "line": 37,
+          "text": "    manifest = dict(frozen)"
+        },
+        {
+          "line": 38,
+          "text": "    manifest['sourceSHA256'] = {**frozen['sourceSHA256'], **{"
+        },
+        {
+          "line": 39,
+          "text": "        name: pin for name, pin in seal['resolved'].items() if name.startswith('aeris_runtime/')}}"
+        },
+        {
+          "line": 40,
+          "text": "    manifest['candidateCapsule'] = {'sha256': digest, 'baseSHA256': BASE, 'apkSHA256': seal['apk']}"
+        },
+        {
+          "line": 41,
+          "text": "    return base, manifest, source['emulator-spec.json']"
+        }
+      ],
+      "moduleSHA256": "49d3b22a64f900a2b9154d3bb1909740ac48df3f90dc2c93e66d91344c429411"
+    }
+  },
+  "sourceModules": {
+    "aeris_runtime/integrated_release.py": "b27602ae9d4080d0cd3c1f7ae046a24b19bcbfb94784e6f3df226d381bb46781",
+    "aeris_runtime/metadata_budget.py": "6e5dd0d8fe29b16e84ba56ee94b9756e7505f2b825ac709837e8f8a4ba55b524",
+    "aeris_runtime/metadata_campaign.py": "95e24ee62c8486fc11acbfd12aea985cb56a5dcdd22288e1e6b5fc799b9a5dc6",
+    "aeris_runtime/prepared_admission.py": "39eeb750e76844dd74bd0f4f08fde206f952d382cc1d89afeb6f10d6d35b0005",
+    "aeris_runtime/product_runtime.py": "65cffe8a6677efc90e5509168de7b66609cbe6834d479650b424646b850949d4",
+    "aeris_runtime/runtime_zip.py": "49d3b22a64f900a2b9154d3bb1909740ac48df3f90dc2c93e66d91344c429411",
+    "aeris_runtime/sdk_raw_console.py": "866f53e045e6fcb26a8accb7d64372ef828191992b8aa9dd72de92ac1a95e712"
+  },
+  "status": "RUNTIME_NOT_READY_PRE_SDK_ENTRY_GUARD;_CAUSAL_STAGE_TIMELINE_UNMEASURED",
+  "version": 1
+}

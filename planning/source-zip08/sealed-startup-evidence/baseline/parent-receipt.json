@@ -1,0 +1,65 @@
+{
+  "format": "aeris-diagnostic-child-failed-close",
+  "version": 1,
+  "pid": 17274,
+  "exit": 0,
+  "startedHostNs": 1027235519130125,
+  "finishedHostNs": 1027236635319750,
+  "capture": {
+    "stdout": {
+      "captureLayout": "VERIFIED_NORMAL_PREFIX_AND_EMERGENCY_SUFFIX",
+      "bytes": 898,
+      "captureComplete": true,
+      "failure": null,
+      "normalPrefixRef": {
+        "path": "diagnostics/guardian-process/stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "verified": true,
+        "observedFileBytes": 0,
+        "uncertainExtraBytes": 0
+      },
+      "emergencySuffixRef": {
+        "path": "observer/diagnostic-17274/stdout.raw",
+        "bytes": 898,
+        "sha256": "1fabb236986318ca9aa384f4ac85ba385f7fc7f81664e15dee82afea430e89e5"
+      },
+      "normalWriteRefusal": null,
+      "observedBytes": 898,
+      "observedSHA256": "1fabb236986318ca9aa384f4ac85ba385f7fc7f81664e15dee82afea430e89e5",
+      "logicalSHA256": "1fabb236986318ca9aa384f4ac85ba385f7fc7f81664e15dee82afea430e89e5",
+      "uncertainNormalIO": false
+    },
+    "stderr": {
+      "captureLayout": "VERIFIED_NORMAL_PREFIX_AND_EMERGENCY_SUFFIX",
+      "bytes": 0,
+      "captureComplete": true,
+      "failure": null,
+      "normalPrefixRef": {
+        "path": "diagnostics/guardian-process/stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "verified": true,
+        "observedFileBytes": 0,
+        "uncertainExtraBytes": 0
+      },
+      "emergencySuffixRef": null,
+      "normalWriteRefusal": null,
+      "observedBytes": 0,
+      "observedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "logicalSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncertainNormalIO": false
+    }
+  },
+  "captureFailure": null,
+  "failureDrain": true,
+  "normalCloseQualified": false,
+  "leaseReleased": false,
+  "pendingLease": "353d9142a27700c6",
+  "noAuthorityDischarge": true,
+  "failureReceiptRef": {
+    "path": "observer/diagnostic-17274/close.json",
+    "bytes": 1645,
+    "sha256": "e45411c50ccc63150bf61c86e730da03384c3fa2ac02281f6f04cd662dd01a82"
+  }
+}

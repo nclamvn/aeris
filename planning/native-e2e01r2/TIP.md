@@ -1,0 +1,1 @@
+NATIVE-E2E01 R2: complete prior-boot producer identity contract on exact pinned original ledgers; all current-boot liveness checks unchanged. Preserve R0/R1, all old sources/candidates/leases and ENDURE. No actors before complete scope proof. No caps raised.

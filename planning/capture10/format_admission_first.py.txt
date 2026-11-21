@@ -1,0 +1,40 @@
+"""Pre-actor source/format admission. No new slot, writer handoff or actor."""
+import hashlib,json,os,subprocess,shutil,sys
+from io import BytesIO
+from zipfile import ZipFile,ZipInfo,ZIP_DEFLATED,ZIP_BZIP2
+from difflib import SequenceMatcher
+from pathlib import Path
+from selected import AREA,REPO,BASE_PATH,selection,old
+with selection()as(base,source):
+ from polygon_capsule import canonical,sha,parent_sources,unpack
+ from aeris_runtime.pipeline_contract import compact_writer_pins
+ from aeris_runtime.candidate import allocated_artifact_union
+ from aeris_runtime.launch_namespace import retained_campaigns
+ source=dict(source);source['aeris_runtime/assets/pipeline-writer-pins.json']=compact_writer_pins()
+ _,parent,_,_=parent_sources(BASE_PATH,base)
+ changes={}
+ for n,raw in source.items():
+  before=parent.get(n)
+  if before is None:
+   p=BASE_PATH/'source'/n;before=p.read_bytes()if p.is_file()else b''
+  if before==raw:continue
+  a,b=before.splitlines(keepends=True),raw.splitlines(keepends=True)
+  changes[n]=[[i,j,b''.join(b[k:l]).decode()]for tag,i,j,k,l in SequenceMatcher(None,a,b,autojunk=False).get_opcodes()if tag!='equal']
+ with ZipFile(old.HERE/'polygon-capsule.zip')as z:manifest=json.loads(z.read('manifest.json'));policy=z.read('policy.py')
+ parts={'changes.json':canonical(changes),'policy.py':policy};manifest.update(members={n:sha(v)for n,v in parts.items()},resolved={n:sha(v)for n,v in source.items()})
+ out=BytesIO()
+ with ZipFile(out,'w',allowZip64=False)as z:
+  z.writestr(ZipInfo('manifest.json'),canonical(manifest),compress_type=ZIP_DEFLATED,compresslevel=9)
+  for n,raw in sorted(parts.items()):z.writestr(ZipInfo(n),raw,compress_type=ZIP_BZIP2,compresslevel=9)
+ raw=out.getvalue()
+ try:unpack(raw,sha(raw),BASE_PATH,base)
+ except ValueError as e:refusal=str(e)
+ else:raise AssertionError('EXPECTED_UNCHANGED_FORMAT_LIMIT')
+ assert refusal=='A0_DELTA_CATALOGUE'and len(changes)==33
+ live_artifact=allocated_artifact_union(BASE_PATH.parent)+sum(r['artifactBytes']for r in retained_campaigns())+sum((old.HERE/n).stat().st_blocks*512 for n in('launcher.py','polygon_capsule.py','polygon-capsule.zip'))+5*2**20
+ ledgerpath=REPO/'evidence/betarc01/m5901/metadata-budget/metadata-ledger.json';ledger_raw=ledgerpath.read_bytes();ledger=json.loads(ledger_raw)
+ # This is the current actual sponsor balance, not a new owner/permit.
+ oldproof=json.loads(source['aeris_runtime/assets/failed-owner-proof.json']);oldheld=oldproof['quarantinePrefix'];prior=json.loads((REPO/oldproof['ledgerPath']).read_bytes())['inFlight'];held={**oldheld,**prior,**ledger['inFlight']}
+ assert len(held)==29 and sum(sum(v.values())for v in held.values())==4079872
+ value={'status':'NOT_ADMITTED_CANDIDATE_FORMAT_GUARD','stage':'PRE_ACTOR_IN_MEMORY_ZIP_VERIFICATION','refusal':refusal,'deltaSourceCount':len(changes),'deltaSourceLimit':32,'sameExistingSlotsForFormatProbeOnly':True,'notANewRuntimeCandidate':True,'logicalZIPBytes':len(raw),'ZIPUpperBoundBytes':52*1024,'formatProbeSHA256':sha(raw),'formatProbeRetainedOnDisk':False,'currentArtifactBytesIncluding5MiBReserve':live_artifact,'artifactCapBytes':42356736,'artifactMarginBeforeNewCandidateBytes':42356736-live_artifact,'artifactReserveBytes':5*2**20,'currentLedgerPath':str(ledgerpath.relative_to(REPO)),'currentLedgerSHA256':sha(ledger_raw),'failedLeaseCountHeld':len(held),'failedLeaseBytesHeld':sum(sum(v.values())for v in held.values()),'refundBytes':0,'metadataCapBytes':101*2**20,'diagnosticBudgetIncreased':False,'allCapsUnchanged':True,'sourceOverlayOnly':True,'actorAdmission':'NOT_REACHED_FORMAT_PREREQUISITE_REFUSED','AndroidSITLShort':'NOT_CHECKED','newSlotsOpened':[],'candidateSealed':False,'currentActualFreeBytes':shutil.disk_usage(REPO).free,'currentPowerObservation':subprocess.check_output(['pmset','-g','batt']).decode().strip(),'importantLimit':'Resource margins alone are not actor admission. No slot/owner transfer/new authority may be created after format rejection.'}
+ (AREA/'admission.json').write_text(json.dumps(value,sort_keys=True,indent=2)+'\n');print(json.dumps({k:value[k]for k in('status','refusal','deltaSourceCount','deltaSourceLimit','logicalZIPBytes','artifactMarginBeforeNewCandidateBytes','failedLeaseCountHeld')}))

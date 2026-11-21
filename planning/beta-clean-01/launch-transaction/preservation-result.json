@@ -1,0 +1,100 @@
+{
+  "a7": {
+    "entries": 33,
+    "issues": [],
+    "matched": 33
+  },
+  "a8ObservedSHA256": {
+    ".local/betaintegrated01/betasim-runtime-betasim25-repair04/avd/aeris-beta-m1.avd/config.ini": "5853287c042350cc12aa03637948e8982ed13118c50638d89784af1f1221805e",
+    ".local/betaintegrated01/betasim-runtime-betasim25-repair04/avd/aeris-beta-m1.ini": "55d5e04fa60ca220de2a88c51ce901588ae3eeeefe52fd9aad74da9b7fd0724b",
+    "evidence/betarc01/m5101/metadata-budget/metadata-ledger.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/betarc01/reports/betasim25-repair04-fresh-install-audit-consumed.json": "eb3a8275b1d8a789602c95f84ca2171818d63a188903d4fa9ad905ed3175fdcc",
+    "evidence/betarc01/reports/betasim25-repair04-fresh-install-audit-handoff.json": "5287875f5b77420931b5453b8517890a2e39a8e782731c112f4c502cc0609e90",
+    "evidence/betarc01/reports/betasim25-repair04-fresh-install-authorization01.json": "0c05db24198268ba2f4f8c1ccfeae789b8e921bc4ecf7225e027414b37656552",
+    "evidence/betarc01/reports/betasim25-repair04-fresh-install-host01.json": "5ad8e9f7ec598aaf9b6f006ff5fe59798a4938f381aa47f14c4c1383dcc5b7ed",
+    "evidence/betarc01/reports/betasim25-repair04-ownership/COMMITTED.json": "4950a003f4c49ee25f027101e75324835587329b5271c58168b2ccdd700ec1d7",
+    "evidence/betarc01/reports/betasim25-repair04-ownership/PREPARED.json": "418f28c3868a6fdef5c4cddce38779c6ca062eb026ebe39b43d4747103f3173c",
+    "evidence/betarc01/reports/betasim25-repair04-ownership/SEALED.json": "2d1128bc8cd3c8461df2b58dc94ac19c1623ab3df1c2dfeb52fbf26cea5ee0c7",
+    "evidence/betarc01/reports/betasim25-repair04-ownership/lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/betarc01/reports/betasim25-repair04-supervisor.control": "8aad0a5c2a83ac94733c40019e03cb195bf5f3b319069652893bbb6dc22315cf",
+    "evidence/betarc01/reports/betasim25-repair04-supervisor.stderr": "8c4014ccfcb91c325ce058ad6f9011d80d6ea169566c5dece0db4304f9a6c72f",
+    "evidence/betarc01/reports/betasim25-repair04-supervisor.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/betarc01/reports/betasim25-repair04-supervisor.terminal": "ec3df3a8607fbf48cf257a4a7f69b009a812fd13e083fb948309f3435c53deeb",
+    "planning/beta-clean-01/a8/TIP-ADR.md": "1b1e6c42e8cdabf47ba8e208bf3e1d644332bc7d3e19102a8ca7948efd9e6485",
+    "planning/beta-clean-01/a8/a7-preservation.json": "325208882b360653e97824b9af1a33b4c51daea43ba82946874e504f36db94b8",
+    "planning/beta-clean-01/a8/admission-authorized.json": "fe5bd6bd9cdf50ae57b476c0816ae9eb877662390009fb7975a868b526bc12f0",
+    "planning/beta-clean-01/a8/admission.json": "c5ccb471220dac51cd280bc42a2ebcbf240f552ee71e4253adecfcc05ef64358",
+    "planning/beta-clean-01/a8/attempt-authorized.json": "7c90a94b74ebd0f6b76710332015724af987fe5210a26e9896167d132f4624ee",
+    "planning/beta-clean-01/a8/build.py": "cf2665169f93ca4d637fad819479496733d0e5cf948eec6e4421d9589c94d010",
+    "planning/beta-clean-01/a8/driver-entry-authorized.json": "b21ffe7c8e7f9098ed88538903048e28ca41990113fccde0f7547fea9ecef765",
+    "planning/beta-clean-01/a8/driver-entry.json": "e5860711d096858bbab82064d89f4ac7abe7df05d3dee2b97d07d1be27f6a62e",
+    "planning/beta-clean-01/a8/driver_boundary.py": "f3a3caf4229ab1b69551222be37c2248ee5fd91b5337232c5b7870c44bfbfe2c",
+    "planning/beta-clean-01/a8/emulator-spec.json": "262e198966048f8cbface9a733e793e2bb9e231985724a15ee5a9037bcab8904",
+    "planning/beta-clean-01/a8/launcher.py": "5accdd75f0f84354b96d43d7f575ee4d8b381d18d043d223b61a7d1cd7a2f2d6",
+    "planning/beta-clean-01/a8/polygon-capsule.zip": "762c57d46eaf15ede9bc6dc1a7da830f08d3b471a91e604a2f736146b27670a6",
+    "planning/beta-clean-01/a8/polygon_capsule.py": "cc7a3f34abcb454b80b5c30f95db6c4db3dc376b553fc0b0cd14b75f18d8eaa5",
+    "planning/beta-clean-01/a8/test_driver_entry.py": "c12362eb2e7f6afeb22aa8af41faf86c0bca8b8183d9390a8ce4cc9035a7030d"
+  },
+  "a8OriginalReferenceChecks": {
+    "auditConsumedSHA256": {
+      "actual": "eb3a8275b1d8a789602c95f84ca2171818d63a188903d4fa9ad905ed3175fdcc",
+      "expected": "eb3a8275b1d8a789602c95f84ca2171818d63a188903d4fa9ad905ed3175fdcc",
+      "path": "evidence/betarc01/reports/betasim25-repair04-fresh-install-audit-consumed.json"
+    },
+    "authorizationSHA256": {
+      "actual": "0c05db24198268ba2f4f8c1ccfeae789b8e921bc4ecf7225e027414b37656552",
+      "expected": "0c05db24198268ba2f4f8c1ccfeae789b8e921bc4ecf7225e027414b37656552",
+      "path": "evidence/betarc01/reports/betasim25-repair04-fresh-install-authorization01.json"
+    },
+    "candidateSHA256": {
+      "actual": "762c57d46eaf15ede9bc6dc1a7da830f08d3b471a91e604a2f736146b27670a6",
+      "expected": "762c57d46eaf15ede9bc6dc1a7da830f08d3b471a91e604a2f736146b27670a6",
+      "path": "planning/beta-clean-01/a8/polygon-capsule.zip"
+    },
+    "hostQualificationSHA256": {
+      "actual": "5ad8e9f7ec598aaf9b6f006ff5fe59798a4938f381aa47f14c4c1383dcc5b7ed",
+      "expected": "5ad8e9f7ec598aaf9b6f006ff5fe59798a4938f381aa47f14c4c1383dcc5b7ed",
+      "path": "evidence/betarc01/reports/betasim25-repair04-fresh-install-host01.json"
+    },
+    "registrySHA256": {
+      "actual": "4950a003f4c49ee25f027101e75324835587329b5271c58168b2ccdd700ec1d7",
+      "expected": "4950a003f4c49ee25f027101e75324835587329b5271c58168b2ccdd700ec1d7",
+      "path": "evidence/betarc01/reports/betasim25-repair04-ownership/COMMITTED.json"
+    },
+    "stderrSHA256": {
+      "actual": "8c4014ccfcb91c325ce058ad6f9011d80d6ea169566c5dece0db4304f9a6c72f",
+      "expected": "8c4014ccfcb91c325ce058ad6f9011d80d6ea169566c5dece0db4304f9a6c72f",
+      "path": "evidence/betarc01/reports/betasim25-repair04-supervisor.stderr"
+    },
+    "terminalSHA256": {
+      "actual": "ec3df3a8607fbf48cf257a4a7f69b009a812fd13e083fb948309f3435c53deeb",
+      "expected": "ec3df3a8607fbf48cf257a4a7f69b009a812fd13e083fb948309f3435c53deeb",
+      "path": "evidence/betarc01/reports/betasim25-repair04-supervisor.terminal"
+    }
+  },
+  "androidStarted": false,
+  "historical": {
+    "planning/betasim25/failed-first-preservation.json.gz": {
+      "entries": 445,
+      "issues": [],
+      "matched": 445
+    },
+    "planning/betasim25/preservation-before.json.gz": {
+      "entries": 12799,
+      "issues": [],
+      "matched": 12799
+    },
+    "planning/betasim25/repair01/draft-source-snapshot.json": {
+      "entries": 220,
+      "issues": [],
+      "matched": 220
+    },
+    "planning/betasim25/repair01/r1-readonly-verification.json": {
+      "entries": 28,
+      "issues": [],
+      "matched": 28
+    }
+  },
+  "sitlStarted": false,
+  "trackedMissingCount": 141
+}

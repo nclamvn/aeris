@@ -1,0 +1,2 @@
+{"secondaryDiagnosticFailure": "ValueError:POLYGON_EXECUTED_WRITER_PREDICATE:emulator", "originalFailure": "ValueError:POLYGON_EXECUTED_WRITER_PREDICATE:emulator", "flightAcceptance": false}
+{"SDKSpawnSeamReached": false, "admissionWritten": false, "case": "bad-predicate", "emulatorStarted": false, "failure": "ValueError:POLYGON_EXECUTED_WRITER_PREDICATE:emulator", "guardConstantsChanged": false, "mockOnly": true, "pass": true, "sourceSHA256": "9a89a9019a260b803cd250a58d9432b7bf68404440005009e680d3dd740a428e", "status": "EXPECTED_REFUSAL"}

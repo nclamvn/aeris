@@ -1,0 +1,68 @@
+{
+  "case": "console-underfunded",
+  "childPID": 98392,
+  "conservationVerified": true,
+  "durationNs": 95993541,
+  "fundingDebits": {
+    "child_output": 0
+  },
+  "guardianPID": 98391,
+  "leaseHeld": true,
+  "mockOnly": true,
+  "parentReceiptNormal": false,
+  "pass": true,
+  "payloadBytes": 512000,
+  "phase": "FAILURE_DRAIN",
+  "result": {
+    "stdout": {
+      "bytes": 0,
+      "captureComplete": false,
+      "captureLayout": "ORIGINAL_PREFIX_AND_HELD_LEASE_FAILURE_DRAIN",
+      "emergencySuffixRef": null,
+      "failure": "ValueError:MEMBER_FUNDING_ORIGINAL_BALANCE",
+      "leaseReleased": false,
+      "logicalSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "normalCloseQualified": false,
+      "normalPrefixRef": {
+        "bytes": 0,
+        "logicalPath": "guardian/console.txt",
+        "logicalReference": {
+          "context": {
+            "case": "m5601",
+            "owner": "guardian",
+            "profile": "SIM_BETA_STORAGE_V1",
+            "role": "fresh-install",
+            "sourceSHA256": "1111111111111111111111111111111111111111111111111111111111111111"
+          },
+          "failureOnly": false,
+          "format": "aeris-logical-member-prefix",
+          "logicalBytes": 0,
+          "logicalSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "member": "console.txt",
+          "memberSealed": false,
+          "physicalBytes": 199,
+          "physicalSHA256": "aa667cfa49a3dc3c32c6b8497594da02f5b3936ab7520a505485931be5ecd62c",
+          "throughSequence": 2,
+          "version": 2
+        },
+        "observedFileBytes": 0,
+        "path": "guardian/normal-evidence.pack",
+        "physicalPath": "guardian/normal-evidence.pack",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "storageLayout": "LOGICAL_MEMBER_PACK_V2",
+        "uncertainExtraBytes": 0,
+        "verified": true
+      },
+      "normalWriteRefusal": null,
+      "observedBytes": 32768,
+      "observedSHA256": "9dd8d37a81aa77bf458c2677a0b22687666c04526dee2be497282e8822e08549",
+      "pendingUncommittedBytes": 32768,
+      "pendingUncommittedSHA256": "9dd8d37a81aa77bf458c2677a0b22687666c04526dee2be497282e8822e08549",
+      "releaseBeforeFailureFence": false,
+      "reservedFailureIO": null,
+      "uncertainNormalIO": true
+    }
+  },
+  "rootPID": 98388,
+  "sha256": "7fbd1d59d8ed1b3c23751aa9de3a39eb9bc4a25ddf4c3cde5b855bb43027081e"
+}

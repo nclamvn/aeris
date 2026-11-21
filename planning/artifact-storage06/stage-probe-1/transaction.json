@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/bf9139b37d36a773cf4403f6f392b4035a5554a37a615e541d354042629ea9f3/source/aeris_runtime/metadata_budget.py",
+    "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/metadata_budget.py",
+    "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/objects/23a89756c3236bb198bdb9bb8cad15ee67fba6837f424b51b758ea7a70fa6bd2"
+  ],
+  "atime_ns": 1794402041760767671,
+  "bytes": 118602,
+  "chargedBytes": 118784,
+  "dev": 16777231,
+  "inode": 118749413,
+  "mode": 292,
+  "mtime_ns": 1794399737185065743,
+  "newChargedBytes": 49152,
+  "sha256": "23a89756c3236bb198bdb9bb8cad15ee67fba6837f424b51b758ea7a70fa6bd2",
+  "stagingPeakBytes": 167936,
+  "state": "PREPARED",
+  "target": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/bf9139b37d36a773cf4403f6f392b4035a5554a37a615e541d354042629ea9f3/source/aeris_runtime/metadata_budget.py"
+}

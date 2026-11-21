@@ -1,0 +1,199 @@
+{
+  "automaticRetry": false,
+  "baseCandidateSHA256": "99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+  "bootstrap": {
+    "launcher.py": {
+      "bytes": 3935,
+      "path": "planning/beta-sim-integrated02/runtime-r1/launcher.py",
+      "sha256": "8098f81a5679ab40afd596dbffed7b3b3488956c9033900d1b6213b039560fe6"
+    },
+    "polygon_capsule.py": {
+      "bytes": 12883,
+      "path": "planning/beta-sim-integrated02/runtime-r1/polygon_capsule.py",
+      "sha256": "e3c33b584db507b072667b3b7f6cdb92395bd047609891679235285a4f9c060d"
+    }
+  },
+  "candidate": {
+    "bytes": 13457,
+    "path": "planning/beta-sim-integrated02/runtime-r1/polygon-capsule.zip",
+    "sha256": "5be822c706b1fced0083a07a8b5b5b5b9d9b0edaa4646f7ac223a9edee88cf87"
+  },
+  "format": "aeris-one-apk-host-profile-release-lock",
+  "guards": {
+    "catchupCapMs": 500,
+    "diskFloorBytes": 10737418240,
+    "dropFrames": false,
+    "fsyncBeforeSensor": true,
+    "hostHealthMs": 100,
+    "inputFreshnessMs": 250,
+    "speedup": 1,
+    "writerMs": 200
+  },
+  "hardwareAcceptance": false,
+  "native": {
+    "APK_SHA256": "6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f",
+    "activity": "vn.rtr.aeris.mission.ProductActivity",
+    "buildReceiptSHA256": "6be6215e2af4c6da1211bd26c9e8f6005493094792000d6451e8f194bf2b1971",
+    "developmentOnly": true,
+    "journalLifecycleProtocolSHA256": "97e72d2202d0538264e6e4e558164ae5461cdfe8e817043530736bc3f311ad24",
+    "package": "vn.rtr.aeris.betasim09",
+    "productKind": "BETASIM_INTEGRATED",
+    "productProtocolSHA256": "1b989599fe7b2ebd725489110b678ef981c86f35650f4cbf0d1efbf8926f9e6d",
+    "sourcePins": {
+      "planning/betaandroid01/native/AndroidManifest.xml": "ec0df3ba985045559040047cbaba9127b32f018671e01b35d777fa56d6db265f",
+      "planning/betaandroid01/native/build.py": "dc3b175727a2c5a79a1b9371b2a432141df96a1ebf4be6180f1f1cd827b673f7",
+      "planning/betaandroid01/native/protocols/journal-lifecycle17.json": "97e72d2202d0538264e6e4e558164ae5461cdfe8e817043530736bc3f311ad24",
+      "planning/betaandroid01/native/protocols/product-protocol.json": "1b989599fe7b2ebd725489110b678ef981c86f35650f4cbf0d1efbf8926f9e6d",
+      "planning/betaandroid01/native/src/vn/rtr/aeris/mission/ExportBudget.java": "d595bcbe8d6eb75db07ae848d471d2612e6def7755fb54dd0ec565bb2d1228df",
+      "planning/betaandroid01/native/src/vn/rtr/aeris/mission/FlightPads.java": "948edbe0dcf68e8049e597b2dc875e59e17d4531fed4b72153fc219b822f2dfb",
+      "planning/betaandroid01/native/src/vn/rtr/aeris/mission/FreshRegistryReceiver17.java": "505d9467698263fffea81d567159c6aaf7078c7bd38facfa66cdd82e51182cf4",
+      "planning/betaandroid01/native/src/vn/rtr/aeris/mission/InputJournal.java": "c37de5d20ad1480e079306f281783ad306fdeea4ed334b552bd416107ec227c1",
+      "planning/betaandroid01/native/src/vn/rtr/aeris/mission/JournalAndroidBoundary17.java": "6683ba68e1711d52ae6a62cbab30984d972516303ca0965f44470f8ed4b57cb4",
+      "planning/betaandroid01/native/src/vn/rtr/aeris/mission/JournalGuard17.java": "c70ef7588d85ceef8240afc4161f5bf7f2e34de2c90d2e013c33732f9666f33d",
+      "planning/betaandroid01/native/src/vn/rtr/aeris/mission/JournalLifecycle17.java": "78e6778f20912b879f00a44b4c53817207246e76a451cfbb315fbce888ecc011",
+      "planning/betaandroid01/native/src/vn/rtr/aeris/mission/JournalLifecycleReceiver17.java": "db53954dbb833bc67bafc0865866681a8e38dd51d6e35565008dd94c48cd2c7d",
+      "planning/betaandroid01/native/src/vn/rtr/aeris/mission/JournalRegistry17.java": "1da7f4d21a547aa44330f7306d30916c2f009a9366e6da5c0242de73bcae60eb",
+      "planning/betaandroid01/native/src/vn/rtr/aeris/mission/NativeInputBridge.java": "dc439b1c752a919798901679ba656e771a61eaf7b788bf04f469b3833f5a9fac",
+      "planning/betaandroid01/native/src/vn/rtr/aeris/mission/OperationGate.java": "b8e455409361b011da166308888b94072164456d007a5811afe2cade075a4321",
+      "planning/betaandroid01/native/src/vn/rtr/aeris/mission/ProductActivity.java": "9dcd9b8a6e97fd1ca5fb0a8e50a469a415b3f196c38cf65760a1d5fbdec777e1",
+      "planning/betaandroid01/native/src/vn/rtr/aeris/mission/ProductStatusReceiver.java": "062e4f264c3879ce8c3803055d5dd4769d7c2a857fab0f8ae5667f881cab80e4",
+      "planning/betaandroid01/native/src/vn/rtr/aeris/mission/WorkspaceStore.java": "1eaffe242e64ef2019789283bed73ccefe88bd4ce0ab2d5e365347bf6708f56c"
+    },
+    "sourceSHA256": "1cca2e3cbf570e15b287932b6a0cb6106a94170a0893539fd2b104f337c36f25"
+  },
+  "parentCandidateSHA256": "8b466a64e6a32f6eda692240b2c4e9fb9027efda5d15bc7e2e7de5e50421e1b8",
+  "profile": {
+    "bytes": 2048,
+    "path": "planning/beta-sim-integrated02/runtime-r1/emulator-spec.json",
+    "sha256": "116ee23af7bc3c3a8196fe112283a030d75a40f3e4733314d77eea3d599bb267"
+  },
+  "publicationDeadlineNs": 2000000000,
+  "roles": [
+    [
+      "fresh-install",
+      "m5301",
+      180
+    ],
+    [
+      "sdk-first",
+      "m5302",
+      180
+    ],
+    [
+      "sdk-second",
+      "m5303",
+      180
+    ],
+    [
+      "native-gate",
+      "r917",
+      180
+    ],
+    [
+      "unused-maintenance",
+      "m5304",
+      180
+    ],
+    [
+      "polygon",
+      "r918",
+      180
+    ],
+    [
+      "corridor",
+      "r919",
+      180
+    ],
+    [
+      "archive-auto-first",
+      "m5305",
+      180
+    ],
+    [
+      "link-loss",
+      "r920",
+      180
+    ],
+    [
+      "ap-reboot",
+      "r921",
+      180
+    ],
+    [
+      "ap-observation",
+      "m5306",
+      180
+    ],
+    [
+      "archive-auto-second",
+      "m5307",
+      180
+    ],
+    [
+      "native-restart",
+      "r922",
+      180
+    ],
+    [
+      "archive-auto-third",
+      "m5308",
+      180
+    ],
+    [
+      "integrated",
+      "r923",
+      760
+    ]
+  ],
+  "sourceSHA256": {
+    "aeris_runtime/admission_supervisor.py": "338b91d1473f5936dfb4e33aff1f0deb775fc68591866fd6a89f9d44d85b1353",
+    "aeris_runtime/ap_supervisor.py": "9f69449d2e1bca6cbb6d52191d051d43ec05bd6717f204a1d5316a9e869853ea",
+    "aeris_runtime/assets/integrated-release.json": "3a21c88d65850aadfc711d803664308c2bcad60ef12e4d27b879188aaa20bd60",
+    "aeris_runtime/assets/pipeline-writer-pins.json": "89e479009630e2e730d4131b2b053bd4810cd7e2921950259d9d044a109f3887",
+    "aeris_runtime/assets/release-plan-h13.json": "1a44c2eca13a6aeb719fff8c45e6aca8e72534002de7e6eb27cbc348c237204d",
+    "aeris_runtime/audit_receipt.py": "2b002afda95cd60e45daedf88c9af08213c798a61a330917c9bab8c6eddad811",
+    "aeris_runtime/avd_gate.py": "0530b6530df3eb4fa6a40d09b0c60611349d6e3b20b90dae7f42b393b4a8cb81",
+    "aeris_runtime/backend.py": "2a13450c811082e1580270603f43bcc52328a416adf1c9864fd36c443143b42d",
+    "aeris_runtime/campaign.py": "22b11c1315676ebae2cd997c33eae9eb871f41b0e87128007cf385a2220269ef",
+    "aeris_runtime/control_publications.py": "95cab69b691a022b4230c2383a638da027c5bb5a7042e05aca2f66d18d4aa3cf",
+    "aeris_runtime/escrow_codec.py": "463da11e9f206f8cedebda8c4737b6fc39c3e28638eca19bf09c5fdd81b7b96a",
+    "aeris_runtime/fence_component.py": "ce93452e767576fa365321cb4263a93af7d00e0ac56de3f233dcda12b968260e",
+    "aeris_runtime/fresh_transport.py": "bb91629e3008eac5e5b8733d68ab153499e13bb8c18670251767fb70ab403329",
+    "aeris_runtime/handoff_registry.py": "105d9c35aeefd72a9e3f336b9b8e109deab20a14d96fc98f230ce69494632c8b",
+    "aeris_runtime/history_bridge.py": "269c9a249f9d82d6b0921f2658c6a37d8fd0c2b0994f388ea475d22e3de8861b",
+    "aeris_runtime/host_health.py": "70d01ab826f2d7b4a257fc5a3ed245002fcb73c0db6a47cdd2a567b2de379cdb",
+    "aeris_runtime/identity.py": "887a910a8ad7e5342452d64656bda01a5e5d34af8d34417b12a400fed3c5463d",
+    "aeris_runtime/integrated_release.py": "92ce8f73ac6d83e7a53953f5da50d81cd36acbf5612c90c8a54ce5c2847ebc6a",
+    "aeris_runtime/inventory.py": "c5dcdf696ee81780f4a25a4511981d25bb18c913e1c9bd6ec814f2727287985f",
+    "aeris_runtime/launch.py": "cb0c4d8efb5e23a35aaaad3ee906ee7d3ef556969c608cfc87151cf7741fb12b",
+    "aeris_runtime/launch_namespace.py": "fc864ce25e96d9c52477645b8d7dc37457d7e595254b9ee8bdc0b0bfbaed5625",
+    "aeris_runtime/metadata_budget.py": "6699b5d2bdb8f86615b4b70303fd395db50c8e8eccec437482068de38b44e279",
+    "aeris_runtime/metadata_campaign.py": "d1ca201be7f2d2bbaec55df24ba61955e05bd393ddb45a40647d0538d3fe9306",
+    "aeris_runtime/pipeline_contract.py": "e42c9a770810900c0de456c260bb1a8f7c74fd6e26beb4fe88e7ba8855b62ce0",
+    "aeris_runtime/polygon_admission.py": "833d1bd0600df1b9b4a0e23b59cf4a3a85f700d8a41cfb314785354d705ef2cf",
+    "aeris_runtime/prepared_admission.py": "39eeb750e76844dd74bd0f4f08fde206f952d382cc1d89afeb6f10d6d35b0005",
+    "aeris_runtime/preview10.py": "9fbf559b3bb298d9cf1a3da0a24e5ef3e072e39d4a3dcf62bfa0534a35767f1f",
+    "aeris_runtime/product_runtime.py": "65cffe8a6677efc90e5509168de7b66609cbe6834d479650b424646b850949d4",
+    "aeris_runtime/raw_console_io.py": "26ae9fe9b24babac7c3491ea9e9a71baca61102bda57e146386f1c200db4d8c8",
+    "aeris_runtime/raw_retention.py": "e99911f693ccbe18b9a7c05922517e7a630db67c561218df6399432f5f0a7ac0",
+    "aeris_runtime/release_plan_h13.py": "37114c885671a70957595fda4ada8db43bf447c1de065a7798e50de053f11581",
+    "aeris_runtime/resource_model.py": "7da910e4c281c16ef0646c7b2218bee229f713b814e86acbea053943a64b6e5c",
+    "aeris_runtime/resources.py": "ade3e89679854638087c93ea7ff01419e915cd10c3657a36c9ad91541a157b6b",
+    "aeris_runtime/runtime_zip.py": "5a6b77e996d105b86366bd5bf99c7f82de75a6c194c4c50682b4de035d66e27e",
+    "aeris_runtime/sdk_shutdown05.py": "af262e4a6850a3737e9778b6ebc9310aecea6d49236b6a7083eea08191c52e87",
+    "aeris_runtime/selected_history.py": "7ad857e1319db1469411f94bb0e465714f0470805728448208dfa6ee330187ab",
+    "aeris_runtime/startup_budget.py": "f9c8b0b83a8741f85bd916b95d5863eaf82bcbb543cb4a926650e489e478c683",
+    "aeris_runtime/storage_profile.py": "5a41295bf024e3192a9ea2548486d2d51e33134ed5cc609409477ddb037f72a7",
+    "aeris_runtime/writer_contract_adapter.py": "061a62567be1db466e4cf02aef06a0513c4f48b5bb6946357883ee26fa5e7f35",
+    "avd-index.ini": "816a8970c7356dfb887968205cd63e68503a91e4ba3c3e066c335668430c64a6",
+    "emulator-spec.json": "116ee23af7bc3c3a8196fe112283a030d75a40f3e4733314d77eea3d599bb267",
+    "node/companion.mjs": "7c9c978f9bbb759cf2a6a00c16f27c3e2c2fbc0760e035000e151d21e80166e6",
+    "node/node-fence.mjs": "410c749c3f78ef490cba982f8526b29ec21c6c806eb92f86ceaaead6014168dd",
+    "node/zip-ingress.mjs": "c81a6daba34851457bceade7d30b5f0d28255876655107b07c01ed67944c42ef"
+  },
+  "supervisor": {
+    "bytes": 31032,
+    "path": "planning/betarc01/beta-sim-integrated02-supervisor.py",
+    "sha256": "cf86ee7dc9b5d6a6b451ea615016160a5faf65b89a6c86f4ac07d31b40ed409b"
+  }
+}

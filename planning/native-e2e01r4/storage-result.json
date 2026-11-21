@@ -1,0 +1,17 @@
+{
+  "actorAuthority": false,
+  "afterBytes": 35876864,
+  "artifactCapBytes": 42356736,
+  "beforeBytes": 35876864,
+  "capsRaised": false,
+  "failedLeaseRefundBytes": 0,
+  "headroomBytes": 20480,
+  "oldLogicalFilesChanged": false,
+  "oldManifestFlagsAndInodesChanged": false,
+  "protectedFilesChecked": 13583,
+  "reserveBytes": 5242880,
+  "savedBytes": 0,
+  "skipped": [],
+  "status": "INSUFFICIENT_STOP",
+  "transactions": []
+}

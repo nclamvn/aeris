@@ -1,0 +1,26 @@
+{
+  "artifactCapBytes": 42356736,
+  "atomicAfterBytes": 42262528,
+  "oldArtifactBytes": 42291200,
+  "reservedBytes": 5242880,
+  "stagingBytes": 94208,
+  "stagingCapBytes": 2097152,
+  "status": "PREFUNDED_ATOMIC_SINGLE_LINK",
+  "transaction": {
+    "aliases": [
+      "/Users/os/Downloads/AI technique/aeris/evidence/navfix13/candidates/fdd53f0fb3ad5e373f0522641ba3f681873d5317c9a8be7a95c30cf5d77a12ed/candidate.json"
+    ],
+    "atime_ns": 1793458142575313149,
+    "bytes": 61178,
+    "chargedBytes": 61440,
+    "dev": 16777231,
+    "inode": 104589177,
+    "mode": 292,
+    "mtime_ns": 1793458142235141875,
+    "newChargedBytes": 32768,
+    "sha256": "33b280c2fcfed0865edb90d1aba28d6b95075081ffcf4e741393a27c70a60f91",
+    "stagingPeakBytes": 94208,
+    "state": "PREPARED",
+    "target": "/Users/os/Downloads/AI technique/aeris/evidence/navfix13/candidates/fdd53f0fb3ad5e373f0522641ba3f681873d5317c9a8be7a95c30cf5d77a12ed/candidate.json"
+  }
+}

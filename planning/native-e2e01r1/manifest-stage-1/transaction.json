@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "/Users/os/Downloads/AI technique/aeris/evidence/betasim-integrated01/candidates/c9d43b1768b89614701d0dfd9334f5e7fd940eda4aa6c49c386c975607553ef4/candidate.json"
+  ],
+  "atime_ns": 1793420035893413642,
+  "bytes": 58297,
+  "chargedBytes": 61440,
+  "dev": 16777229,
+  "inode": 104216328,
+  "mode": 292,
+  "mtime_ns": 1793419984777736626,
+  "newChargedBytes": 32768,
+  "sha256": "7ada8c5fac2be122d6cd1c941d276fd513188c8a7ea23e3b0ca816dc715808be",
+  "stagingPeakBytes": 94208,
+  "state": "COMMITTED",
+  "target": "/Users/os/Downloads/AI technique/aeris/evidence/betasim-integrated01/candidates/c9d43b1768b89614701d0dfd9334f5e7fd940eda4aa6c49c386c975607553ef4/candidate.json"
+}

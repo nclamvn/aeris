@@ -1,0 +1,315 @@
+--- C4/emulator.py
++++ unsealed/emulator.py
+@@ -10,6 +10,39 @@
+ from .policy import case_budget,campaign_budget
+ from .monitor import host_power
+ from pilot.betaintegrated01.runtime.ap_stage import canonical
++
++from .owned_output import OwnedOutput as _SDKOutputBase
++from .metadata_budget import BoundedCapture
++import threading,re
++
++class SDKConsoleOutput(_SDKOutputBase):
++ """Exact SDK pipe producer; a Guardian writer with child-output funding."""
++ def __init__(self,budget,owner,process,paths,*,maximum_each=500*1024,lease=None):
++  if owner!='guardian'or maximum_each!=500*1024 or paths!={'stdout':budget.evidence/'guardian/console.txt'}:raise ValueError('SDK_CONSOLE_FIXED_SOURCE_DOMAIN')
++  self.lease=lease;self.released=False;self.budget=budget;self.owner=owner;self.process=process;self.paths=paths;self.maximum=maximum_each;self.failure=None;self.eof=set();self.done=threading.Event();self.captures={};self.emergency={};self.normal_digests={n:hashlib.sha256()for n in paths};self.observed={n:0 for n in paths};self.observed_digests={n:hashlib.sha256()for n in paths};self.normal_refusals={};self.uncertain=set();self.failure_root=None
++  if lease is None:raise ValueError('OWNED_OUTPUT_PREDISPATCH_LEASE_REQUIRED')
++  if owner=='external_task'and maximum_each==16384 and set(paths)=={'stdout','stderr'}:
++   prefixes={Path(p).parent for p in paths.values()}
++   if len(prefixes)!=1:raise ValueError('DIAGNOSTIC_FAILURE_FIXED_PREFIX')
++   prefix=next(iter(prefixes));pid=process.pid
++   if prefix.parent!=budget.evidence/'diagnostics'or(prefix.name!='guardian-process'and re.fullmatch(r'product-[A-Za-z0-9_-]{1,64}',prefix.name)is None)or any(Path(p)!=prefix/n for n,p in paths.items())or type(pid)is not int or not 0<pid<2**31:raise ValueError('DIAGNOSTIC_FAILURE_FIXED_SOURCE_PATH')
++   row=budget.snapshot()['leaseActors'].get(lease,{})
++   if row.get('parentPID')!=os.getpid()or row.get('childPID')!=pid:raise ValueError('DIAGNOSTIC_FAILURE_ORIGINAL_PID_LEASE')
++   self.failure_pid=pid;self.failure_root=budget.evidence/'observer'/('diagnostic-'+str(pid))
++   if self.failure_root.exists()or self.failure_root.is_symlink():raise ValueError('DIAGNOSTIC_FAILURE_NO_REUSE')
++  self.failure_pending=None;self.failure_reserved_io=None;self.reserved_guardian=(owner=='guardian'and maximum_each==500*1024 and paths=={'stdout':budget.evidence/'guardian/console.txt'})
++  self.profile_console=self.reserved_guardian and bool(budget.snapshot().get('storageProfile'));self.console_buffer=bytearray();self.console_failure_flushed=False;self.console_next_phase_poll=0.
++  self.thread=threading.Thread(target=self._pump,name='aeris-owned-output',daemon=True)
++  self.funding_owner='child_output'if self.reserved_guardian and self.profile_console else owner
++  if self.reserved_guardian:budget.register_failure_producer(self)
++  self.bootstrap_pending=True
++  try:
++   with budget.use_lease(lease):self.captures={name:BoundedCapture(budget,owner,path,maximum_each)for name,path in paths.items()}
++  finally:self.bootstrap_pending=False
++  self.thread.start()
++ def close(self,timeout=2):
++  with self.budget.use_lease(self.lease):return super().close(timeout)
++
+ STOP=False
+ FAILED_DISPOSAL=False
+ def fail_dispose(*args):
+@@ -252,10 +285,10 @@
+   from .host_health import HostHealth,HealthServer,source_sha,budget_binding
+   import secrets
+   health=HostHealth(root,budget,'guardian',inventory=inventory,check_inventory=_caps);ready=timing.call('real_health_prime',health.start);guard=health.disk;prime=ready['actualPrime'];p=ready['power'];timing.call('primed_campaign_check',campaign.check);barrier=health.barrier();timing.call('admission_write',budget.write_member_value,'admission.json',{'ADBServerPreparation':adb_preparation,'capacity':b,'power':p,'actualPrime':prime,'healthBarrier':barrier,'sourceSHA256':sha(__file__),'absoluteCampaignDeadlineNs':campaign.deadline_ns,'APStarted':False})
+-  console_lease=budget.reserve_lease({'guardian':500*1024+16384});env={**os.environ,'ANDROID_AVD_HOME':str(avd.parent),'ANDROID_USER_HOME':spec['ANDROID_USER_HOME'],'ANDROID_HOME':str(sdk),'ANDROID_SDK_ROOT':str(sdk)};env.pop('AERIS_INHERITED_FENCE_V1',None);health.check();health.barrier()
++  console_lease=budget.reserve_lease({'child_output':500*1024+16384});env={**os.environ,'ANDROID_AVD_HOME':str(avd.parent),'ANDROID_USER_HOME':spec['ANDROID_USER_HOME'],'ANDROID_HOME':str(sdk),'ANDROID_SDK_ROOT':str(sdk)};env.pop('AERIS_INHERITED_FENCE_V1',None);health.check();health.barrier()
+   if budget.mock is False:budget.fence.check_ingress()
+   # SDK owns AVD, not shared metadata. Guardian retains the old OFDs through stop.
+-  child=subprocess.Popen(argv,env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,start_new_session=True);budget.bind_lease_child(console_lease,child.pid);output=OwnedOutput(budget,'guardian',child,{'stdout':root/'console.txt'},maximum_each=500*1024,lease=console_lease)
++  child=subprocess.Popen(argv,env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,start_new_session=True);budget.bind_lease_child(console_lease,child.pid);output=SDKConsoleOutput(budget,'guardian',child,{'stdout':root/'console.txt'},maximum_each=500*1024,lease=console_lease)
+   process_start=_query(['ps','-p',str(os.getpid()),'-o','lstart='],budget,root,maximum=128).strip()
+   sdk_process_start=_query(['ps','-p',str(child.pid),'-o','lstart='],budget,root,maximum=128).strip()
+   binding={**budget_binding(budget),'version':1,'instance':secrets.token_hex(16),'pid':os.getpid(),'processStart':process_start,'guardianSourceSHA256':sha(__file__),'healthSourceSHA256':source_sha()}
+--- C4/host_health.py
++++ unsealed/host_health.py
+@@ -98,11 +98,11 @@
+   if type(budget)is not MetadataBudget:raise ValueError('HOST_HEALTH_EXACT_METADATA_BUDGET')
+   if queue_scheduler is not None and not budget.mock:raise ValueError('AUDIT_QUEUE_SCHEDULER_MOCK_ONLY_NO_CLOCK_REBASE')
+   self.queue_scheduler=queue_scheduler;self.queue_clock=time.monotonic if queue_scheduler is None else queue_scheduler.now;self.enqueued_at={}
+-  self.budget=budget;self.owner=owner;self.root=Path(root).absolute();self.path=self.root/'health-audit.bin';self.q=queue.Queue(QUEUE_ROWS);self.lock=threading.RLock();self.produced=0;self.committed=0;self.total_bytes=0;self.failure=None;self.writer_failure=None;self.rejected=[];self.committed_bytes=0;self.done=threading.Event();self.closed=None;self.close_failure=None;self.digest=hashlib.sha256();self.trace=StageTrace();self.profiled=owner=='guardian'and bool(budget.snapshot().get('storageProfile'));self.last_member_ref=None;self.permit_lock=threading.Lock();self.permits=64;self.acquiring={};self.pending_permits={};self.credits_frozen=False;self.flush_requested=threading.Event();self.lease=self._reserve();self.lease_released=False;self.thread=threading.Thread(target=self._run,name='aeris-health-audit',daemon=True);self.failure_pending=None;self.failure_reserved_io=None;self.budget.register_failure_producer(self)
++  self.budget=budget;self.owner=owner;self.root=Path(root).absolute();self.path=self.root/'health-audit.bin';self.q=queue.Queue(QUEUE_ROWS);self.lock=threading.RLock();self.produced=0;self.committed=0;self.total_bytes=0;self.failure=None;self.writer_failure=None;self.rejected=[];self.committed_bytes=0;self.done=threading.Event();self.closed=None;self.close_failure=None;self.digest=hashlib.sha256();self.trace=StageTrace();self.profiled=owner=='guardian'and bool(budget.snapshot().get('storageProfile'));self.funding_owner='monitor'if self.profiled else owner;self.last_member_ref=None;self.permit_lock=threading.Lock();self.permits=64;self.acquiring={};self.pending_permits={};self.credits_frozen=False;self.flush_requested=threading.Event();self.lease=self._reserve();self.lease_released=False;self.thread=threading.Thread(target=self._run,name='aeris-health-audit',daemon=True);self.failure_pending=None;self.failure_reserved_io=None;self.budget.register_failure_producer(self)
+  def _reserve(self):
+   with self.budget.trace_stages(self.trace):
+    from .storage_profile import AUDIT_WINDOW
+-   self.row_credits=self.budget.reserve_counter('guardianRows'if self.owner=='guardian'else'monitorRows',ROW_LIMIT[self.owner]);return self.budget.reserve_lease({self.owner:AUDIT_WINDOW if self.profiled else AUDIT_LEASE[self.owner]})
++   self.row_credits=self.budget.reserve_counter('guardianRows'if self.owner=='guardian'else'monitorRows',ROW_LIMIT[self.owner]);return self.budget.reserve_lease({self.funding_owner:AUDIT_WINDOW if self.profiled else AUDIT_LEASE[self.owner]})
+  def acquire(self,kind):
+   if not self.profiled:return None
+   key=(threading.get_ident(),kind)
+@@ -261,7 +261,8 @@
+   if self.failure and self.budget.metadata_phase()!='FAILURE_DRAIN':raise self.failure
+   if self.committed!=self.produced:raise RuntimeError('HOST_AUDIT_UNCOMMITTED_ROWS')
+   self.trace.check()
+-  if self.profiled and self.budget.metadata_phase()!='FAILURE_DRAIN':self.last_member_ref=self.budget.seal_member('health-audit.bin')
++  if self.profiled and self.budget.metadata_phase()!='FAILURE_DRAIN':
++   with self.budget.use_lease(self.lease):self.last_member_ref=self.budget.seal_member('health-audit.bin')
+   if self.budget.metadata_phase()!='FAILURE_DRAIN':
+    try:
+     with self.budget.trace_stages(self.trace):self.budget.release_lease(self.lease);self.lease_released=True
+--- C4/metadata_budget.py
++++ unsealed/metadata_budget.py
+@@ -841,7 +841,21 @@
+    if row['parentPID']!=state['rootPID']or row['childPID']is not None:raise ValueError('DIAGNOSTIC_ROOT_BEFORE_SPAWN_ONLY')
+    row['evidenceRole']='guardian'if name=='guardian-process'else'companion';self._save(state)
+   return token
++ def _create_member_stage(self,name):
++  from .member_stage import MemberStage
++  from .storage_profile import MEMBER_LOGICAL_CAP
++  maximum=min(128*1024 if name in('admission.json','closure.json','phase-timing.json')else 4096,MEMBER_LOGICAL_CAP[name])
++  plan={'member':name,'maximum':maximum,'funding':((maximum+4095)//4096)*4096+4096,'owner':'lifecycle'if name in('closure.json','phase-timing.json')else'guardian','consumed':False}
++  if getattr(self.local,'stage_funding_plan',None)is not None:raise ValueError('STAGE_FUNDING_ONE_FACTORY')
++  self.local.stage_funding_plan=plan
++  try:return MemberStage(self,name)
++  finally:self.local.stage_funding_plan=None
+  def reserve_lease(self,claims):
++  plan=getattr(self.local,'stage_funding_plan',None)
++  if plan is not None:
++   original=132*1024 if plan['member']in('admission.json','closure.json','phase-timing.json')else 8*1024
++   if plan['consumed']or claims!={'guardian':original}:raise ValueError('STAGE_FUNDING_EXACT_FACTORY_CLAIM')
++   plan['consumed']=True;claims={plan['owner']:plan['funding']}
+   with self._span('reserve'):
+    token=secrets.token_hex(8)
+    with self._locked():
+@@ -883,7 +897,7 @@
+  def register_failure_producer(self,producer):
+   """Enroll an actual funded source object, never a caller owner/path grant."""
+   from .host_health import AuditQueue,AUDIT_LEASE
+-  from .owned_output import OwnedOutput
++  from .emulator import SDKConsoleOutput as OwnedOutput
+   from .member_stage import MemberStage
+   from .once_store import CapturedOperation
+   from .evidence_ownership import RootIdentityQuery,DiagnosticCloseReceipt
+@@ -907,14 +921,20 @@
+   elif type(producer)in(RootIdentityQuery,DiagnosticCloseReceipt):
+    producer.validate_source();owner=producer.owner;path=producer.path;lease=producer.lease;maximum=producer.maximum;child=producer.child_pid();kind='root-identity'if type(producer)is RootIdentityQuery else'diagnostic-close'
+   else:raise ValueError('FAILURE_RESERVED_EXACT_SOURCE_PRODUCER')
++  if kind=='member-stage':
++   plan=getattr(self.local,'stage_funding_plan',None)
++   if plan is None or plan['member']!=producer.name or not plan['consumed']or producer.raw is not None:raise ValueError('STAGE_FUNDING_EXACT_CONSTRUCTOR_SCOPE')
++   producer.maximum=plan['maximum'];producer.funding=plan['funding'];producer.funding_owner=plan['owner'];maximum=producer.maximum
++  funding_owner=('child_output'if kind=='console'and self.snapshot().get('storageProfile')else'monitor'if kind=='audit'and owner=='guardian'and self.snapshot().get('storageProfile')else'lifecycle'if kind=='member-stage'and producer.name in('closure.json','phase-timing.json')else owner)
++  if getattr(producer,'funding_owner',owner)!=funding_owner:raise ValueError('SOURCE_FIXED_FUNDING_OWNER')
+   with self._locked():
+    state=self._state();row=state['leaseActors'].get(lease)
+    allowed_phase=state.get('phase')=='LIVE'or kind in('member-stage','store-capture')and state.get('phase')=='NORMAL_DRAIN'and self._normal_actor(state)
+    funded=state['inFlight'].get(lease,{})
+-   if not allowed_phase or state.get('failed')or not isinstance(row,dict)or row.get('parentPID')!=os.getpid()or row.get('childPID')!=child or owner not in funded:raise ValueError('FAILURE_RESERVED_ORIGINAL_LIVE_FUNDED_LEASE')
++   if not allowed_phase or state.get('failed')or not isinstance(row,dict)or row.get('parentPID')!=os.getpid()or row.get('childPID')!=child or funding_owner not in funded:raise ValueError('FAILURE_RESERVED_ORIGINAL_LIVE_FUNDED_LEASE')
+    if id(producer)in self._failure_producers or any(v['lease']==lease for v in self._failure_producers.values()):raise ValueError('FAILURE_RESERVED_NO_REENROLLMENT')
+    self._path(path,owner,True)
+-   self._failure_producers[id(producer)]={'producer':weakref.ref(producer),'lease':lease,'owner':owner,'path':Path(path),'maximum':maximum,'child':child,'parent':os.getpid(),'source':state['sourceIdentity'],'kind':kind,'lastTicket':None,'uncertain':False}
++   self._failure_producers[id(producer)]={'producer':weakref.ref(producer),'lease':lease,'owner':owner,'path':Path(path),'maximum':maximum,'child':child,'parent':os.getpid(),'source':state['sourceIdentity'],'kind':kind,'fundingOwner':funding_owner,'lastTicket':None,'uncertain':False}
+    if kind=='store-capture':self._failure_producers[id(producer)].update(sourceNonce=producer.source_nonce,observedOriginals=[])
+ 
+  def failure_reserved_write(self,producer,raw):
+@@ -923,7 +943,7 @@
+   A failed/ambiguous write is sticky; its original reservation is never refunded.
+   """
+   from .host_health import AuditQueue
+-  from .owned_output import OwnedOutput
++  from .emulator import SDKConsoleOutput as OwnedOutput
+   from .member_stage import MemberStage
+   from .once_store import CapturedOperation
+   from .evidence_ownership import RootIdentityQuery,DiagnosticCloseReceipt
+@@ -970,7 +990,7 @@
+    logical,original,_,encoded_original=publication
+    if Path(path)!=self.evidence/'guardian/normal-evidence.pack'or raw is not encoded_original:raise ValueError('FAILURE_MEMBER_PHYSICAL_SCOPE')
+    path=logical;raw=original
+-  if state['phase']!='FAILURE_DRAIN'or not state.get('failed')or cap['parent']!=os.getpid()or state['sourceIdentity']!=cap['source']or owner!=cap['owner']or Path(path)!=cap['path']or raw!=wanted or row.get('parentPID')!=cap['parent']or row.get('childPID')!=cap['child']or owner not in state['inFlight'].get(cap['lease'],{}):raise ValueError('FAILURE_RESERVED_SCOPE_OR_LEASE_DRIFT')
++  if state['phase']!='FAILURE_DRAIN'or not state.get('failed')or cap['parent']!=os.getpid()or state['sourceIdentity']!=cap['source']or owner!=cap['owner']or Path(path)!=cap['path']or raw!=wanted or row.get('parentPID')!=cap['parent']or row.get('childPID')!=cap['child']or cap.get('fundingOwner',owner)not in state['inFlight'].get(cap['lease'],{}):raise ValueError('FAILURE_RESERVED_SCOPE_OR_LEASE_DRIFT')
+   if cap['kind']=='console'and cap['producer']().process.pid!=cap['child']:raise ValueError('FAILURE_RESERVED_PID_DRIFT')
+   path=Path(path)
+   if publication is not None:
+@@ -1053,6 +1073,28 @@
+    except BaseException as release:
+     if primary is not None:primary.add_note('OPERATION_RELEASE_UNDURABLE:'+str(release))
+     else:raise
++ def _spend_member_producer(self,state,path,charge,closing):
++  from .emulator import SDKConsoleOutput as OwnedOutput
++  from .host_health import AuditQueue
++  lease=getattr(self.local,'claim',None);kind='console'if path.name=='console.txt'else'audit';billed='child_output'if kind=='console'else'monitor'
++  found=[cap for cap in self._failure_producers.values()if cap['kind']==kind and cap['owner']=='guardian'and cap['lease']==lease]
++  if len(found)!=1:raise ValueError('MEMBER_FUNDING_EXACT_SOURCE_REQUIRED')
++  cap=found[0];producer=cap['producer']();row=state['leaseActors'].get(lease,{})
++  if cap['fundingOwner']!=billed or cap['source']!=state['sourceIdentity']or cap['parent']!=os.getpid()or cap['path']!=path or producer is None or producer.budget is not self or producer.funding_owner!=billed or row.get('parentPID')!=os.getpid()or row.get('childPID')!=cap['child']:raise ValueError('MEMBER_FUNDING_SOURCE_OR_LEASE_DRIFT')
++  if kind=='console':
++   if type(producer)is not OwnedOutput or producer.process.pid!=cap['child']:raise ValueError('CONSOLE_FUNDING_ORIGINAL_CHILD')
++  elif type(producer)is not AuditQueue:raise ValueError('AUDIT_FUNDING_ORIGINAL_PRODUCER')
++  bootstrap=(kind=='console'and getattr(producer,'bootstrap_pending',False)is True and producer.thread.ident is None and not producer.captures and self.local.member_publication[1]==b'')
++  if producer.thread.ident!=threading.get_ident()and not bootstrap and self.local.member_publication[1]!=b'':raise ValueError('MEMBER_FUNDING_PARENT_SEAL_ONLY')
++  if not bootstrap and producer.thread.ident!=threading.get_ident()and(producer.thread.is_alive()or (kind=='console'and 'stdout'not in producer.eof)or(kind=='audit'and(not producer.done.is_set()or producer.committed!=producer.produced))):raise ValueError('MEMBER_FUNDING_WRITER_OR_VERIFIED_EOF_ONLY')
++  pool=state['inFlight'].get(lease,{})
++  if pool.get(billed,-1)<charge:raise ValueError('MEMBER_FUNDING_ORIGINAL_BALANCE')
++  if closing and state['phase']=='NORMAL_DRAIN':
++   self._normal_close_billing(state,'guardian',path)
++   if state['normalLogicalRemaining'].get('guardian',-1)<charge:raise ValueError('MEMBER_FUNDING_NORMAL_LOGICAL_CAP')
++   state['normalLogicalRemaining']['guardian']-=charge
++  pool[billed]-=charge;state['usedUpperBound']+=charge
++  state.setdefault('memberFundingDebits',{}).setdefault(path.name,{}).setdefault(billed,0);state['memberFundingDebits'][path.name][billed]+=charge
+  def _spend(self,state,owner,charge,closing,path=None):
+   logical=owner
+   publication=getattr(self.local,'member_publication',None)
+@@ -1069,19 +1111,25 @@
+    cap,_,_=active;pool=state['inFlight'].get(cap['lease'],{})
+    billed=cap.get('fundingOwner',owner)
+    if not closing or state['phase']!='FAILURE_DRAIN'or owner!=cap['owner']or Path(path)!=cap['path']or pool.get(billed,-1)<charge:raise ValueError('FAILURE_RESERVED_ORIGINAL_BALANCE_EXHAUSTED')
+-   pool[billed]-=charge;state['usedUpperBound']+=charge;return
++   pool[billed]-=charge;state['usedUpperBound']+=charge
++   if publication is not None and Path(path).name in('console.txt','health-audit.bin','closure.json','phase-timing.json'):
++    state.setdefault('memberFundingDebits',{}).setdefault(Path(path).name,{}).setdefault(billed,0);state['memberFundingDebits'][Path(path).name][billed]+=charge
++   return
+   stage=getattr(self.local,'member_stage',None)
+   if stage is not None:
+    from .member_stage import MemberStage
+    cap=self._failure_producers.get(id(stage));row=state['leaseActors'].get(stage.lease,{})
+    if publication is None or type(stage)is not MemberStage or cap is None or cap['producer']()is not stage or stage.parent!=os.getpid()or stage.thread_id!=threading.get_ident()or stage.raw is not wanted or owner!='guardian'or Path(path)!=stage.path or row.get('parentPID')!=os.getpid()or row.get('childPID')is not None:raise ValueError('MEMBER_STAGE_EXACT_SOURCE_PUBLICATION')
+    pool=state['inFlight'].get(stage.lease,{})
+-   if pool.get(owner,-1)<charge:raise ValueError('MEMBER_STAGE_ORIGINAL_BALANCE')
++   if cap.get('fundingOwner')!=stage.funding_owner or pool.get(stage.funding_owner,-1)<charge:raise ValueError('MEMBER_STAGE_ORIGINAL_BALANCE')
+    if closing and state['phase']=='NORMAL_DRAIN':
+     self._normal_close_billing(state,owner,path)
+     if state['normalLogicalRemaining'].get(owner,-1)<charge:raise ValueError('MEMBER_STAGE_NORMAL_LOGICAL_CAP')
+     state['normalLogicalRemaining'][owner]-=charge
+-   pool[owner]-=charge;state['usedUpperBound']+=charge;return
++   pool[stage.funding_owner]-=charge;state['usedUpperBound']+=charge
++   state.setdefault('memberFundingDebits',{}).setdefault(stage.name,{}).setdefault(stage.funding_owner,0);state['memberFundingDebits'][stage.name][stage.funding_owner]+=charge;return
++  if publication is not None and Path(path).name in('console.txt','health-audit.bin'):
++   self._spend_member_producer(state,Path(path),charge,closing);return
+   token=getattr(self.local,'claim',None)
+   if not closing and state.get('leaseActors',{}).get(token,{}).get('normalCleanup')is True:raise ValueError('DRAIN_CLEANUP_DURABLE_OUTPUT_REQUIRES_CLOSING_PATH')
+   if closing:
+@@ -1132,7 +1180,7 @@
+   path=self.evidence/'guardian/health-audit.bin'
+   if type(producer)is not AuditQueue or producer.budget is not self or producer.owner!='guardian'or producer.path!=path or producer.root!=path.parent or cap is None or cap['producer']()is not producer or cap['kind']!='audit'or cap['path']!=path or cap['owner']!='guardian'or cap['lease']!=producer.lease or cap['parent']!=os.getpid()or cap['source']!=state['sourceIdentity']or producer.thread.ident!=threading.get_ident():raise ValueError('AUDIT_PUBLICATION_EXACT_WRITER_SOURCE_PATH')
+   row=state['leaseActors'].get(producer.lease,{})
+-  if row.get('parentPID')!=os.getpid()or row.get('childPID')is not None or 'guardian'not in state['inFlight'].get(producer.lease,{}):raise ValueError('AUDIT_PUBLICATION_ORIGINAL_HELD_LEASE')
++  if row.get('parentPID')!=os.getpid()or row.get('childPID')is not None or producer.funding_owner!='monitor'or cap.get('fundingOwner')!='monitor'or 'monitor'not in state['inFlight'].get(producer.lease,{}):raise ValueError('AUDIT_PUBLICATION_ORIGINAL_HELD_LEASE')
+   return cap
+  def audit_writer_phase(self,producer):
+   """The original phase read also validates the exact producer before any IO."""
+@@ -1214,13 +1262,13 @@
+      else:
+       self._ready(state)
+       from .storage_profile import AUDIT_WINDOW
+-      balance=state['inFlight'].get(producer.lease,{}).get('guardian')
++      balance=state['inFlight'].get(producer.lease,{}).get(producer.funding_owner)
+       if type(balance)is not int or not 0<=balance<=AUDIT_WINDOW:raise ValueError('AUDIT_WINDOW_ORIGINAL_HELD_BALANCE')
+       need=AUDIT_WINDOW-balance
+-      if state['remaining']['guardian']<need:
++      if state['remaining'][producer.funding_owner]<need:
+        funding_failure=ValueError('AUDIT_WINDOW_PRE_ACQUISITION_FUNDING');self._failure_state(state,funding_failure)
+       else:
+-       state['remaining']['guardian']-=need;state['inFlight'][producer.lease]['guardian']+=need;replenished=need
++       state['remaining'][producer.funding_owner]-=need;state['inFlight'][producer.lease][producer.funding_owner]+=need;replenished=need
+     # This single durable publication couples the actual data locator and next
+     # acquisition funding. No memory commit or semaphore grant precedes it.
+     self._save(state)
+@@ -1280,7 +1328,7 @@
+    if state['phase']=='NORMAL_DRAIN':self._normal_close_billing(state,'guardian',self.evidence/'guardian/health-audit.bin')
+    row=state['leaseActors'].get(producer.lease,{})
+    if row.get('parentPID')!=ticket.pid or row.get('childPID')is not None or cap['source']!=ticket.source:raise ValueError('AUDIT_WINDOW_TICKET_SOURCE_LEASE')
+-   balance=state['inFlight'].get(producer.lease,{}).get('guardian')
++   balance=state['inFlight'].get(producer.lease,{}).get(producer.funding_owner)
+    if type(balance)is not int or balance!=AUDIT_WINDOW:raise ValueError('AUDIT_WINDOW_DURABLE_FUNDED_BALANCE')
+    ref=state.get('logicalMemberRefs',{}).get('health-audit.bin')
+    if encoded(ref)!=encoded(ticket.reference)or encoded(producer.last_member_ref)!=encoded(ticket.reference)or producer.committed!=ticket.last or producer.committed_bytes!=ticket.reference['logicalBytes']or producer.digest.hexdigest()!=ticket.reference['logicalSHA256']:raise ValueError('AUDIT_WINDOW_TICKET_BATCH_OR_REFERENCE')
+@@ -1304,7 +1352,7 @@
+    # Original emergency evidence remains bounded by the original pools. This
+    # cannot mint a new staged producer or protected normal credit.
+    return self.write('guardian',self.evidence/'guardian'/name,encode_member_value(name,value),closing=True)
+-  stage=MemberStage(self,name);primary=None
++  stage=self._create_member_stage(name);primary=None
+   try:
+    raw=stage.produce(value)
+    with self.use_lease(stage.lease):
+--- C4/startup_budget.py
++++ unsealed/startup_budget.py
+@@ -18,9 +18,9 @@
+  'barriers':{'producers':['AckObserver durable barrier receipts'],'logicalBounds':['original ACK/barrier schemas']},
+  'lifecycle':{'producers':['native lifecycle/store','normal closure diagnostics','media clock journals'],'logicalBounds':['normal reserve416KiB','mediaClock768KiB','source finite lifecycle names']},
+  'host_queries':{'producers':['Commands host queries','RootIdentityQuery: two original ps receipts'],'logicalBounds':['local queries32','original command output/receipt limits']},
+- 'child_output':{'producers':['OwnedResources AP/backend stdout/stderr'],'logicalBounds':['two children each two500KiB pipes plus16KiB lease slack']},
+- 'monitor':{'producers':['ResourceMonitor audit/power/terminal'],'logicalBounds':['audit1MiB','power16KiB','normal terminal128KiB','monitorRows2100']},
+- 'guardian':{'producers':['Guardian same-owner member pack','health socket','source prefunded failure tails'],'logicalBounds':['role allocated budget','phase peak868KiB','logical audit2MiB','console500KiB','guardianRows4200']},
++ 'child_output':{'producers':['OwnedResources AP/backend and source-bound SDK console stdout/stderr'],'logicalBounds':['two children each two500KiB pipes plus16KiB lease slack']},
++ 'monitor':{'producers':['ResourceMonitor and Guardian host audit, plus power/terminal'],'logicalBounds':['audit1MiB','power16KiB','normal terminal128KiB','monitorRows2100']},
++ 'guardian':{'producers':['Guardian same-owner member pack','health socket','source prefunded failure tails'],'logicalBounds':['role allocated budget','Guardian control peak248KiB; producer-purpose holds counted separately','logical audit2MiB','console500KiB','guardianRows4200']},
+  'campaign':{'producers':['Campaign attempt/AVD/case metadata'],'logicalBounds':['local campaignRecords32','source-owned case names']},
+  'audit':{'producers':['original full-raw/restart audit reports'],'logicalBounds':['local auditRecords4','original audit schemas']},
+  'external_task':{'producers':['DiagnosticJob Guardian/companion','runtime details/product reports'],'logicalBounds':['two16KiB pipes plus16KiB lease per job','runtime detail allocated64KiB','original fixed report buffers']}}
+@@ -51,6 +51,9 @@
+  if selected['driver']=='owner':peak['child_output']=2*(2*500*1024+16384)
+  peak['host_queries']=32768
+  peak['command_receipts']+=4*16384
++ peak['child_output']+=profile['otherOwnerSourceHoldsBytes']['child_output']
++ peak['monitor']+=profile['otherOwnerSourceHoldsBytes']['monitor']
++ peak['lifecycle']+=profile['otherOwnerSourceHoldsBytes']['lifecycle']
+  peak['stream']=remaining['stream'] # Includes, rather than adds to, its normal reserve.
+  from .resource_model import campaign_producer_obligation
+  campaign=campaign_producer_obligation(remaining_roles=len(future))
+--- C4/storage_profile.py
++++ unsealed/storage_profile.py
+@@ -11,11 +11,11 @@
+ GUARDIAN_NORMAL_KIB={'fresh-install': 64, 'sdk-first': 64, 'sdk-second': 64, 'native-gate': 128, 'unused-maintenance': 48, 'polygon': 120, 'corridor': 120, 'archive-auto-first': 48, 'link-loss': 96, 'ap-reboot': 96, 'ap-observation': 48, 'archive-auto-second': 48, 'native-restart': 96, 'archive-auto-third': 48, 'integrated': 384}
+ PHASES_KIB={
+  'preparation':{'normalClose':136,'cleanup':64,'query':32},
+- 'primed-admission':{'normalClose':136,'cleanup':64,'audit':96,'power':16,'recordStaging':132},
+- 'launch-query':{'normalClose':136,'cleanup':64,'audit':96,'console':516,'power':16,'query':32},
+- 'launch-record':{'normalClose':136,'cleanup':64,'audit':96,'console':516,'power':16,'recordStaging':8},
+- 'live':{'normalClose':136,'cleanup':64,'audit':96,'console':516,'power':16,'query':32},
+- 'final-records-after-producers-closed':{'normalClose':136,'cleanup':64,'recordStaging':132}}
++ 'primed-admission':{'normalClose':136,'cleanup':64,'power':16,'recordStaging':12},
++ 'launch-query':{'normalClose':136,'cleanup':64,'power':16,'query':32},
++ 'launch-record':{'normalClose':136,'cleanup':64,'power':16,'recordStaging':8},
++ 'live':{'normalClose':136,'cleanup':64,'power':16,'query':32},
++ 'final-records-after-producers-closed':{'normalClose':136,'cleanup':64}}
+ MEMBER_LOGICAL_CAP={name:(2*2**20-16384 if name=='health-audit.bin'else
+  500*KIB if name=='console.txt'else 128*KIB if name in('phase-timing.json','closure.json')else
+  64*KIB if name=='query-output.raw'else 8*KIB)for name in MEMBERS}
+@@ -29,11 +29,11 @@
+ def profile_contract():
+  _need(len(GUARDIAN_NORMAL_KIB)==15 and sum(GUARDIAN_NORMAL_KIB.values())==1472,'ROLE_TABLE')
+  peak=max(sum(v.values())for v in PHASES_KIB.values())*KIB
+- _need(peak==860*KIB and sum(GUARDIAN_NORMAL_KIB.values())*KIB+peak<=3*2**20,'GUARDIAN_CAPACITY')
++ _need(peak==248*KIB and sum(GUARDIAN_NORMAL_KIB.values())*KIB+peak<=3*2**20,'GUARDIAN_CAPACITY')
+  return {'format':'aeris-enforced-normal-storage-profile','version':1,'id':PROFILE,
+   'guardianRoleAllocatedBytes':{k:v*KIB for k,v in GUARDIAN_NORMAL_KIB.items()},
+   'guardianPhaseReservedBytes':{k:{a:b*KIB for a,b in v.items()}for k,v in PHASES_KIB.items()},
+-  'guardianActivePeakBytes':peak,'memberLogicalBytes':dict(MEMBER_LOGICAL_CAP),
++  'guardianActivePeakBytes':peak,'fundingPurposeByMember':{'console.txt':'child_output','health-audit.bin':'monitor','closure.json':'lifecycle','phase-timing.json':'lifecycle'},'otherOwnerSourceHoldsBytes':{'child_output':CONSOLE_WINDOW,'monitor':AUDIT_WINDOW,'lifecycle':132*KIB},'memberLogicalBytes':dict(MEMBER_LOGICAL_CAP),
+   'auditAcquisitionPermits':AUDIT_PERMITS,'auditWindowBytes':AUDIT_WINDOW,
+   'originalOuterAuditRows':512,'originalLogicalAuditBytes':2*2**20,
+   'maxBatchRows':MAX_BATCH_ROWS,'coalesceMaximumNs':COALESCE_NS,

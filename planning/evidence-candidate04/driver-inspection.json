@@ -1,0 +1,99 @@
+{
+  "actorsStarted": false,
+  "candidateSHA256": "016f9e9f9d5afde7efda8501631c421cd46a5ec7578649439c48bba4e3308fdf",
+  "count": 15,
+  "roles": [
+    {
+      "programSHA256": "4dfc16c01c8ea887770229b6a8e4395d42b19eac6fbb29103ab35c16079ee01f",
+      "role": "fresh-install",
+      "slot": "m5501",
+      "status": "DRIVER_ARTIFACT_PATHS_VERIFIED"
+    },
+    {
+      "programSHA256": "4c0fc229ac07bfea888454483cccabf32c44ef4b7f074f0dd2726a557c37d16e",
+      "role": "sdk-first",
+      "slot": "m5502",
+      "status": "DRIVER_ARTIFACT_PATHS_VERIFIED"
+    },
+    {
+      "programSHA256": "4c0fc229ac07bfea888454483cccabf32c44ef4b7f074f0dd2726a557c37d16e",
+      "role": "sdk-second",
+      "slot": "m5503",
+      "status": "DRIVER_ARTIFACT_PATHS_VERIFIED"
+    },
+    {
+      "programSHA256": "0842395e8bffaa5409a659b8199c0526080965caabcaebd1b6218ae53b1591dd",
+      "role": "native-gate",
+      "slot": "r931",
+      "status": "DRIVER_ARTIFACT_PATHS_VERIFIED"
+    },
+    {
+      "programSHA256": "b31d7ebfdd92973d0699cd5fcb6e78450cfa6df2b3a7c886e6b6227c768d2057",
+      "role": "unused-maintenance",
+      "slot": "m5504",
+      "status": "DRIVER_ARTIFACT_PATHS_VERIFIED"
+    },
+    {
+      "programSHA256": "8eefccc09bc3cbcf6b720234ecacecd8ebcce8a1834a9b3467245629d0e8be16",
+      "role": "polygon",
+      "slot": "r932",
+      "status": "DRIVER_ARTIFACT_PATHS_VERIFIED"
+    },
+    {
+      "programSHA256": "8eefccc09bc3cbcf6b720234ecacecd8ebcce8a1834a9b3467245629d0e8be16",
+      "role": "corridor",
+      "slot": "r933",
+      "status": "DRIVER_ARTIFACT_PATHS_VERIFIED"
+    },
+    {
+      "programSHA256": "b31d7ebfdd92973d0699cd5fcb6e78450cfa6df2b3a7c886e6b6227c768d2057",
+      "role": "archive-auto-first",
+      "slot": "m5505",
+      "status": "DRIVER_ARTIFACT_PATHS_VERIFIED"
+    },
+    {
+      "programSHA256": "8eefccc09bc3cbcf6b720234ecacecd8ebcce8a1834a9b3467245629d0e8be16",
+      "role": "link-loss",
+      "slot": "r934",
+      "status": "DRIVER_ARTIFACT_PATHS_VERIFIED"
+    },
+    {
+      "programSHA256": "8eefccc09bc3cbcf6b720234ecacecd8ebcce8a1834a9b3467245629d0e8be16",
+      "role": "ap-reboot",
+      "slot": "r935",
+      "status": "DRIVER_ARTIFACT_PATHS_VERIFIED"
+    },
+    {
+      "programSHA256": "96be5d578f3284286d82050398d0b9ffa4921a901f6f8e27d5b89dafa81c7020",
+      "role": "ap-observation",
+      "slot": "m5506",
+      "status": "DRIVER_ARTIFACT_PATHS_VERIFIED"
+    },
+    {
+      "programSHA256": "b31d7ebfdd92973d0699cd5fcb6e78450cfa6df2b3a7c886e6b6227c768d2057",
+      "role": "archive-auto-second",
+      "slot": "m5507",
+      "status": "DRIVER_ARTIFACT_PATHS_VERIFIED"
+    },
+    {
+      "programSHA256": "8eefccc09bc3cbcf6b720234ecacecd8ebcce8a1834a9b3467245629d0e8be16",
+      "role": "native-restart",
+      "slot": "r936",
+      "status": "DRIVER_ARTIFACT_PATHS_VERIFIED"
+    },
+    {
+      "programSHA256": "b31d7ebfdd92973d0699cd5fcb6e78450cfa6df2b3a7c886e6b6227c768d2057",
+      "role": "archive-auto-third",
+      "slot": "m5508",
+      "status": "DRIVER_ARTIFACT_PATHS_VERIFIED"
+    },
+    {
+      "programSHA256": "8eefccc09bc3cbcf6b720234ecacecd8ebcce8a1834a9b3467245629d0e8be16",
+      "role": "integrated",
+      "slot": "r937",
+      "status": "DRIVER_ARTIFACT_PATHS_VERIFIED"
+    }
+  ],
+  "slotsCreated": false,
+  "status": "PASS_INSPECT_ONLY_NOT_ACTOR_ADMISSION"
+}

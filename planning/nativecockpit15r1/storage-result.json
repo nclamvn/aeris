@@ -1,0 +1,132 @@
+{
+  "actorAuthority": false,
+  "afterBytes": 36077568,
+  "artifactCapBytes": 42356736,
+  "beforeBytes": 36167680,
+  "capsRaised": false,
+  "failedLeaseRefundBytes": 0,
+  "headroomBytes": 122880,
+  "oldLogicalFilesChanged": false,
+  "oldManifestFlagsAndInodesChanged": true,
+  "protectedFilesChecked": 13583,
+  "reserveBytes": 5242880,
+  "savedBytes": 90112,
+  "skipped": [],
+  "status": "PASS",
+  "transactions": [
+    {
+      "checkpoints": [
+        {
+          "actualArtifactBytes": 42323968,
+          "artifactCapBytes": 42356736,
+          "phase": "BACKUP"
+        },
+        {
+          "actualArtifactBytes": 42291200,
+          "artifactCapBytes": 42356736,
+          "phase": "REPLACED"
+        },
+        {
+          "actualArtifactBytes": 42291200,
+          "artifactCapBytes": 42356736,
+          "phase": "VERIFIED"
+        }
+      ],
+      "oldValidationOutcomePreserved": "PREEXISTING_NOT_QUALIFIED",
+      "preexistingFailure": "ValueError:PRODUCT_INPUT_NEW_HELPER_BOTH_ARTIFACTS_EXPLICITLY_HELD",
+      "transaction": {
+        "aliases": [
+          "/Users/os/Downloads/AI technique/aeris/evidence/writerstage15/candidates/da4b32e4a7703c7a99079cddc7982f04f600c68a5d392b5802474cf45fb1bf39/candidate.json"
+        ],
+        "atime_ns": 1793464107298371535,
+        "bytes": 61785,
+        "chargedBytes": 65536,
+        "dev": 16777231,
+        "inode": 104630201,
+        "mode": 292,
+        "mtime_ns": 1793464106778294362,
+        "newChargedBytes": 32768,
+        "sha256": "135bd84d5ab6348580f6060c0952d2ac41f60b33dd62ced4d3c8e8819027dca2",
+        "stagingPeakBytes": 98304,
+        "state": "COMMITTED",
+        "target": "/Users/os/Downloads/AI technique/aeris/evidence/writerstage15/candidates/da4b32e4a7703c7a99079cddc7982f04f600c68a5d392b5802474cf45fb1bf39/candidate.json"
+      }
+    },
+    {
+      "checkpoints": [
+        {
+          "actualArtifactBytes": 42291200,
+          "artifactCapBytes": 42356736,
+          "phase": "BACKUP"
+        },
+        {
+          "actualArtifactBytes": 42262528,
+          "artifactCapBytes": 42356736,
+          "phase": "REPLACED"
+        },
+        {
+          "actualArtifactBytes": 42262528,
+          "artifactCapBytes": 42356736,
+          "phase": "VERIFIED"
+        }
+      ],
+      "oldValidationOutcomePreserved": "PREEXISTING_NOT_QUALIFIED",
+      "preexistingFailure": "ValueError:PRODUCT_INPUT_NEW_HELPER_BOTH_ARTIFACTS_EXPLICITLY_HELD",
+      "transaction": {
+        "aliases": [
+          "/Users/os/Downloads/AI technique/aeris/evidence/navfix13/candidates/fdd53f0fb3ad5e373f0522641ba3f681873d5317c9a8be7a95c30cf5d77a12ed/candidate.json"
+        ],
+        "atime_ns": 1793458142575313149,
+        "bytes": 61178,
+        "chargedBytes": 61440,
+        "dev": 16777231,
+        "inode": 104589177,
+        "mode": 292,
+        "mtime_ns": 1793458142235141875,
+        "newChargedBytes": 32768,
+        "sha256": "33b280c2fcfed0865edb90d1aba28d6b95075081ffcf4e741393a27c70a60f91",
+        "stagingPeakBytes": 94208,
+        "state": "COMMITTED",
+        "target": "/Users/os/Downloads/AI technique/aeris/evidence/navfix13/candidates/fdd53f0fb3ad5e373f0522641ba3f681873d5317c9a8be7a95c30cf5d77a12ed/candidate.json"
+      }
+    },
+    {
+      "checkpoints": [
+        {
+          "actualArtifactBytes": 42262528,
+          "artifactCapBytes": 42356736,
+          "phase": "BACKUP"
+        },
+        {
+          "actualArtifactBytes": 42233856,
+          "artifactCapBytes": 42356736,
+          "phase": "REPLACED"
+        },
+        {
+          "actualArtifactBytes": 42233856,
+          "artifactCapBytes": 42356736,
+          "phase": "VERIFIED"
+        }
+      ],
+      "oldValidationOutcomePreserved": "PREEXISTING_NOT_QUALIFIED",
+      "preexistingFailure": "ValueError:PRODUCT_INPUT_NEW_HELPER_BOTH_ARTIFACTS_EXPLICITLY_HELD",
+      "transaction": {
+        "aliases": [
+          "/Users/os/Downloads/AI technique/aeris/evidence/vidlife12/candidates/afe0878d1b98751f66c657c8eed6653d28d59778c46de012b2a16e8a8ef43395/candidate.json"
+        ],
+        "atime_ns": 1793436865213888416,
+        "bytes": 61176,
+        "chargedBytes": 61440,
+        "dev": 16777231,
+        "inode": 104371157,
+        "mode": 292,
+        "mtime_ns": 1793436864808612889,
+        "newChargedBytes": 32768,
+        "sha256": "22ac93ef11791768301255af9779fb07cc2248f666e5dd026c41f09e16462585",
+        "stagingPeakBytes": 94208,
+        "state": "COMMITTED",
+        "target": "/Users/os/Downloads/AI technique/aeris/evidence/vidlife12/candidates/afe0878d1b98751f66c657c8eed6653d28d59778c46de012b2a16e8a8ef43395/candidate.json"
+      }
+    }
+  ]
+}

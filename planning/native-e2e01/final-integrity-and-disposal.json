@@ -1,0 +1,43 @@
+{
+  "status": "PARTIAL_NOT_NATIVE_E2E_READY",
+  "originalProtectedFiles": 13583,
+  "missing": {},
+  "changed": [],
+  "slot": "m7001",
+  "ledgerSHA256": "8eeb5141d74dce07927052ad10a18081ba9dc8b410ad73d38c2abce39ede5a57",
+  "phase": "FAILURE_DRAIN",
+  "normalClosed": false,
+  "captureComplete": true,
+  "rootExit": 1,
+  "primaryFailure": "[Errno 2] No such file or directory: '/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/e23325f97829dc4905fce3f7f60d4a6b20fcb32083ea1b9e0367f3e3afa85e69/native.apk'",
+  "APStarted": false,
+  "ActivityOrNativeUIAccepted": false,
+  "newUncertainLeases": 5,
+  "earlierQuarantineCount": 40,
+  "refundBytes": 0,
+  "producerObservations": [
+    {
+      "pid": 92291,
+      "status": "ABSENT"
+    },
+    {
+      "pid": 92318,
+      "status": "ABSENT"
+    },
+    {
+      "pid": 92411,
+      "status": "ABSENT"
+    },
+    {
+      "pid": 92424,
+      "status": "ABSENT"
+    },
+    {
+      "pid": 92463,
+      "status": "ABSENT"
+    }
+  ],
+  "runtimeRetryPerformed": false,
+  "capsRaised": false,
+  "ENDUREHistoryEdited": false
+}

@@ -1,0 +1,23 @@
+{
+  "format": "aeris-diagnostic-child-close",
+  "version": 3,
+  "pid": 87535,
+  "exit": 0,
+  "startedHostNs": 1022661673786291,
+  "finishedHostNs": 1022662746345333,
+  "capture": {
+    "stdout": {
+      "path": "/Users/os/Downloads/AI technique/aeris/.gb05-mbl3hhnz/m5501/diagnostics/guardian-process/stdout",
+      "bytes": 1239,
+      "captureComplete": true,
+      "failure": null
+    },
+    "stderr": {
+      "path": "/Users/os/Downloads/AI technique/aeris/.gb05-mbl3hhnz/m5501/diagnostics/guardian-process/stderr",
+      "bytes": 0,
+      "captureComplete": true,
+      "failure": null
+    }
+  },
+  "noAuthorityDischarge": true
+}

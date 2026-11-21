@@ -1,0 +1,178 @@
+{
+  "AndroidEmulatorStarted": false,
+  "AndroidSITLShort": "NOT_CHECKED_PREREQUISITE_FAILED",
+  "ENDUREHistoryModified": false,
+  "SITLStarted": false,
+  "actorProcessesAbsent": true,
+  "actualDriverInspectOnlyPassed": 15,
+  "actualFreshInstallQualification": "FAILED_GUARDIAN_INHERITED_LOCK_SET_MISMATCH",
+  "artifactCapBytes": 42356736,
+  "artifactMarginBytes": 16384,
+  "artifactProjectedBytes": 42340352,
+  "artifactReserveBytes": 5242880,
+  "automaticRetry": false,
+  "candidateSHA256": "f5e5d77678c934a9773671d7a28a483b3ff30c8a9b4f10a70f2394070850b658",
+  "capsRaised": false,
+  "closedContract": {
+    "allOtherRuntimeGatesStillRequired": true,
+    "format": "aeris-source-closed-writer-contract",
+    "frozenLeafs": 16,
+    "futureBytes": 60686336,
+    "metadataBoundaryClosed": true,
+    "owners": 14,
+    "sites": 355,
+    "sourceFiles": 219,
+    "sourcePinsSHA256": "a4ce3e4d31edbbc63b75b02e03d8a3c711216c2243f8cd5f7961531dcc67f5a8",
+    "version": 4
+  },
+  "failedLeaseRefundBytes": 0,
+  "failureEvidenceFiles": {
+    "evidence/betarc01/m5601/avd-baseline.json": {
+      "bytes": 404,
+      "mode": 384,
+      "sha256": "d26a7a6fbeb3657e9ff82a8aee376e1f09e2f70b7eb1844240adf8831bf1cb9f"
+    },
+    "evidence/betarc01/m5601/campaign-attempt-01.json": {
+      "bytes": 402,
+      "mode": 384,
+      "sha256": "3013b6a84d08647a254bb8ce5db7f7dea748564edb329ec5c34e669585fb7d7c"
+    },
+    "evidence/betarc01/m5601/campaign-clock.json": {
+      "bytes": 123,
+      "mode": 384,
+      "sha256": "e11abf5008ebc0b8f75269d4825519dcbe4203e537d9f23687b4b23f26c3b319"
+    },
+    "evidence/betarc01/m5601/diagnostics/guardian-process/launch.json": {
+      "bytes": 512,
+      "mode": 384,
+      "sha256": "7e6afd895634561c58e124c71c5fa85dcb0d03de34ddb1347ff2f7c9917cccbf"
+    },
+    "evidence/betarc01/m5601/diagnostics/guardian-process/stderr": {
+      "bytes": 1720,
+      "mode": 384,
+      "sha256": "2ed93caa3aaabc093d6dc8c8b3372c0b1e6c7bb90bdb06457aaf17684a8ad0a7"
+    },
+    "evidence/betarc01/m5601/diagnostics/guardian-process/stdout": {
+      "bytes": 0,
+      "mode": 384,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/betarc01/m5601/metadata-budget/failure-000172.json": {
+      "bytes": 863,
+      "mode": 384,
+      "sha256": "0099fad0484854cad113f0f5d310c0f39c041407ca3e7ed219cc3a9c20951bf1"
+    },
+    "evidence/betarc01/m5601/metadata-budget/failure-000176.json": {
+      "bytes": 313,
+      "mode": 384,
+      "sha256": "365fd604fc4943a6378868d9b7891051cdc83641589cf5f9bdbea52fd4432fca"
+    },
+    "evidence/betarc01/m5601/metadata-budget/metadata-ledger.json": {
+      "bytes": 15827,
+      "mode": 384,
+      "sha256": "22f932ffe3cdd7d734b3173a2a78a2edf6cfa056bcf473d94a9410a347fa6e90"
+    },
+    "evidence/betarc01/m5601/metadata-budget/metadata-ledger.lock": {
+      "bytes": 0,
+      "mode": 384,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/betarc01/m5601/observer/diagnostic-131/close.json": {
+      "bytes": 1520,
+      "mode": 384,
+      "sha256": "8447ff83da51976e7cb185fce21042e05f11e1e0f8672281f3cdf9090d662d3f"
+    },
+    "evidence/betarc01/m5601/reports/fresh-pre-guardian.json": {
+      "bytes": 1919,
+      "mode": 384,
+      "sha256": "457b7172ce9abe44af5c8dd5ab00c3dd41d46018d486c75044c0cbf504923285"
+    },
+    "evidence/betarc01/m5601/reports/host-disk-attribution.bin": {
+      "bytes": 12476,
+      "mode": 384,
+      "sha256": "5acd4229d06080d134e6e4b27770ad808952af4ce33c8d787982bdb34fdb5236"
+    },
+    "evidence/betarc01/m5601/reports/owner-error.txt": {
+      "bytes": 982,
+      "mode": 384,
+      "sha256": "bfd145a4d669fb52a528c7f4211e7185648c5ab14913a9e664d5a674c034bcf4"
+    },
+    "evidence/betarc01/m5601/reports/owner-terminal.json": {
+      "bytes": 1553,
+      "mode": 384,
+      "sha256": "48fc191b450b5be9cb383830f001330df6a6fef8513ba725edf161379472e4ad"
+    },
+    "evidence/betarc01/reports/artifact-storage06-fresh-install-audit-consumed.json": {
+      "bytes": 539,
+      "mode": 420,
+      "sha256": "fb841dc7414c12ab62d58d330ab759c63263ed9f210883208b412f3350f6b1d9"
+    },
+    "evidence/betarc01/reports/artifact-storage06-fresh-install-audit-handoff.json": {
+      "bytes": 1214,
+      "mode": 420,
+      "sha256": "5ac43cdaa514e263eaac468c8237362fd3559312a1dafe7b7e16eb6715a6b170"
+    },
+    "evidence/betarc01/reports/artifact-storage06-fresh-install-authorization01.json": {
+      "bytes": 665,
+      "mode": 420,
+      "sha256": "3348c866cd654f5aa7bf595da9db579bb1b36a8918ea245df7a722baa8229e51"
+    },
+    "evidence/betarc01/reports/artifact-storage06-fresh-install-host01.json": {
+      "bytes": 3688,
+      "mode": 420,
+      "sha256": "4cf88d9d19ffd20ce0bac11c2d51f9657d42045169dba39997dfade7d0e22c17"
+    },
+    "evidence/betarc01/reports/artifact-storage06-supervisor.control": {
+      "bytes": 462,
+      "mode": 384,
+      "sha256": "3d09c44b648c1585742920ca40997539fa08dd3bb09c8a67ac1e69369165929d"
+    },
+    "evidence/betarc01/reports/artifact-storage06-supervisor.stderr": {
+      "bytes": 5020,
+      "mode": 384,
+      "sha256": "8c50aac72ae92e23bf03e6d1a688e691567348ba65c566ee8fb13f3024e4abd1"
+    },
+    "evidence/betarc01/reports/artifact-storage06-supervisor.stdout": {
+      "bytes": 0,
+      "mode": 384,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/betarc01/reports/artifact-storage06-supervisor.terminal": {
+      "bytes": 582,
+      "mode": 384,
+      "sha256": "431496c6b3886436d1525fc3edced07ef1f250561a12c684fa08694f27d4c6b5"
+    }
+  },
+  "frozenCandidateLogicalBytesChanged": false,
+  "guardsChanged": false,
+  "historicalMissing": 0,
+  "historicalPlaintextChanges": 0,
+  "innerFailure": "POLYGON_GUARDIAN_EXACT_PARENT_AND_SIX_LOCKS",
+  "metadataCapBytes": 105906176,
+  "newFailedHeldBytes": 274432,
+  "newFailedHeldLeases": 2,
+  "oldQuarantinedLeaseBytes": 2285824,
+  "oldQuarantinedLeaseCount": 14,
+  "predecessorProofFilesMatch": 33,
+  "primaryFailure": "PRODUCT_RUNTIME_GUARDIAN_DIED_BEFORE_ENDPOINT",
+  "productionSigned": false,
+  "protectedFilesChecked": 13583,
+  "realAdmission": "ADMISSION_SCREEN_PASSED",
+  "requirementCoverage": {
+    "conditionalAndroidSITLShort": "NOT_CHECKED_G1_PREREQUISITE_FAILED",
+    "mockAndManifestPins": "PASS",
+    "optimizeStorage": "PASS",
+    "packageGuardianFix": "PASS",
+    "realAdmission": "PASS"
+  },
+  "rootWriterReceivedAndSlotCreated": "m5601",
+  "sameAuthorVerify": true,
+  "scratchDirectoriesRemaining": [],
+  "sealedProducerMockCasesPassed": 9,
+  "status": "STORAGE_AND_PACKAGING_PASS_RUNTIME_QUALIFICATION_FAILED",
+  "storageFlagsAndInodesChanged": true,
+  "storageHistoricalPathsRetained": 4,
+  "storageMockCasesPassed": 14,
+  "storageSavedChargedBytes": 65536,
+  "storageTransparentCompressionInodes": 3
+}

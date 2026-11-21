@@ -1,0 +1,40 @@
+{
+  "actorAuthorityGranted": false,
+  "allOldCandidatesRetained": true,
+  "artifactCapBytes": 42356736,
+  "artifactDeficitBytes": 57344,
+  "artifactHeadroomBytes": 4096,
+  "budgetBoundLimits": "Exact in-memory prototype size, before adding an executing retention checker for the predecessor. This is a lower bound on final work, not a certified package or actor admission.",
+  "candidateBytesPublished": false,
+  "candidateFormatActuallyLoaded": false,
+  "capsIncreased": false,
+  "deltaCap": 32,
+  "deltaCount": 32,
+  "diskFreeBytes": 33512873984,
+  "locksHeld": 6,
+  "logicalZIPCap": 53248,
+  "oldArtifactAndReserveBytes": 42352640,
+  "proposedBootstrapAllocationBoundBytes": 20480,
+  "proposedIncrementalArtifactBytes": 61440,
+  "proposedZIPAllocationBoundBytes": 40960,
+  "proposedZIPLogicalBytes": 39463,
+  "reserveBytes": 5242880,
+  "roles": [
+    "fresh-install",
+    "sdk-first",
+    "sdk-second",
+    "native-gate",
+    "unused-maintenance",
+    "polygon"
+  ],
+  "scope": "SHORT_NATIVE_SITL_QUALIFICATION_V1",
+  "slots": [
+    "m6101",
+    "m6102",
+    "m6103",
+    "r973",
+    "m6104",
+    "r974"
+  ],
+  "status": "PREPACKAGE_ADMISSION_REFUSED_ARTIFACT"
+}

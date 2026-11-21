@@ -1,0 +1,61 @@
+{
+  "actorAuthorityGranted": false,
+  "artifactCapBytes": 41996288,
+  "artifactProjectedBytes": 41996288,
+  "blockers": [],
+  "candidateSHA256": "762c57d46eaf15ede9bc6dc1a7da830f08d3b471a91e604a2f736146b27670a6",
+  "diskFreeBytes": 45557174272,
+  "diskRequiredBytes": 23115535360,
+  "inventoryCutSHA256": "a6518c52249b1cc02e95ef1ac37816f40b854ec21c6d7515482fc5c5b8f1084d",
+  "lineage": {
+    "escrowSHA256": "83f192b8c9387aef884e93395c41aa50061e2229b916a5046f028bfa4e1aec67",
+    "ledgerSHA256": "7ea4ea4ee8b1f5449eac3ff09a5d45d0d103e60565b6984a6c8c7a72fb91cfda",
+    "quarantineBytes": 1150976,
+    "quarantineCount": 7,
+    "quarantineSHA256": "8fe719c6acb14f725eb68f9dc6653c2d4b12f0adf7548184f21927480a33deee",
+    "refundBytes": 0,
+    "version": 3
+  },
+  "locksHeld": 6,
+  "metadataProjectedBytes": 105443328,
+  "newDiagnosticGrantBytes": 151552,
+  "power": {
+    "AC": true,
+    "batteryPercent": 100
+  },
+  "registryPublished": false,
+  "retainedA7": {
+    "artifactBytes": 53248,
+    "authorizedAttempts": 1,
+    "diagnosticActualBytes": 16384,
+    "failedOwnerRefundBytes": 0,
+    "sha256": "14864504580ee7b1dc156f882b946dac00ee374e3d16895c3b53414baf20b85e",
+    "spentAttempts": 1
+  },
+  "retainedPIDsAbsent": [
+    74467,
+    75529,
+    77490,
+    77849,
+    77999
+  ],
+  "selectedRoles": [
+    "fresh-install",
+    "sdk-first",
+    "sdk-second",
+    "native-gate",
+    "unused-maintenance",
+    "polygon"
+  ],
+  "status": "ADMISSION_SCREEN_PASSED",
+  "writerHandoffInProcess": {
+    "candidateSHA256": "762c57d46eaf15ede9bc6dc1a7da830f08d3b471a91e604a2f736146b27670a6",
+    "diagnosticBoundBytes": 151552,
+    "failedLeaseCreditBytes": 0,
+    "inventoryCutSHA256": "a6518c52249b1cc02e95ef1ac37816f40b854ec21c6d7515482fc5c5b8f1084d",
+    "pid": 63725,
+    "role": "fresh-install",
+    "slot": "m5101",
+    "sourceIdentity": "1ba4971d82b1922de6145e95740ed27af507560529be73200b24259430eb77a3"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "actorAdmission": false,
+  "allocatedBytes": 36864,
+  "artifactCapBytes": 42356736,
+  "candidateSHA256": "de6bd86c63633bd3e2b1ea17d5f1d133a78791836ace262870af97d9b488ce85",
+  "logicalBytes": 12651,
+  "moduleChanges": 44,
+  "roles": [
+    [
+      "fresh-install",
+      "m5301",
+      180
+    ],
+    [
+      "sdk-first",
+      "m5302",
+      180
+    ],
+    [
+      "sdk-second",
+      "m5303",
+      180
+    ],
+    [
+      "native-gate",
+      "r917",
+      180
+    ],
+    [
+      "unused-maintenance",
+      "m5304",
+      180
+    ],
+    [
+      "polygon",
+      "r918",
+      180
+    ],
+    [
+      "corridor",
+      "r919",
+      180
+    ],
+    [
+      "archive-auto-first",
+      "m5305",
+      180
+    ],
+    [
+      "link-loss",
+      "r920",
+      180
+    ],
+    [
+      "ap-reboot",
+      "r921",
+      180
+    ],
+    [
+      "ap-observation",
+      "m5306",
+      180
+    ],
+    [
+      "archive-auto-second",
+      "m5307",
+      180
+    ],
+    [
+      "native-restart",
+      "r922",
+      180
+    ],
+    [
+      "archive-auto-third",
+      "m5308",
+      180
+    ],
+    [
+      "integrated",
+      "r923",
+      760
+    ]
+  ],
+  "status": "SEALED_PENDING_G0_QUALIFICATION"
+}

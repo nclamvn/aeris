@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/Users/os/Downloads/AI technique/aeris/planning/betarc01/package13-supervisor.py", line 583, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/betarc01/package13-supervisor.py", line 573, in main
+    result = prepare(args, args.supervisor_sha)
+  File "/Users/os/Downloads/AI technique/aeris/planning/betarc01/package13-supervisor.py", line 316, in prepare
+    refused = inspect(SELECTED, launcher.BASE_PATH, manifest, seal, sources, allocated, policy,
+                      lambda: load(launcher.BUNDLE, SELECTED, launcher.BASE_PATH, manifest) == original,
+                      writer_consumer=no_writer, writer_preflight=on_screen,
+                      launcher=A7 / 'launcher.py', requested_role=args.role)
+  File "/Users/os/Downloads/AI technique/aeris/planning/package13/runtime/polygon-capsule.zip!/aeris_runtime/admission_supervisor.py", line 121, in inspect
+    cold = _read_cut(inventory, role, handoff_owner=owner, registry_future=registry.REGISTRY_CHARGE)
+  File "/Users/os/Downloads/AI technique/aeris/planning/package13/runtime/polygon-capsule.zip!/aeris_runtime/metadata_campaign.py", line 222, in _read_cut
+    need(cut.future-registry_future==future['ledgerVersionBytes']+future['controlBytes'],'COLD_CATALOGUE_AND_LIFECYCLE_PLAN_AGREE')
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/package13/runtime/polygon-capsule.zip!/aeris_runtime/integrated_release.py", line 13, in need
+    if not v:raise ValueError('INTEGRATED_RELEASE_'+n)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: INTEGRATED_RELEASE_COLD_CATALOGUE_AND_LIFECYCLE_PLAN_AGREE

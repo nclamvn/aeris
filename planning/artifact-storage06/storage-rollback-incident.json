@@ -1,0 +1,10 @@
+{
+  "scope": "Storage-only transaction before candidate packaging; not a runtime slot",
+  "transaction": "planning/artifact-storage06/stage-probe-60/transaction.json",
+  "failureObserved": "PRODUCT_INPUT_NEW_HELPER_BOTH_ARTIFACTS_EXPLICITLY_HELD",
+  "cause": "Current schema validator applied to an older retained candidate; compatibility not assumed",
+  "disposition": "Original inodes/aliases restored by transaction rollback; new final transaction validates full current base plus all protected plaintext files",
+  "stderrProvenance": "Observed exec tool stderr; no independent subprocess capture was created for this storage script",
+  "runtimeAuthority": false,
+  "failedSlotOrEvidenceDeleted": false
+}

@@ -1,0 +1,34 @@
+{
+  "actorAdmission": false,
+  "artifactCapBytes": 42356736,
+  "artifactProjectedBytesIncludingOneFinalVersionAndReserve": 42323968,
+  "artifactReserveBytes": 5242880,
+  "automaticRetry": false,
+  "candidateDraftSHA256": "5be822c706b1fced0083a07a8b5b5b5b9d9b0edaa4646f7ac223a9edee88cf87",
+  "checks": {
+    "artifact": true,
+    "campaign": true,
+    "disk": true,
+    "guardian": true,
+    "metadata": true,
+    "normalControl": true
+  },
+  "diagnosticMaximumBytes": 454656,
+  "fundingLineage": {
+    "escrowSHA256": "83f192b8c9387aef884e93395c41aa50061e2229b916a5046f028bfa4e1aec67",
+    "ledgerSHA256": "7ea4ea4ee8b1f5449eac3ff09a5d45d0d103e60565b6984a6c8c7a72fb91cfda",
+    "quarantineBytes": 1150976,
+    "quarantineCount": 7,
+    "quarantineSHA256": "8fe719c6acb14f725eb68f9dc6653c2d4b12f0adf7548184f21927480a33deee",
+    "refundBytes": 0,
+    "version": 3
+  },
+  "guardChanges": false,
+  "maximumVersions": 3,
+  "metadataCapBytes": 105906176,
+  "metadataProjectedBytesIncludingAllThreeDiagnosticEnvelopesAndSupervisor32KiB": 105259008,
+  "remainingSoftwareRepairVersions": 1,
+  "roleCount": 15,
+  "sealedQualificationRequired": true,
+  "status": "WHOLE_FORECAST_FITS_PENDING_QUALIFICATION"
+}

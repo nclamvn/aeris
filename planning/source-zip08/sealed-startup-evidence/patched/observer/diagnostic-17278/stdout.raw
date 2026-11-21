@@ -1,0 +1,1 @@
+{"SDKSpawnSeamReached": true, "admissionWritten": true, "case": "patched", "emulatorStarted": false, "failure": "MockStopAtSDKSpawn:EXPECTED_SEAM_NO_EMULATOR", "guardConstantsChanged": false, "mockOnly": true, "pass": true, "sourceSHA256": "9a89a9019a260b803cd250a58d9432b7bf68404440005009e680d3dd740a428e", "status": "STARTUP_ADMISSION_AND_FAILURE_DIAGNOSTIC_SOURCE_HASH_VERIFIED"}

@@ -1,0 +1,151 @@
+{
+  "historicalExpected": 13583,
+  "historicalMissing": {},
+  "historicalChanged": [],
+  "priorCapsulesMatch": {
+    "runtime": true,
+    "runtime-r1": true,
+    "runtime-r2": true
+  },
+  "oldFailureLogsMatch": {
+    "evidence/betarc01/reports/beta-sim-integrated02-r2-supervisor.control": true,
+    "evidence/betarc01/reports/beta-sim-integrated02-r2-supervisor.stderr": true,
+    "evidence/betarc01/reports/beta-sim-integrated02-r2-supervisor.stdout": true,
+    "evidence/betarc01/reports/beta-sim-integrated02-r2-supervisor.terminal": true,
+    "evidence/betarc01/reports/beta-sim-integrated02-supervisor.control": true,
+    "evidence/betarc01/reports/beta-sim-integrated02-supervisor.stderr": true,
+    "evidence/betarc01/reports/beta-sim-integrated02-supervisor.stdout": true,
+    "evidence/betarc01/reports/beta-sim-integrated02-supervisor.terminal": true
+  },
+  "topLevelConstantsUnchanged": {
+    "aeris_runtime/diagnostic_job.py": true,
+    "aeris_runtime/emulator.py": true,
+    "aeris_runtime/host_health.py": true,
+    "aeris_runtime/metadata_budget.py": true,
+    "aeris_runtime/owned_output.py": true
+  },
+  "isolatedSource": {
+    "source/diagnostic_job.py": {
+      "bytes": 7348,
+      "sha256": "483046e12506f7c6f9220aa3b5b863cc2bd380f8956ecaf10153a66ba317006d"
+    },
+    "source/emulator.py": {
+      "bytes": 26369,
+      "sha256": "403d1063675bfa0fdbad6036eb9e7cf1e14fb4995942e6c96a28556aadc50448"
+    },
+    "source/evidence_ownership.py": {
+      "bytes": 5999,
+      "sha256": "54c0d104b9ac4a00be47547bf13c1ca40eba5280e17c62f2c5f4eb99ed2f073d"
+    },
+    "source/host_health.py": {
+      "bytes": 61856,
+      "sha256": "7ec83540e9011b3d350aad571d40e731e12aeaf480980033ae616c4b06339e28"
+    },
+    "source/metadata_budget.py": {
+      "bytes": 123240,
+      "sha256": "1b0fcef3d6495797d2d05695e2f1f82d456e8d19bb876a8a4055ebb72a0fb38a"
+    },
+    "source/owned_output.py": {
+      "bytes": 11909,
+      "sha256": "d82b7b4a9e6ccf98bf38490e13607f8ff4de958a0ec995ab7568a57349212117"
+    }
+  },
+  "retainedMockEvidence": [
+    {
+      "case": "baseline",
+      "hashedFiles": 7,
+      "decodedCommittedMembers": 3,
+      "pass": true
+    },
+    {
+      "case": "capture-init-failed",
+      "hashedFiles": 2,
+      "decodedCommittedMembers": 0,
+      "pass": true
+    },
+    {
+      "case": "concurrent",
+      "hashedFiles": 7,
+      "decodedCommittedMembers": 2,
+      "pass": true
+    },
+    {
+      "case": "duplicate-instance",
+      "hashedFiles": 5,
+      "decodedCommittedMembers": 0,
+      "pass": true
+    },
+    {
+      "case": "early-claim",
+      "hashedFiles": 7,
+      "decodedCommittedMembers": 2,
+      "pass": true
+    },
+    {
+      "case": "failed-close",
+      "hashedFiles": 8,
+      "decodedCommittedMembers": 3,
+      "pass": true
+    },
+    {
+      "case": "foreign-companion",
+      "hashedFiles": 1,
+      "decodedCommittedMembers": 0,
+      "pass": true
+    },
+    {
+      "case": "happy",
+      "hashedFiles": 7,
+      "decodedCommittedMembers": 2,
+      "pass": true
+    },
+    {
+      "case": "producer-killed",
+      "hashedFiles": 7,
+      "decodedCommittedMembers": 2,
+      "pass": true
+    },
+    {
+      "case": "query-failed",
+      "hashedFiles": 7,
+      "decodedCommittedMembers": 2,
+      "pass": true
+    },
+    {
+      "case": "root-logical",
+      "hashedFiles": 8,
+      "decodedCommittedMembers": 3,
+      "pass": true
+    },
+    {
+      "case": "root-physical",
+      "hashedFiles": 8,
+      "decodedCommittedMembers": 3,
+      "pass": true
+    },
+    {
+      "case": "two-clients",
+      "hashedFiles": 8,
+      "decodedCommittedMembers": 2,
+      "pass": true
+    },
+    {
+      "case": "underfunded",
+      "hashedFiles": 1,
+      "decodedCommittedMembers": 0,
+      "pass": true
+    },
+    {
+      "case": "unknown-io",
+      "hashedFiles": 7,
+      "decodedCommittedMembers": 3,
+      "pass": true
+    }
+  ],
+  "diskFreeBytes": 52988268544,
+  "temporaryDirectoriesRemaining": [],
+  "candidateCreated": false,
+  "AndroidSITLRun": false,
+  "ENDUREHistoryModified": false,
+  "reviewIsIndependent": false
+}

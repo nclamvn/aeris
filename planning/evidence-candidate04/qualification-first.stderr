@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/Users/os/Downloads/AI technique/aeris/planning/evidence-candidate04/qualify.py", line 41, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/evidence-candidate04/qualify.py", line 25, in main
+    ledger,head,pids=predecessor(BASE_PATH,base,(sponsor,ESCROW_SHA,[]))
+                     ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/evidence-candidate04/.qualify-v_bgrexg/draft.zip!/aeris_runtime/failed_owner.py", line 31, in predecessor
+    closure=json.loads(read_reference(case/'guardian/normal-evidence.pack',state['logicalMemberRefs']['closure.json'],require_sealed=True))
+                       ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/member_pack.py", line 172, in read_reference
+    return verify_reference(physical_prefix(path,reference),reference,require_sealed=require_sealed)
+  File "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/member_pack.py", line 155, in verify_reference
+    _need(not require_sealed or member['sealed']and not member['failureOnly'],'NORMAL_MEMBER_NOT_SEALED')
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/member_pack.py", line 25, in _need
+    if not ok:raise ValueError('MEMBER_PACK_'+code)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: MEMBER_PACK_NORMAL_MEMBER_NOT_SEALED

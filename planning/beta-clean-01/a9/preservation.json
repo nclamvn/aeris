@@ -1,0 +1,23 @@
+{
+  "a7Matches": 33,
+  "a8Matches": 29,
+  "a8PinnedMatches": 7,
+  "a9EscrowAbsent": true,
+  "a9ProfileAbsent": true,
+  "a9RegistryAbsent": true,
+  "a9SlotsAbsent": [
+    "m5201",
+    "m5202",
+    "m5203",
+    "r915",
+    "m5204",
+    "r916"
+  ],
+  "historicalCounts": {
+    "planning/betasim25/failed-first-preservation.json.gz": 445,
+    "planning/betasim25/preservation-before.json.gz": 12799,
+    "planning/betasim25/repair01/draft-source-snapshot.json": 220,
+    "planning/betasim25/repair01/r1-readonly-verification.json": 28
+  },
+  "historicalMatches": 13492
+}

@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/Users/os/Downloads/AI technique/aeris/planning/betarc01/native-console03-supervisor.py", line 583, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/betarc01/native-console03-supervisor.py", line 557, in main
+    need(sys.flags.isolated and sys.flags.no_site and sys.flags.dont_write_bytecode
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         and Path(__file__) == REPO / 'planning/betarc01/native-console03-specfix-supervisor.py'
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         and info.st_nlink == 1 and sha(code) == args.supervisor_sha and args.sha256 == SELECTED,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         'A9_PINNED_SUPERVISOR_AND_CANDIDATE')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/os/Downloads/AI technique/aeris/planning/native-console03/runtime/polygon_capsule.py", line 47, in need
+ValueError: A0_A9_PINNED_SUPERVISOR_AND_CANDIDATE

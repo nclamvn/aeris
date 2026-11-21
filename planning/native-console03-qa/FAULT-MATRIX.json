@@ -1,0 +1,33 @@
+{
+  "status": "PREPARED_TEST_SPEC_NOT_EXECUTED",
+  "implementationAPI": "WAIT_FOR_BUILDER_ACTUAL_SOURCE_NO_INVENTED_INTERFACE",
+  "scope": "Component mocks and real OS pipe/file fixtures only; no Android, SDK, Guardian, C0, slot or writer authority",
+  "requiredEvidence": ["exact selected source SHA", "actual MetadataBudget explicitly mockOnly", "real capture writer and cold reader", "actual physical allocations and metadata ledger/pending envelopes", "all45 historical leases unchanged", "no full duplicate console pack", "scratch removed"],
+  "cases": [
+    {"id":"empty_eof","inputBytes":0,"expect":"durable empty original, EOF+exact producer exit0+complete reference"},
+    {"id":"exact_cap","inputBytes":512000,"expect":"all bytes same SHA, full original 500KiB guard accepted"},
+    {"id":"overflow","inputBytes":512001,"expect":"failed capture; exact bounded original prefix retained; observed count disclosed; no normal seal"},
+    {"id":"incompressible","inputBytes":512000,"expect":"capacity independent of compression; same allfork and disk accounting"},
+    {"id":"short_write","fault":"partial positive os.write","expect":"write all bytes or fail with exact pending/disposition; no false committed SHA"},
+    {"id":"zero_write","fault":"os.write returns0","expect":"bounded fail; no busy infinite loop; prefix and reservation retained"},
+    {"id":"write_error_after_prefix","fault":"partial committed chunk then EIO","expect":"no normal completion; original bytes and uncertainty reported"},
+    {"id":"fsync_error","fault":"fsync fails after data write","expect":"failure/uncertain not complete; preserve actual file and held quota"},
+    {"id":"write_deadline","fault":"write/fsync exceeds200ms","expect":"same deadline refusal; no timeout relaxation or fake clock"},
+    {"id":"before_bind_death","fault":"producer dies after Popen before identity bind","expect":"original reservation held; owned disposal and uncertain launch failure"},
+    {"id":"missing_eof","fault":"producer exit0 without pipe EOF","expect":"no normal capture acceptance; bounded close"},
+    {"id":"cancel_mid_read","fault":"cancel while bytes/pending in flight","expect":"no rights restoration or re-send; failure prefix and reservation retained"},
+    {"id":"duplicate_reservation","fault":"same slot claimed twice","expect":"second grant refused before actor"},
+    {"id":"foreign_identity","fault":"wrong candidate/source/slot/boot/writer or SDK PID/start","expect":"refuse write/seal/cold adoption"},
+    {"id":"raw_path_escape","fault":"traversal, arbitrary path, symlink ancestor/file","expect":"refuse before open/write"},
+    {"id":"hardlink_alias","fault":"extra link to active or closed original","expect":"refuse nlink drift; no raw exclusion of unrelated file"},
+    {"id":"adjacent_metadata","fault":"metadata/receipt/private TAR beside raw original","expect":"count as metadata, never raw console"},
+    {"id":"raw_quota_full","fault":"earlier role/pending claims consume capacity","expect":"refuse before Popen; account physical pending bytes"},
+    {"id":"restart_open","fault":"new process reads OPEN original after owner death","expect":"read/audit only; no append, normal seal, refund or authority"},
+    {"id":"close_idempotence","fault":"same closure twice and then changed bytes/ref","expect":"exact repeat read permitted; changed seal refused; no duplicate cost/credit"},
+    {"id":"metadata_normal_full","fault":"binding/normal reference ledger or member quota exhausted","expect":"no spawn or no normal seal; no uncharged metadata"},
+    {"id":"metadata_failure_full","fault":"failure transition normal pool exhausted","expect":"prefunded bounded failure disposition only; no fresh ordinary lease"},
+    {"id":"reader_corruption","fault":"raw byte, SHA, length, mode, path or inode drift","expect":"independent receiver/reconcile/shutdown reader refuses"},
+    {"id":"legacy_reader","fault":"new raw reference presented as old packed console and converse","expect":"explicit schema distinction; old historical pack behavior unchanged"},
+    {"id":"whole_pipeline","fault":"six normal roles and2 repair bounds including all pending+retained originals","expect":"same existing stage disk/raw/meta/artifact caps; no 45lease credit; no actor authority from proof"}
+  ]
+}

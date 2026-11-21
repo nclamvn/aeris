@@ -1,0 +1,7 @@
+{
+  "currentSHA256": "866f53e045e6fcb26a8accb7d64372ef828191992b8aa9dd72de92ac1a95e712",
+  "reconstructedPreEarlyBoundarySHA256": "1bd990ddbe6b33d32a6a3bb701963887a73c77b1642f516118b5485260a066c8",
+  "expectedPriorFaultMatrixSHA256": "1bd990ddbe6b33d32a6a3bb701963887a73c77b1642f516118b5485260a066c8",
+  "onlyDelta": "Reservation.__init__ adds actual MetadataBudget._check_member_writer(state) under existing publication lock before metadata lease/raw field/file creation",
+  "drainWriteCloseReadFunctionsUnchanged": true
+}

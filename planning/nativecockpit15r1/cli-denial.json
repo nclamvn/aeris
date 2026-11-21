@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "entry": "supervisor",
+      "role": "corridor",
+      "exit": 2,
+      "refusal": "ARGPARSE_OUTSIDE_SEALED_SCOPE",
+      "pass": true
+    },
+    {
+      "entry": "guardian",
+      "role": "corridor",
+      "exit": 2,
+      "refusal": "ARGPARSE_OUTSIDE_SEALED_SCOPE",
+      "pass": true
+    },
+    {
+      "entry": "supervisor",
+      "role": "ap-reboot",
+      "exit": 2,
+      "refusal": "ARGPARSE_OUTSIDE_SEALED_SCOPE",
+      "pass": true
+    },
+    {
+      "entry": "guardian",
+      "role": "ap-reboot",
+      "exit": 2,
+      "refusal": "ARGPARSE_OUTSIDE_SEALED_SCOPE",
+      "pass": true
+    },
+    {
+      "entry": "supervisor",
+      "role": "integrated",
+      "exit": 2,
+      "refusal": "ARGPARSE_OUTSIDE_SEALED_SCOPE",
+      "pass": true
+    },
+    {
+      "entry": "guardian",
+      "role": "integrated",
+      "exit": 2,
+      "refusal": "ARGPARSE_OUTSIDE_SEALED_SCOPE",
+      "pass": true
+    }
+  ],
+  "actorAuthorityGranted": false
+}

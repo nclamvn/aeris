@@ -1,0 +1,79 @@
+{
+  "afterBytes": 36532224,
+  "artifactCapBytes": 42356736,
+  "beforeBytes": 36532224,
+  "capsIncreased": false,
+  "compressionFlagsAndInodesChanged": true,
+  "declined": [
+    {
+      "index": 316,
+      "reason": "HEADROOM_NO_APPLY"
+    },
+    {
+      "index": 286,
+      "reason": "HEADROOM_NO_APPLY"
+    },
+    {
+      "index": 314,
+      "reason": "HEADROOM_NO_APPLY"
+    },
+    {
+      "index": 324,
+      "reason": "HEADROOM_NO_APPLY"
+    },
+    {
+      "index": 332,
+      "reason": "HEADROOM_NO_APPLY"
+    },
+    {
+      "index": 287,
+      "reason": "HEADROOM_NO_APPLY"
+    },
+    {
+      "index": 299,
+      "reason": "HEADROOM_NO_APPLY"
+    },
+    {
+      "index": 310,
+      "reason": "HEADROOM_NO_APPLY"
+    },
+    {
+      "index": 318,
+      "reason": "HEADROOM_NO_APPLY"
+    },
+    {
+      "index": 315,
+      "reason": "HEADROOM_NO_APPLY"
+    },
+    {
+      "index": 300,
+      "reason": "HEADROOM_NO_APPLY"
+    },
+    {
+      "index": 309,
+      "reason": "HEADROOM_NO_APPLY"
+    },
+    {
+      "index": 305,
+      "reason": "HEADROOM_NO_APPLY"
+    },
+    {
+      "index": 283,
+      "reason": "HEADROOM_NO_APPLY"
+    },
+    {
+      "index": 282,
+      "reason": "HEADROOM_NO_APPLY"
+    },
+    {
+      "index": 329,
+      "reason": "HEADROOM_NO_APPLY"
+    }
+  ],
+  "headroomBytes": 4096,
+  "oldPlaintextModesMtimesPreserved": true,
+  "reserveBytes": 5242880,
+  "savedBytes": 0,
+  "status": "INSUFFICIENT_NO_PACKAGE",
+  "transactions": []
+}

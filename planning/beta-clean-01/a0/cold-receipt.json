@@ -1,0 +1,124 @@
+{
+  "actorsStarted": false,
+  "candidateSHA256": "7b296a48839b3ede4fcbdf023ef4acd33f478c5c527fb524d312c96615e89f6e",
+  "capacity": {
+    "artifact": {
+      "capBytes": 41943040,
+      "capsuleAllocatedBytes": 28672,
+      "existingBytes": 36646912,
+      "minimumReserveBytes": 5242880,
+      "projectedBytes": 41918464,
+      "scope": "ONE_SELECTED_CAPSULE_PLUS_EXISTING_ARTIFACT_UNION",
+      "withHistoricalReviewInputsBytes": 41971712
+    },
+    "campaign": {
+      "availableBytes": 946176,
+      "registryPrechargeBytes": 20480,
+      "requiredBytes": 339968
+    },
+    "capacityAdmitted": false,
+    "capacityBlockers": [
+      "DISK_STAGE",
+      "POWER"
+    ],
+    "diagnostic": {
+      "actualBytes": 1646592,
+      "priorCapBytes": 1646592,
+      "reservedBytes": 151552,
+      "spentOrActivated": false,
+      "totalWithReservationBytes": 1798144
+    },
+    "disk": {
+      "fixedBytes": 17983078400,
+      "freeBytes": 21518925824,
+      "integratedRequiredBytes": 35197598080,
+      "longLaneBytes": 3100263040,
+      "repairLanes": 2,
+      "shortLaneBytes": 641557120,
+      "stageRequiredBytes": 23115535360
+    },
+    "guardian": {
+      "availableBytes": 2273280,
+      "requiredBytes": 1175552
+    },
+    "metadata": {
+      "actorAuthorityGranted": false,
+      "actualBytes": 42774528,
+      "admitted": false,
+      "blockers": [
+        "FAILED_OWNERSHIP_RETAINED"
+      ],
+      "capBytes": 105906176,
+      "capacityFits": true,
+      "emergencyRemainingBytes": 958464,
+      "format": "aeris-unified-resource-cut",
+      "inventoryCutSHA256": "",
+      "obligations": [],
+      "projectedBytes": 105381888,
+      "regularHeldBytes": 2240512,
+      "regularRemainingBytes": 57008128,
+      "unfulfilledFileBytes": 2400256,
+      "version": 1
+    },
+    "quarantine": {
+      "bytes": 1150976,
+      "leaseCount": 7,
+      "refundBytes": 0
+    },
+    "writerAuthority": false
+  },
+  "checkedFreshNamespaces": 25,
+  "diagnosticGrantConsumed": false,
+  "firstSlot": "m5001",
+  "lineageProposalBytes": 592,
+  "liveAdmission": "REFUSED",
+  "liveBlockers": [
+    "LIVE_R3_CANDIDATE_LOADER_AND_TYPED_WRITER_UNQUALIFIED",
+    "R2_EXECUTION_INGRESS_REQUIRES_21_ROLE_CUT",
+    "DIAGNOSTIC_GRANT_NOT_ACTIVATED"
+  ],
+  "locksHeld": 6,
+  "power": {
+    "AC": false,
+    "batteryPercent": 29
+  },
+  "predecessorLineageProposal": {
+    "candidateSHA256": "7b296a48839b3ede4fcbdf023ef4acd33f478c5c527fb524d312c96615e89f6e",
+    "firstSlot": "m5001",
+    "predecessorEscrowSHA256": "83f192b8c9387aef884e93395c41aa50061e2229b916a5046f028bfa4e1aec67",
+    "predecessorLedgerSHA256": "7ea4ea4ee8b1f5449eac3ff09a5d45d0d103e60565b6984a6c8c7a72fb91cfda",
+    "quarantineSHA256": "8fe719c6acb14f725eb68f9dc6653c2d4b12f0adf7548184f21927480a33deee",
+    "quarantinedBytes": 1150976,
+    "quarantinedLeases": 7,
+    "refundBytes": 0,
+    "registryChargeBytes": 20480,
+    "rolePlanSHA256": "5be07361a11bd1045022624f1d0b340f1314ec3f3968efd9aacff2bcc95626e6",
+    "version": 3,
+    "writerAuthority": false
+  },
+  "producerPIDsAbsent": [
+    74467,
+    75529,
+    77490,
+    77849,
+    77999
+  ],
+  "registryPublished": false,
+  "sourceSelection": {
+    "authorityGranted": false,
+    "baseCandidateSHA256": "99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+    "candidateSHA256": "7b296a48839b3ede4fcbdf023ef4acd33f478c5c527fb524d312c96615e89f6e",
+    "capsuleAllocatedBytes": 28672,
+    "exercisedImports": {
+      "aeris_runtime/host_health.py": "70d01ab826f2d7b4a257fc5a3ed245002fcb73c0db6a47cdd2a567b2de379cdb",
+      "aeris_runtime/integrated_release.py": "6100bf6e48502608df41d1559e4a3f08c6837a3a0d0d78414a6e5ee6d9f9345e",
+      "aeris_runtime/raw_retention.py": "c28d3fbdb87a8b127fe73a6509bb47c9f503564cda73c4ca8d563de021395408",
+      "aeris_runtime/release_plan_h13.py": "4a37ebd03090d44145358c3745ea432da718b63bce0714be2360a2247d7aa213"
+    },
+    "inheritedKernelLocks": 6,
+    "resolvedMembers": 19,
+    "roleCount": 21,
+    "rolePlanSHA256": "5be07361a11bd1045022624f1d0b340f1314ec3f3968efd9aacff2bcc95626e6"
+  },
+  "status": "CAPACITY_REFUSED"
+}

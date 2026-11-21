@@ -1,0 +1,63 @@
+{
+  "absentNamespaces": [
+    "evidence/betarc01/m5001",
+    "evidence/betarc01/m5002",
+    "evidence/betarc01/m5003",
+    "evidence/betarc01/r900",
+    "evidence/betarc01/m5004",
+    "evidence/betarc01/r901",
+    "evidence/betarc01/reports/betasim25-repair03-ownership",
+    "evidence/betarc01/release-runtime-betasim25-repair03",
+    ".local/betaintegrated01/betasim-runtime-betasim25-repair03"
+  ],
+  "actorAuthorityGranted": false,
+  "candidateSHA256": "3d9c29ade25998d837a22ba918bbc1848a3080232f89df7f6b5da05633beca47",
+  "entry": "planning/betasimrc02/runtime-betasim25-repair02/entry.py",
+  "entrySHA256": "05b9ed701a0f6fc701fc5d757e5b4a4d5c5aeabd8adb542e2d00eeaabc0f0291",
+  "inspectionMode": "owned --inspect",
+  "roles": [
+    {
+      "guard": "ValueError: UNIFIED_EXACT_SELECTED_SOURCE_PATH",
+      "inspectionExitCode": 1,
+      "launchAuthorityVerified": false,
+      "role": "fresh-install",
+      "slot": "m5001"
+    },
+    {
+      "guard": "ValueError: UNIFIED_EXACT_SELECTED_SOURCE_PATH",
+      "inspectionExitCode": 1,
+      "launchAuthorityVerified": false,
+      "role": "sdk-first",
+      "slot": "m5002"
+    },
+    {
+      "guard": "ValueError: UNIFIED_EXACT_SELECTED_SOURCE_PATH",
+      "inspectionExitCode": 1,
+      "launchAuthorityVerified": false,
+      "role": "sdk-second",
+      "slot": "m5003"
+    },
+    {
+      "guard": "ValueError: UNIFIED_EXACT_SELECTED_SOURCE_PATH",
+      "inspectionExitCode": 1,
+      "launchAuthorityVerified": false,
+      "role": "native-gate",
+      "slot": "r900"
+    },
+    {
+      "guard": "ValueError: UNIFIED_EXACT_SELECTED_SOURCE_PATH",
+      "inspectionExitCode": 1,
+      "launchAuthorityVerified": false,
+      "role": "unused-maintenance",
+      "slot": "m5004"
+    },
+    {
+      "guard": "ValueError: UNIFIED_EXACT_SELECTED_SOURCE_PATH",
+      "inspectionExitCode": 1,
+      "launchAuthorityVerified": false,
+      "role": "polygon",
+      "slot": "r901"
+    }
+  ],
+  "writerSlotAcceptance": "NOT_CHECKED"
+}

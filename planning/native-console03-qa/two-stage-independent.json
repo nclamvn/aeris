@@ -1,0 +1,34 @@
+{
+  "status": "PASS_TWO_FINITE_STORAGE_STAGES_READONLY",
+  "stages": [
+    {
+      "target": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/857da3743b79556e67cd56856c777bb14086206e03432884574e23f6354e266b/qa-gate.json",
+      "aliasesClosed": true,
+      "stageLogicalBytesModeMtimeMatch": true,
+      "oldChargedBytes": 94208,
+      "stagedAllForksChargedBytes": 57344,
+      "readerBefore": "PRODUCT_INPUT_ASSET_MISSING_OR_SYMLINK:evidence/betarc01/g103/sessions/beta-rc01-native01/native-restart-metadata.tar"
+    },
+    {
+      "target": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/c34bb696de7f9aca3cae21d76b09583b9f08fbaab4a388e9916f33e150058fcb/qa-gate.json",
+      "aliasesClosed": true,
+      "stageLogicalBytesModeMtimeMatch": true,
+      "oldChargedBytes": 94208,
+      "stagedAllForksChargedBytes": 57344,
+      "readerBefore": "PRODUCT_INPUT_ASSET_MISSING_OR_SYMLINK:evidence/betarc01/g103/sessions/beta-rc01-native01/native-restart-metadata.tar"
+    }
+  ],
+  "BASEReader": "PASS",
+  "protectedFiles": 13583,
+  "missing": 0,
+  "changed": 0,
+  "allForkSavingBytes": 73728,
+  "combinedStagePeakBytes": 303104,
+  "existingStagingGuardBytes": 2097152,
+  "reserveBytes": 5242880,
+  "wholeSuccessorOwnBoundBytes": 65536,
+  "finalGuardedMarginBytes": 12288,
+  "frozenMutation": false,
+  "actorsStarted": false,
+  "applyReview": "Existing exact-alias storage06 prepare/apply/recover compatible; wrapper must account BOTH staged compressed originals at every checkpoint and strict final cap. Root must postcheck unchanged reader outcomes and allaliases newnlink2."
+}

@@ -1,0 +1,78 @@
+{
+  "APKInstalled": false,
+  "SITLStarted": false,
+  "absentNamespaces": 25,
+  "artifact": {
+    "c0IncludingReserveBytes": 41943040,
+    "capBytes": 41943040,
+    "headroomBytes": 0
+  },
+  "blockers": [
+    "WHOLE_CAMPAIGN_DISK",
+    "NO_ROOM_FOR_SUCCESSOR_ARTIFACT_AFTER_RESERVE",
+    "GUARDIAN_SOURCE_CAPACITY",
+    "SUCCESSOR_METADATA_AND_OWNER_ADMISSION_UNPROVED",
+    "DIAGNOSTIC_ENVELOPE_UNBOUND",
+    "SUCCESSOR_PRODUCT_PACKAGE_UNSEALED"
+  ],
+  "candidateSealed": false,
+  "diagnostic": {
+    "boundToSuccessor": false,
+    "currentSourceCapBytes": 1646592,
+    "onePreviouslyAuthorizedEnvelopeBytes": 151552,
+    "physicalExistingBytes": 1646592
+  },
+  "disk": {
+    "freeBytes": 30771748864,
+    "freshInstallRequiredBytes": 18624635520,
+    "freshScreenBlockers": [],
+    "wholeDeficitBytes": 4425849216,
+    "wholeRequiredBytes": 35197598080
+  },
+  "firstSlot": "m5001",
+  "guardian": {
+    "availableGeneralBytes": 2273280,
+    "serialWindowDeficitBytes": 253952,
+    "sourceDeficitBytes": 647168,
+    "sourceRequiredBytes": 2920448
+  },
+  "launchFixtureSHA256": "9b9b96c7bc1fbb431c991fb4e89f19198ced6a74b5ed86befcee25df52fceb77",
+  "locksHeld": 6,
+  "metadata": {
+    "capBytes": 105906176,
+    "r2PreviewFailure": "ValueError:IPC10_PREVIEW_NO_EXISTING_SLOT",
+    "successorAdmitted": false
+  },
+  "milestone": "BETA-CLEAN01",
+  "parentC0SHA256": "76bd76b5afca50ef0f0e82d3e71df2415fec838e487855bab64c1572554d2cc7",
+  "polygonPrefixProjection": {
+    "authorizationGranted": false,
+    "diskRequiredBytes": 23115535360,
+    "guardianAvailableBytes": 2273280,
+    "guardianRequiredBytesWithSourcePeak": 1175552,
+    "includesTwoShortReserveLanes": true,
+    "roles": [
+      "fresh-install",
+      "sdk-first",
+      "sdk-second",
+      "native-gate",
+      "unused-maintenance",
+      "polygon"
+    ],
+    "scope": "REVIEW_PROJECTION_NOT_EXECUTION_POLICY"
+  },
+  "power": {
+    "AC": false,
+    "batteryPercent": 71
+  },
+  "producerPIDsAbsent": [
+    74467,
+    75529,
+    77490,
+    77849,
+    77999
+  ],
+  "registryPublished": false,
+  "status": "REFUSED",
+  "verifiedPredecessorEscrowSHA256": "83f192b8c9387aef884e93395c41aa50061e2229b916a5046f028bfa4e1aec67"
+}

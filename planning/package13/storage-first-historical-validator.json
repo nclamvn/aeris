@@ -1,0 +1,38 @@
+{
+  "actorAuthority": false,
+  "afterBytes": 36532224,
+  "artifactCapBytes": 42356736,
+  "beforeBytes": 36532224,
+  "capsRaised": false,
+  "failedLeaseRefundBytes": 0,
+  "headroomBytes": 4096,
+  "oldLogicalFilesChanged": false,
+  "oldManifestFlagsAndInodesChanged": false,
+  "protectedFilesChecked": 13583,
+  "reserveBytes": 5242880,
+  "savedBytes": 0,
+  "skipped": [
+    {
+      "path": "evidence/nativejournal17/candidates/caa3cf46a8cb6cc7f4169269c6d003e0979288c61632d69acc8675631e61d000/candidate.json",
+      "reason": "ValueError:PRODUCT_INPUT_EXACT_TRANSITIVE_GRAPH_OR_ASSET_DRIFT"
+    },
+    {
+      "path": "evidence/nativejournal17/candidates/b9a8bc16477948e9b4f7480ffa092a42b57c6f8f07116c79c52ce5266a16cb56/candidate.json",
+      "reason": "ValueError:PRODUCT_INPUT_EXACT_TRANSITIVE_GRAPH_OR_ASSET_DRIFT"
+    },
+    {
+      "path": "evidence/nativejournal17/candidates/e5f114f0379935dd4828e94425cd60bf2a4fd8749f6778d67015730272f2b2b2/candidate.json",
+      "reason": "ValueError:PRODUCT_INPUT_EXACT_TRANSITIVE_GRAPH_OR_ASSET_DRIFT"
+    },
+    {
+      "path": "evidence/nativejournal17/candidates/ea5e3b3c3859ff56097b53e605940b6eb608e5b9578eeef2cc4f1e1c15776ce8/candidate.json",
+      "reason": "ValueError:PRODUCT_INPUT_EXACT_TRANSITIVE_GRAPH_OR_ASSET_DRIFT"
+    },
+    {
+      "path": "evidence/nativejournal17/candidates/730bef54185cae767769f4fc02980547224ac4f706f85261e9623e9be77ce177/candidate.json",
+      "reason": "ValueError:PRODUCT_INPUT_EXACT_TRANSITIVE_GRAPH_OR_ASSET_DRIFT"
+    }
+  ],
+  "status": "INSUFFICIENT_STOP",
+  "transactions": []
+}

@@ -1,0 +1,1768 @@
+{
+  "APGroundProven": false,
+  "APStarted": false,
+  "SDKStop": null,
+  "cleanupNotes": [],
+  "durablyDrained": false,
+  "exceptionalPhysicalDisposal": true,
+  "exit": null,
+  "failure": "TimeoutError:HOST_REQUIRED_INVENTORY_INFLIGHT_STALE",
+  "flightAcceptance": false,
+  "flightCommands": 0,
+  "guestSyncH4": {
+    "flightAcceptance": false,
+    "status": "SKIPPED_FAILED_OR_UNSTARTED_CONTEXT_NO_NEW_COMMAND"
+  },
+  "health": {
+    "audit": {
+      "bytes": 6478,
+      "committedSeq": 24,
+      "durablyDrained": true,
+      "failureDrain": true,
+      "leaseReleased": false,
+      "logicalPath": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/m5801/guardian/health-audit.bin",
+      "logicalReference": {
+        "context": {
+          "case": "m5801",
+          "owner": "guardian",
+          "profile": "SIM_BETA_STORAGE_V1",
+          "role": "fresh-install",
+          "sourceSHA256": "812a734af1e02603d805cc720bbb89a234c04aa83b5ba99ff63ccffdfcc06a56"
+        },
+        "failureOnly": true,
+        "format": "aeris-logical-member-prefix",
+        "logicalBytes": 6478,
+        "logicalSHA256": "cc8789395e4aa837105b521fa32991fd769ed6d294269ca7c43f1615079c3477",
+        "member": "health-audit.bin",
+        "memberSealed": false,
+        "physicalBytes": 4141,
+        "physicalSHA256": "81f490143ff39897633293d6d5539b8427934330b61e34a1ac6b0cbfc9733b17",
+        "throughSequence": 29,
+        "version": 2
+      },
+      "mockOnly": false,
+      "normalCloseQualified": false,
+      "originalProducerFailure": "RuntimeError:ORIGINAL_LEDGER_FAILURE:TimeoutError:PUBLICATION_TOTAL_DEADLINE",
+      "path": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/m5801/guardian/normal-evidence.pack",
+      "pendingLease": "9216bd3909a8c50f",
+      "pendingRows": 0,
+      "producedSeq": 24,
+      "releaseBeforeFailureFence": false,
+      "sha256": "cc8789395e4aa837105b521fa32991fd769ed6d294269ca7c43f1615079c3477",
+      "storageLayout": "LOGICAL_MEMBER_PACK_V2",
+      "writerTrace": {
+        "active": [],
+        "actualPID": 18344,
+        "aggregateFields": [
+          "count",
+          "sumWallNs",
+          "maxWallNs",
+          "sumThreadCPUNs",
+          "maxThreadCPUNs"
+        ],
+        "aggregates": {
+          "0": [
+            1,
+            5210209,
+            5210209,
+            5152208,
+            5152208
+          ],
+          "15": [
+            23,
+            896023419,
+            347509833,
+            151806459,
+            10854791
+          ],
+          "16": [
+            69,
+            194383457,
+            158696667,
+            2005044,
+            264125
+          ],
+          "2": [
+            142,
+            450727167,
+            107861166,
+            705339,
+            36250
+          ],
+          "3": [
+            142,
+            778924,
+            37334,
+            709836,
+            26166
+          ],
+          "30": [
+            48,
+            9061418,
+            1266875,
+            7663294,
+            240667
+          ],
+          "31": [
+            48,
+            7512750,
+            4378334,
+            2474124,
+            131166
+          ],
+          "32": [
+            48,
+            100693629,
+            34164000,
+            4613960,
+            152709
+          ],
+          "33": [
+            48,
+            208624,
+            23125,
+            195875,
+            23125
+          ],
+          "34": [
+            23,
+            48994958,
+            40704917,
+            2058417,
+            301792
+          ],
+          "35": [
+            46,
+            1980834,
+            1833917,
+            146166,
+            28833
+          ],
+          "36": [
+            23,
+            914082,
+            69000,
+            886959,
+            61833
+          ],
+          "37": [
+            23,
+            165010335,
+            158653500,
+            1128290,
+            220292
+          ],
+          "4": [
+            142,
+            2356328498,
+            1023918709,
+            561355628,
+            26871250
+          ],
+          "5": [
+            48,
+            353009458,
+            217035084,
+            38162710,
+            1076875
+          ],
+          "6": [
+            96,
+            192218746,
+            100436292,
+            6057966,
+            226500
+          ],
+          "7": [
+            48,
+            127521123,
+            116100500,
+            10597997,
+            297666
+          ]
+        },
+        "codes": [
+          "reserve",
+          "release",
+          "lock_thread",
+          "lock_file",
+          "lock_hold",
+          "ledger_save",
+          "ledger_fsync",
+          "ledger_publish",
+          "popen",
+          "first_stdout",
+          "first_stderr",
+          "eof_stdout",
+          "eof_stderr",
+          "wait",
+          "cleanup",
+          "payload_write",
+          "payload_fsync",
+          "prefix_persist",
+          "query",
+          "disk_check",
+          "inventory",
+          "health_read",
+          "queue_drain",
+          "barrier",
+          "rpc_receive",
+          "rpc_parse",
+          "data_lock",
+          "rpc_validate",
+          "reply_encode",
+          "reply_send",
+          "ledger_serial",
+          "ledger_write",
+          "ledger_file_fsync",
+          "ledger_dir_fsync",
+          "payload_data_write",
+          "payload_dir_fsync",
+          "quota_charge",
+          "payload_file_fsync"
+        ],
+        "createdPID": 18344,
+        "firstFailure": null,
+        "format": "aeris-auxiliary-stage-trace",
+        "nestedStageDurationsOverlap": true,
+        "originalObservationRowsDropped": false,
+        "overwrittenDiagnosticRows": 970,
+        "rowFields": [
+          "sequence",
+          "code",
+          "actualThreadID",
+          "enteredMonotonicNs",
+          "durationNs",
+          "threadCPUDeltaNs",
+          "failed"
+        ],
+        "rows": [
+          [
+            971,
+            3,
+            30275141,
+            1027652978303958,
+            10750,
+            9791,
+            false
+          ],
+          [
+            972,
+            4,
+            30275141,
+            1027652975826541,
+            2781417,
+            673500,
+            false
+          ],
+          [
+            973,
+            2,
+            30275141,
+            1027652979405583,
+            67954792,
+            28500,
+            false
+          ],
+          [
+            974,
+            3,
+            30275141,
+            1027653049773875,
+            7375,
+            8209,
+            false
+          ],
+          [
+            975,
+            4,
+            30275141,
+            1027653049613333,
+            8933792,
+            731208,
+            false
+          ],
+          [
+            976,
+            2,
+            30275141,
+            1027653128646875,
+            107861166,
+            28917,
+            false
+          ],
+          [
+            977,
+            3,
+            30275141,
+            1027653238172875,
+            7250,
+            7208,
+            false
+          ],
+          [
+            978,
+            4,
+            30275141,
+            1027653237121833,
+            2382333,
+            1556208,
+            false
+          ],
+          [
+            979,
+            2,
+            30275141,
+            1027653240345750,
+            2333,
+            2166,
+            false
+          ],
+          [
+            980,
+            3,
+            30275141,
+            1027653240414833,
+            2667,
+            2625,
+            false
+          ],
+          [
+            981,
+            4,
+            30275141,
+            1027653240353708,
+            275500,
+            275667,
+            false
+          ],
+          [
+            982,
+            2,
+            30275141,
+            1027653343409666,
+            16753584,
+            29959,
+            false
+          ],
+          [
+            983,
+            3,
+            30275141,
+            1027653373233458,
+            13958,
+            12958,
+            false
+          ],
+          [
+            984,
+            4,
+            30275141,
+            1027653360205000,
+            13397208,
+            620791,
+            false
+          ],
+          [
+            985,
+            2,
+            30275141,
+            1027653375223666,
+            80187625,
+            23542,
+            false
+          ],
+          [
+            986,
+            3,
+            30275141,
+            1027653455749500,
+            9958,
+            9958,
+            false
+          ],
+          [
+            987,
+            36,
+            30275141,
+            1027653475052583,
+            29000,
+            28042,
+            false
+          ],
+          [
+            988,
+            30,
+            30275141,
+            1027653475719833,
+            150625,
+            150750,
+            false
+          ],
+          [
+            989,
+            31,
+            30275141,
+            1027653476029833,
+            43167,
+            43333,
+            false
+          ],
+          [
+            990,
+            32,
+            30275141,
+            1027653476080541,
+            10789084,
+            131750,
+            false
+          ],
+          [
+            991,
+            6,
+            30275141,
+            1027653476078958,
+            100436292,
+            226500,
+            false
+          ],
+          [
+            992,
+            7,
+            30275141,
+            1027653576562416,
+            116100500,
+            277542,
+            false
+          ],
+          [
+            993,
+            33,
+            30275141,
+            1027653692707833,
+            23125,
+            23125,
+            false
+          ],
+          [
+            994,
+            6,
+            30275141,
+            1027653692701750,
+            33250,
+            33166,
+            false
+          ],
+          [
+            995,
+            5,
+            30275141,
+            1027653475716791,
+            217035084,
+            998458,
+            false
+          ],
+          [
+            996,
+            34,
+            30275141,
+            1027653701082625,
+            5805625,
+            301792,
+            false
+          ],
+          [
+            997,
+            37,
+            30275141,
+            1027653706983000,
+            3890250,
+            220292,
+            false
+          ],
+          [
+            998,
+            16,
+            30275141,
+            1027653706969750,
+            3936666,
+            264125,
+            false
+          ],
+          [
+            999,
+            35,
+            30275141,
+            1027653711152000,
+            12166,
+            12042,
+            false
+          ],
+          [
+            1000,
+            16,
+            30275141,
+            1027653711124208,
+            65500,
+            62125,
+            false
+          ],
+          [
+            1001,
+            35,
+            30275141,
+            1027653711206958,
+            5542,
+            5500,
+            false
+          ],
+          [
+            1002,
+            16,
+            30275141,
+            1027653711201541,
+            17834,
+            17625,
+            false
+          ],
+          [
+            1003,
+            15,
+            30275141,
+            1027653473098041,
+            302125917,
+            5192583,
+            false
+          ],
+          [
+            1004,
+            30,
+            30275141,
+            1027653822566916,
+            176250,
+            176333,
+            false
+          ],
+          [
+            1005,
+            31,
+            30275141,
+            1027653822940500,
+            46208,
+            45958,
+            false
+          ],
+          [
+            1006,
+            32,
+            30275141,
+            1027653822994916,
+            34164000,
+            122417,
+            false
+          ],
+          [
+            1007,
+            6,
+            30275141,
+            1027653822993125,
+            34206541,
+            151292,
+            false
+          ],
+          [
+            1008,
+            7,
+            30275141,
+            1027653860717458,
+            270792,
+            270791,
+            false
+          ],
+          [
+            1009,
+            33,
+            30275141,
+            1027653861005166,
+            4250,
+            4167,
+            false
+          ],
+          [
+            1010,
+            6,
+            30275141,
+            1027653861001958,
+            10542,
+            10500,
+            false
+          ],
+          [
+            1011,
+            5,
+            30275141,
+            1027653822558291,
+            38462292,
+            967459,
+            false
+          ],
+          [
+            1012,
+            4,
+            30275141,
+            1027653455450666,
+            405663042,
+            11027625,
+            false
+          ],
+          [
+            1013,
+            2,
+            30275141,
+            1027653865609625,
+            16811708,
+            19584,
+            false
+          ],
+          [
+            1014,
+            3,
+            30275141,
+            1027653882563875,
+            3541,
+            3458,
+            false
+          ],
+          [
+            1015,
+            4,
+            30275141,
+            1027653882442083,
+            414000,
+            414250,
+            false
+          ],
+          [
+            1016,
+            2,
+            30275141,
+            1027653884160791,
+            6750,
+            5500,
+            false
+          ],
+          [
+            1017,
+            3,
+            30275141,
+            1027653887414666,
+            37334,
+            26166,
+            false
+          ],
+          [
+            1018,
+            4,
+            30275141,
+            1027653884176833,
+            4999667,
+            955666,
+            false
+          ]
+        ],
+        "scope": "DIAGNOSTIC_TIMINGS_NOT_GUARD_OBSERVATIONS_OR_CAUSAL_PROOF",
+        "totalCompleted": 1018,
+        "traceFailure": null,
+        "version": 1
+      }
+    },
+    "auditIOOutcome": null,
+    "authorityRestored": false,
+    "committedAuditBytes": 6478,
+    "drainErrors": [],
+    "durablyDrained": true,
+    "failedLeaseRefunded": false,
+    "failure": "TimeoutError:HOST_REQUIRED_INVENTORY_INFLIGHT_STALE",
+    "flightAcceptance": false,
+    "format": "aeris-host-health-failure-drain",
+    "guardianRPCsDuringFailureDrain": 0,
+    "hostNs": 1027654030803541,
+    "mockOnly": false,
+    "originalPrefixVerified": null,
+    "powerHelper": {
+      "acceptedWireSHA256": "325020e4d9c7722426afa6512943f341238d21fece12096ed45354618099fa47",
+      "authorityRestored": false,
+      "closeErrors": [],
+      "closedHostNs": 1027653906764125,
+      "commandProcessGroupGone": true,
+      "exit": 0,
+      "failedProtocolPrefixHex": null,
+      "failureDrain": true,
+      "flightAcceptance": false,
+      "format": "aeris-power-helper-close",
+      "groupProofScope": "ACTUAL_OWNED_PROCESS_GROUP",
+      "helperStderrCaptureComplete": true,
+      "helperStderrCapturedBytes": 0,
+      "helperStderrCapturedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "helperStderrHex": "",
+      "instance": "e0682d3aca5f5e194db46811fd33895f",
+      "lastRequestHex": "5057313416000000c2470000a8470000e0682d3aca5f5e194db46811fd33895f464cd77fde40542242bfa923409e18229f509acda4a60300",
+      "lastResponse": {
+        "captureComplete": true,
+        "challenge": "464cd77fde40542242bfa923409e1822",
+        "commandPID": 18405,
+        "error": "",
+        "exit": 0,
+        "instance": "e0682d3aca5f5e194db46811fd33895f",
+        "parentPID": 18344,
+        "pid": 18370,
+        "popenStartedHostNs": 1027651686436958,
+        "popenThreadCPUNs": 1721167,
+        "popenWallNs": 102757583,
+        "queryCompletedHostNs": 1027652306255041,
+        "queryStartedHostNs": 1027651686381041,
+        "receivedHostNs": 1027652484400250,
+        "requestHostNs": 1027651684421791,
+        "sequence": 22
+      },
+      "leaseReleased": false,
+      "normalCloseQualified": false,
+      "parentPID": 18344,
+      "pendingLease": "aba841e776420c2c",
+      "physicalClosed": true,
+      "pid": 18370,
+      "primaryFailure": null,
+      "protocolTailCaptureComplete": true,
+      "queriesDispatched": 22,
+      "sourceSHA256": "6177a13b034a0e3503684246e3513e9716f9a3fd71cd3829a130e08ca0aabed9",
+      "startedHostNs": 1027640619582500,
+      "stderrEOF": true,
+      "stdoutEOF": true,
+      "unexpectedStdoutTailHex": "",
+      "version": 1
+    },
+    "producedAuditBytes": 6478,
+    "requestedByFailure": "TimeoutError:HOST_REQUIRED_INVENTORY_INFLIGHT_STALE",
+    "semanticPrefixFailure": "ValueError:HOST_AUDIT_PREFIX_EXACT_SEQUENCE_AND_DISK_POWER_REQUIRED",
+    "status": "FAILURE_DRAINED_NOT_ACCEPTANCE",
+    "traces": {
+      "power": {
+        "active": [],
+        "actualPID": 18344,
+        "aggregateFields": [
+          "count",
+          "sumWallNs",
+          "maxWallNs",
+          "sumThreadCPUNs",
+          "maxThreadCPUNs"
+        ],
+        "aggregates": {
+          "18": [
+            22,
+            1170098877,
+            800020958,
+            3157501,
+            604333
+          ],
+          "20": [
+            3,
+            3292523666,
+            2088769583,
+            1487341542,
+            581299083
+          ],
+          "23": [
+            3,
+            36615500,
+            20509000,
+            18070166,
+            7267416
+          ]
+        },
+        "codes": [
+          "reserve",
+          "release",
+          "lock_thread",
+          "lock_file",
+          "lock_hold",
+          "ledger_save",
+          "ledger_fsync",
+          "ledger_publish",
+          "popen",
+          "first_stdout",
+          "first_stderr",
+          "eof_stdout",
+          "eof_stderr",
+          "wait",
+          "cleanup",
+          "payload_write",
+          "payload_fsync",
+          "prefix_persist",
+          "query",
+          "disk_check",
+          "inventory",
+          "health_read",
+          "queue_drain",
+          "barrier",
+          "rpc_receive",
+          "rpc_parse",
+          "data_lock",
+          "rpc_validate",
+          "reply_encode",
+          "reply_send",
+          "ledger_serial",
+          "ledger_write",
+          "ledger_file_fsync",
+          "ledger_dir_fsync",
+          "payload_data_write",
+          "payload_dir_fsync",
+          "quota_charge",
+          "payload_file_fsync"
+        ],
+        "createdPID": 18344,
+        "firstFailure": {
+          "reason": "PUBLICATION_TOTAL_DEADLINE",
+          "row": [
+            28,
+            20,
+            30275144,
+            1027650686244583,
+            2088769583,
+            431162250,
+            true
+          ],
+          "type": "TimeoutError"
+        },
+        "format": "aeris-auxiliary-stage-trace",
+        "nestedStageDurationsOverlap": true,
+        "originalObservationRowsDropped": false,
+        "overwrittenDiagnosticRows": 0,
+        "rowFields": [
+          "sequence",
+          "code",
+          "actualThreadID",
+          "enteredMonotonicNs",
+          "durationNs",
+          "threadCPUDeltaNs",
+          "failed"
+        ],
+        "rows": [
+          [
+            1,
+            23,
+            30275144,
+            1027640692891625,
+            20509000,
+            7267416,
+            false
+          ],
+          [
+            2,
+            18,
+            30275142,
+            1027640670919250,
+            61099125,
+            213375,
+            false
+          ],
+          [
+            3,
+            18,
+            30275142,
+            1027641242224166,
+            14452000,
+            115834,
+            false
+          ],
+          [
+            4,
+            20,
+            30275144,
+            1027640671203625,
+            702876916,
+            581299083,
+            false
+          ],
+          [
+            5,
+            18,
+            30275142,
+            1027641765479083,
+            13854667,
+            103708,
+            false
+          ],
+          [
+            6,
+            18,
+            30275142,
+            1027642283988500,
+            13449666,
+            112458,
+            false
+          ],
+          [
+            7,
+            18,
+            30275142,
+            1027642798959500,
+            12759125,
+            109500,
+            false
+          ],
+          [
+            8,
+            18,
+            30275142,
+            1027643320194958,
+            17442500,
+            159292,
+            false
+          ],
+          [
+            9,
+            18,
+            30275142,
+            1027643844655666,
+            12891292,
+            126583,
+            false
+          ],
+          [
+            10,
+            18,
+            30275142,
+            1027644367642166,
+            13250875,
+            87042,
+            false
+          ],
+          [
+            11,
+            18,
+            30275142,
+            1027644887139833,
+            13587083,
+            133792,
+            false
+          ],
+          [
+            12,
+            18,
+            30275142,
+            1027645408755708,
+            12786583,
+            102417,
+            false
+          ],
+          [
+            13,
+            23,
+            30275144,
+            1027645693841541,
+            7007750,
+            4728375,
+            false
+          ],
+          [
+            14,
+            18,
+            30275142,
+            1027645931543916,
+            14708000,
+            181625,
+            false
+          ],
+          [
+            15,
+            20,
+            30275144,
+            1027645681325416,
+            500877167,
+            474880209,
+            false
+          ],
+          [
+            16,
+            18,
+            30275142,
+            1027646446469000,
+            14075833,
+            93000,
+            false
+          ],
+          [
+            17,
+            18,
+            30275142,
+            1027646961816625,
+            14702875,
+            104500,
+            false
+          ],
+          [
+            18,
+            18,
+            30275142,
+            1027647486625250,
+            15295000,
+            110000,
+            false
+          ],
+          [
+            19,
+            18,
+            30275142,
+            1027648008339291,
+            13014084,
+            94459,
+            false
+          ],
+          [
+            20,
+            18,
+            30275142,
+            1027648530820041,
+            13500042,
+            117042,
+            false
+          ],
+          [
+            21,
+            18,
+            30275142,
+            1027649044658041,
+            13212459,
+            118792,
+            false
+          ],
+          [
+            22,
+            18,
+            30275142,
+            1027649561922416,
+            14281334,
+            110459,
+            false
+          ],
+          [
+            23,
+            18,
+            30275142,
+            1027650079318833,
+            16790875,
+            131083,
+            false
+          ],
+          [
+            24,
+            18,
+            30275142,
+            1027650596207083,
+            17138417,
+            103291,
+            false
+          ],
+          [
+            25,
+            23,
+            30275144,
+            1027650697412250,
+            9098750,
+            6074375,
+            false
+          ],
+          [
+            26,
+            18,
+            30275142,
+            1027651125464041,
+            37786084,
+            124916,
+            false
+          ],
+          [
+            27,
+            18,
+            30275142,
+            1027651684403125,
+            800020958,
+            604333,
+            false
+          ],
+          [
+            28,
+            20,
+            30275144,
+            1027650686244583,
+            2088769583,
+            431162250,
+            true
+          ]
+        ],
+        "scope": "DIAGNOSTIC_TIMINGS_NOT_GUARD_OBSERVATIONS_OR_CAUSAL_PROOF",
+        "totalCompleted": 28,
+        "traceFailure": null,
+        "version": 1
+      },
+      "writer": {
+        "active": [],
+        "actualPID": 18344,
+        "aggregateFields": [
+          "count",
+          "sumWallNs",
+          "maxWallNs",
+          "sumThreadCPUNs",
+          "maxThreadCPUNs"
+        ],
+        "aggregates": {
+          "0": [
+            1,
+            5210209,
+            5210209,
+            5152208,
+            5152208
+          ],
+          "15": [
+            23,
+            896023419,
+            347509833,
+            151806459,
+            10854791
+          ],
+          "16": [
+            69,
+            194383457,
+            158696667,
+            2005044,
+            264125
+          ],
+          "2": [
+            142,
+            450727167,
+            107861166,
+            705339,
+            36250
+          ],
+          "3": [
+            142,
+            778924,
+            37334,
+            709836,
+            26166
+          ],
+          "30": [
+            48,
+            9061418,
+            1266875,
+            7663294,
+            240667
+          ],
+          "31": [
+            48,
+            7512750,
+            4378334,
+            2474124,
+            131166
+          ],
+          "32": [
+            48,
+            100693629,
+            34164000,
+            4613960,
+            152709
+          ],
+          "33": [
+            48,
+            208624,
+            23125,
+            195875,
+            23125
+          ],
+          "34": [
+            23,
+            48994958,
+            40704917,
+            2058417,
+            301792
+          ],
+          "35": [
+            46,
+            1980834,
+            1833917,
+            146166,
+            28833
+          ],
+          "36": [
+            23,
+            914082,
+            69000,
+            886959,
+            61833
+          ],
+          "37": [
+            23,
+            165010335,
+            158653500,
+            1128290,
+            220292
+          ],
+          "4": [
+            142,
+            2356328498,
+            1023918709,
+            561355628,
+            26871250
+          ],
+          "5": [
+            48,
+            353009458,
+            217035084,
+            38162710,
+            1076875
+          ],
+          "6": [
+            96,
+            192218746,
+            100436292,
+            6057966,
+            226500
+          ],
+          "7": [
+            48,
+            127521123,
+            116100500,
+            10597997,
+            297666
+          ]
+        },
+        "codes": [
+          "reserve",
+          "release",
+          "lock_thread",
+          "lock_file",
+          "lock_hold",
+          "ledger_save",
+          "ledger_fsync",
+          "ledger_publish",
+          "popen",
+          "first_stdout",
+          "first_stderr",
+          "eof_stdout",
+          "eof_stderr",
+          "wait",
+          "cleanup",
+          "payload_write",
+          "payload_fsync",
+          "prefix_persist",
+          "query",
+          "disk_check",
+          "inventory",
+          "health_read",
+          "queue_drain",
+          "barrier",
+          "rpc_receive",
+          "rpc_parse",
+          "data_lock",
+          "rpc_validate",
+          "reply_encode",
+          "reply_send",
+          "ledger_serial",
+          "ledger_write",
+          "ledger_file_fsync",
+          "ledger_dir_fsync",
+          "payload_data_write",
+          "payload_dir_fsync",
+          "quota_charge",
+          "payload_file_fsync"
+        ],
+        "createdPID": 18344,
+        "firstFailure": null,
+        "format": "aeris-auxiliary-stage-trace",
+        "nestedStageDurationsOverlap": true,
+        "originalObservationRowsDropped": false,
+        "overwrittenDiagnosticRows": 970,
+        "rowFields": [
+          "sequence",
+          "code",
+          "actualThreadID",
+          "enteredMonotonicNs",
+          "durationNs",
+          "threadCPUDeltaNs",
+          "failed"
+        ],
+        "rows": [
+          [
+            971,
+            3,
+            30275141,
+            1027652978303958,
+            10750,
+            9791,
+            false
+          ],
+          [
+            972,
+            4,
+            30275141,
+            1027652975826541,
+            2781417,
+            673500,
+            false
+          ],
+          [
+            973,
+            2,
+            30275141,
+            1027652979405583,
+            67954792,
+            28500,
+            false
+          ],
+          [
+            974,
+            3,
+            30275141,
+            1027653049773875,
+            7375,
+            8209,
+            false
+          ],
+          [
+            975,
+            4,
+            30275141,
+            1027653049613333,
+            8933792,
+            731208,
+            false
+          ],
+          [
+            976,
+            2,
+            30275141,
+            1027653128646875,
+            107861166,
+            28917,
+            false
+          ],
+          [
+            977,
+            3,
+            30275141,
+            1027653238172875,
+            7250,
+            7208,
+            false
+          ],
+          [
+            978,
+            4,
+            30275141,
+            1027653237121833,
+            2382333,
+            1556208,
+            false
+          ],
+          [
+            979,
+            2,
+            30275141,
+            1027653240345750,
+            2333,
+            2166,
+            false
+          ],
+          [
+            980,
+            3,
+            30275141,
+            1027653240414833,
+            2667,
+            2625,
+            false
+          ],
+          [
+            981,
+            4,
+            30275141,
+            1027653240353708,
+            275500,
+            275667,
+            false
+          ],
+          [
+            982,
+            2,
+            30275141,
+            1027653343409666,
+            16753584,
+            29959,
+            false
+          ],
+          [
+            983,
+            3,
+            30275141,
+            1027653373233458,
+            13958,
+            12958,
+            false
+          ],
+          [
+            984,
+            4,
+            30275141,
+            1027653360205000,
+            13397208,
+            620791,
+            false
+          ],
+          [
+            985,
+            2,
+            30275141,
+            1027653375223666,
+            80187625,
+            23542,
+            false
+          ],
+          [
+            986,
+            3,
+            30275141,
+            1027653455749500,
+            9958,
+            9958,
+            false
+          ],
+          [
+            987,
+            36,
+            30275141,
+            1027653475052583,
+            29000,
+            28042,
+            false
+          ],
+          [
+            988,
+            30,
+            30275141,
+            1027653475719833,
+            150625,
+            150750,
+            false
+          ],
+          [
+            989,
+            31,
+            30275141,
+            1027653476029833,
+            43167,
+            43333,
+            false
+          ],
+          [
+            990,
+            32,
+            30275141,
+            1027653476080541,
+            10789084,
+            131750,
+            false
+          ],
+          [
+            991,
+            6,
+            30275141,
+            1027653476078958,
+            100436292,
+            226500,
+            false
+          ],
+          [
+            992,
+            7,
+            30275141,
+            1027653576562416,
+            116100500,
+            277542,
+            false
+          ],
+          [
+            993,
+            33,
+            30275141,
+            1027653692707833,
+            23125,
+            23125,
+            false
+          ],
+          [
+            994,
+            6,
+            30275141,
+            1027653692701750,
+            33250,
+            33166,
+            false
+          ],
+          [
+            995,
+            5,
+            30275141,
+            1027653475716791,
+            217035084,
+            998458,
+            false
+          ],
+          [
+            996,
+            34,
+            30275141,
+            1027653701082625,
+            5805625,
+            301792,
+            false
+          ],
+          [
+            997,
+            37,
+            30275141,
+            1027653706983000,
+            3890250,
+            220292,
+            false
+          ],
+          [
+            998,
+            16,
+            30275141,
+            1027653706969750,
+            3936666,
+            264125,
+            false
+          ],
+          [
+            999,
+            35,
+            30275141,
+            1027653711152000,
+            12166,
+            12042,
+            false
+          ],
+          [
+            1000,
+            16,
+            30275141,
+            1027653711124208,
+            65500,
+            62125,
+            false
+          ],
+          [
+            1001,
+            35,
+            30275141,
+            1027653711206958,
+            5542,
+            5500,
+            false
+          ],
+          [
+            1002,
+            16,
+            30275141,
+            1027653711201541,
+            17834,
+            17625,
+            false
+          ],
+          [
+            1003,
+            15,
+            30275141,
+            1027653473098041,
+            302125917,
+            5192583,
+            false
+          ],
+          [
+            1004,
+            30,
+            30275141,
+            1027653822566916,
+            176250,
+            176333,
+            false
+          ],
+          [
+            1005,
+            31,
+            30275141,
+            1027653822940500,
+            46208,
+            45958,
+            false
+          ],
+          [
+            1006,
+            32,
+            30275141,
+            1027653822994916,
+            34164000,
+            122417,
+            false
+          ],
+          [
+            1007,
+            6,
+            30275141,
+            1027653822993125,
+            34206541,
+            151292,
+            false
+          ],
+          [
+            1008,
+            7,
+            30275141,
+            1027653860717458,
+            270792,
+            270791,
+            false
+          ],
+          [
+            1009,
+            33,
+            30275141,
+            1027653861005166,
+            4250,
+            4167,
+            false
+          ],
+          [
+            1010,
+            6,
+            30275141,
+            1027653861001958,
+            10542,
+            10500,
+            false
+          ],
+          [
+            1011,
+            5,
+            30275141,
+            1027653822558291,
+            38462292,
+            967459,
+            false
+          ],
+          [
+            1012,
+            4,
+            30275141,
+            1027653455450666,
+            405663042,
+            11027625,
+            false
+          ],
+          [
+            1013,
+            2,
+            30275141,
+            1027653865609625,
+            16811708,
+            19584,
+            false
+          ],
+          [
+            1014,
+            3,
+            30275141,
+            1027653882563875,
+            3541,
+            3458,
+            false
+          ],
+          [
+            1015,
+            4,
+            30275141,
+            1027653882442083,
+            414000,
+            414250,
+            false
+          ],
+          [
+            1016,
+            2,
+            30275141,
+            1027653884160791,
+            6750,
+            5500,
+            false
+          ],
+          [
+            1017,
+            3,
+            30275141,
+            1027653887414666,
+            37334,
+            26166,
+            false
+          ],
+          [
+            1018,
+            4,
+            30275141,
+            1027653884176833,
+            4999667,
+            955666,
+            false
+          ]
+        ],
+        "scope": "DIAGNOSTIC_TIMINGS_NOT_GUARD_OBSERVATIONS_OR_CAUSAL_PROOF",
+        "totalCompleted": 1018,
+        "traceFailure": null,
+        "version": 1
+      }
+    },
+    "version": 1
+  },
+  "hostNs": 1027654061299791,
+  "ipcTraceRef": null,
+  "managedAfter": {
+    "flightAcceptance": false,
+    "status": "NOT_RUN_FAILURE_NO_NORMAL_CENSUS"
+  },
+  "managedBefore": {
+    "auditLeaseRetained": true,
+    "flightAcceptance": false,
+    "status": "FAILURE_PRODUCERS_STOPPED_NOT_NORMAL_CENSUS",
+    "threadsStopped": true
+  },
+  "outputCapture": null,
+  "startupCaseBudget": {
+    "actualFreeBytes": 40466976768,
+    "additionalFreeQueries": 0,
+    "admitted": true,
+    "authority": false,
+    "candidateSHA256": "714d0b505b3ab5791f2ed2755f731add44d1341a626dadfeb980794a68099b29",
+    "comparisonReached": true,
+    "format": "aeris-guardian-startup-case-budget-capture",
+    "guardianModule": "aeris_runtime/emulator.py",
+    "observationScope": "SAME_ORIGINAL_STARTUP_EVALUATION_NOT_CURRENT_FREE_OR_EXACT_SYSCALL_TIME",
+    "policyModule": "aeris_runtime/policy.py",
+    "policyOrigin": "FLAT_PRODUCT_RUNTIME_SAME_ACCEPTED_NUMERIC_BOUNDS",
+    "readCalculationBracketFinishedHostNs": 1027635988909333,
+    "readCalculationBracketStartedHostNs": 1027635988863166,
+    "requiredFreeBytes": 12685501056,
+    "selectedSeconds": 180,
+    "status": "STARTUP_ADMITTED",
+    "version": 1
+  }
+}

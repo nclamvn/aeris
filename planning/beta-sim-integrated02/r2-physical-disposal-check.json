@@ -1,0 +1,19 @@
+{
+  "PIDs": {
+    "49045": "ABSENT",
+    "49655": "ABSENT",
+    "50088": "ABSENT",
+    "50119": "ABSENT",
+    "50185": "ABSENT"
+  },
+  "allRecordedPIDsAbsent": true,
+  "failureOnly": true,
+  "logicalOriginals": {
+    "closure.json": "81afb16e485eeb29eb73a22bdf99db66a4befef08e3a2704b6a44812e0cd9fde",
+    "launch.json": "400c1fa30f7a1786c1c8b3d49150517b0bec6f4eec50e97e5ab7c51642863020",
+    "phase-timing.json": "db4e3e285a42b958a3d50ac08062c50cfc36bd4593cab3574e0f57cf357db648"
+  },
+  "normalClosureAccepted": false,
+  "runtimeRetry": false,
+  "status": "FAILURE_ONLY_ORIGINALS_DECODED"
+}

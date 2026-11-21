@@ -1,0 +1,703 @@
+{
+  "authorityIssued": false,
+  "contract": {
+    "assetSHA256": "bc954645bff02be295ae5b25012b9597a6b15684ba9a6b0c96186682daaf1208",
+    "locks": [
+      {
+        "blocks": 0,
+        "ctimeNs": 1794387171676191256,
+        "dev": 16777231,
+        "ino": 117891132,
+        "mode": 33152,
+        "mtimeNs": 1794387171676130214,
+        "nlink": 1,
+        "path": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/m4701/metadata-budget/metadata-ledger.lock",
+        "size": 0
+      },
+      {
+        "blocks": 0,
+        "ctimeNs": 1794387172603422292,
+        "dev": 16777231,
+        "ino": 117891168,
+        "mode": 33152,
+        "mtimeNs": 1794387172603392125,
+        "nlink": 1,
+        "path": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/release-runtime-betasim25/lock",
+        "size": 0
+      },
+      {
+        "blocks": 0,
+        "ctimeNs": 1794400029531462460,
+        "dev": 16777231,
+        "ino": 118784847,
+        "mode": 33152,
+        "mtimeNs": 1794400029531410585,
+        "nlink": 1,
+        "path": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/m4801/metadata-budget/metadata-ledger.lock",
+        "size": 0
+      },
+      {
+        "blocks": 0,
+        "ctimeNs": 1794400031528912551,
+        "dev": 16777231,
+        "ino": 118784852,
+        "mode": 33152,
+        "mtimeNs": 1794400031528883134,
+        "nlink": 1,
+        "path": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/release-runtime-betasim25-repair01/lock",
+        "size": 0
+      },
+      {
+        "blocks": 0,
+        "ctimeNs": 1794814292367362375,
+        "dev": 16777231,
+        "ino": 129073251,
+        "mode": 33152,
+        "mtimeNs": 1794814292367305125,
+        "nlink": 1,
+        "path": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/m5601/metadata-budget/metadata-ledger.lock",
+        "size": 0
+      },
+      {
+        "blocks": 0,
+        "ctimeNs": 1794814295334471137,
+        "dev": 16777231,
+        "ino": 129074310,
+        "mode": 33152,
+        "mtimeNs": 1794814295334443137,
+        "nlink": 1,
+        "path": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01/release-runtime-artifact-storage06/lock",
+        "size": 0
+      }
+    ],
+    "planSHA256": "e267ff0317c63dc731bd9e7f5e197b532d0ec9efafec7cc989c96bb45e038953",
+    "predecessorCandidateSHA256": "f5e5d77678c934a9773671d7a28a483b3ff30c8a9b4f10a70f2394070850b658",
+    "predecessorEscrowSHA256": "df6537c37810e768f6cb0e8a4d5d7aac947915244e972cf0bcf097b67c15e5c9",
+    "predecessorLedgerSHA256": "22f932ffe3cdd7d734b3173a2a78a2edf6cfa056bcf473d94a9410a347fa6e90",
+    "proofSHA256": "a0585922cb471b7d4fe3ccae5d736c1838aee3af1ad1755051f8b71864a37ece",
+    "version": 1
+  },
+  "lineage": {
+    "activeCountersScope": "NEW_DECLARED_ROLE_SAME_LIMITS_AS_CONTINUATION",
+    "counterOriginLedgerSHA256": "22f932ffe3cdd7d734b3173a2a78a2edf6cfa056bcf473d94a9410a347fa6e90",
+    "escrowSHA256": "df6537c37810e768f6cb0e8a4d5d7aac947915244e972cf0bcf097b67c15e5c9",
+    "historicalCounters": {
+      "auditRecords": 0,
+      "bootstraps": 0,
+      "campaignRecords": 2,
+      "cases": 0,
+      "children": 0,
+      "commands": 0,
+      "diagnosticChildren": 1,
+      "dtoSnapshots": 0,
+      "guardianRows": 0,
+      "monitorRows": 0,
+      "observerEpochs": 0,
+      "preparationCommands": 0,
+      "queries": 0,
+      "requests": 0
+    },
+    "ledgerSHA256": "22f932ffe3cdd7d734b3173a2a78a2edf6cfa056bcf473d94a9410a347fa6e90",
+    "quarantineBytes": 2560256,
+    "quarantineCount": 16,
+    "quarantineSHA256": "9d1d30d9c959bd74763617ff38991909c8d68aee6e5570f3c31ed849c52f577c",
+    "refundBytes": 0,
+    "version": 3
+  },
+  "pidsAbsent": [
+    131,
+    39776,
+    40977,
+    49045,
+    49655,
+    50088,
+    50119,
+    50185,
+    74467,
+    75529,
+    77490,
+    77849,
+    77999,
+    99027,
+    99358
+  ],
+  "startupFeasibility": {
+    "actorsAuthorized": false,
+    "admitted": true,
+    "authorityRestorable": false,
+    "blockers": [],
+    "campaignBaselineAlreadyChargedBytes": 0,
+    "campaignProducerObligation": {
+      "attemptPerRolePhysicalBytes": 4096,
+      "baselineMaximumActivePhysicalBytes": 131072,
+      "baselineNormalOverflow": "PRESERVE_ORIGINAL_UP_TO128K_FROM_PREEXISTING_HELD_LEASE_THEN_STOP_BEFORE_ACTOR",
+      "baselineNormalPhysicalBytes": 12288,
+      "baselineOriginalLogicalHardBytes": 131072,
+      "casePerRolePhysicalBytes": 16384,
+      "clockPerRolePhysicalBytes": 4096,
+      "failedOwnerRefundBytes": 0,
+      "format": "aeris-source-campaign-producer-envelope",
+      "maximumCasesPerRole": 2,
+      "maximumSameCandidateAttemptsPerRole": 1,
+      "normalPerRolePhysicalBytes": 36864,
+      "oneActiveBaselineExtraPhysicalBytes": 118784,
+      "outsideOwnerFutureBytes": 0,
+      "ownerCapBytes": 1048576,
+      "remainingRoles": 15,
+      "requiredCampaignBytes": 671744,
+      "version": 1
+    },
+    "campaignRemainingRequiredBytes": 671744,
+    "capacityAdmitted": true,
+    "capacityNotMissionAcceptance": true,
+    "compressionRatioCredited": false,
+    "counterScope": "ORIGINAL_LOCAL_CASE_COUNTERS_NOT_GLOBAL_RESET_CREDIT",
+    "emergencyBytes": 1048576,
+    "emergencySubcaps": {
+      "closure": 229376,
+      "command_receipts": 32768,
+      "commands": 32768,
+      "guardian": 139264,
+      "lifecycle": 196608,
+      "monitor": 131072,
+      "stream": 262144
+    },
+    "format": "aeris-full-pipeline-preactor-feasibility",
+    "guardChanges": false,
+    "guardianGrossRequiredBytes": 1761280,
+    "guardianNetGeneralRequiredBytes": 1556480,
+    "guardianNetMarginBytes": 44800,
+    "guardianObligation": {
+      "activePeakBytes": 253952,
+      "normalEncodedAcceptanceUnproven": true,
+      "normalRemainingAllocatedBytes": 1507328,
+      "profile": "SIM_BETA_STORAGE_V1",
+      "recordStagingPhaseBound": true,
+      "remainingRoles": [
+        "fresh-install",
+        "sdk-first",
+        "sdk-second",
+        "native-gate",
+        "unused-maintenance",
+        "polygon",
+        "corridor",
+        "archive-auto-first",
+        "link-loss",
+        "ap-reboot",
+        "ap-observation",
+        "archive-auto-second",
+        "native-restart",
+        "archive-auto-third",
+        "integrated"
+      ],
+      "requiredGuardianBytes": 1761280,
+      "role": "fresh-install"
+    },
+    "guardianPhaseReservedBytes": {
+      "final-records-after-producers-closed": {
+        "cleanup": 65536,
+        "normalClose": 139264
+      },
+      "launch-query": {
+        "cleanup": 65536,
+        "normalClose": 139264,
+        "power": 16384,
+        "query": 32768
+      },
+      "launch-record": {
+        "cleanup": 65536,
+        "normalClose": 139264,
+        "power": 16384,
+        "recordStaging": 8192
+      },
+      "live": {
+        "cleanup": 65536,
+        "normalClose": 139264,
+        "power": 16384,
+        "query": 32768
+      },
+      "preparation": {
+        "cleanup": 65536,
+        "normalClose": 139264,
+        "query": 32768
+      },
+      "primed-admission": {
+        "cleanup": 65536,
+        "normalClose": 139264,
+        "power": 16384,
+        "recordStaging": 12288
+      }
+    },
+    "knownConcurrentStartupClaimsBytes": {
+      "audit": 0,
+      "barriers": 0,
+      "campaign": 0,
+      "child_output": 528384,
+      "command_receipts": 98304,
+      "commands": 32768,
+      "dto": 0,
+      "external_task": 114688,
+      "guardian": 253952,
+      "host_queries": 32768,
+      "lifecycle": 561152,
+      "monitor": 229376,
+      "requests": 0,
+      "stream": 3932160
+    },
+    "ledgerHardCapBytes": 131072,
+    "metadataCapBytes": 105906176,
+    "normalCleanupGuardianBytes": 65536,
+    "normalGuardianRoleAllocatedBytes": {
+      "ap-observation": 49152,
+      "ap-reboot": 98304,
+      "archive-auto-first": 49152,
+      "archive-auto-second": 49152,
+      "archive-auto-third": 49152,
+      "corridor": 122880,
+      "fresh-install": 65536,
+      "integrated": 393216,
+      "link-loss": 98304,
+      "native-gate": 131072,
+      "native-restart": 98304,
+      "polygon": 122880,
+      "sdk-first": 65536,
+      "sdk-second": 65536,
+      "unused-maintenance": 49152
+    },
+    "normalReservesFromSameOwners": {
+      "command_receipts": 32768,
+      "commands": 32768,
+      "guardian": 139264,
+      "lifecycle": 425984,
+      "monitor": 131072,
+      "stream": 262144
+    },
+    "normalWorkloadQualification": {
+      "actorsAuthorized": false,
+      "missionAcceptance": false,
+      "profile": "SIM_BETA_STORAGE_V1",
+      "qualified": false,
+      "ref": {
+        "bytes": 113,
+        "path": "planning/betasimrc02/runtime-boundary14/runtime/source/aeris_runtime/assets/normal-workload-qualification.json",
+        "sha256": "6bdadbd2ed9599b6b00d1679b05c52fed3bf3bde3712eafc961dd899dfc3930e"
+      },
+      "scenarioSHA256": null,
+      "schema": "SOURCE_SHAPED_21_ROLE_WORKLOAD_V1",
+      "sourceSHA256": null,
+      "status": "UNPROVED"
+    },
+    "normalWorkloadQualified": false,
+    "normalWorkloadStatus": "UNPROVED",
+    "ownerCaps": {
+      "audit": 262144,
+      "barriers": 524288,
+      "campaign": 1048576,
+      "child_output": 4194304,
+      "command_receipts": 5242880,
+      "commands": 9437184,
+      "dto": 15728640,
+      "external_task": 1048576,
+      "guardian": 3145728,
+      "host_queries": 1048576,
+      "lifecycle": 8388608,
+      "monitor": 3145728,
+      "requests": 2097152,
+      "stream": 4194304
+    },
+    "ownerCatalogue": {
+      "audit": {
+        "campaignHardCapBytes": 262144,
+        "currentAvailableBytes": 262144,
+        "logicalBounds": [
+          "local auditRecords4",
+          "original audit schemas"
+        ],
+        "producers": [
+          "original full-raw/restart audit reports"
+        ],
+        "reservedOnceNotPerRole": true,
+        "rolesUsingPool": 7
+      },
+      "barriers": {
+        "campaignHardCapBytes": 524288,
+        "currentAvailableBytes": 524288,
+        "logicalBounds": [
+          "original ACK/barrier schemas"
+        ],
+        "producers": [
+          "AckObserver durable barrier receipts"
+        ],
+        "reservedOnceNotPerRole": true,
+        "rolesUsingPool": 7
+      },
+      "campaign": {
+        "campaignHardCapBytes": 1048576,
+        "currentAvailableBytes": 851968,
+        "logicalBounds": [
+          "local campaignRecords32",
+          "source-owned case names"
+        ],
+        "producers": [
+          "Campaign attempt/AVD/case metadata"
+        ],
+        "reservedOnceNotPerRole": true,
+        "rolesUsingPool": 15
+      },
+      "child_output": {
+        "campaignHardCapBytes": 4194304,
+        "currentAvailableBytes": 4194304,
+        "logicalBounds": [
+          "two children each two500KiB pipes plus16KiB lease slack"
+        ],
+        "producers": [
+          "OwnedResources AP/backend and source-bound SDK console stdout/stderr"
+        ],
+        "reservedOnceNotPerRole": true,
+        "rolesUsingPool": 6
+      },
+      "command_receipts": {
+        "campaignHardCapBytes": 5242880,
+        "currentAvailableBytes": 5193728,
+        "logicalBounds": [
+          "source fixed receipt schemas",
+          "original pending/closed publication rules"
+        ],
+        "producers": [
+          "Android command/process receipts",
+          "DiagnosticJob close"
+        ],
+        "reservedOnceNotPerRole": true,
+        "rolesUsingPool": 7
+      },
+      "commands": {
+        "campaignHardCapBytes": 9437184,
+        "currentAvailableBytes": 9404416,
+        "logicalBounds": [
+          "local commands3700",
+          "original path/buffer caps"
+        ],
+        "producers": [
+          "AndroidDevice command originals",
+          "native command bridge"
+        ],
+        "reservedOnceNotPerRole": true,
+        "rolesUsingPool": 7
+      },
+      "dto": {
+        "campaignHardCapBytes": 15728640,
+        "currentAvailableBytes": 15728640,
+        "logicalBounds": [
+          "snapshot16384",
+          "sourceProof5.5MiB",
+          "mediaReports4MiB",
+          "originalJPEG1MiB",
+          "replay256KiB",
+          "auxiliary512KiB"
+        ],
+        "producers": [
+          "AndroidDevice DTO snapshots",
+          "ProductNativeProbe media DTO"
+        ],
+        "reservedOnceNotPerRole": true,
+        "rolesUsingPool": 7
+      },
+      "external_task": {
+        "campaignHardCapBytes": 1048576,
+        "currentAvailableBytes": 819200,
+        "logicalBounds": [
+          "two16KiB pipes plus16KiB lease per job",
+          "runtime detail allocated64KiB",
+          "original fixed report buffers"
+        ],
+        "producers": [
+          "DiagnosticJob Guardian/companion",
+          "runtime details/product reports"
+        ],
+        "reservedOnceNotPerRole": true,
+        "rolesUsingPool": 15
+      },
+      "guardian": {
+        "campaignHardCapBytes": 3145728,
+        "currentAvailableBytes": 1601280,
+        "logicalBounds": [
+          "role allocated budget",
+          "Guardian control peak248KiB; producer-purpose holds counted separately",
+          "logical audit2MiB",
+          "console500KiB",
+          "guardianRows4200"
+        ],
+        "producers": [
+          "Guardian same-owner member pack",
+          "health socket",
+          "source prefunded failure tails"
+        ],
+        "reservedOnceNotPerRole": true,
+        "rolesUsingPool": 15
+      },
+      "host_queries": {
+        "campaignHardCapBytes": 1048576,
+        "currentAvailableBytes": 1048576,
+        "logicalBounds": [
+          "local queries32",
+          "original command output/receipt limits"
+        ],
+        "producers": [
+          "Commands host queries",
+          "RootIdentityQuery: two original ps receipts"
+        ],
+        "reservedOnceNotPerRole": true,
+        "rolesUsingPool": 7
+      },
+      "lifecycle": {
+        "campaignHardCapBytes": 8388608,
+        "currentAvailableBytes": 6651904,
+        "logicalBounds": [
+          "normal reserve416KiB",
+          "mediaClock768KiB",
+          "source finite lifecycle names"
+        ],
+        "producers": [
+          "native lifecycle/store",
+          "normal closure diagnostics",
+          "media clock journals"
+        ],
+        "reservedOnceNotPerRole": true,
+        "rolesUsingPool": 15
+      },
+      "monitor": {
+        "campaignHardCapBytes": 3145728,
+        "currentAvailableBytes": 3014656,
+        "logicalBounds": [
+          "audit1MiB",
+          "power16KiB",
+          "normal terminal128KiB",
+          "monitorRows2100"
+        ],
+        "producers": [
+          "ResourceMonitor and Guardian host audit, plus power/terminal"
+        ],
+        "reservedOnceNotPerRole": true,
+        "rolesUsingPool": 7
+      },
+      "requests": {
+        "campaignHardCapBytes": 2097152,
+        "currentAvailableBytes": 2097152,
+        "logicalBounds": [
+          "local requests900",
+          "source finite request line"
+        ],
+        "producers": [
+          "AckObserver request journal"
+        ],
+        "reservedOnceNotPerRole": true,
+        "rolesUsingPool": 7
+      },
+      "stream": {
+        "campaignHardCapBytes": 4194304,
+        "currentAvailableBytes": 3932160,
+        "logicalBounds": [
+          "source frame limits and counters",
+          "available(stream) lease excludes already-held normal reserve"
+        ],
+        "producers": [
+          "AckObserver framed stream"
+        ],
+        "reservedOnceNotPerRole": true,
+        "rolesUsingPool": 7
+      }
+    },
+    "perOwnerAvailableBytes": {
+      "audit": 262144,
+      "barriers": 524288,
+      "campaign": 851968,
+      "child_output": 4194304,
+      "command_receipts": 5193728,
+      "commands": 9404416,
+      "dto": 15728640,
+      "external_task": 819200,
+      "guardian": 1601280,
+      "host_queries": 1048576,
+      "lifecycle": 6651904,
+      "monitor": 3014656,
+      "requests": 2097152,
+      "stream": 3932160
+    },
+    "physicsSeconds": 180,
+    "physicsSecondsIsGuardianLifetimeBound": false,
+    "profile": "SIM_BETA_STORAGE_V1",
+    "qualificationScope": "FUNDED_BOUNDED_RUNTIME_COST_OBSERVATION_NOT_NOMINAL21_ACCEPTANCE",
+    "remainingOwnerLifetimeUpperBoundBytes": {
+      "audit": 262144,
+      "barriers": 524288,
+      "campaign": 851968,
+      "child_output": 4194304,
+      "command_receipts": 5193728,
+      "commands": 9404416,
+      "dto": 15728640,
+      "external_task": 819200,
+      "guardian": 1601280,
+      "host_queries": 1048576,
+      "lifecycle": 6651904,
+      "monitor": 3014656,
+      "requests": 2097152,
+      "stream": 3932160
+    },
+    "remainingRoleNames": [
+      "fresh-install",
+      "sdk-first",
+      "sdk-second",
+      "native-gate",
+      "unused-maintenance",
+      "polygon",
+      "corridor",
+      "archive-auto-first",
+      "link-loss",
+      "ap-reboot",
+      "ap-observation",
+      "archive-auto-second",
+      "native-restart",
+      "archive-auto-third",
+      "integrated"
+    ],
+    "remainingRoles": 15,
+    "role": "fresh-install",
+    "samePurposeCleanupHolds": {
+      "guardian": 65536
+    },
+    "samePurposeNormalHolds": {
+      "command_receipts": 32768,
+      "commands": 32768,
+      "guardian": 139264,
+      "lifecycle": 425984,
+      "monitor": 131072,
+      "stream": 262144
+    },
+    "slot": "m5601",
+    "sourceCounters": {
+      "auditRecords": 4,
+      "bootstraps": 2,
+      "campaignRecords": 32,
+      "cases": 2,
+      "children": 4,
+      "commands": 3700,
+      "diagnosticChildren": 4,
+      "dtoSnapshots": 900,
+      "guardianRows": 4200,
+      "monitorRows": 4200,
+      "observerEpochs": 4,
+      "preparationCommands": 24,
+      "queries": 32,
+      "requests": 900
+    },
+    "sourceLedgerAndControlFuture": {
+      "authorityHoldBlocks": [
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ]
+      ],
+      "authorityPerRoleBytes": 12288,
+      "controlBytes": 552960,
+      "controlHardGuardBytes": 1048576,
+      "eligibilityHandoffPerRoleBytes": 8192,
+      "futureLocalLedgers": 15,
+      "ledgerHardGuardBytes": 131072,
+      "ledgerVersionBytes": 1048576,
+      "maximumActivePendingVersions": 1,
+      "normalStatePhysicalBytes": 4096
+    },
+    "sourceSHA256": {
+      "model": "4df0608d9e218d7bafdd0b07920e792038f3885ec99a34e98094d8b4d327fff4",
+      "profile": "09d28cfd9f347f0015332c04beb55d289a254bf386c609711e010424359c1fe6"
+    },
+    "version": 2
+  },
+  "status": "PASS_REAL_SIX_LOCKS_ORIGINAL_LINEAGE"
+}

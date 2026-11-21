@@ -1,0 +1,10 @@
+{
+  "sha256": "47b0990ac1ef62758c00267c842b0358fb9a592969ad1b53d17092759f2afcc9",
+  "logicalBytes": 24362,
+  "deltaCount": 32,
+  "sourceCount": 53,
+  "failedOwnerSHA256": "b7a470a23908ef348920759d6be9a71540b2c4cd29cab4181000e2774d2aa4dc",
+  "quarantineCount": 14,
+  "quarantineBytes": 2285824,
+  "sealed": false
+}

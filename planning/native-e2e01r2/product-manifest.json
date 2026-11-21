@@ -1,0 +1,303 @@
+{
+  "APK": "evidence/nativejournal17/candidates/6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f.apk",
+  "APKSourceIdentityVerified": true,
+  "APK_SHA256": "6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f",
+  "activity": "vn.rtr.aeris.mission.ProductActivity",
+  "artifact": {
+    "baseBytes": 35876864,
+    "bootstrapBytes": 32768,
+    "capBytes": 42356736,
+    "marginBytes": 73728,
+    "projectedBytes": 42283008,
+    "reserveBytes": 5242880,
+    "retained": [
+      {
+        "artifactBytes": 53248,
+        "diagnosticActualBytes": 16384,
+        "failedOwnerRefundBytes": 0,
+        "name": "a7",
+        "sha256": "14864504580ee7b1dc156f882b946dac00ee374e3d16895c3b53414baf20b85e",
+        "spentAttempts": 1
+      },
+      {
+        "artifactBytes": 53248,
+        "diagnosticActualBytes": 16384,
+        "failedOwnerRefundBytes": 0,
+        "name": "a8",
+        "sha256": "762c57d46eaf15ede9bc6dc1a7da830f08d3b471a91e604a2f736146b27670a6",
+        "spentAttempts": 1
+      },
+      {
+        "artifactBytes": 32768,
+        "diagnosticActualBytes": 16384,
+        "failedOwnerRefundBytes": 0,
+        "name": "a9",
+        "sha256": "8b466a64e6a32f6eda692240b2c4e9fb9027efda5d15bc7e2e7de5e50421e1b8",
+        "spentAttempts": 1
+      },
+      {
+        "artifactBytes": 36864,
+        "diagnosticActualBytes": 0,
+        "failedOwnerRefundBytes": 0,
+        "name": "integrated02-v0",
+        "sha256": "de6bd86c63633bd3e2b1ea17d5f1d133a78791836ace262870af97d9b488ce85",
+        "spentAttempts": 0,
+        "status": "READONLY_SCHEMA_REFUSED_NO_RUNTIME_SLOT"
+      },
+      {
+        "artifactBytes": 36864,
+        "diagnosticActualBytes": 16384,
+        "failedOwnerRefundBytes": 0,
+        "name": "integrated02-r1",
+        "sha256": "5be822c706b1fced0083a07a8b5b5b5b9d9b0edaa4646f7ac223a9edee88cf87",
+        "spentAttempts": 1
+      },
+      {
+        "artifactBytes": 40960,
+        "diagnosticActualBytes": 16384,
+        "failedOwnerRefundBytes": 0,
+        "name": "integrated02-r2",
+        "sha256": "a83f7c6983f7cf53bc44d9f5d7505489464458a968e8ee4066ea5c6e2c9c6cf2",
+        "spentAttempts": 1
+      },
+      {
+        "artifactBytes": 45056,
+        "diagnosticActualBytes": 0,
+        "failedOwnerRefundBytes": 0,
+        "name": "evidence-candidate04",
+        "sha256": "016f9e9f9d5afde7efda8501631c421cd46a5ec7578649439c48bba4e3308fdf",
+        "spentAttempts": 0
+      },
+      {
+        "artifactBytes": 49152,
+        "diagnosticActualBytes": 16384,
+        "failedOwnerRefundBytes": 0,
+        "name": "artifact-storage06",
+        "sha256": "f5e5d77678c934a9773671d7a28a483b3ff30c8a9b4f10a70f2394070850b658",
+        "spentAttempts": 1
+      },
+      {
+        "artifactBytes": 53248,
+        "diagnosticActualBytes": 16384,
+        "failedOwnerRefundBytes": 0,
+        "name": "lock-contract07",
+        "sha256": "6658d8f4a7760f2374e6cad9a1a6e4a91237b0270ad9b20491d9d63a27a0675b",
+        "spentAttempts": 1
+      },
+      {
+        "artifactBytes": 57344,
+        "diagnosticActualBytes": 16384,
+        "failedOwnerRefundBytes": 0,
+        "name": "source-zip08",
+        "sha256": "714d0b505b3ab5791f2ed2755f731add44d1341a626dadfeb980794a68099b29",
+        "spentAttempts": 1
+      },
+      {
+        "artifactBytes": 57344,
+        "diagnosticActualBytes": 16384,
+        "failedOwnerRefundBytes": 0,
+        "name": "inventory09",
+        "sha256": "d0dd9865aabd75bcbd5aeae5d68c60b94b19aace81f553d5b488ac35a9c54912",
+        "spentAttempts": 1
+      },
+      {
+        "artifactBytes": 61440,
+        "diagnosticActualBytes": 0,
+        "failedOwnerRefundBytes": 0,
+        "name": "capture10",
+        "sha256": "f9d92c2144fb0cda19a15ecf3bd6094780a6f7146d427a30a2472f753ca80e9b",
+        "spentAttempts": 0
+      },
+      {
+        "artifactBytes": 65536,
+        "diagnosticActualBytes": 0,
+        "failedOwnerRefundBytes": 0,
+        "name": "package13",
+        "sha256": "507034f9d9e79130364bcf729da0333bca13c7603191ec4be2af78937b96e102",
+        "spentAttempts": 0
+      },
+      {
+        "artifactBytes": 65536,
+        "diagnosticActualBytes": 12288,
+        "failedOwnerRefundBytes": 0,
+        "name": "package13r1",
+        "sha256": "e1bc634004553431d7e5d45a5ebfde53669cc16838ecd23eb167ef40156cab43",
+        "spentAttempts": 1
+      },
+      {
+        "artifactBytes": 65536,
+        "diagnosticActualBytes": 16384,
+        "failedOwnerRefundBytes": 0,
+        "name": "package13r2",
+        "sha256": "386b3997360e3168039dd04164035612afa26562e2cc5d771d5e972c3f532864",
+        "spentAttempts": 1
+      },
+      {
+        "artifactBytes": 69632,
+        "diagnosticActualBytes": 12288,
+        "failedOwnerRefundBytes": 0,
+        "name": "hosthealth14",
+        "sha256": "3f95b917e41cf0d267d4e6ccda3f795de0cfdd8670fafd9a7144892ee2ba0067",
+        "spentAttempts": 1
+      },
+      {
+        "artifactBytes": 69632,
+        "diagnosticActualBytes": 12288,
+        "failedOwnerRefundBytes": 0,
+        "name": "nativecockpit15",
+        "sha256": "50fb47c185b442eaefa1255a799fb6e2a422142568cdf19ff4f4f80abf05dcc1",
+        "spentAttempts": 1
+      },
+      {
+        "artifactBytes": 69632,
+        "diagnosticActualBytes": 0,
+        "failedOwnerRefundBytes": 0,
+        "name": "nativecockpit15r1",
+        "sha256": "088065d8fc71caf9340a91031318475323e81f657eba38cb83933b874bbc0a0b",
+        "spentAttempts": 0
+      },
+      {
+        "artifactBytes": 81920,
+        "diagnosticActualBytes": 0,
+        "failedOwnerRefundBytes": 0,
+        "name": "native-e2e01",
+        "sha256": "2f6945fbb9db7185860e35e9180fa1c40620958dc43694c6741f4c984cec0675",
+        "spentAttempts": 0
+      },
+      {
+        "artifactBytes": 49152,
+        "diagnosticActualBytes": 0,
+        "failedOwnerRefundBytes": 0,
+        "name": "native-e2e01r1",
+        "sha256": "3700fffa8d024097de492b705bf26734c9849b6ec20c5a721a369456be8cea9e",
+        "spentAttempts": 0
+      }
+    ],
+    "specBytes": 4096,
+    "zipBytes": 12288
+  },
+  "authorityRestored": false,
+  "bytePreservingPhysicalStorageOptimization": true,
+  "files": {
+    "evidence/nativejournal17/candidates/6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f.apk": {
+      "bytes": 156275,
+      "sha256": "6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f"
+    },
+    "planning/betarc01/native-e2e01r2-supervisor.py": {
+      "bytes": 31038,
+      "sha256": "5ad4f9f371f40491c74dc9ae771938ff3aced27a412d2cb1f2cd82724b57c30b"
+    },
+    "planning/native-e2e01r2/launch.py": {
+      "bytes": 5324,
+      "sha256": "487c7896f018ad1c23c64499068e8257946c65d12f793679e39d51574506cdfc"
+    },
+    "planning/native-e2e01r2/product-contract.mjs": {
+      "bytes": 2142,
+      "sha256": "4126585f5bbfff983abf0bdfa0e761298d93137c4c8e4bde3ac393026c01eaf0"
+    },
+    "planning/native-e2e01r2/runtime/emulator-spec.json": {
+      "bytes": 2027,
+      "sha256": "ee27253d0100a9a058121b0bb4274d1932262728f4f125c1a317cf714e03e3de"
+    },
+    "planning/native-e2e01r2/runtime/launcher.py": {
+      "bytes": 16335,
+      "sha256": "3833e97f4c314234820602e0444bc7bff5891e461e4457347eb6917c6c36d34b"
+    },
+    "planning/native-e2e01r2/runtime/polygon-capsule.zip": {
+      "bytes": 8710,
+      "sha256": "48dfc86857ce76bf93ce87614df949789462eae6abbefa1123d798644da159a6"
+    },
+    "planning/native-e2e01r2/runtime/polygon_capsule.py": {
+      "bytes": 14449,
+      "sha256": "df4141810715e8a1fcf8824ee01c00b20a8e36d1d9148a2a5e9107bc23bb2823"
+    }
+  },
+  "format": "aeris-synchronized-native-product-preparation",
+  "guards": {
+    "catchupCapMs": 500,
+    "diskFloorBytes": 10737418240,
+    "dropFrames": false,
+    "fsyncBeforeSensor": true,
+    "hostHealthMs": 100,
+    "inputFreshnessMs": 250,
+    "speedup": 1,
+    "writerMs": 200
+  },
+  "hostCandidateSHA256": "48dfc86857ce76bf93ce87614df949789462eae6abbefa1123d798644da159a6",
+  "nativePackage": "vn.rtr.aeris.betasim09",
+  "nativeSourcePinsVerified": 18,
+  "nativeSourceSHA256": "1cca2e3cbf570e15b287932b6a0cb6106a94170a0893539fd2b104f337c36f25",
+  "newAPKBuildOrSigning": false,
+  "oldCandidateLogicalBytesChanged": false,
+  "physicalHardwareAccepted": false,
+  "qualificationRoles": [
+    [
+      "fresh-install",
+      "m6801",
+      180
+    ],
+    [
+      "sdk-first",
+      "m6802",
+      180
+    ],
+    [
+      "sdk-second",
+      "m6803",
+      180
+    ],
+    [
+      "native-gate",
+      "r987",
+      180
+    ],
+    [
+      "unused-maintenance",
+      "m6804",
+      180
+    ],
+    [
+      "polygon",
+      "r988",
+      180
+    ]
+  ],
+  "runtimeAcceptance": "NOT_CHECKED",
+  "status": "PREPARED_CODE_MOCK_ONLY_NOT_NATIVE_ACCEPTANCE",
+  "supervisorSHA256": "5ad4f9f371f40491c74dc9ae771938ff3aced27a412d2cb1f2cd82724b57c30b",
+  "ui": {
+    "bridge": "NativeWB02",
+    "emulatorRuntime": "NOT_CHECKED",
+    "htmlSHA256": "664df4710b5112771b07f5ee402fce8b89e3721015170ca014aaac28c9a7e4ff",
+    "mediaOrigin": "http://127.0.0.1:8895",
+    "mockBridgeIncluded": false,
+    "mockHostStarted": false,
+    "nativeInputBridge": "NativeFlightInput",
+    "nativeProjection": true,
+    "productOrigin": "http://127.0.0.1:8896",
+    "projectedClientSHA256": "5c3b5a36f7bcab7fc167e0bbc625fe51e2c51f5e15fd432afa065a958b289b8a",
+    "serverStarted": false,
+    "sources": {
+      "pilot/betaworkbench05/beta.css": "f64db3b57fc97399b3454c5fb8da8f6bfe95347d4081f025ce70d761e7d8049e",
+      "pilot/betaworkbench05/ui-projection.mjs": "817359ef4370c3b0a491f89d23c63030f84a177d6ef3fe8f4586bfbcbda6b8fd",
+      "pilot/workbench01/index.html": "ae73c2bec67078736a7a04b2a8039295af3b910adb2a81f80b3183e1adb7b395",
+      "pilot/workbench01/ui.css": "a8965208931110bddfc9a073e4b5d22cd4ab9c47d60e8a57862188bd661259c4",
+      "pilot/workbench01/ui.mjs": "5491daaa1cfb9446a3d43b33c8b036da83f42b1bc1b3b36312c3314b0c6ddbe5",
+      "pilot/workbench02/project-ui.mjs": "921dc2d32e22956b69989f8c7d1799bc02aaee4537f5fc57c37ea242bd40c3d8",
+      "planning/betasim-integrated01/product/desktop-payload.mjs": "5a8979477649bdb15359cbb1951fab0d4fbaadb1adbdb8be0354cfbaf6ea7ead",
+      "planning/betasim-integrated01/product/native-channel.mjs": "9d9d0c99e5f4b6ef96aedd2b0644b1b3003eea138dd52bd668cd21cc1dd3c0be",
+      "planning/betasimrc02/product/server-codec09c.mjs": "51699e73d19c10c0d4c166e79b4ec4f8df19c444094a91c0fc498af7c288e7a0",
+      "planning/nativejournal17/product/beta-client-codec09.mjs": "e02ad39d471bf696ead0122c222e8277650f2ed031d4b1e792762c1738839aa4",
+      "planning/nativejournal17/product/media-panel.mjs": "ac98f8f7759c81261407e991dc716d9f6c3c810793f9751d9633bbbd98245706"
+    },
+    "status": "STRUCTURAL_SOURCE_BINDING_PASS_NOT_ANDROID_ACCEPTANCE",
+    "views": [
+      "plan",
+      "preflight",
+      "fly",
+      "review"
+    ]
+  },
+  "userSteering": "AUTHORIZED_ANDROID_SITL_WHEN_SOURCE_AND_HOST_ADMISSION_PASS",
+  "version": 1
+}

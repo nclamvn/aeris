@@ -1,0 +1,177 @@
+--- frozen/aeris_runtime/diagnostic_job.py
++++ isolated/aeris_runtime/diagnostic_job.py
+@@ -24,7 +24,7 @@
+   if self.budget.mock is False:self.budget.fence.check_ingress()
+   if self.spawn is _REAL_POPEN:self.budget.require_real_actor()
+   if type(argv)is not list or not all(type(v)is str for v in argv)or len(encoded(argv))>4096:raise ValueError('DIAGNOSTIC_ARGV4KiB')
+-  self.budget.tick('diagnosticChildren');self.lease=self.budget.reserve_lease({'external_task':2*16384+16384});self.started=time.monotonic_ns()
++  self.budget.tick('diagnosticChildren');self.lease=self.budget.reserve_diagnostic(self);self.started=time.monotonic_ns()
+   try:
+    spawn_args={'stdout':subprocess.PIPE,'stderr':subprocess.PIPE,'start_new_session':True}
+    if self.budget.mock is False:spawn_args.update(self.budget.fence.spawn_kwargs(environment=os.environ))
+@@ -37,6 +37,8 @@
+   # capture construction. Physical wait is not evidence that pipes were read.
+   try:
+    self.budget.bind_lease_child(self.lease,self.process.pid)
++   from .evidence_ownership import DiagnosticCloseReceipt
++   self.close_receipt=DiagnosticCloseReceipt(self)
+    self.output=OwnedOutput(self.budget,'external_task',self.process,{'stdout':self.prefix/'stdout','stderr':self.prefix/'stderr'},maximum_each=16384,lease=self.lease)
+    with self.budget.use_lease(self.lease):self.budget.append_json('external_task',self.prefix/'launch.json',{'format':'aeris-diagnostic-child','version':3,'pid':self.process.pid,'argv':argv,'startedHostNs':self.started,'noAuthorityDischarge':True},maximum=8192)
+   except BaseException as primary:
+@@ -79,7 +81,7 @@
+    if self.output is None or capture.get('format')=='aeris-diagnostic-unavailable-capture':value['ownedProcessDisposition']={'actualPID':self.process.pid,'waitReturnedExit':code,'exitObserved':type(code)is int,'signalsSentByWait':False,'allDescendantsGone':False,'stdoutEOFProven':False,'stderrEOFProven':False}
+    path=(self.output.failure_root if self.output is not None else self.budget.evidence/'observer'/('diagnostic-'+str(self.process.pid)))/'close.json'
+    if len(encoded(value))>4096:raise ValueError('DIAGNOSTIC_FAILED_CLOSE_SOURCE4KiB')
+-   try:ref=self.budget.append_json('command_receipts',path,value,maximum=4096,closing=True)
++   try:ref=self.close_receipt.publish(value,path)
+    except BaseException as storage:
+     primary=capture_error or storage
+     if primary is not storage:primary.add_note('DIAGNOSTIC_FAILED_RECEIPT_UNDURABLE:'+type(storage).__name__+':'+str(storage)[:192])
+--- frozen/aeris_runtime/emulator.py
++++ isolated/aeris_runtime/emulator.py
+@@ -221,6 +221,7 @@
+  # A supplied real budget must also prove current liveness before startup.
+  if budget.mock is False:budget.fence.check_ingress()
+  budget.require_real_actor()
++ budget.claim_guardian_pack()
+  from .mission16 import nominal_duration
+  root=Path(root);seconds=nominal_duration(root.parent.name,seconds)
+  if root.exists():raise ValueError('GUARDIAN_FRESH_ROOT')
+--- frozen/aeris_runtime/host_health.py
++++ isolated/aeris_runtime/host_health.py
+@@ -662,7 +662,7 @@
+     raise ValueError('HOST_HEALTH_PACKED_LAUNCH_EXACT_BUDGET')
+    if launch_path.exists() or launch_path.is_symlink():
+     raise ValueError('HOST_HEALTH_PACKED_LAUNCH_STANDALONE_CONFLICT')
+-   profile = selected_profile(case)
++   profile = selected_profile(case, mock_budget=budget if allow_mock and budget.mock else None)
+    state = budget.snapshot()
+    stage = state.get('memberStageActive')
+    if stage is not None and stage.get('member') == launch_path.name:
+@@ -686,8 +686,8 @@
+   if budget is not None and any(self.binding.get(k)!=v for k,v in budget_binding(budget).items()):raise RuntimeError('HOST_HEALTH_EXACT_CAMPAIGN_FULL_SOURCE_BINDING')
+   if budget is None and not allow_mock:raise ValueError('HOST_HEALTH_INITIAL_START_PROOF_BUDGET')
+   if budget is not None:
+-   from .emulator import _query
+-   actual=_query(['ps','-p',str(self.binding['pid']),'-o','lstart='],budget,self.root,maximum=128).strip()
++   from .evidence_ownership import RootIdentityQuery
++   actual=RootIdentityQuery(self,budget).run().strip()
+    if actual!=self.binding['processStart']:raise RuntimeError('HOST_HEALTH_INITIAL_ACTUAL_PROCESS_START')
+   self.socket_identity=(self.path.lstat().st_dev,self.path.lstat().st_ino)
+   from .ipc_trace10 import client_ring
+--- frozen/aeris_runtime/metadata_budget.py
++++ isolated/aeris_runtime/metadata_budget.py
+@@ -93,7 +93,7 @@
+ 
+ class MetadataBudget:
+  def __init__(self,root,inventory=None,*,free=None,mock=False):
+-  self.root=Path(root).absolute();self.evidence=self.root.parent;self.inventory=inventory;self.free=free if mock and free is not None else(lambda:shutil.disk_usage(self.evidence).free);self.mock=mock;self.thread_lock=threading.RLock();self.local=threading.local();self._verified_identity=None;self.state_path=self.root/'metadata-ledger.json';self.lock_path=self.root/'metadata-ledger.lock';self._failure_producers={};self._member_encoder=None;self._audit_funding_tickets={};self._audit_funding_snapshots={};self._baseline_claim=None;self._baseline_original=None;self._baseline_activation=None
++  self.root=Path(root).absolute();self.evidence=self.root.parent;self.inventory=inventory;self.free=free if mock and free is not None else(lambda:shutil.disk_usage(self.evidence).free);self.mock=mock;self.thread_lock=threading.RLock();self.local=threading.local();self._verified_identity=None;self.state_path=self.root/'metadata-ledger.json';self.lock_path=self.root/'metadata-ledger.lock';self._failure_producers={};self._member_encoder=None;self._member_writer_nonce=None;self._audit_funding_tickets={};self._audit_funding_snapshots={};self._baseline_claim=None;self._baseline_original=None;self._baseline_activation=None
+   self.fence=None;self.handoff=None;self._failure_latched=None;self._diagnostic_producers={};self._diagnostic_owner=None
+   if not mock:
+    from .metadata_campaign import attach_handoff_epoch
+@@ -830,6 +830,17 @@
+  def available(self,owner):
+   with self._locked():
+    state=self._state();self._ready(state);return state['remaining'][owner]
++ def reserve_diagnostic(self,job):
++  from .diagnostic_job import DiagnosticJob
++  if type(job)is not DiagnosticJob or job.budget is not self or job.process is not None or job.lease is not None or job.prefix.parent!=self.evidence/'diagnostics':raise ValueError('DIAGNOSTIC_ORIGINAL_PREDISPATCH_JOB')
++  name=job.prefix.name
++  if name!='guardian-process'and re.fullmatch(r'product-[A-Za-z0-9_-]{1,64}',name)is None:raise ValueError('DIAGNOSTIC_FIXED_SOURCE_ROLE')
++  token=self.reserve_lease({'external_task':2*16384+16384,'command_receipts':16384})
++  with self._locked():
++   state=self._state();self._ready(state);row=state['leaseActors'][token]
++   if row['parentPID']!=state['rootPID']or row['childPID']is not None:raise ValueError('DIAGNOSTIC_ROOT_BEFORE_SPAWN_ONLY')
++   row['evidenceRole']='guardian'if name=='guardian-process'else'companion';self._save(state)
++  return token
+  def reserve_lease(self,claims):
+   with self._span('reserve'):
+    token=secrets.token_hex(8)
+@@ -875,6 +886,7 @@
+   from .owned_output import OwnedOutput
+   from .member_stage import MemberStage
+   from .once_store import CapturedOperation
++  from .evidence_ownership import RootIdentityQuery,DiagnosticCloseReceipt
+   if producer.budget is not self:raise ValueError('FAILURE_RESERVED_FOREIGN_BUDGET')
+   if type(producer)is AuditQueue:
+    owner=producer.owner;path=producer.path;lease=producer.lease;maximum=AUDIT_LEASE[owner]
+@@ -892,6 +904,8 @@
+    if producer.parent!=os.getpid()or producer.thread_id!=threading.get_ident()or producer.raw is not None or path!=self.evidence/'guardian'/producer.name:raise ValueError('FAILURE_MEMBER_STAGE_ORIGINAL_ENROLLMENT')
+   elif type(producer)is CapturedOperation:
+    producer.validate_source();owner=producer.owner;path=producer.path;lease=producer.lease;maximum=producer.maximum;child=producer.lease_child_pid();kind='store-capture'
++  elif type(producer)in(RootIdentityQuery,DiagnosticCloseReceipt):
++   producer.validate_source();owner=producer.owner;path=producer.path;lease=producer.lease;maximum=producer.maximum;child=producer.child_pid();kind='root-identity'if type(producer)is RootIdentityQuery else'diagnostic-close'
+   else:raise ValueError('FAILURE_RESERVED_EXACT_SOURCE_PRODUCER')
+   with self._locked():
+    state=self._state();row=state['leaseActors'].get(lease)
+@@ -912,6 +926,7 @@
+   from .owned_output import OwnedOutput
+   from .member_stage import MemberStage
+   from .once_store import CapturedOperation
++  from .evidence_ownership import RootIdentityQuery,DiagnosticCloseReceipt
+   cap=self._failure_producers.get(id(producer))
+   if cap is None or cap['producer']()is not producer or cap['parent']!=os.getpid()or cap['uncertain']:raise ValueError('FAILURE_RESERVED_NOT_ENROLLED_OR_UNCERTAIN')
+   if type(raw)is not bytes:raise ValueError('FAILURE_RESERVED_ORIGINAL_BYTES')
+@@ -919,6 +934,7 @@
+   elif type(producer)is OwnedOutput:request=OwnedOutput.failure_reserved_request(producer,raw)
+   elif type(producer)is MemberStage:request=MemberStage.failure_reserved_request(producer,raw)
+   elif type(producer)is CapturedOperation:request=CapturedOperation.failure_reserved_request(producer,raw)
++  elif type(producer)in(RootIdentityQuery,DiagnosticCloseReceipt):request=producer.failure_reserved_request(raw)
+   else:raise ValueError('FAILURE_RESERVED_EXACT_SOURCE_PRODUCER')
+   if cap['kind']=='store-capture':
+    producer.validate_source()
+@@ -1146,6 +1162,27 @@
+   previous=state.get('logicalMemberRefs',{}).get('health-audit.bin',{})
+   if previous.get('logicalBytes',0)!=pending[1]:raise ValueError('AUDIT_PUBLICATION_PREVIOUS_DURABLE_PREFIX')
+   return producer,first,seq,pending[1]
++ def claim_guardian_pack(self):
++  """One enrolled child and one budget instance; never reconstruct an encoder."""
++  deadline=time.monotonic_ns()+2_000_000_000
++  while True:
++   with self._locked(deadline):
++    state=self._state();self._ready(state)
++    if not state.get('storageProfile'):return None
++    pending=any(row.get('evidenceRole')=='guardian'and row.get('parentPID')==os.getppid()==state['rootPID']and row.get('childPID')is None for row in state['leaseActors'].values())
++    if not pending or time.monotonic_ns()>=deadline:break
++   time.sleep(.001)
++  with self._locked(deadline):
++   state=self._state();self._ready(state)
++   actors=[(key,row)for key,row in state['leaseActors'].items()if row.get('evidenceRole')=='guardian'and row.get('parentPID')==state['rootPID']==os.getppid()and row.get('childPID')==os.getpid()and key in state['inFlight']]
++   if os.getpid()==state['rootPID']or len(actors)!=1:raise ValueError('MEMBER_ENROLLED_GUARDIAN_CHILD_ONLY')
++   if state.get('memberPackWriter')is not None or (self.evidence/'guardian/normal-evidence.pack').exists():raise ValueError('MEMBER_NO_REATTACH_OR_UNCERTAIN_REUSE')
++   self._member_writer_nonce=secrets.token_hex(16)
++   state['memberPackWriter']={'pid':os.getpid(),'parentPID':os.getppid(),'lease':actors[0][0],'sourceIdentity':state['sourceIdentity'],'instance':self._member_writer_nonce}
++   self._save(state);return dict(state['memberPackWriter'])
++ def _check_member_writer(self,state):
++  cap=state.get('memberPackWriter')or{};row=state['leaseActors'].get(cap.get('lease'),{})
++  if (self._member_writer_nonce is None or cap.get('instance')!=self._member_writer_nonce or cap.get('pid')!=os.getpid()or cap.get('parentPID')!=os.getppid()or cap.get('sourceIdentity')!=state['sourceIdentity']or row.get('childPID')!=os.getpid()or row.get('parentPID')!=state['rootPID']or row.get('evidenceRole')!='guardian'or cap.get('lease')not in state['inFlight']):raise ValueError('MEMBER_SINGLE_GUARDIAN_WRITER_REQUIRED')
+  def _member_write(self,logical_path,raw,*,append,closing):
+   from .member_pack import Encoder,PROFILE,APPEND_MEMBERS
+   from .storage_profile import check_member_shape,MEMBER_LOGICAL_CAP
+@@ -1153,6 +1190,7 @@
+   check_member_shape(logical_path.name,raw)
+   with self._locked():
+    state=self._state();self._ready(state,closing);profile=state.get('storageProfile')
++   self._check_member_writer(state)
+    if not profile or profile['id']!=PROFILE or profile['case']!=self.evidence.name:raise ValueError('MEMBER_SELECTED_PROFILE_REQUIRED')
+    if self._member_encoder is None:
+     if (self.evidence/'guardian/normal-evidence.pack').exists():raise ValueError('MEMBER_NO_REATTACH_OR_UNCERTAIN_REUSE')
+@@ -1300,6 +1338,7 @@
+   with self._locked():
+    state=self._state()
+    if not state.get('storageProfile'):return None
++   self._check_member_writer(state)
+    if name not in APPEND_MEMBERS or self._member_encoder is None:raise ValueError('MEMBER_SEAL_FINITE_EXISTING_STREAM')
+    if state['phase']=='FAILURE_DRAIN':return self.member_reference(name)
+    encoder=self._member_encoder;token,raw=encoder.prepare(name,b'',final=True)
+@@ -1323,6 +1362,9 @@
+    if owner=='closure'and path.relative_to(self.evidence).as_posix()in('reports/owner-terminal.json','reports/owner-error.txt','reports/ui-failure-final.json')and(append or len(raw)>(4096 if path.name=='owner-terminal.json'else 16384 if path.name=='owner-error.txt'else 32768)):raise ValueError('SOURCE_OWNER_TERMINAL_OR_TRACE_EXACT_BOUND')
+    with self._locked():
+     state=self._state();self._ready(state,closing);self._path(path,owner,closing)
++    if path==self.evidence/'guardian/normal-evidence.pack'and state.get('storageProfile'):
++     self._check_member_writer(state)
++     if owner!='guardian'or getattr(self.local,'member_publication',None)is None:raise ValueError('MEMBER_PHYSICAL_PUBLICATION_ONLY')
+     self._failure_reserved_validate(state,owner,path,raw)
+     self._normal_payload(state,path,raw)
+     if _failure:

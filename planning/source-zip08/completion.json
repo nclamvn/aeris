@@ -1,0 +1,250 @@
+{
+  "APKBuildOrSigning": false,
+  "APStarted": false,
+  "AndroidSITLShort": "NOT_CHECKED_G1_FAILED",
+  "ENDUREHistoryModified": false,
+  "SDKColdBoot": "NOT_CHECKED",
+  "actualDriverInspectOnlyPassed": 15,
+  "artifactCapBytes": 42356736,
+  "artifactMarginBytes": 24576,
+  "artifactProjectedBytes": 42332160,
+  "artifactReserveBytes": 5242880,
+  "auditReferenceCallSitesFixed": 2,
+  "automaticActorRetry": false,
+  "binaryConfigHashCallsUnchanged": true,
+  "candidateSHA256": "714d0b505b3ab5791f2ed2755f731add44d1341a626dadfeb980794a68099b29",
+  "capsRaised": false,
+  "causeOfScanLatency": "NOT_ESTABLISHED_BY_STACK_CAPTURE_ALONE",
+  "closedPipelineContract": {
+    "allOtherRuntimeGatesStillRequired": true,
+    "format": "aeris-source-closed-writer-contract",
+    "frozenLeafs": 16,
+    "futureBytes": 60686336,
+    "metadataBoundaryClosed": true,
+    "owners": 14,
+    "sites": 355,
+    "sourceFiles": 219,
+    "sourcePinsSHA256": "134b440344d4a103977c33737554d6b06de8b4ec595af38f68343c4345f654fd",
+    "version": 4
+  },
+  "emulatorStarted": false,
+  "failedLeaseRefundBytes": 0,
+  "failureEvidenceFiles": {
+    "evidence/betarc01/m5801/avd-baseline.json": {
+      "bytes": 398,
+      "mode": 384,
+      "sha256": "1e8617e3464a05892e3525c6e648f0eb9328255033c090b7d1b4a2397db510be"
+    },
+    "evidence/betarc01/m5801/campaign-attempt-01.json": {
+      "bytes": 396,
+      "mode": 384,
+      "sha256": "0491e3c0b44feaa2af3c2e981000b596d3c86e81395cfe168112fad1f53764a2"
+    },
+    "evidence/betarc01/m5801/campaign-clock.json": {
+      "bytes": 123,
+      "mode": 384,
+      "sha256": "0f37eb215b7210c896b28ee9d519748a03ee0969ff978c7a6df158ff9b140bd9"
+    },
+    "evidence/betarc01/m5801/diagnostics/guardian-process/launch.json": {
+      "bytes": 502,
+      "mode": 384,
+      "sha256": "6025c2c1b804ed70cbe6e81009b374a82cbfe569ee485d46ff533c0dc116eabd"
+    },
+    "evidence/betarc01/m5801/diagnostics/guardian-process/stderr": {
+      "bytes": 0,
+      "mode": 384,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/betarc01/m5801/diagnostics/guardian-process/stdout": {
+      "bytes": 0,
+      "mode": 384,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/betarc01/m5801/guardian/failure.json": {
+      "bytes": 837,
+      "mode": 384,
+      "sha256": "4923593f64f107c4a0fbc787fe5a589dedba6e881706976c03d2991ec49aadff"
+    },
+    "evidence/betarc01/m5801/guardian/normal-evidence.pack": {
+      "bytes": 9399,
+      "mode": 384,
+      "sha256": "647c51a3a3a4b4934fc35aa856ad3002a9be858e1e56edcd455f64970a05077c"
+    },
+    "evidence/betarc01/m5801/metadata-budget/failure-000272.json": {
+      "bytes": 863,
+      "mode": 384,
+      "sha256": "ee4ecc073e28911bcb3697e3dba75e30befe15f198b29aa0af3f36d2e09963ae"
+    },
+    "evidence/betarc01/m5801/metadata-budget/failure-000276.json": {
+      "bytes": 313,
+      "mode": 384,
+      "sha256": "8cc9ca47299511dcc3564e160dd3c0ae8734600497b940431e02e64d18b76823"
+    },
+    "evidence/betarc01/m5801/metadata-budget/metadata-ledger.json": {
+      "bytes": 21521,
+      "mode": 384,
+      "sha256": "e63f8ff132475111a3a54b97a8b7efb2701c0393032701770f2a6088f71c0cc6"
+    },
+    "evidence/betarc01/m5801/metadata-budget/metadata-ledger.lock": {
+      "bytes": 0,
+      "mode": 384,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/betarc01/m5801/observer/diagnostic-18344/close.json": {
+      "bytes": 1510,
+      "mode": 384,
+      "sha256": "2b0bf0fbabb18a93c8adf545f922a32c334788613574bd572ea0d490745390c0"
+    },
+    "evidence/betarc01/m5801/reports/fresh-pre-guardian.json": {
+      "bytes": 1901,
+      "mode": 384,
+      "sha256": "47b0d55327df9b1cd7968460c6ac6ec266ee5dab8798c86201f2f5a30d3b9af1"
+    },
+    "evidence/betarc01/m5801/reports/host-disk-attribution.bin": {
+      "bytes": 56116,
+      "mode": 384,
+      "sha256": "4a28484ddc9668da1e6a85b55a194bbee988ee9573f5d6cb8a193b6d564db4d3"
+    },
+    "evidence/betarc01/m5801/reports/owner-error.txt": {
+      "bytes": 970,
+      "mode": 384,
+      "sha256": "dc5f8991f2797fe05d256927c41a21e68e866cbbce051b6ca408765156c0ce9e"
+    },
+    "evidence/betarc01/m5801/reports/owner-terminal.json": {
+      "bytes": 2131,
+      "mode": 384,
+      "sha256": "757d7ef70fcd54981ca8868f7154067849731ca06ef632540e877a1482da1fd5"
+    },
+    "evidence/betarc01/reports/source-zip08-fresh-install-audit-consumed.json": {
+      "bytes": 533,
+      "mode": 420,
+      "sha256": "bed3c0ddd072cc4f8e6cf9c2753f1a9f2570756d4f73ddbd47dd86653a88f168"
+    },
+    "evidence/betarc01/reports/source-zip08-fresh-install-audit-handoff.json": {
+      "bytes": 1214,
+      "mode": 420,
+      "sha256": "3ec70fabc5a068247de35fe081d1fdda577b979033dc540afb5356783235cbb7"
+    },
+    "evidence/betarc01/reports/source-zip08-fresh-install-authorization01.json": {
+      "bytes": 659,
+      "mode": 420,
+      "sha256": "60e296b9db786f924e0b1ad9893c833ecc598772ba62d988b7efb603337530ff"
+    },
+    "evidence/betarc01/reports/source-zip08-fresh-install-host01.json": {
+      "bytes": 3688,
+      "mode": 420,
+      "sha256": "0c3b0716fed9d179be69691b513eff1077f6112f7889c90975b3cadc7fbe311f"
+    },
+    "evidence/betarc01/reports/source-zip08-supervisor.control": {
+      "bytes": 462,
+      "mode": 384,
+      "sha256": "483eb7f666386870bce3f24e7dc29ce41f78af1fb43cc67b6ff76d12decd93dd"
+    },
+    "evidence/betarc01/reports/source-zip08-supervisor.stderr": {
+      "bytes": 4930,
+      "mode": 384,
+      "sha256": "b85a8b07a131510baf63f1e0813d90075d6256eff1c99f542715e1d08af7ff30"
+    },
+    "evidence/betarc01/reports/source-zip08-supervisor.stdout": {
+      "bytes": 0,
+      "mode": 384,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/betarc01/reports/source-zip08-supervisor.terminal": {
+      "bytes": 582,
+      "mode": 384,
+      "sha256": "7b94b4df6633c4556a49bacaf5977eaf7e061ae92f66ab219f3610d24ae09098"
+    }
+  },
+  "guardsChanged": false,
+  "historicalAuditReplayBytes": 9912,
+  "historicalAuditSemanticReplay": "PASS_READONLY_NOT_NORMAL_ACCEPTANCE",
+  "historicalMissing": 0,
+  "historicalPlaintextChanges": 0,
+  "innerFailure": "TimeoutError:HOST_REQUIRED_INVENTORY_INFLIGHT_STALE",
+  "inventoryDeadlineNs": 2000000000,
+  "inventoryFaultElapsedNs": 2088721959,
+  "inventoryPublicationFault": {
+    "failedHostNs": 1027652774979500,
+    "frames": [
+      {
+        "file": "nloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/candidate.py",
+        "function": "descend",
+        "line": 277
+      },
+      {
+        "file": "nloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/candidate.py",
+        "function": "descend",
+        "line": 277
+      },
+      {
+        "file": "nloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/candidate.py",
+        "function": "descend",
+        "line": 277
+      },
+      {
+        "file": "nloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/candidate.py",
+        "function": "descend",
+        "line": 267
+      },
+      {
+        "file": "nloads/AI technique/aeris/evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d/source/aeris_runtime/candidate.py",
+        "function": "check",
+        "line": 261
+      },
+      {
+        "file": "/Users/os/Downloads/AI technique/aeris/planning/source-zip08/runtime/polygon-capsule.zip!/aeris_runtime/inventory.py",
+        "function": "_check_scan_deadline",
+        "line": 285
+      }
+    ],
+    "noMissingFileSkipped": true,
+    "path": "None",
+    "reason": "PUBLICATION_TOTAL_DEADLINE",
+    "startedHostNs": 1027650686257541,
+    "type": "TimeoutError"
+  },
+  "metadataCapBytes": 105906176,
+  "mockReachedActualGuardianRunAdmissionWriteAndSDKSpawnSeam": true,
+  "mockSeams": [
+    "actor authority check for mock budget",
+    "campaign clock",
+    "power/health/ADB",
+    "SDK spawn boundary",
+    "inventory/source identity"
+  ],
+  "newFailedLeaseBytes": 348160,
+  "newFailedLeasesHeld": 4,
+  "normalCloseAccepted": false,
+  "oldCandidateBytesChanged": false,
+  "oldFailedLeaseBytes": 2920704,
+  "oldFailedLeasesHeld": 20,
+  "outerFailure": "PRODUCT_RUNTIME_GUARDIAN_DIED_BEFORE_ENDPOINT",
+  "ownedActorProcessesAbsent": true,
+  "predecessorProofFilesMatch": 35,
+  "priorAreasFingerprintCounts": {
+    "artifact-storage06": 125,
+    "lock-contract07": 113
+  },
+  "protectedFilesChecked": 13583,
+  "realAdmission": "PASS",
+  "realAuditBytesPreserved": 6478,
+  "realAuditSemanticAcceptance": false,
+  "realAuditSemanticRefusal": "ValueError:HOST_AUDIT_PREFIX_EXACT_SEQUENCE_AND_DISK_POWER_REQUIRED",
+  "realGuardianStartupAdmissionWrite": "NOT_REACHED_INVENTORY_PRIME_FAILED",
+  "realSlot": "m5801",
+  "realSourceHashInFailureDiagnosticMatchesZIP": true,
+  "requirementCoverage": {
+    "GuardianStartupAdmissionMock": "PASS",
+    "admission": "PASS",
+    "conditionalAndroidSITLShort": "NOT_CHECKED_PREREQUISITE_FAILED",
+    "readAndHashZIPSource": "PASS_MOCK_AND_REAL_FAILURE_DIAGNOSTIC",
+    "rejectSourceOriginDrift": "PASS"
+  },
+  "runtimeQualification": "FAILED_BEFORE_EMULATOR_START",
+  "sameAuthorVerify": true,
+  "scratchRemaining": [],
+  "sealedStartupCasesPassed": 4,
+  "selfHashCallSitesFixed": 4,
+  "status": "SOURCE_ZIP_FIX_VERIFIED_MOCK_ADMISSION_PASS_G1_INVENTORY_TIMEOUT"
+}

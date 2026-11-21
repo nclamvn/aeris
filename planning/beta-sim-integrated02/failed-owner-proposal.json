@@ -1,0 +1,223 @@
+{
+  "APKInstalled": false,
+  "SITLStarted": false,
+  "actorStarted": false,
+  "controllerPID": 39776,
+  "failedLedgerSHA256": "162f40c8ab59b125e1e6d5a75e3a1bb6458533d489911c9d3ec027681395e0a3",
+  "files": {
+    ".local/betaintegrated01/betasim-runtime-beta-sim-integrated02/avd/aeris-beta-m1.avd/config.ini": {
+      "bytes": 569,
+      "mode": 420,
+      "sha256": "5853287c042350cc12aa03637948e8982ed13118c50638d89784af1f1221805e"
+    },
+    ".local/betaintegrated01/betasim-runtime-beta-sim-integrated02/avd/aeris-beta-m1.ini": {
+      "bytes": 169,
+      "mode": 420,
+      "sha256": "816a8970c7356dfb887968205cd63e68503a91e4ba3c3e066c335668430c64a6"
+    },
+    "evidence/betarc01/m5301/avd-baseline.json": {
+      "bytes": 407,
+      "mode": 384,
+      "sha256": "7d9d01602b86988a2cdbd8d5f5fa05b94e7030ad4325748962d6aa5c23dce361"
+    },
+    "evidence/betarc01/m5301/campaign-clock.json": {
+      "bytes": 123,
+      "mode": 384,
+      "sha256": "7aeaa5a78bf17a4117de6a27170b75a1e0f2d74e84df03e75927bfd2d82d327d"
+    },
+    "evidence/betarc01/m5301/metadata-budget/failure-000093.json": {
+      "bytes": 854,
+      "mode": 384,
+      "sha256": "4cd922c8ccf092d4a2905f312cb020f8d3b506b14a9c388ada7c5516f150a61a"
+    },
+    "evidence/betarc01/m5301/metadata-budget/failure-000095.json": {
+      "bytes": 304,
+      "mode": 384,
+      "sha256": "d14488b7849f464f1a62c2e8f7529a0cccbc092670dcc097cf1691a816b256fb"
+    },
+    "evidence/betarc01/m5301/metadata-budget/metadata-ledger.json": {
+      "bytes": 14872,
+      "mode": 384,
+      "sha256": "162f40c8ab59b125e1e6d5a75e3a1bb6458533d489911c9d3ec027681395e0a3"
+    },
+    "evidence/betarc01/m5301/metadata-budget/metadata-ledger.lock": {
+      "bytes": 0,
+      "mode": 384,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/betarc01/m5301/reports/owner-error.txt": {
+      "bytes": 850,
+      "mode": 384,
+      "sha256": "dafe3d1a262103ed2dd671de11848ba3591c50a2789a2e2f9640dc7bcf782565"
+    },
+    "evidence/betarc01/m5301/reports/owner-terminal.json": {
+      "bytes": 1312,
+      "mode": 384,
+      "sha256": "cdb7f61a638ca1e4ba62d0c2e49ab41d065da54c12d58831340b4f6dac50dc9b"
+    },
+    "evidence/betarc01/release-runtime-beta-sim-integrated02/committed-0000.json": {
+      "bytes": 99,
+      "mode": 420,
+      "sha256": "23eeb4e022b705e9798e49d8af59ad9a25bca8848af7ec4e53a8ad4e1b26dc56"
+    },
+    "evidence/betarc01/release-runtime-beta-sim-integrated02/committed-0001.json": {
+      "bytes": 99,
+      "mode": 420,
+      "sha256": "87bcda5ed3eaee6da60daa293a48d0c09f05e098b57b91df2e02ce9594526e84"
+    },
+    "evidence/betarc01/release-runtime-beta-sim-integrated02/lock": {
+      "bytes": 0,
+      "mode": 384,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/betarc01/release-runtime-beta-sim-integrated02/state-0000.esc20": {
+      "bytes": 305,
+      "mode": 420,
+      "sha256": "849c7c85f35840c16913645d55bc61c0bfcc43807e08cf2a45801db4b13c118c"
+    },
+    "evidence/betarc01/release-runtime-beta-sim-integrated02/state-0001.esc20": {
+      "bytes": 346,
+      "mode": 420,
+      "sha256": "43de62e15e75d29643c2881ed2a2147c3818433bd57673e0f3c5ff2cdaedb64e"
+    },
+    "evidence/betarc01/reports/beta-sim-integrated02-fresh-install-audit-consumed.json": {
+      "bytes": 542,
+      "mode": 420,
+      "sha256": "3a845445702a3c706c814c89b842bec140944278ec416fb21572f18212795cb3"
+    },
+    "evidence/betarc01/reports/beta-sim-integrated02-fresh-install-audit-handoff.json": {
+      "bytes": 1214,
+      "mode": 420,
+      "sha256": "8900190fdc6f66666f203004f78bd2d0fa8c6adb76e7420104264caa037bf906"
+    },
+    "evidence/betarc01/reports/beta-sim-integrated02-fresh-install-authorization01.json": {
+      "bytes": 668,
+      "mode": 420,
+      "sha256": "551417e49deac227de2fc771d6547e22b32c11ef8193be7b8fff94e11aed9b22"
+    },
+    "evidence/betarc01/reports/beta-sim-integrated02-fresh-install-host01.json": {
+      "bytes": 3687,
+      "mode": 420,
+      "sha256": "0c2bd14cef4651df977f02fd98d61bffef5e0e022075d2f99f3c244fecaac978"
+    },
+    "evidence/betarc01/reports/beta-sim-integrated02-ownership/COMMITTED.json": {
+      "bytes": 969,
+      "mode": 420,
+      "sha256": "d03c06200cc2b7d5b06f214b771f1bcefac85fedcdeed9923551940eb39a7a7f"
+    },
+    "evidence/betarc01/reports/beta-sim-integrated02-ownership/PREPARED.json": {
+      "bytes": 2075,
+      "mode": 420,
+      "sha256": "7176ef064fd41b8713767b385a784e95f6ed016ba9f8160abb50b744bb24bbac"
+    },
+    "evidence/betarc01/reports/beta-sim-integrated02-ownership/SEALED.json": {
+      "bytes": 882,
+      "mode": 420,
+      "sha256": "c3f0aae0ffbb6d152620ba56343b43a6c01c0dec28ad164811d2f2722277534a"
+    },
+    "evidence/betarc01/reports/beta-sim-integrated02-ownership/lock": {
+      "bytes": 0,
+      "mode": 384,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/betarc01/reports/beta-sim-integrated02-supervisor.control": {
+      "bytes": 462,
+      "mode": 384,
+      "sha256": "107400009cfb020a2c713e5243b0891cffa22de160df2ec98e75209f59c77108"
+    },
+    "evidence/betarc01/reports/beta-sim-integrated02-supervisor.stderr": {
+      "bytes": 4954,
+      "mode": 384,
+      "sha256": "b9c65c5de6552bce26638a2ad2f00912c43740a6ac8172e8e269db89664bbf79"
+    },
+    "evidence/betarc01/reports/beta-sim-integrated02-supervisor.stdout": {
+      "bytes": 0,
+      "mode": 384,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/betarc01/reports/beta-sim-integrated02-supervisor.terminal": {
+      "bytes": 582,
+      "mode": 384,
+      "sha256": "59e9e54536144441890f47107e9efd454d6976829d11e7795d2644f59d039a18"
+    }
+  },
+  "normalCleanupReserve": {
+    "guardian": 65536
+  },
+  "normalReserve": {
+    "command_receipts": 32768,
+    "commands": 32768,
+    "guardian": 139264,
+    "lifecycle": 425984,
+    "monitor": 131072,
+    "stream": 262144
+  },
+  "ownerBounds": {
+    "audit": true,
+    "barriers": true,
+    "campaign": true,
+    "child_output": true,
+    "command_receipts": true,
+    "commands": true,
+    "dto": true,
+    "external_task": true,
+    "guardian": true,
+    "host_queries": true,
+    "lifecycle": true,
+    "monitor": true,
+    "requests": true,
+    "stream": true
+  },
+  "quarantine": {
+    "34d31b83bfad2c6e": {
+      "external_task": 36864
+    },
+    "554aa42b9ca38e78": {
+      "guardian": 16384
+    },
+    "59f2c853477d4017": {
+      "guardian": 98304
+    },
+    "968dfd6d4fd3c4e6": {
+      "lifecycle": 192512
+    },
+    "c308b2936490849e": {
+      "lifecycle": 249856
+    },
+    "c58b80177da3481e": {
+      "external_task": 36864
+    },
+    "dc0b8c217cc8d5be": {
+      "lifecycle": 245760
+    },
+    "f33852b8787650f6": {
+      "guardian": 524288
+    }
+  },
+  "quarantineBytes": 1400832,
+  "quarantineCount": 8,
+  "quarantineSHA256": "addbc620a115b7b62dd4d16d2d0b4d3085ccdef03966ce6c593d19dec3a0ffad",
+  "refundedBytes": 0,
+  "remaining": {
+    "audit": 262144,
+    "barriers": 524288,
+    "campaign": 937984,
+    "child_output": 4194304,
+    "command_receipts": 5210112,
+    "commands": 9404416,
+    "dto": 15728640,
+    "external_task": 933888,
+    "guardian": 2273280,
+    "host_queries": 1048576,
+    "lifecycle": 7176192,
+    "monitor": 3014656,
+    "requests": 2097152,
+    "stream": 3932160
+  },
+  "rightsGranted": false,
+  "rootPID": 40977,
+  "slotCreated": true,
+  "sourceIdentity": "f94a0295e233bb6165696bdbb93bf1c2d6fdc0c4baffc8f064e42bdb00712ed7",
+  "status": "RESIDUAL_VECTOR_FITS_PENDING_SOURCE_BOUND_HANDOFF",
+  "writerAndBaselineCommitProven": true
+}

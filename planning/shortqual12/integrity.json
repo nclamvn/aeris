@@ -1,0 +1,43 @@
+{
+  "AndroidSITL": "NOT_CHECKED",
+  "ENDUREChanged": false,
+  "actorAuthorityGranted": false,
+  "actualSupervisorAdmission": "NOT_CHECKED_NO_ADMISSIBLE_PACKAGE",
+  "artifactHeadroomBytes": 4096,
+  "candidateCreated": false,
+  "capsIncreased": false,
+  "draftArtifactDeficitBytes": 57344,
+  "draftArtifactNeedBytes": 61440,
+  "escrowRoundTrips": 13,
+  "failedLeaseBytesPreserved": 4079872,
+  "failedLeasesPreserved": 29,
+  "fullBetaClaim": false,
+  "guardianAvailableBytes": 1523456,
+  "guardianNeedBytes": 536576,
+  "independentReview": false,
+  "mockGroups": 15,
+  "oldFilesChanged": false,
+  "oldMilestoneFilesVerified": {
+    "artifact-storage06": 125,
+    "capture10": 46,
+    "guardian-budget11": 10,
+    "inventory09": 55,
+    "lock-contract07": 113,
+    "source-zip08": 143
+  },
+  "protectedFilesVerified": 13583,
+  "refundBytes": 0,
+  "roles": [
+    "fresh-install",
+    "sdk-first",
+    "sdk-second",
+    "native-gate",
+    "unused-maintenance",
+    "polygon"
+  ],
+  "runtimeGuardsChanged": false,
+  "scope": "SHORT_NATIVE_SITL_QUALIFICATION_V1",
+  "status": "SOURCE_SCOPE_MOCK_PASS_PREPACKAGE_ARTIFACT_REFUSED_NOT_READY",
+  "storageSavingsAppliedBytes": 0,
+  "temporaryProbeFilesRemaining": []
+}

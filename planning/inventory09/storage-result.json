@@ -1,0 +1,87 @@
+{
+  "actorAuthority": false,
+  "afterBytes": 36532224,
+  "artifactCapBytes": 42356736,
+  "beforeBytes": 36630528,
+  "capsRaised": false,
+  "finalArtifactHeadroomBeforeCandidateBytes": 122880,
+  "oldPlaintextChanged": false,
+  "protectedFilesChecked": 13583,
+  "reserveBytes": 5242880,
+  "savedChargedBytes": 98304,
+  "status": "PASS",
+  "transactions": [
+    {
+      "aliases": [
+        "/Users/os/Downloads/AI technique/aeris/evidence/betasim-integrated01/candidates/objects/236080d14c411dbd6a723403491dadc942dfd2d424c8bacc7fe97876fb7e506e",
+        "/Users/os/Downloads/AI technique/aeris/evidence/betasim-integrated01/candidates/0d7d786666e502f9371860186eab5b98d7177dc31824d94bb3709fdc25e91f98/source/aeris_runtime/product_native09.py",
+        "/Users/os/Downloads/AI technique/aeris/evidence/hosthealth-ipc10/candidates/objects/236080d14c411dbd6a723403491dadc942dfd2d424c8bacc7fe97876fb7e506e",
+        "/Users/os/Downloads/AI technique/aeris/evidence/hosthealth-ipc10/candidates/8e6b9a467f97776247b45e6cfaf88357e566c17b079416921aff19d0ee49e9ef/source/aeris_runtime/product_native09.py",
+        "/Users/os/Downloads/AI technique/aeris/evidence/hostdiag11/candidates/objects/236080d14c411dbd6a723403491dadc942dfd2d424c8bacc7fe97876fb7e506e",
+        "/Users/os/Downloads/AI technique/aeris/evidence/hostdiag11/candidates/2bd9ba916c3db0c9907163ff7f533da857c4abb0e5a43d0d8cc0be3baaf47b87/source/aeris_runtime/product_native09.py",
+        "/Users/os/Downloads/AI technique/aeris/evidence/vidlife12/candidates/afe0878d1b98751f66c657c8eed6653d28d59778c46de012b2a16e8a8ef43395/source/aeris_runtime/product_native09.py",
+        "/Users/os/Downloads/AI technique/aeris/evidence/vidlife12/candidates/objects/236080d14c411dbd6a723403491dadc942dfd2d424c8bacc7fe97876fb7e506e",
+        "/Users/os/Downloads/AI technique/aeris/evidence/vidlife12/candidates/f0cdc2a8692a252bbc96460fa47e9c2818c94e94cee8eb0547b9b9d76ea7b660/source/aeris_runtime/product_native09.py",
+        "/Users/os/Downloads/AI technique/aeris/evidence/navfix13/candidates/fdd53f0fb3ad5e373f0522641ba3f681873d5317c9a8be7a95c30cf5d77a12ed/source/aeris_runtime/product_native09.py",
+        "/Users/os/Downloads/AI technique/aeris/evidence/navfix13/candidates/objects/236080d14c411dbd6a723403491dadc942dfd2d424c8bacc7fe97876fb7e506e",
+        "/Users/os/Downloads/AI technique/aeris/evidence/navfix13/candidates/6bfe4119afe27d1608a0c529bb6ae447501609d2dec0cda3879e4b36f8a86b17/source/aeris_runtime/product_native09.py",
+        "/Users/os/Downloads/AI technique/aeris/evidence/hostisolate14/candidates/cb9cd412b5811ddcb3132f80625d01899ff6f259c16bee83bc4dcaf59a5ef201/source/aeris_runtime/product_native09.py",
+        "/Users/os/Downloads/AI technique/aeris/evidence/hostisolate14/candidates/objects/236080d14c411dbd6a723403491dadc942dfd2d424c8bacc7fe97876fb7e506e",
+        "/Users/os/Downloads/AI technique/aeris/evidence/writerstage15/candidates/objects/236080d14c411dbd6a723403491dadc942dfd2d424c8bacc7fe97876fb7e506e",
+        "/Users/os/Downloads/AI technique/aeris/evidence/writerstage15/candidates/a8551bf8b6b5c814b3b90a1a28652f676e85b02bd685d8446aff4f38a9cd5256/source/aeris_runtime/product_native09.py",
+        "/Users/os/Downloads/AI technique/aeris/evidence/writerstage15/candidates/da4b32e4a7703c7a99079cddc7982f04f600c68a5d392b5802474cf45fb1bf39/source/aeris_runtime/product_native09.py",
+        "/Users/os/Downloads/AI technique/aeris/evidence/missionintegrated16/candidates/objects/236080d14c411dbd6a723403491dadc942dfd2d424c8bacc7fe97876fb7e506e",
+        "/Users/os/Downloads/AI technique/aeris/evidence/missionintegrated16/candidates/9e01e2dc55f4c1545388204674b236bb1babf1a6da97fcbc57d383ffaac0190c/source/aeris_runtime/product_native09.py"
+      ],
+      "atime_ns": 1793496291838851113,
+      "bytes": 32494,
+      "chargedBytes": 32768,
+      "dev": 16777231,
+      "inode": 104277168,
+      "mode": 292,
+      "mtime_ns": 1793428678962161875,
+      "newChargedBytes": 20480,
+      "sha256": "236080d14c411dbd6a723403491dadc942dfd2d424c8bacc7fe97876fb7e506e",
+      "stagingPeakBytes": 53248,
+      "state": "COMMITTED",
+      "target": "/Users/os/Downloads/AI technique/aeris/evidence/betasim-integrated01/candidates/objects/236080d14c411dbd6a723403491dadc942dfd2d424c8bacc7fe97876fb7e506e"
+    },
+    {
+      "aliases": [
+        "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/b9a8bc16477948e9b4f7480ffa092a42b57c6f8f07116c79c52ce5266a16cb56/source/aeris_runtime/assets/product-input-closure.json",
+        "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/objects/c08f1b7248f851ceb4f494d0c199eb62d693dbb523ad79f3616a08120153a567"
+      ],
+      "atime_ns": 1794190586705749627,
+      "bytes": 58196,
+      "chargedBytes": 61440,
+      "dev": 16777231,
+      "inode": 111776944,
+      "mode": 292,
+      "mtime_ns": 1794186312687798893,
+      "newChargedBytes": 36864,
+      "sha256": "c08f1b7248f851ceb4f494d0c199eb62d693dbb523ad79f3616a08120153a567",
+      "stagingPeakBytes": 98304,
+      "state": "COMMITTED",
+      "target": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/b9a8bc16477948e9b4f7480ffa092a42b57c6f8f07116c79c52ce5266a16cb56/source/aeris_runtime/assets/product-input-closure.json"
+    },
+    {
+      "aliases": [
+        "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/5d4831928aa13d20351619ba470c4f9693e2da38272025b3c1965ecc2851fcdb/source/aeris_runtime/metadata_budget.py",
+        "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/objects/68bdc88a87e6fce89def0edb315fa6e30d58a851e57c3fb634612b2d3b616f88",
+        "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/19493346618306db86024d017840d586c92f48fa50a251181bcbf1b4f687a8f3/source/aeris_runtime/metadata_budget.py"
+      ],
+      "atime_ns": 1794387018953417642,
+      "bytes": 107562,
+      "chargedBytes": 110592,
+      "dev": 16777231,
+      "inode": 117490052,
+      "mode": 292,
+      "mtime_ns": 1794382941955287095,
+      "newChargedBytes": 49152,
+      "sha256": "68bdc88a87e6fce89def0edb315fa6e30d58a851e57c3fb634612b2d3b616f88",
+      "stagingPeakBytes": 159744,
+      "state": "COMMITTED",
+      "target": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/5d4831928aa13d20351619ba470c4f9693e2da38272025b3c1965ecc2851fcdb/source/aeris_runtime/metadata_budget.py"
+    }
+  ]
+}

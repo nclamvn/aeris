@@ -1,0 +1,12 @@
+{
+  "status": "ROOT_ONLY_PRELAUNCH_REFUSED",
+  "sourceSHA256": "866f53e045e6fcb26a8accb7d64372ef828191992b8aa9dd72de92ac1a95e712",
+  "accepted": false,
+  "error": "ValueError:MEMBER_SINGLE_GUARDIAN_WRITER_REQUIRED",
+  "beforeLeaseCount": 0,
+  "afterLeaseCount": 0,
+  "rawPathCreated": false,
+  "SDKProducerStarted": false,
+  "fixture": "ACTUAL_MOCK_METADATA_BUDGET_ROOT_NOT_GUARDIAN_CHILD",
+  "guardPatched": false
+}

@@ -1,0 +1,69 @@
+{
+  "status": "INDEPENDENT_FAILED_BOOTSTRAP_PREFIX_PRESERVED_NOT_READY",
+  "candidateSHA256": "b2efcc484696e60b45a69db85201d1f57a5d0860bee938b92455b58e0d045e7e",
+  "rootRuntimeEntered": true,
+  "writerRegistryCommitted": true,
+  "registryChargeBytesOriginalNoRefund": 20480,
+  "failure": "PUBLICATION_TOTAL_DEADLINE200ms_AT_ESCROW_CLAIM",
+  "rootExit": 1,
+  "captureComplete": true,
+  "rootStderrBytes": 6663,
+  "producerDisposition": {
+    "rootPID": {
+      "pid": 20899,
+      "currentDisposition": "ABSENT"
+    },
+    "controllerPID": {
+      "pid": 20551,
+      "currentDisposition": "ABSENT"
+    }
+  },
+  "slotFiles": {
+    "evidence/betarc01/m7201/metadata-budget/metadata-ledger.lock": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "ledgerExists": false,
+  "escrowExists": false,
+  "AVDProfileExists": true,
+  "AVDProfileFiles": {
+    ".local/betaintegrated01/betasim-runtime-native-console03/avd/aeris-beta-m1.ini": {
+      "bytes": 164,
+      "sha256": "ef842f49a268d590ef50cf82825e9d147bd623984070c25b8f21c99bf43bbde4"
+    },
+    ".local/betaintegrated01/betasim-runtime-native-console03/avd/aeris-beta-m1.avd/config.ini": {
+      "bytes": 569,
+      "sha256": "5853287c042350cc12aa03637948e8982ed13118c50638d89784af1f1221805e"
+    }
+  },
+  "AVDProfileDisposition": "CONFIG_PREPARED_BEFORE_ESCROW_FAILURE_NO_SDK_BOOT;PRESERVE_DO_NOT_REUSE_AS_FRESH",
+  "SDKStarted": false,
+  "AndroidStarted": false,
+  "APKInstallAttempted": false,
+  "ActivityStarted": false,
+  "SITLStarted": false,
+  "sourceBasisForNoSDK": "claim_baseline fails before Guardian construction/start in exact selected bootstrap body; no Guardian/session/raw SDK created; profile config prepared by baseline step before failure",
+  "sourceBootstrapSHA256": "65cffe8a6677efc90e5509168de7b66609cbe6834d479650b424646b850949d4",
+  "oldUncertainLeaseCount": 45,
+  "oldUncertainLeaseBytes": 6563842,
+  "refundBytes": 0,
+  "registryMayBeReused": false,
+  "slotMayBeReused": false,
+  "automaticRepairArchiveOrRerun": false,
+  "protectedFilesChecked": 13583,
+  "protectedMissing": 0,
+  "protectedSHAChanged": 0,
+  "evidence": [
+    {
+      "path": "evidence/betarc01/reports/native-console03-supervisor.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/betarc01/reports/native-console03-supervisor.stderr",
+      "bytes": 6663,
+      "sha256": "c55d862600c792c3a9852f3717bc300a4ee2522f6429ecccb3765d0378ebebfe"
+    }
+  ]
+}

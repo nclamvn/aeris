@@ -1,0 +1,119 @@
+{
+  "status": "PASS_FIXED_SOURCE_COMPONENT_FAULT_MATRIX",
+  "sourceSHA256": "1bd990ddbe6b33d32a6a3bb701963887a73c77b1642f516118b5485260a066c8",
+  "cases": [
+    {
+      "case": "empty",
+      "pass": true,
+      "moduleSHA256": "1bd990ddbe6b33d32a6a3bb701963887a73c77b1642f516118b5485260a066c8",
+      "componentDisposition": "PASS_ENROLLED_ACTUAL_CAPTURE_SMOKE",
+      "heldMockLeases": 0,
+      "durationSeconds": 10.281,
+      "exit": 0,
+      "stderr": ""
+    },
+    {
+      "case": "exact",
+      "pass": true,
+      "moduleSHA256": "1bd990ddbe6b33d32a6a3bb701963887a73c77b1642f516118b5485260a066c8",
+      "componentDisposition": "PASS_ENROLLED_ACTUAL_CAPTURE_SMOKE",
+      "heldMockLeases": 0,
+      "durationSeconds": 12.963,
+      "exit": 0,
+      "stderr": ""
+    },
+    {
+      "case": "overflow",
+      "pass": true,
+      "moduleSHA256": "1bd990ddbe6b33d32a6a3bb701963887a73c77b1642f516118b5485260a066c8",
+      "componentDisposition": "PASS_EXPECTED_INCOMPLETE_CAPTURE",
+      "heldMockLeases": 2,
+      "durationSeconds": 11.924,
+      "exit": 0,
+      "stderr": ""
+    },
+    {
+      "case": "exit7",
+      "pass": true,
+      "moduleSHA256": "1bd990ddbe6b33d32a6a3bb701963887a73c77b1642f516118b5485260a066c8",
+      "componentDisposition": "PASS_EXPECTED_INCOMPLETE_CAPTURE",
+      "heldMockLeases": 2,
+      "durationSeconds": 16.915,
+      "exit": 0,
+      "stderr": ""
+    },
+    {
+      "case": "short",
+      "pass": true,
+      "moduleSHA256": "1bd990ddbe6b33d32a6a3bb701963887a73c77b1642f516118b5485260a066c8",
+      "componentDisposition": "PASS_ENROLLED_ACTUAL_CAPTURE_SMOKE",
+      "heldMockLeases": 0,
+      "durationSeconds": 15.872,
+      "exit": 0,
+      "stderr": ""
+    },
+    {
+      "case": "zero",
+      "pass": true,
+      "moduleSHA256": "1bd990ddbe6b33d32a6a3bb701963887a73c77b1642f516118b5485260a066c8",
+      "componentDisposition": "PASS_EXPECTED_INCOMPLETE_CAPTURE",
+      "heldMockLeases": 2,
+      "durationSeconds": 10.124,
+      "exit": 0,
+      "stderr": ""
+    },
+    {
+      "case": "fsync",
+      "pass": true,
+      "moduleSHA256": "1bd990ddbe6b33d32a6a3bb701963887a73c77b1642f516118b5485260a066c8",
+      "componentDisposition": "PASS_EXPECTED_FAILURE_REFUSAL",
+      "heldMockLeases": 2,
+      "durationSeconds": 8.864,
+      "exit": 0,
+      "stderr": ""
+    },
+    {
+      "case": "late",
+      "pass": true,
+      "moduleSHA256": "1bd990ddbe6b33d32a6a3bb701963887a73c77b1642f516118b5485260a066c8",
+      "componentDisposition": "PASS_EXPECTED_INCOMPLETE_CAPTURE",
+      "heldMockLeases": 2,
+      "durationSeconds": 10.345,
+      "exit": 0,
+      "stderr": ""
+    },
+    {
+      "case": "reference",
+      "pass": true,
+      "moduleSHA256": "1bd990ddbe6b33d32a6a3bb701963887a73c77b1642f516118b5485260a066c8",
+      "componentDisposition": "PASS_EXPECTED_INCOMPLETE_CAPTURE",
+      "heldMockLeases": 2,
+      "durationSeconds": 10.631,
+      "exit": 0,
+      "stderr": ""
+    },
+    {
+      "case": "inode",
+      "pass": true,
+      "moduleSHA256": "1bd990ddbe6b33d32a6a3bb701963887a73c77b1642f516118b5485260a066c8",
+      "componentDisposition": "PASS_ENROLLED_ACTUAL_CAPTURE_SMOKE",
+      "heldMockLeases": 0,
+      "durationSeconds": 7.603,
+      "exit": 0,
+      "stderr": ""
+    }
+  ],
+  "attemptsPerCase": 1,
+  "scope": "ACTUAL_MOCK_BUDGET_ROOT_CHILD_GRANDCHILD_ENROLLMENT_REAL_OS_PIPES_AND_FILES",
+  "mockSeams": [
+    "source_identity",
+    "metadata_root",
+    "DiagnosticJob synthetic spawn wrapper"
+  ],
+  "SDK": false,
+  "Android": false,
+  "SITL": false,
+  "runtimeWriterPermission": false,
+  "guardChanged": false,
+  "allTemporaryFixturesRemoved": true
+}

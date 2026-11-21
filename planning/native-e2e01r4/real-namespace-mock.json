@@ -1,0 +1,13 @@
+{
+  "status": "PASS_EXACT_INVENTORY_NAMESPACE_FUNCTION_NO_AUTHORITY",
+  "actualFilesystemNamespace": "/Users/os/Downloads/AI technique/aeris/evidence/betarc01",
+  "actualPreludeRoots": 453,
+  "sameFunctionAsInventory": true,
+  "failedM6801ChargedAsCurrentMetadata": true,
+  "failedM6801DiscountedAsHistory": false,
+  "unknownFutureRootRefused": true,
+  "symlinkRefused": true,
+  "fullInventoryAndColdBudget": "REQUIRES_PACKAGED_ADMISSION_NOT_CLAIMED_HERE",
+  "actorsStarted": false,
+  "scratchRemoved": true
+}

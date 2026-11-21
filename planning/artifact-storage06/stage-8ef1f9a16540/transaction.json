@@ -1,0 +1,14 @@
+{
+  "atime_ns": 1794184527996405019,
+  "bytes": 60481,
+  "chargedBytes": 61440,
+  "dev": 16777231,
+  "inode": 111662272,
+  "mode": 292,
+  "mtime_ns": 1794184527996082393,
+  "newChargedBytes": 45056,
+  "sha256": "8ef1f9a16540345da4573dc6d386d28a76940cb47ad9e36729cd7da2dd9ecb04",
+  "stagingPeakBytes": 106496,
+  "state": "COMMITTED",
+  "target": "/Users/os/Downloads/AI technique/aeris/evidence/nativejournal17/candidates/objects/8ef1f9a16540345da4573dc6d386d28a76940cb47ad9e36729cd7da2dd9ecb04"
+}

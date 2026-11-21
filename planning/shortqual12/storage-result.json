@@ -1,0 +1,111 @@
+{
+  "afterBytes": 36532224,
+  "artifactCapBytes": 42356736,
+  "beforeBytes": 36532224,
+  "capsIncreased": false,
+  "compressionFlagsAndInodesChanged": true,
+  "declined": [
+    {
+      "index": 970,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 707,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 974,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 864,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 689,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 564,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 679,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 859,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 803,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 762,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 989,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 839,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 780,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 944,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 955,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 618,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 727,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 665,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 903,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 963,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 853,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 421,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 950,
+      "reason": "NO_PROVEN_SAVING"
+    },
+    {
+      "index": 651,
+      "reason": "NO_PROVEN_SAVING"
+    }
+  ],
+  "headroomBytes": 4096,
+  "oldPlaintextModesMtimesPreserved": true,
+  "reserveBytes": 5242880,
+  "savedBytes": 0,
+  "status": "INSUFFICIENT_NO_PACKAGE",
+  "transactions": []
+}
