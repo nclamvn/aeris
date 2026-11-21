@@ -1,0 +1,127 @@
+{
+  "archiveAlignedBytes": 917504,
+  "originalAlignedBytes": 1687552,
+  "roles": {
+    "ap-observation": {
+      "archiveAlignedBytes": 28672,
+      "originalAlignedBytes": 45056,
+      "roleLimitBytes": 49152,
+      "syntheticSeconds": 82
+    },
+    "ap-reboot": {
+      "archiveAlignedBytes": 49152,
+      "originalAlignedBytes": 94208,
+      "roleLimitBytes": 98304,
+      "syntheticSeconds": 265
+    },
+    "archive-auto-first": {
+      "archiveAlignedBytes": 28672,
+      "originalAlignedBytes": 45056,
+      "roleLimitBytes": 49152,
+      "syntheticSeconds": 82
+    },
+    "archive-auto-second": {
+      "archiveAlignedBytes": 28672,
+      "originalAlignedBytes": 45056,
+      "roleLimitBytes": 49152,
+      "syntheticSeconds": 82
+    },
+    "archive-auto-third": {
+      "archiveAlignedBytes": 28672,
+      "originalAlignedBytes": 45056,
+      "roleLimitBytes": 49152,
+      "syntheticSeconds": 82
+    },
+    "corridor": {
+      "archiveAlignedBytes": 57344,
+      "originalAlignedBytes": 110592,
+      "roleLimitBytes": 122880,
+      "syntheticSeconds": 330
+    },
+    "corridor-1": {
+      "archiveAlignedBytes": 57344,
+      "originalAlignedBytes": 110592,
+      "roleLimitBytes": 122880,
+      "syntheticSeconds": 330
+    },
+    "corridor-2": {
+      "archiveAlignedBytes": 57344,
+      "originalAlignedBytes": 110592,
+      "roleLimitBytes": 122880,
+      "syntheticSeconds": 330
+    },
+    "corridor-3": {
+      "archiveAlignedBytes": 57344,
+      "originalAlignedBytes": 110592,
+      "roleLimitBytes": 122880,
+      "syntheticSeconds": 330
+    },
+    "fresh-install": {
+      "archiveAlignedBytes": 36864,
+      "originalAlignedBytes": 61440,
+      "roleLimitBytes": 65536,
+      "syntheticSeconds": 145
+    },
+    "link-loss": {
+      "archiveAlignedBytes": 49152,
+      "originalAlignedBytes": 94208,
+      "roleLimitBytes": 98304,
+      "syntheticSeconds": 265
+    },
+    "native-gate": {
+      "archiveAlignedBytes": 57344,
+      "originalAlignedBytes": 110592,
+      "roleLimitBytes": 131072,
+      "syntheticSeconds": 330
+    },
+    "native-restart": {
+      "archiveAlignedBytes": 49152,
+      "originalAlignedBytes": 94208,
+      "roleLimitBytes": 98304,
+      "syntheticSeconds": 265
+    },
+    "polygon": {
+      "archiveAlignedBytes": 57344,
+      "originalAlignedBytes": 110592,
+      "roleLimitBytes": 122880,
+      "syntheticSeconds": 330
+    },
+    "polygon-1": {
+      "archiveAlignedBytes": 57344,
+      "originalAlignedBytes": 110592,
+      "roleLimitBytes": 122880,
+      "syntheticSeconds": 330
+    },
+    "polygon-2": {
+      "archiveAlignedBytes": 57344,
+      "originalAlignedBytes": 110592,
+      "roleLimitBytes": 122880,
+      "syntheticSeconds": 330
+    },
+    "polygon-3": {
+      "archiveAlignedBytes": 57344,
+      "originalAlignedBytes": 110592,
+      "roleLimitBytes": 122880,
+      "syntheticSeconds": 330
+    },
+    "sdk-first": {
+      "archiveAlignedBytes": 36864,
+      "originalAlignedBytes": 61440,
+      "roleLimitBytes": 65536,
+      "syntheticSeconds": 145
+    },
+    "sdk-second": {
+      "archiveAlignedBytes": 36864,
+      "originalAlignedBytes": 61440,
+      "roleLimitBytes": 65536,
+      "syntheticSeconds": 145
+    },
+    "unused-maintenance": {
+      "archiveAlignedBytes": 28672,
+      "originalAlignedBytes": 45056,
+      "roleLimitBytes": 49152,
+      "syntheticSeconds": 82
+    }
+  },
+  "scope": "synthetic audit lengths chosen to fit original role caps, not actual role duration bounds"
+}

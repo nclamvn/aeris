@@ -1,0 +1,48 @@
+{
+  "androidSITLStarted": false,
+  "blockers": [
+    "SOURCE_PROFILE_REMAINING_GUARDIAN_AND_ACTIVE_PEAK",
+    "ORIGINAL_METADATA_SOURCE_INVENTORY_REFUSED",
+    "SUCCESSOR_LIVE_PRODUCT_CLOSURE_AND_REGISTRY_UNSEALED"
+  ],
+  "candidate": {
+    "archiveAllocatedBytes": 49152,
+    "artifactProjectionIncludingReserveBytes": 41938944,
+    "baseCandidateSHA256": "99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+    "baseGuardPlanSHA256": "c5c2f6ef2cb82e8f67f54f1bdacc0a9f8bd4c2a1b05e107fb1a1b6dd75ab8113",
+    "candidateSHA256": "5ed47d79499dc66e4617545decf8cb6964d51c7af749efbac2e16637be72966d",
+    "nativeAPKSHA256": "6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f"
+  },
+  "guardian": {
+    "availableGeneralBytes": 2273280,
+    "bestCaseDeficitAfterAllRemainingConsoleOverlapBytes": 118784,
+    "deficitBytes": 647168,
+    "remainingConsoleLeaseBytes": 528384,
+    "requiredGeneralBytes": 2920448,
+    "roleAndConsoleDeficitBytes": 294912,
+    "verifiedOverlapBytes": 0
+  },
+  "lockedOriginals": 6,
+  "m4901EscrowSHA256": "83f192b8c9387aef884e93395c41aa50061e2229b916a5046f028bfa4e1aec67",
+  "m4901ProducerPIDs": [
+    74467,
+    75529,
+    77490,
+    77849,
+    77999
+  ],
+  "originalReadOnlyAdmission": {
+    "actualFreeBytes": 39654141952,
+    "diskWholeAdmitted": true,
+    "metadataInventoryFailure": "ValueError:ARTIFACT_CAP_MODULE_SOURCE_ORIGIN",
+    "metadataSourceInventoryAdmitted": false,
+    "requiredWholeFreeBytes": 35197598080
+  },
+  "producerObservation": "ABSENT_AT_BOTH_BOUNDARIES",
+  "quarantinedBytes": 1150976,
+  "quarantinedLeases": 7,
+  "registryPublished": false,
+  "status": "REFUSED",
+  "verifiedArchivePythonModules": 7,
+  "verifiedFrozenPythonModules": 26
+}

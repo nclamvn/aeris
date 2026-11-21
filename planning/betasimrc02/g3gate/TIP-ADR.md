@@ -1,0 +1,17 @@
+# G3 history/runtime split: scoped implementation TIP and ADR
+
+User authorization: implement assessed exact-cache separation, mock first, then Android/SITL short only after all admissions; 10min only after short success. No old source/candidate/ENDURE/guard mutation.
+
+Outcome: strict readonly historical checker retains FAIL/incomplete, while a new companion gate distinguishes one unresolved original research cache from current execution integrity. New gap, changed manifest, changed source/candidate, ENDURE drift, wrong SHA/file shape, runtime dependency on cache/source, report replay/partial failure must fail closed.
+
+Implementation scope: new planning/betasimrc02/g3gate only; append-only evidence/betasim-g3-gate. Frozen g3/g3live and all existing source/pins/candidates read-only. Exact exception path+SHA from approved assessment. Keep original full checker, report all 68626 protected paths, bind checker/registry/original manifests/disposition/reports/candidate SHA. Full current original checks required; no reliance on prior report to authorize. Historical missing remains explicit, no restoration claim, no wildcard. Existing README/ROADMAP differences only against established hash baseline. Fresh runtime graph/candidate/APK/helper/profile prerequisites and all operational guards still mandatory; eligibility is not execution acceptance.
+
+Budget: existing32MiB artifact/100MiB metadata/192MiB exports, original timing/power/disk/frame policies; new gate diagnostics bounded 2MiB, no new install/projectcopy. New code max two focused fix rounds then diagnose/stop, no arbitrary guard edits. Do not start actors until Contractor verifies actual state and gate outputs. No broad source rewrite or new production signature.
+
+Roles: Builder implements classifier/runner and focused mocks in new folder; independent QA reads implementation and adversarially checks; Contractor verifies on original host evidence and handles qualified live path. A separate readonly investigation identifies supported candidate/profile/role entrypoints without launching or modifying. No subagents needed beyond these bounded roles.
+
+Acceptance: exact missing-cache delta recognized with history INCOMPLETE; strict runtime proof/no new drift; all negative tests reject; no actor on unqualified state; full append-only raw checks and fresh admission; short Android/SITL only when actual prerequisites pass. Mock, native, flight and beta status distinct. Verify report must list unrun gates explicitly.
+
+## Evidence-led necessary bootstrap closure, same authorized task
+
+Readonly review found frozen G3LIVE graph has no held fresh-install dispatcher/entry, and existing Inventory prelude rejects new release-g3-live metadata root after creation. Cache classification alone therefore cannot safely start native qualification. Implement the smallest additive derivation ONLY within new g3gate: root.py/fresh.py and finite182 runtime source files, preserving old bytes; change isolated inventory to explicitly count exact new namespace/diagnostic root, plus derived closure/pin assets. No old source/candidate edits or APK rebuild/signing. Keep source-held full21roles/order, no label-based promotion of oldheldcandidate. New independent source QA gate then freeze allocation preview; package one new engineering qualification candidate only if all budgets admit. No new quota or guard exception. Reject rather than expand rewrite if further substantive seam exceeds two bounded corrections.

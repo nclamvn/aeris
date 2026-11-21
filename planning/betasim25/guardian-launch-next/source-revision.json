@@ -1,0 +1,16 @@
+{
+  "actorAuthorityGranted": false,
+  "baseCandidatePath": "evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+  "baseCandidateSHA256": "99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+  "baseGuardPlanSHA256": "c5c2f6ef2cb82e8f67f54f1bdacc0a9f8bd4c2a1b05e107fb1a1b6dd75ab8113",
+  "format": "aeris-source-successor-overlay",
+  "runtimePublicationStatus": "SOURCE_ONLY",
+  "sourceReplacements": {
+    "aeris_runtime/host_health.py": {
+      "previousSHA256": "32467df2f4c3dbe549bb754987a793153f9678568550381c7fde07600c02d856",
+      "sha256": "04cbff5ae88c0cb5bbc989cb438b9292b69f821065bca4b2636ed20e6a8ea0ba"
+    }
+  },
+  "upstreamPatchSHA256": "ccde6e702703e811b9d019a633df4e1c6f0c5abae33b6bcca75ab98090acd870",
+  "version": 1
+}

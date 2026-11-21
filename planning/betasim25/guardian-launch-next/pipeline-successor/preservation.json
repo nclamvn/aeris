@@ -1,0 +1,30 @@
+{
+  "failed-first-preservation.json.gz": {
+    "drift": [],
+    "files": 445,
+    "missing": []
+  },
+  "preservation-before.json.gz": {
+    "drift": [],
+    "files": 12799,
+    "missing": []
+  },
+  "r2CompactProduct": {
+    "drift": [],
+    "files": 23
+  },
+  "r2CompactSource": {
+    "drift": [],
+    "files": 200
+  },
+  "repair01/draft-source-snapshot.json": {
+    "drift": [],
+    "files": 220,
+    "missing": []
+  },
+  "repair01/r1-readonly-verification.json": {
+    "drift": [],
+    "files": 28,
+    "missing": []
+  }
+}

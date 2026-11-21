@@ -1,0 +1,72 @@
+{
+  "androidSITLStarted": false,
+  "blockers": [
+    "SOURCE_PROFILE_REMAINING_GUARDIAN_AND_ACTIVE_PEAK"
+  ],
+  "candidate": {
+    "archiveAllocatedBytes": 49152,
+    "artifactProjectionIncludingReserveBytes": 41938944,
+    "baseCandidateSHA256": "99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+    "baseGuardPlanSHA256": "c5c2f6ef2cb82e8f67f54f1bdacc0a9f8bd4c2a1b05e107fb1a1b6dd75ab8113",
+    "candidateSHA256": "5ed47d79499dc66e4617545decf8cb6964d51c7af749efbac2e16637be72966d",
+    "nativeAPKSHA256": "6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f"
+  },
+  "guardian": {
+    "availableGeneralBytes": 2273280,
+    "bestCaseDeficitAfterAllRemainingConsoleOverlapBytes": 118784,
+    "deficitBytes": 647168,
+    "remainingConsoleLeaseBytes": 528384,
+    "requiredGeneralBytes": 2920448,
+    "roleAndConsoleDeficitBytes": 294912,
+    "verifiedOverlapBytes": 0
+  },
+  "guardianBounds": {
+    "hypotheticalSerialAccountingUsedForAdmission": false,
+    "optimisticSerialRole": "integrated",
+    "optimisticSerialRoleDeficitBytes": 253952,
+    "perPhaseReservedBytes": {
+      "final-records-after-producers-closed": 339968,
+      "launch-query": 880640,
+      "launch-record": 856064,
+      "live": 880640,
+      "preparation": 237568,
+      "primed-admission": 454656
+    },
+    "protectedSamePurposeBytes": 204800,
+    "quarantinedCreditBytes": 0,
+    "remainingNormalRoleBytes": 2244608,
+    "unchangedSourceDeficitBytes": 647168
+  },
+  "mockHandoff": {
+    "fixtureLocks": 6,
+    "ingressRevokedAfterEOF": true,
+    "inheritedPythonAndNode": true,
+    "observedPIDs": [
+      74467,
+      75529,
+      77490,
+      77849,
+      77999
+    ],
+    "pidObservation": "MOCK_ABSENT",
+    "quarantinedBytes": 1150976,
+    "quarantinedLeases": 7,
+    "refundBytes": 0
+  },
+  "registryPublished": false,
+  "status": "REFUSED",
+  "verifiedArchivePythonModules": 7,
+  "verifiedFrozenPythonModules": 34,
+  "zipPipelineSourceContract": {
+    "allOtherRuntimeGatesStillRequired": true,
+    "format": "aeris-source-closed-writer-contract",
+    "frozenLeafs": 16,
+    "futureBytes": 60686336,
+    "metadataBoundaryClosed": true,
+    "owners": 14,
+    "sites": 323,
+    "sourceFiles": 201,
+    "sourcePinsSHA256": "f94b7a6bb8ab4ef64524462a276cdd8ef996042ffb7f63babe7af994d52ded1e",
+    "version": 4
+  }
+}

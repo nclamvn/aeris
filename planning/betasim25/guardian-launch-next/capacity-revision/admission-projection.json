@@ -1,0 +1,77 @@
+{
+  "actorsStarted": false,
+  "admission": "REFUSED",
+  "artifact": {
+    "availableBytes": 53248,
+    "capBytes": 41943040,
+    "capsuleBlockBoundBytes": 4096,
+    "capsuleBytes": 2983,
+    "capsuleSHA256": "174403511777c7d8b90099798e9f41a875cf33d12106bd39776b4b9cfa2da7a9",
+    "existingLayoutMarginBytes": -102400,
+    "existingLayoutNamespaceBytes": 53248,
+    "existingLayoutNewObjects": 5,
+    "existingLayoutPreviewBytes": 155648,
+    "materializedCandidateAdmitted": false,
+    "minimumReserveBytes": 5242880,
+    "offlineCapsuleAllocatedBytes": 4096,
+    "scope": "OFFLINE_SOURCE_TRANSFER_CAPSULE_AND_UNSEALED_UNCOMPRESSED_LAYOUT_PREVIEW"
+  },
+  "baseCandidateSHA256": "99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+  "blockers": [
+    "SOURCE_PROFILE_REMAINING_GUARDIAN_AND_ACTIVE_PEAK",
+    "FAILED_OWNERSHIP_RETAINED",
+    "SUCCESSOR_EXECUTABLE_LAYOUT_UNPROVED",
+    "LIVE_SUCCESSOR_HANDOFF_UNIMPLEMENTED",
+    "ARTIFACT_RESERVE_UNDER_CURRENT_PACKAGING"
+  ],
+  "campaign": {
+    "attemptBytes": 4096,
+    "availableBytes": 966656,
+    "marginBytes": 53248,
+    "registryReferenceBytes": 20480,
+    "requiredBytes": 913408
+  },
+  "candidateCreated": false,
+  "diagnostic": {
+    "additionalAttemptsConsumed": 0,
+    "reservedBytes": 151552,
+    "usedBytes": 1646592
+  },
+  "diskR2WholeReleaseReference": {
+    "fits": true,
+    "freeBytes": 42933202944,
+    "requiredBytes": 35197598080
+  },
+  "guardian": {
+    "activePeakBytes": 880640,
+    "availableBytes": 2273280,
+    "marginBytes": -647168,
+    "requiredBytes": 2920448
+  },
+  "handoffMock": {
+    "actorAuthorityGranted": false,
+    "completedRoles": 0,
+    "escrowHeadSHA256": "83f192b8c9387aef884e93395c41aa50061e2229b916a5046f028bfa4e1aec67",
+    "fixtureLocks": 6,
+    "mockedPIDs": [
+      74467,
+      75529,
+      77490,
+      77849,
+      77999
+    ],
+    "quarantineBytes": 1150976,
+    "refundedBytes": 0,
+    "retainedLeases": 7
+  },
+  "metadata": {
+    "capBytes": 105906176,
+    "currentBytes": 42758144,
+    "projectedWithGrantBytes": 105365504,
+    "sourceBlockers": [
+      "FAILED_OWNERSHIP_RETAINED"
+    ]
+  },
+  "roleCount": 21,
+  "sourceRevisionSHA256": "f610f9753682361a6973c1884b6560b11b4908721b47ce8959c53602befb29c2"
+}

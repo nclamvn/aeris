@@ -1,0 +1,28 @@
+{
+  "actorAuthorityGranted": false,
+  "baseCandidatePath": "evidence/nativejournal17/candidates/99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+  "baseCandidateSHA256": "99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+  "baseGuardPlanSHA256": "c5c2f6ef2cb82e8f67f54f1bdacc0a9f8bd4c2a1b05e107fb1a1b6dd75ab8113",
+  "format": "aeris-source-successor-overlay",
+  "runtimePublicationStatus": "SOURCE_ONLY",
+  "sourceReplacements": {
+    "aeris_runtime/campaign.py": {
+      "previousSHA256": "aa6fc841abe9013552f026fd584e66d1410347a47bda56fd05757eda5f390a9d",
+      "sha256": "a2e5b0792dff9dc1dff1dcbf015243fcc47638639f426400e7b8d267619603b3"
+    },
+    "aeris_runtime/host_health.py": {
+      "previousSHA256": "32467df2f4c3dbe549bb754987a793153f9678568550381c7fde07600c02d856",
+      "sha256": "369eff9e319f77ceae2ca0ea8cdb859bc47aa813e93fba828602629b76f0e8a2"
+    },
+    "aeris_runtime/resource_model.py": {
+      "previousSHA256": "692fcb3b6fbd5647221cfbc8f5facb1a043c110c24812cd34d133c3efc0fd6a9",
+      "sha256": "2883b29d76599e931fd6638455c781b7e745aad36bc7f1ba90a5c2ebaa28fbf3"
+    },
+    "aeris_runtime/storage_profile.py": {
+      "previousSHA256": "7f223a78d9c6eaf9d44c8717b8b2bcf5c4bebd768587047f0de0ab25ef109a78",
+      "sha256": "0501bffa05554022f3f26f7a11aeee9d8ebc3a80095f60c0eb329f29bc5ebf60"
+    }
+  },
+  "upstreamRevisionSHA256": "706f647692742a7d21dc963ba62a2b0f0079f2cdc9cedc50f37fc57ee66c06a6",
+  "version": 1
+}

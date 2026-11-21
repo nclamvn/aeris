@@ -1,0 +1,37 @@
+--- a/aeris_runtime/host_health.py
++++ b/aeris_runtime/host_health.py
+@@ -653,9 +653,31 @@
+  def __init__(self,root,source,*,budget=None,allow_mock=False):
+   self.allow_mock=allow_mock;self.root=Path(root).absolute()
+   if self.root.resolve()!=self.root or any(p.is_symlink()for p in[self.root,*self.root.parents])or not self.root.is_dir():raise RuntimeError('HOST_HEALTH_PRIVATE_ROOT_NO_ALIAS')
+-  p=self.root/'launch.json';st=p.lstat()
+-  if not stat.S_ISREG(st.st_mode)or st.st_size>16384 or p.is_symlink():raise RuntimeError('HOST_HEALTH_ORIGINAL_LAUNCH')
+-  launch=_strict(p.read_bytes());self.binding=_binding(launch['healthBinding']);self.source=source
++  from .member_pack import read_reference, selected_logical_path
++  launch_path = self.root / 'launch.json'
++  if selected_logical_path(launch_path):
++   from .storage_profile import selected_profile
++   case = self.root.parent
++   if type(budget) is not MetadataBudget or budget.evidence != case or budget.root != case / 'metadata-budget':
++    raise ValueError('HOST_HEALTH_PACKED_LAUNCH_EXACT_BUDGET')
++   if launch_path.exists() or launch_path.is_symlink():
++    raise ValueError('HOST_HEALTH_PACKED_LAUNCH_STANDALONE_CONFLICT')
++   profile = selected_profile(case)
++   state = budget.snapshot()
++   ref = state.get('logicalMemberRefs', {}).get(launch_path.name)
++   context = {'profile': profile['id'], 'role': profile['role'], 'case': profile['case'],
++              'sourceSHA256': state['sourceIdentity'], 'owner': 'guardian'}
++   if (type(ref) is not dict or ref.get('member') != launch_path.name or ref.get('context') != context
++       or not _int(ref.get('logicalBytes'), 1) or ref['logicalBytes'] > profile['memberLogicalBytes'][launch_path.name]
++       or not _int(ref.get('physicalBytes'), 1) or ref['physicalBytes'] > profile['normalAllocatedBytes']):
++    raise ValueError('HOST_HEALTH_PACKED_LAUNCH_COMMITTED_REFERENCE')
++   launch_bytes = read_reference(self.root / 'normal-evidence.pack', ref, require_sealed=True)
++  else:
++   st = launch_path.lstat()
++   if not stat.S_ISREG(st.st_mode) or st.st_size > 16384 or launch_path.is_symlink():
++    raise RuntimeError('HOST_HEALTH_ORIGINAL_LAUNCH')
++   launch_bytes = launch_path.read_bytes()
++  launch=_strict(launch_bytes);self.binding=_binding(launch['healthBinding']);self.source=source
+   if self.binding['guardianSourceSHA256']!=source or self.binding['healthSourceSHA256']!=source_sha()or self.binding['pid']!=launch['guardianPID']or self.binding['processStart']!=launch['guardianProcessStart']:raise RuntimeError('HOST_HEALTH_ORIGINAL_SOURCE_START_BINDING')
+   self.path=self.root/'health.sock'
+   if budget is not None and any(self.binding.get(k)!=v for k,v in budget_binding(budget).items()):raise RuntimeError('HOST_HEALTH_EXACT_CAMPAIGN_FULL_SOURCE_BINDING')

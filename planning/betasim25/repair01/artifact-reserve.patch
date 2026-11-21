@@ -1,0 +1,155 @@
+--- a/runtime/source/aeris_runtime/candidate.py
++++ b/runtime/source/aeris_runtime/candidate.py
+@@ -3,3 +3,4 @@
+ from .cleanup import close_fd,finish_cleanup
+-import gzip,hashlib,io,json,os,re,shutil,tarfile,zipfile,stat
++import fcntl,gzip,hashlib,io,json,os,re,shutil,tarfile,zipfile,stat
++from contextlib import contextmanager
+ from itertools import chain
+@@ -11,2 +12,56 @@
+  return type(value)is int and 0<=value<=CAP
++R1_RESERVE_DECISION='planning/betasim25/repair01/ARTIFACT-RESERVE-DECISION.json'
++R1_RESERVE_SHA256='50c53a958d487a396aca841d9716e6efb59d30038062acc24ee9472a8de5c402'
++
++def r1_artifact_policy():
++ path=repository()/R1_RESERVE_DECISION
++ if any(p.is_symlink()for p in(path,*path.parents))or not path.is_file():raise ValueError('R1_RESERVE_DECISION_PATH')
++ raw=path.read_bytes()
++ if hashlib.sha256(raw).hexdigest()!=R1_RESERVE_SHA256:raise ValueError('R1_RESERVE_DECISION_SHA')
++ policy=json.loads(raw)
++ if (policy['artifactCapBytes'],policy['initialReserveBytes'],policy['maximumReserveUseBytes'],
++     policy['minimumRemainingReserveBytes'],policy['maximumCandidatePublications'])!=(CAP,6*MIB,MIB,5*MIB,1):
++  raise ValueError('R1_RESERVE_DECISION_LIMITS')
++ return policy
++
++def r1_publication_projection(before,additional,label):
++ policy=r1_artifact_policy()
++ if label!=policy['candidateLabel']:raise ValueError('R1_RESERVE_CANDIDATE_LABEL')
++ if type(before)is not int or before!=policy['baselineArtifactBytes']:raise ValueError('R1_RESERVE_ONE_PUBLICATION_BASELINE')
++ if type(additional)is not int or additional<=0:raise ValueError('R1_RESERVE_POSITIVE_ADDITIONAL')
++ remaining=CAP-before-additional
++ used=max(0,policy['initialReserveBytes']-remaining)
++ return {'decisionSHA256':R1_RESERVE_SHA256,'remainingReserveBytes':remaining,'reserveUseBytes':used,
++         'admitted':remaining>=policy['minimumRemainingReserveBytes'] and used<=policy['maximumReserveUseBytes']}
++
++def r1_verify_artifact_namespace(root,selected=None):
++ names=sorted(p.name for p in root.iterdir())
++ if selected is not None:
++  if selected not in names:raise ValueError('R1_SELECTED_ARTIFACT_MISSING')
++  names.remove(selected)
++ if hashlib.sha256(canonical(names)).hexdigest()!=r1_artifact_policy()['baselineArtifactRootNamesSHA256']:
++  raise ValueError('R1_RESERVE_ONE_PUBLICATION_NAMESPACE')
++
++@contextmanager
++def _r1_publication_lock(root):
++ fd=os.open(root,os.O_RDONLY|os.O_DIRECTORY|os.O_NOFOLLOW)
++ try:
++  fcntl.flock(fd,fcntl.LOCK_EX|fcntl.LOCK_NB)
++  opened=os.fstat(fd);named=root.stat(follow_symlinks=False)
++  if (opened.st_dev,opened.st_ino)!=(named.st_dev,named.st_ino):raise ValueError('R1_ARTIFACT_ROOT_REPLACED')
++  yield fd
++ finally:close_fd(fd)
++
++def artifact_reserve_cut(current,manifest=None):
++ policy=r1_artifact_policy()
++ if type(current)is not int or current<0:raise ValueError('R1_ARTIFACT_CURRENT_BYTES')
++ reserve=policy['initialReserveBytes']
++ if manifest is not None and manifest.get('label')==policy['candidateLabel']:
++  if manifest.get('artifactReserveDecisionSHA256')!=R1_RESERVE_SHA256 or manifest['externalFrozenSHA256'].get(R1_RESERVE_DECISION)!=R1_RESERVE_SHA256:raise ValueError('R1_SELECTED_ARTIFACT_DECISION')
++  if type(current)is not int or current<=policy['baselineArtifactBytes']:raise ValueError('R1_SELECTED_ARTIFACT_BASELINE')
++  r1_verify_artifact_namespace(repository()/'evidence/nativejournal17/candidates',hashlib.sha256(canonical(manifest)).hexdigest())
++  reserve=policy['minimumRemainingReserveBytes']
++ return {'artifactVersionReserveBytes':reserve,'artifactWholeAdmitted':artifact_cap_admitted(current+reserve),
++         'artifactReserveDecisionSHA256':R1_RESERVE_SHA256,'artifactReserveBoundToR1':reserve!=policy['initialReserveBytes']}
++
+ def sha(path):
+@@ -214,3 +269,11 @@
+  if any(p.is_symlink()for p in[raw_root,*raw_root.parents]):raise ValueError('CANDIDATE_ROOT_NO_SYMLINK')
+- root=raw_root.resolve();repo=repository();receipt_raw=Path(native_receipt).read_bytes();native=json.loads(receipt_raw);gate=json.loads(Path(qa_gate).read_bytes())
++ root=raw_root.resolve();repo=repository()
++ if not preview_only and root==repo/'evidence/nativejournal17/candidates':
++  with _r1_publication_lock(root) as fd:return _freeze(root,native_receipt,qa_gate,label,_reuse_from,_reuse15_from,preview_only,fd)
++ return _freeze(root,native_receipt,qa_gate,label,_reuse_from,_reuse15_from,preview_only)
++
++def _freeze(root,native_receipt,qa_gate,label,_reuse_from,_reuse15_from,preview_only,publication_fd=None):
++ repo=repository();receipt_raw=Path(native_receipt).read_bytes();native=json.loads(receipt_raw);gate=json.loads(Path(qa_gate).read_bytes())
++ r1=root==repo/'evidence/nativejournal17/candidates'
++ if r1 and (native.get('productKind')!='BETASIM_INTEGRATED' or label!=r1_artifact_policy()['candidateLabel']):raise ValueError('R1_RESERVE_EXACT_INTEGRATED_SCOPE')
+  if type(label)is not str or re.fullmatch('[a-z0-9-]{1,64}',label)is None or gate.get('status')!='PASS':raise ValueError('INDEPENDENT_CHANGED_CLOSURE_GATE_REQUIRED')
+@@ -257,2 +320,5 @@
+  if native.get('productKind')=='BETASIM_INTEGRATED':manifest['immutableObjectReuse']=reuse
++ if r1:
++  manifest['artifactReserveDecisionSHA256']=R1_RESERVE_SHA256
++  manifest['externalFrozenSHA256'][R1_RESERVE_DECISION]=R1_RESERVE_SHA256
+  digest=hashlib.sha256(canonical(manifest)).hexdigest();target=root/digest
+@@ -268,3 +334,5 @@
+  new_objects=sum(round4(len(raw))for h,raw in unique.items()if h not in origins);manifest_bytes=canonical(manifest)+b'\n';namespace_bytes=round4(len(manifest_bytes))+round4(65)+len(directories)*4096;additional=new_objects+namespace_bytes;before=allocated_artifact_union(root)
+- if not artifact_cap_admitted(before+additional)or shutil.disk_usage(repo).free-additional<10*2**30+256*MIB:raise ValueError('CANDIDATE_PREFLIGHT_ARTIFACT20MiB_DISK10GiB:'+str({'current':before,'newObjects':new_objects,'manifestAndDirectoryBound':namespace_bytes,'newDirectoryCount':len(directories),'projected':before+additional,'cap':CAP}))
++ if r1:r1_verify_artifact_namespace(root)
++ reserve_projection=r1_publication_projection(before,additional,label) if r1 else None
++ if (reserve_projection is not None and reserve_projection['admitted'] is not True) or not artifact_cap_admitted(before+additional)or shutil.disk_usage(repo).free-additional<10*2**30+256*MIB:raise ValueError('CANDIDATE_PREFLIGHT_ARTIFACT20MiB_DISK10GiB:'+str({'current':before,'newObjects':new_objects,'manifestAndDirectoryBound':namespace_bytes,'newDirectoryCount':len(directories),'projected':before+additional,'cap':CAP,'artifactReserve':reserve_projection}))
+  reuse_before={h:{'origin':str(path.relative_to(repo)),'mode':stat.S_IMODE(path.stat().st_mode),'linkCount':path.stat().st_nlink,'sha256':sha(path)}for h,path in origins.items()}
+@@ -274,6 +342,13 @@
+   if path.parent!=repo/'evidence/nativejournal17/candidates'or _readonly_content_origin(path,hashlib.sha256(raw).hexdigest(),raw)is None:raise ValueError('RETAINED_NATIVE_HOLD_DRIFT')
+- if preview_only:return {'status':'PURE_FREEZE_ALLOCATION_PREVIEW_NO_MUTATION','path':str(target),'sha256':digest,'sourceFiles':len(payload),'nativeAPKSHA256':native['sha256'],'allocationPreflight':{'beforeBytes':before,'newObjectBoundBytes':new_objects,'manifestAndDirectoryBoundBytes':namespace_bytes,'projectedBytes':before+additional,'cap':CAP},'sourceAndGateValidated':True,'candidateCreated':False,'oldNativeModeOrBytesChanged':False,'immutableOrigins':reuse_before}
++ if preview_only:return {'status':'PURE_FREEZE_ALLOCATION_PREVIEW_NO_MUTATION','path':str(target),'sha256':digest,'sourceFiles':len(payload),'nativeAPKSHA256':native['sha256'],'allocationPreflight':{'beforeBytes':before,'newObjectBoundBytes':new_objects,'manifestAndDirectoryBoundBytes':namespace_bytes,'projectedBytes':before+additional,'cap':CAP,'artifactReserve':reserve_projection},'sourceAndGateValidated':True,'candidateCreated':False,'oldNativeModeOrBytesChanged':False,'immutableOrigins':reuse_before}
++ if r1:
++  if publication_fd is None:raise ValueError('R1_PUBLICATION_FENCE_REQUIRED')
++  # The candidate directory is the first durable publication. Even an empty
++  # failed prefix changes the pinned namespace and forbids another attempt.
++  target.mkdir()
++  os.fsync(publication_fd)
+  root.mkdir(parents=True,exist_ok=True);store.mkdir(exist_ok=True)
+  objects={name:_object(store,raw,origins.get(hashlib.sha256(raw).hexdigest()))for name,raw in payload.items()};extra_objects={name:_object(store,raw,origins.get(hashlib.sha256(raw).hexdigest()))for name,raw in extras.items()}
+- target.mkdir();(target/'source').mkdir()
++ if not r1:target.mkdir()
++ (target/'source').mkdir()
+  for name,(h,obj) in objects.items():dest=target/'source'/name;dest.parent.mkdir(parents=True,exist_ok=True);os.link(obj,dest)
+@@ -285,4 +360,8 @@
+  put(target/'candidate.json',manifest_bytes);put(target/'candidate.sha256',(digest+'\n').encode());(target/'candidate.json').chmod(0o444);(target/'candidate.sha256').chmod(0o444)
+- if not artifact_cap_admitted(allocated_artifact_union(root)):raise ValueError('ARTIFACT20MiB_FAILED_PREFIX_RETAINED')
+- return {'path':str(target),'sha256':digest,'allocatedUniqueBytes':allocated_artifact_union(root),'sourceFiles':len(payload),'nativeAPKSHA256':native['sha256'],'allocationPreflight':{'beforeBytes':before,'newObjectBoundBytes':new_objects,'manifestAndDirectoryBoundBytes':namespace_bytes,'projectedBytes':before+additional},'immutableReuseLinks':[{'sha256':h,**row,'linkCountAfter':origins[h].stat().st_nlink,'modeAfter':stat.S_IMODE(origins[h].stat().st_mode),'bytesUnchanged':sha(origins[h])==h}for h,row in reuse_before.items()]}
++ after=allocated_artifact_union(root)
++ if not artifact_cap_admitted(after):raise ValueError('ARTIFACT20MiB_FAILED_PREFIX_RETAINED')
++ if r1:
++  r1_verify_artifact_namespace(root,digest)
++  if r1_publication_projection(before,after-before,label)['admitted'] is not True:raise ValueError('R1_RESERVE_FAILED_PREFIX_RETAINED')
++ return {'path':str(target),'sha256':digest,'allocatedUniqueBytes':after,'sourceFiles':len(payload),'nativeAPKSHA256':native['sha256'],'allocationPreflight':{'beforeBytes':before,'newObjectBoundBytes':new_objects,'manifestAndDirectoryBoundBytes':namespace_bytes,'projectedBytes':before+additional,'artifactReserve':reserve_projection},'immutableReuseLinks':[{'sha256':h,**row,'linkCountAfter':origins[h].stat().st_nlink,'modeAfter':stat.S_IMODE(origins[h].stat().st_mode),'bytesUnchanged':sha(origins[h])==h}for h,row in reuse_before.items()]}
+ def freeze_reusing_native(root,predecessor,qa_gate,*,label):
+--- a/entry.py
++++ b/entry.py
+@@ -30,3 +30,3 @@
+ from aeris_runtime.metadata_campaign import CONTROL, future_plan
+-from aeris_runtime.candidate import allocated_artifact_union
++from aeris_runtime.candidate import allocated_artifact_union,artifact_reserve_cut
+ 
+@@ -60,2 +60,6 @@
+             else:os.environ[key]=value
++    from aeris_runtime.integrated_release import bound_candidate
++    source_projection=before==str(ROOT/'evidence/nativejournal17/candidates'/('0'*64)) and before_sha=='0'*64
++    selected=bound_candidate()[2] if (before or before_sha) and not source_projection else None
++    artifact=artifact_reserve_cut(artifacts,selected)
+     return {'format':'aeris-unified-whole-release-readonly-admission','role':role_name,'previewSlot':slot,'plannedSteps':len(v['steps']),
+@@ -64,3 +68,3 @@
+       'actualFreeBytes':free,'requiredWholeFreeBytes':required,'diskWholeAdmitted':free>=required,'remainingDeficitBytes':max(0,required-free),
+-      'artifactCurrentBytes':artifacts,'artifactCapBytes':v['artifactCapBytes'],'artifactVersionReserveBytes':6*2**20,'artifactWholeAdmitted':artifacts+6*2**20<=v['artifactCapBytes'],
++      'artifactCurrentBytes':artifacts,'artifactCapBytes':v['artifactCapBytes'],**artifact,
+       'sourceCandidateSignatureAdmission':'REQUIRED_NOT_PROVED_BY_SOURCE_ONLY_AUDIT','metadataPoolChargedOnce':True,'perOwnerCountersUnchanged':True,
+--- a/campaign_admission.py
++++ b/campaign_admission.py
+@@ -20,2 +20,3 @@
+  from aeris_runtime.metadata_budget import OWNERS,CAP
++ from aeris_runtime.candidate import R1_RESERVE_SHA256,r1_artifact_policy
+  required=required_roles(goal);declared=roles();order=tuple(declared)
+@@ -44,3 +45,5 @@
+  if diagnostic['admitted']is not True:blockers.append('DIAGNOSTIC_OR_SOURCE_CUT_REFUSED')
+- if q['metadataCapBytes']!=CAP or q['artifactCapBytes']!=40*2**20 or q['artifactVersionReserveBytes']!=6*2**20:blockers.append('ORIGINAL_CAP_OR_RESERVE_MISMATCH')
++ artifact_policy=r1_artifact_policy()
++ expected_reserve=artifact_policy['minimumRemainingReserveBytes' if q['artifactReserveBoundToR1'] is True else 'initialReserveBytes']
++ if q['metadataCapBytes']!=CAP or q['artifactCapBytes']!=artifact_policy['artifactCapBytes'] or q['artifactVersionReserveBytes']!=expected_reserve or q['artifactReserveDecisionSHA256']!=R1_RESERVE_SHA256:blockers.append('ORIGINAL_CAP_OR_RESERVE_MISMATCH')
+  return {'format':'aeris-betasim25-whole-objective-admission','version':1,'goal':goal,'requiredRoles':list(required),
+@@ -50,3 +53,3 @@
+   'diagnostic':{'currentBytes':diagnostic['currentAllocatedBytes'],'futureBytes':diagnostic['futurePhysicalBoundBytes'],'capBytes':diagnostic['hardEnvelopeBytes'],'sourceControlBound':proof,'rawSemantics':'BOTH_COHORT_AND_ROLE128K_QUOTA_EXHAUSTION_INCOMPLETE_STOP'},
+-  'artifact':{k:q[k]for k in('artifactCurrentBytes','artifactCapBytes','artifactVersionReserveBytes')},
++  'artifact':{k:q[k]for k in('artifactCurrentBytes','artifactCapBytes','artifactVersionReserveBytes','artifactReserveDecisionSHA256','artifactReserveBoundToR1')},
+   'disk':{k:q[k]for k in('actualFreeBytes','requiredWholeFreeBytes','diskWholeAdmitted')},

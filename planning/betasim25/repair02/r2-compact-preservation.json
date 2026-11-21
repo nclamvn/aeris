@@ -1,0 +1,26 @@
+{
+  "planning/betasim25/failed-first-preservation.json.gz": {
+    "drift": [],
+    "endureFiles": 0,
+    "files": 445,
+    "missing": []
+  },
+  "planning/betasim25/preservation-before.json.gz": {
+    "drift": [],
+    "endureFiles": 301,
+    "files": 12799,
+    "missing": []
+  },
+  "planning/betasim25/repair01/draft-source-snapshot.json": {
+    "drift": [],
+    "endureFiles": 0,
+    "files": 220,
+    "missing": []
+  },
+  "planning/betasim25/repair01/r1-readonly-verification.json": {
+    "drift": [],
+    "endureFiles": 0,
+    "files": 28,
+    "missing": []
+  }
+}

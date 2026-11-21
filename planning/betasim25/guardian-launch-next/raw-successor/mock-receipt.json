@@ -1,0 +1,63 @@
+{
+  "candidateOverlayAllocatedBytes": 12288,
+  "candidateOverlaySHA256": "1350f7b18573ff9b6a217d8f727674428e5d0c7387a37b165284f3eb29d1f682",
+  "guardTimingsMocked": true,
+  "loadedSourceSHA256": {
+    "aeris_runtime/inventory.py": "d8b5b70412ced48e42d94729506e6ac991387defce759238872922be7358ba6d",
+    "aeris_runtime/metadata_budget.py": "16998ca8b710a9b1e23826b19fa92848ee6e2021241d323e847b402ef9d658ba",
+    "aeris_runtime/product_runtime.py": "9e16089e03f6cd2837ed2546c64658b5e7e7e4017aeea77e21c83bedeb30ab84",
+    "aeris_runtime/raw_console_io.py": "26ae9fe9b24babac7c3491ea9e9a71baca61102bda57e146386f1c200db4d8c8",
+    "aeris_runtime/raw_retention.py": "c28d3fbdb87a8b127fe73a6509bb47c9f503564cda73c4ca8d563de021395408"
+  },
+  "originalConsoleBytes": 512000,
+  "overlayWriterSealSHA256": "8d1a75dd6f1552862fc3e436bb1f6d635532d825e36fba0b9c9a5d7a71254d2d",
+  "parentWriterSealSHA256": "f94b7a6bb8ab4ef64524462a276cdd8ef996042ffb7f63babe7af994d52ded1e",
+  "productionGuardianCreditBytes": 0,
+  "proof": {
+    "allocatedBytes": 512000,
+    "bytes": 512000,
+    "candidateSHA256": "1350f7b18573ff9b6a217d8f727674428e5d0c7387a37b165284f3eb29d1f682",
+    "caseReceiptSHA256": "8ffd3e733c5ac1f015e246605155ed13565a216e5dacd8b35abdb50f28194af8",
+    "format": "aeris-guardian-raw-console",
+    "guardianCreditBytes": 0,
+    "originalMember": {
+      "context": {
+        "case": "r901",
+        "owner": "guardian",
+        "profile": "SIM_BETA_STORAGE_V1",
+        "role": "polygon",
+        "sourceSHA256": "2222222222222222222222222222222222222222222222222222222222222222"
+      },
+      "failureOnly": false,
+      "format": "aeris-logical-member-prefix",
+      "logicalBytes": 512000,
+      "logicalSHA256": "bc98435bd74940631dca909f40b80b4debad20f6a947aed4b04ab39e4b396255",
+      "member": "console.txt",
+      "memberSealed": true,
+      "physicalBytes": 512397,
+      "physicalSHA256": "5164e469d4224cc3fbc5c736365bb132c083ca3b3e114d869ea0f1ee01958a9c",
+      "throughSequence": 16,
+      "version": 2
+    },
+    "path": "sessions/beta-rc01-betasim25-repair03-short-polygon/raw/guardian-console.raw",
+    "postExport": true,
+    "rawAllocatedBytes": 524288,
+    "rawCapBytes": 138240640,
+    "sha256": "bc98435bd74940631dca909f40b80b4debad20f6a947aed4b04ab39e4b396255",
+    "version": 1
+  },
+  "registryPublished": false,
+  "status": "PASS_MOCK",
+  "tests": [
+    "inventory-recognizes-campaign-case",
+    "export-reservation-recognizes-same-case",
+    "actual-close-500-kib-opaque-console-and-ledger",
+    "same-inode-idempotent",
+    "pre-ledger-interruption-and-exact-adoption",
+    "wrong-sha-refused-without-proof",
+    "full-ap-raw-quota-keeps-pack",
+    "disk-floor-refusal",
+    "failure-drain-original-path",
+    "wrong-case-receipt-refused-in-reader-and-writer"
+  ]
+}

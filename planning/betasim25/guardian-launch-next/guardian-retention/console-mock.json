@@ -1,0 +1,146 @@
+{
+  "archiveSHA256": "2e4e23446e6fdee0c56799c263dda43bc516b1c0baafa650999fe2277416a839",
+  "baselineChargedBytes": 1712128,
+  "candidateC0SHA256": "76bd76b5afca50ef0f0e82d3e71df2415fec838e487855bab64c1572554d2cc7",
+  "directoryChargeBytes": 4096,
+  "exactConsoleBytes": 1687552,
+  "fixtureRoles": 20,
+  "hashSideInformationBytes": 640,
+  "limitBytes": 1597440,
+  "newChargedBytes": 1695744,
+  "productionBudgetCreditBytes": 0,
+  "rejectedInvalidReplays": 5,
+  "residualBytes": 98304,
+  "roles": {
+    "ap-observation": {
+      "consoleBytes": 40960,
+      "legacyRoleCapBytes": 49152,
+      "packSHA256": "03e3aa374a1de61fc68a86e61bf4d0e305dc4a3293bbe469c403c707b9d83a7c",
+      "worstCaseV2BytesWithDirectory": 49152
+    },
+    "ap-reboot": {
+      "consoleBytes": 90112,
+      "legacyRoleCapBytes": 98304,
+      "packSHA256": "a0a9bf7fe85f8234534989ae520fdccccdc11e65c0dad2cbeff3949b29885e28",
+      "worstCaseV2BytesWithDirectory": 98304
+    },
+    "archive-auto-first": {
+      "consoleBytes": 40960,
+      "legacyRoleCapBytes": 49152,
+      "packSHA256": "398bc5941b346f8449c70bebeb5368743294a00b0f01a30b0dca2a3555621a91",
+      "worstCaseV2BytesWithDirectory": 49152
+    },
+    "archive-auto-second": {
+      "consoleBytes": 40960,
+      "legacyRoleCapBytes": 49152,
+      "packSHA256": "2b52476b7596ef20d565349ffba99c6a7f8a009dcce419b30cf53e2dac5c951a",
+      "worstCaseV2BytesWithDirectory": 49152
+    },
+    "archive-auto-third": {
+      "consoleBytes": 40960,
+      "legacyRoleCapBytes": 49152,
+      "packSHA256": "00be2b1d21b83aa85cfac55c1fe34c4854109039d32844970fd223ac4097dd09",
+      "worstCaseV2BytesWithDirectory": 49152
+    },
+    "corridor": {
+      "consoleBytes": 114688,
+      "legacyRoleCapBytes": 122880,
+      "packSHA256": "1352f2550f822e094b2b8d6f7604568115522255f27e93b213fe0df88160932c",
+      "worstCaseV2BytesWithDirectory": 122880
+    },
+    "corridor-1": {
+      "consoleBytes": 114688,
+      "legacyRoleCapBytes": 122880,
+      "packSHA256": "5f50d00763d48e8ee4f413bbc71a044aeb10e2dd4d451720d74a20aec2be44be",
+      "worstCaseV2BytesWithDirectory": 122880
+    },
+    "corridor-2": {
+      "consoleBytes": 114688,
+      "legacyRoleCapBytes": 122880,
+      "packSHA256": "f53dd695624e3a7e0c00700ff65787151d6baf863d000b8026895b6cdbe65ef7",
+      "worstCaseV2BytesWithDirectory": 122880
+    },
+    "corridor-3": {
+      "consoleBytes": 114688,
+      "legacyRoleCapBytes": 122880,
+      "packSHA256": "384e61103d808374dcf92bafc23c11aa088f6876d983f4133ee29b3a01a6c90d",
+      "worstCaseV2BytesWithDirectory": 122880
+    },
+    "fresh-install": {
+      "consoleBytes": 57344,
+      "legacyRoleCapBytes": 65536,
+      "packSHA256": "b013146c0ea138a236925012acd356be5daf63bb7020da0d37ec01410b8a8e56",
+      "worstCaseV2BytesWithDirectory": 65536
+    },
+    "link-loss": {
+      "consoleBytes": 90112,
+      "legacyRoleCapBytes": 98304,
+      "packSHA256": "83ff894c39a4f9c5be4acbf4d9b00a8ab9318c8215f6f510d8e2f757a1e9c125",
+      "worstCaseV2BytesWithDirectory": 98304
+    },
+    "native-gate": {
+      "consoleBytes": 122880,
+      "legacyRoleCapBytes": 131072,
+      "packSHA256": "ad62d5d417cf660eab90c93e74350e1dea76d57de3afb2df9b7a0223b6c01776",
+      "worstCaseV2BytesWithDirectory": 131072
+    },
+    "native-restart": {
+      "consoleBytes": 90112,
+      "legacyRoleCapBytes": 98304,
+      "packSHA256": "da03c2918b7800beb20402720faa9f662ad03743d3edcf3831c052cf16fe4d7e",
+      "worstCaseV2BytesWithDirectory": 98304
+    },
+    "polygon": {
+      "consoleBytes": 114688,
+      "legacyRoleCapBytes": 122880,
+      "packSHA256": "414d5af71eda9b76aba870b7a659a978a2d47d29aa7bd07cc3655a5383d88397",
+      "worstCaseV2BytesWithDirectory": 122880
+    },
+    "polygon-1": {
+      "consoleBytes": 114688,
+      "legacyRoleCapBytes": 122880,
+      "packSHA256": "7f5696d92e0c79a3447f81c4c12002582a5ace52a2b42b12416689a352dfb81e",
+      "worstCaseV2BytesWithDirectory": 122880
+    },
+    "polygon-2": {
+      "consoleBytes": 114688,
+      "legacyRoleCapBytes": 122880,
+      "packSHA256": "aee8f22c970cf2f339231ece823064ac716d400bbf32daf941dd6ace06ad5114",
+      "worstCaseV2BytesWithDirectory": 122880
+    },
+    "polygon-3": {
+      "consoleBytes": 114688,
+      "legacyRoleCapBytes": 122880,
+      "packSHA256": "a0d57709160337d6ca591c6dbf5519a7a6f14895ed5f88fe59f52031a61b6206",
+      "worstCaseV2BytesWithDirectory": 122880
+    },
+    "sdk-first": {
+      "consoleBytes": 57344,
+      "legacyRoleCapBytes": 65536,
+      "packSHA256": "9d5a8cd6b50d18eb07b163a3aef1fda3687a7958ef041b0fb6b0687ab0672af0",
+      "worstCaseV2BytesWithDirectory": 65536
+    },
+    "sdk-second": {
+      "consoleBytes": 57344,
+      "legacyRoleCapBytes": 65536,
+      "packSHA256": "fc44ac5ddef4c66e8f2904dde0241e0cfa82b45b7287d613c5e0f0a0fbe01438",
+      "worstCaseV2BytesWithDirectory": 65536
+    },
+    "unused-maintenance": {
+      "consoleBytes": 40960,
+      "legacyRoleCapBytes": 49152,
+      "packSHA256": "ba3d3bcb5f193fe87032a40f329bbde5249906a7eb18caea7fe4fec127ed5c9a",
+      "worstCaseV2BytesWithDirectory": 49152
+    }
+  },
+  "savedBytes": 16384,
+  "sourceSHA256": {
+    "closed_pack.py": "dbb57628b514e96e211b11de9d71eeee0a00abea7d6ca2795b857dbc6ee7a3de",
+    "cohort_pack.py": "b45ed2d5a3d9edbd7fa019de690962590a8e0f84212494ce1028279ee85a72e1",
+    "cohort_replay.py": "6d1d1cde84a4fda26495e4ca6838c9021726bbb01bba11b4ab7a09d0ef234924",
+    "console_cohort.py": "dc55bf238d7a095fb7a298d65a86b1e2f18c8b896907a03595d6259db128382a",
+    "console_replay.py": "c00ee640ac70655b847f7e12242bc9ea57ae8c5eba60e3a81e1ef1a99dec8d81"
+  },
+  "worstCaseGapBytes": 89472,
+  "worstCaseLosslessFloorBytes": 1686912
+}

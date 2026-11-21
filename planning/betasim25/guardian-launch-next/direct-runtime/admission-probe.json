@@ -1,0 +1,50 @@
+{
+  "allocatedBytes": 49152,
+  "androidSITLStarted": false,
+  "archiveSHA256": "5ed47d79499dc66e4617545decf8cb6964d51c7af749efbac2e16637be72966d",
+  "artifactAvailableBytes": 53248,
+  "blockers": [
+    "SOURCE_PROFILE_REMAINING_GUARDIAN_AND_ACTIVE_PEAK",
+    "LIVE_CANDIDATE_ORIGIN_AND_PRODUCT_PINS_NOT_QUALIFIED",
+    "LIVE_M4901_HANDOFF_NOT_QUALIFIED"
+  ],
+  "guardianAllocation": {
+    "availableGeneralBytes": 2273280,
+    "bestCaseDeficitAfterAllRemainingConsoleOverlapBytes": 118784,
+    "deficitBytes": 647168,
+    "remainingConsoleLeaseBytes": 528384,
+    "requiredGeneralBytes": 2920448,
+    "roleAndConsoleDeficitBytes": 294912,
+    "verifiedOverlapBytes": 0
+  },
+  "handoffMock": {
+    "fixtureLocks": 6,
+    "ingressRevokedAfterEOF": true,
+    "inheritedPythonAndNode": true,
+    "observedPIDs": [
+      74467,
+      75529,
+      77490,
+      77849,
+      77999
+    ],
+    "pidObservation": "MOCK_ABSENT",
+    "quarantinedBytes": 1150976,
+    "quarantinedLeases": 7,
+    "refundBytes": 0
+  },
+  "packedBootstrapSHA256": "2cb37a1daefc784ad0605093516f256b6f5c508ed57a8aee0c1c437cc6f6c58d",
+  "packedGuardianBootstrapTests": 2,
+  "packedNodeSHA256": "410c749c3f78ef490cba982f8526b29ec21c6c806eb92f86ceaaead6014168dd",
+  "packedPythonModules": {
+    "aeris_runtime/campaign.py": "a2e5b0792dff9dc1dff1dcbf015243fcc47638639f426400e7b8d267619603b3",
+    "aeris_runtime/fence_component.py": "23eddf0116ebf0d09055090b9888fcc89f9bbd0248feedbb6d0abb076f9a1fd0",
+    "aeris_runtime/guardian_allocation.py": "4b6bce992309d9f8245f1eccdd794761d388a551d31c3734712fb8ae8f6bf166",
+    "aeris_runtime/host_health.py": "70d01ab826f2d7b4a257fc5a3ed245002fcb73c0db6a47cdd2a567b2de379cdb",
+    "aeris_runtime/resource_model.py": "2883b29d76599e931fd6638455c781b7e745aad36bc7f1ba90a5c2ebaa28fbf3",
+    "aeris_runtime/startup_budget.py": "b3d7345982c522c78e247bb72ca6ca943dfb26bb7440097bd203b0759da981ce",
+    "aeris_runtime/storage_profile.py": "b71dd05804e7121bb48dc8e5d788d3a38cc959f5267b60f9d9fe232232029556"
+  },
+  "status": "REFUSED",
+  "verifiedFrozenPythonModules": 51
+}
