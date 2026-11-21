@@ -1,5 +1,7 @@
 # Delivery roadmap · gates, no committed dates
 
+The active Android–SITL priority is the [fresh-install beta workstream](../planning/betarc01/FRESH-INSTALL-BETA.md). It defines the next operator outcome, the limits for each repair cycle, and the separate track for historical data recovery.
+
 Owner decision 2026-10-12: independent RtR GCS to replace RAGAS through A/B evaluation, competitive by workflow with DJI. No RAGAS application source reuse. Survey is the first workflow of the full flight/payload/mission/data product. AI-native development is supported by contracts, deterministic cores and executable evaluation evidence; runtime AI flight authority is not implied.
 
 | Milestone | Deliverable | Exit gate |
