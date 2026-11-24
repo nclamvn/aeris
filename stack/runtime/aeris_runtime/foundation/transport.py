@@ -122,10 +122,15 @@ class TransportHub:
     """One owned thread/epoch, independently primed real guard and bounded logs."""
     def __init__(self,out,run,epoch,boot,maximum_seconds,*,publication_budget=None,cut_request_path=None):
         self.out=Path(out);self.context=Context(run,epoch,boot);self.maximum_seconds=maximum_seconds
-        from ..metadata_budget import MetadataBudget
-        root=os.environ.get('AERIS_METADATA_BUDGET')
-        self.publication_budget=publication_budget if publication_budget is not None else MetadataBudget.attach(root)if root else None
-        if type(self.publication_budget)is not MetadataBudget or self.out.resolve()!=self.publication_budget.evidence/'sessions'/run/'raw':raise ValueError('HOST_TRANSPORT_SAME_CAMPAIGN_PUBLICATION_ROOT')
+        from ..lane import current as _lane
+        if _lane()=='fast':
+            from ..fast_budget import LocalPublicationBudget as _Budget
+            root=os.environ.get('AERIS_FAST_EVIDENCE')
+        else:
+            from ..metadata_budget import MetadataBudget as _Budget
+            root=os.environ.get('AERIS_METADATA_BUDGET')
+        self.publication_budget=publication_budget if publication_budget is not None else _Budget.attach(root)if root else None
+        if type(self.publication_budget)is not _Budget or self.out.resolve()!=self.publication_budget.evidence/'sessions'/run/'raw':raise ValueError('HOST_TRANSPORT_SAME_CAMPAIGN_PUBLICATION_ROOT')
 
         self.cut_request_path=Path(cut_request_path)if cut_request_path is not None else self.out/'cut-request.json'
         if cut_request_path is not None:

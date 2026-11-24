@@ -89,3 +89,8 @@ runtime/test-executions/
 /handoff/receiver-runtime03/*.log
 /handoff/receiver-runtime03/local/
 /handoff/receiver-runtime03/reports/
+
+# Locally built physics kernels (make -C stack kernel). Only the sealed macOS/3.14 binary is versioned.
+/stack/runtime/pilot/betaintegrated01/runtime/_sim32_kernel.*.so
+!/stack/runtime/pilot/betaintegrated01/runtime/_sim32_kernel.cpython-314-darwin.so
+/runtime/fast-lane/

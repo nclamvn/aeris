@@ -87,9 +87,12 @@
  ],
  "apkSHA256": "6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f",
  "apkSourceSHA256": "1cca2e3cbf570e15b287932b6a0cb6106a94170a0893539fd2b104f337c36f25",
+ "nodeClosureMissing": [
+  "pilot/workbench02/workflow.mjs"
+ ],
  "counts": {
-  "files": 302,
-  "runtime": 283,
+  "files": 394,
+  "runtime": 375,
   "android": 18
  },
  "files": {
@@ -1057,6 +1060,38 @@
    "sha256": "061a62567be1db466e4cf02aef06a0513c4f48b5bb6946357883ee26fa5e7f35",
    "origin": "capsule-chain:b2efcc484696"
   },
+  "runtime/app/core/compiler.mjs": {
+   "sha256": "f30223bb98d493a36012676edf24d8220e04fcf799ab0f15481e018ff63b5557",
+   "origin": "app/core/compiler.mjs (node companion closure)"
+  },
+  "runtime/app/core/geo-pins.mjs": {
+   "sha256": "d55b0139b877390ecb746c43104f6944d262aed298e7777673ea767ffcb6ce3f",
+   "origin": "app/core/geo-pins.mjs (node companion closure)"
+  },
+  "runtime/app/core/geo-policy.mjs": {
+   "sha256": "37ee82b38648bd82e59b2ca526d91de41207e2fea22bc5549a1a34002a246e66",
+   "origin": "app/core/geo-policy.mjs (node companion closure)"
+  },
+  "runtime/app/core/geo-quality.mjs": {
+   "sha256": "4233a94a29d3661b724542e35b4e177b0b4c9e14f6d34c8cc7d98f6867ec27ae",
+   "origin": "app/core/geo-quality.mjs (node companion closure)"
+  },
+  "runtime/app/core/geodata.mjs": {
+   "sha256": "4745f0b7b4ebe002cf5bb728e835078a3424796162712219761a32a1472e1059",
+   "origin": "app/core/geodata.mjs (node companion closure)"
+  },
+  "runtime/app/core/qgc.mjs": {
+   "sha256": "d2de74f83d5bef53530f88203cfbb9d232689b324023107ce67e3bcaddbe09d8",
+   "origin": "app/core/qgc.mjs (node companion closure)"
+  },
+  "runtime/app/core/survey.mjs": {
+   "sha256": "c41beb843a59400aaaf88a9efe7e6bb67f4e5ac3547e0504f1ae433f4801033e",
+   "origin": "app/core/survey.mjs (node companion closure)"
+  },
+  "runtime/app/core/vehicle-profile.mjs": {
+   "sha256": "7981c969ab27bb0086d5c081ac88a81882b7935b68b40408131d558c26f1df0e",
+   "origin": "app/core/vehicle-profile.mjs (node companion closure)"
+  },
   "runtime/avd-index.ini": {
    "sha256": "ef842f49a268d590ef50cf82825e9d147bd623984070c25b8f21c99bf43bbde4",
    "origin": "capsule-chain:b2efcc484696"
@@ -1069,17 +1104,97 @@
    "sha256": "39d51d895e9fe41b248f224cf77e899489e17d1bac29a30d033c451c4bca16a6",
    "origin": "capsule-chain:b2efcc484696"
   },
-  "runtime/node/companion.mjs": {
-   "sha256": "7c9c978f9bbb759cf2a6a00c16f27c3e2c2fbc0760e035000e151d21e80166e6",
-   "origin": "capsule-chain:b2efcc484696"
+  "runtime/media/big02/capture-package.mjs": {
+   "sha256": "5a6d40937a27166367176bf33bcba3d23cbf64c1588fe1d409108d3b79d62ac7",
+   "origin": "media/big02/capture-package.mjs (node companion closure)"
   },
-  "runtime/node/node-fence.mjs": {
-   "sha256": "410c749c3f78ef490cba982f8526b29ec21c6c806eb92f86ceaaead6014168dd",
-   "origin": "capsule-chain:b2efcc484696"
+  "runtime/media/big02/geotag.mjs": {
+   "sha256": "b7b037b53e3ea7120fcc1dad48109d532c7527924891a6ab3f61b3c19aba3a2b",
+   "origin": "media/big02/geotag.mjs (node companion closure)"
   },
-  "runtime/node/zip-ingress.mjs": {
-   "sha256": "c81a6daba34851457bceade7d30b5f0d28255876655107b07c01ed67944c42ef",
-   "origin": "capsule-chain:b2efcc484696"
+  "runtime/media/big02/relay-core.mjs": {
+   "sha256": "56ddcbbe265106f56e8be9de8944610424fa9804060b64b62262df320dda15f5",
+   "origin": "media/big02/relay-core.mjs (node companion closure)"
+  },
+  "runtime/native/native94/assets/mission-fixtures92.mjs": {
+   "sha256": "255f5d9aa92ea6f198e299d17526bb0904e6a9326284b86b922ff3ed060251e0",
+   "origin": "native/native94/assets/mission-fixtures92.mjs (node companion closure)"
+  },
+  "runtime/native/native94/assets/mission92.mjs": {
+   "sha256": "16c24b7c51657b66b9bdb4e86f9faa8772218716e75e59602a9c1990ecb20090",
+   "origin": "native/native94/assets/mission92.mjs (node companion closure)"
+  },
+  "runtime/native/native94/assets/offline94.mjs": {
+   "sha256": "2dc90513f2414effdb5bcadd41d5f51c5ebd2f7d786bc04823193340173e1d6d",
+   "origin": "native/native94/assets/offline94.mjs (node companion closure)"
+  },
+  "runtime/native/native94/assets/offline94/auto.mjs": {
+   "sha256": "d870ec3781da61219a3a75584802c39272928f44806f25a998964211b945f82a",
+   "origin": "native/native94/assets/offline94/auto.mjs (node companion closure)"
+  },
+  "runtime/native/native94/assets/offline94/common.mjs": {
+   "sha256": "f9fbe31c34b1be11e4e183f04db79835a506ec41c21bc05af737561beba23427",
+   "origin": "native/native94/assets/offline94/common.mjs (node companion closure)"
+  },
+  "runtime/native/native94/assets/offline94/compiler.mjs": {
+   "sha256": "f30223bb98d493a36012676edf24d8220e04fcf799ab0f15481e018ff63b5557",
+   "origin": "native/native94/assets/offline94/compiler.mjs (node companion closure)"
+  },
+  "runtime/native/native94/assets/offline94/domain.mjs": {
+   "sha256": "6a4bb52cf6cea37c28c9400571795a50b70edff04a45a68fc03638ae8c576e41",
+   "origin": "native/native94/assets/offline94/domain.mjs (node companion closure)"
+  },
+  "runtime/native/native94/assets/offline94/kml.mjs": {
+   "sha256": "546711f59ebbc3be9f79f65b4200956a450a83755bb2e37f705ff92b5c6f4fe7",
+   "origin": "native/native94/assets/offline94/kml.mjs (node companion closure)"
+  },
+  "runtime/native/native94/assets/offline94/planner.mjs": {
+   "sha256": "cd4c73f065235e9ee4a7f7c3536793804de568c656ff2f1d465dafb233a48085",
+   "origin": "native/native94/assets/offline94/planner.mjs (node companion closure)"
+  },
+  "runtime/native/native94/assets/offline94/qgc.mjs": {
+   "sha256": "d2de74f83d5bef53530f88203cfbb9d232689b324023107ce67e3bcaddbe09d8",
+   "origin": "native/native94/assets/offline94/qgc.mjs (node companion closure)"
+  },
+  "runtime/native/native94/assets/offline94/survey.mjs": {
+   "sha256": "c41beb843a59400aaaf88a9efe7e6bb67f4e5ac3547e0504f1ae433f4801033e",
+   "origin": "native/native94/assets/offline94/survey.mjs (node companion closure)"
+  },
+  "runtime/native/native94/assets/workflow/preflight/sha256.mjs": {
+   "sha256": "55188f633120c1178e27e454411bf1fe71537352c38e0c0c58b5f00cd62b0395",
+   "origin": "native/native94/assets/workflow/preflight/sha256.mjs (node companion closure)"
+  },
+  "runtime/payload/gateway01/mock-adapter.mjs": {
+   "sha256": "305190deed9a7d400ee1782cfe0b961c6ba8f17703d447a1a2d4da365fa083bb",
+   "origin": "payload/gateway01/mock-adapter.mjs (node companion closure)"
+  },
+  "runtime/pilot/aeris57/domain.mjs": {
+   "sha256": "819bce14dc47ff1b1f4c1f5e7d73ac01d66179d9b5aae7478a8249cf234f7f84",
+   "origin": "pilot/aeris57/domain.mjs (node companion closure)"
+  },
+  "runtime/pilot/apflight36/types.mjs": {
+   "sha256": "03c950a61db5b17ec96f92b8e082bc7dddd5db755d63558f3c6ce4a1187d2ea6",
+   "origin": "pilot/apflight36/types.mjs (node companion closure)"
+  },
+  "runtime/pilot/apflight36/vendor/common.mjs": {
+   "sha256": "2c4437d77352884692b8a7cc102543106f88d13fb58e38d432b7c7cbf659e16f",
+   "origin": "pilot/apflight36/vendor/common.mjs (node companion closure)"
+  },
+  "runtime/pilot/apstream40/definitions.mjs": {
+   "sha256": "b881e15a33e92634ded232fc25b43693e558b662a36dd82571300899d261da7d",
+   "origin": "pilot/apstream40/definitions.mjs (node companion closure)"
+  },
+  "runtime/pilot/apstream40/wire.mjs": {
+   "sha256": "9da65239d439fe94fc3223d70923925feff6e01c42a8943b1b1d3db32105f245",
+   "origin": "pilot/apstream40/wire.mjs (node companion closure)"
+  },
+  "runtime/pilot/auto63/compiler.mjs": {
+   "sha256": "ad261d588a317659acdd7475cf6b0c47f3fc8c5ea44db9a3f1458f49203b84f9",
+   "origin": "pilot/auto63/compiler.mjs (node companion closure)"
+  },
+  "runtime/pilot/beta06g4/clock-diagnostic-adapter.mjs": {
+   "sha256": "ee7b1cf55e9e9b9c0a0c54d14ab602137e9df316c36c2f3ee0490120d6b5b411",
+   "origin": "pilot/beta06g4/clock-diagnostic-adapter.mjs (node companion closure)"
   },
   "runtime/pilot/betaintegrated01/clock/correlation.py": {
    "sha256": "a1ffefb579b9fadf0b5e3a0d738ba9eb1d4256f31a713279352f0330c1f6ed61",
@@ -1113,6 +1228,62 @@
    "sha256": "6e2c77cc1202a83e5b009b1a06393057546a120ef20d9a8062a5f0bfc98d40c1",
    "origin": "pilot/betaintegrated01/runtime/physics_reference.py"
   },
+  "runtime/pilot/betaworkbench05/ui-projection.mjs": {
+   "sha256": "817359ef4370c3b0a491f89d23c63030f84a177d6ef3fe8f4586bfbcbda6b8fd",
+   "origin": "pilot/betaworkbench05/ui-projection.mjs (node companion closure)"
+  },
+  "runtime/pilot/clockvideo05/media/clock-journal.mjs": {
+   "sha256": "a2643da231d464babca2459f05b1ff75169381712072edae340399a4d0772503",
+   "origin": "pilot/clockvideo05/media/clock-journal.mjs (node companion closure)"
+  },
+  "runtime/pilot/field01/evidence/schema.mjs": {
+   "sha256": "c75aa722798c2d95bfe574771b6af2cd5c65b38d647db6b801ff25cab0a4d558",
+   "origin": "pilot/field01/evidence/schema.mjs (node companion closure)"
+  },
+  "runtime/pilot/field01/gateway.mjs": {
+   "sha256": "5101ac0130cf1094f19a77396165a113a65111c9ce25a4cc15bf44abc95d0d78",
+   "origin": "pilot/field01/gateway.mjs (node companion closure)"
+  },
+  "runtime/pilot/field02/client-session.mjs": {
+   "sha256": "2610bc61448981393e45f403d4c7cc0fc7bed054a3216b41366d558c99baaa89",
+   "origin": "pilot/field02/client-session.mjs (node companion closure)"
+  },
+  "runtime/pilot/field02/evidence/schema.mjs": {
+   "sha256": "50c725ccaf896b4ecde6171620f371392c4bcfa4999e079274373f8c6ef541a0",
+   "origin": "pilot/field02/evidence/schema.mjs (node companion closure)"
+  },
+  "runtime/pilot/field02/gateway.mjs": {
+   "sha256": "e155518476e3e9b0558240ddd7df5b763ea9c85fdc27de23262e5fd18dfb8dd2",
+   "origin": "pilot/field02/gateway.mjs (node companion closure)"
+  },
+  "runtime/pilot/mapping51/common.mjs": {
+   "sha256": "c2b9d0e179c2f726870ea98cbd9b7f1fc3d1f5eb5395431084944fae784ca09a",
+   "origin": "pilot/mapping51/common.mjs (node companion closure)"
+  },
+  "runtime/pilot/mapping51/fixtures.mjs": {
+   "sha256": "411d47393f00454abf3a566590031adfa2642e3a5e684c3645bc4ec49e1fbb91",
+   "origin": "pilot/mapping51/fixtures.mjs (node companion closure)"
+  },
+  "runtime/pilot/mapping51/planner.mjs": {
+   "sha256": "1873c09ce7d35788078ecb61a5827381f9c7e7a8edc32706c9545664ac1d49d5",
+   "origin": "pilot/mapping51/planner.mjs (node companion closure)"
+  },
+  "runtime/pilot/mapping51/readiness.mjs": {
+   "sha256": "c2e3fae7428d2ea72736e123c937c6dc3d70e575a1763547a7625fea66ffe97d",
+   "origin": "pilot/mapping51/readiness.mjs (node companion closure)"
+  },
+  "runtime/pilot/mavflight37/definitions.mjs": {
+   "sha256": "171efcad793fa2d6863d412a583428d2fc809d464a1aae1053e1949b69f24350",
+   "origin": "pilot/mavflight37/definitions.mjs (node companion closure)"
+  },
+  "runtime/pilot/mavflight37/wire.mjs": {
+   "sha256": "daa9979d57ab2219bcb3a8903a87897866166d197ff6f49e54b54d403276f53f",
+   "origin": "pilot/mavflight37/wire.mjs (node companion closure)"
+  },
+  "runtime/pilot/mission55/geo.mjs": {
+   "sha256": "84a9bd201e22a91d62f50b04c8a92c76dd9fa93220c23e5147cb3563fc1e8220",
+   "origin": "pilot/mission55/geo.mjs (node companion closure)"
+  },
   "runtime/pilot/mission55/vendor/geographiclib/__init__.py": {
    "sha256": "5b3f53cb92f7ee965dde15eae8dfd95fb2cc784c61230b8dfc1617da2616eddb",
    "origin": "pilot/mission55/vendor/geographiclib/__init__.py"
@@ -1145,6 +1316,18 @@
    "sha256": "ee80c19cef18a35b24d22acbf7bd8fced59d42a09ac19100221d016df20a118c",
    "origin": "pilot/mission55/vendor/geographiclib/polygonarea.py"
   },
+  "runtime/pilot/workbench01/core.mjs": {
+   "sha256": "5c2abe18e29423eb3db3d90f97332c895cbd52bf6037ea8e92404d314217cf99",
+   "origin": "pilot/workbench01/core.mjs (node companion closure)"
+  },
+  "runtime/pilot/workbench02/project-ui.mjs": {
+   "sha256": "921dc2d32e22956b69989f8c7d1799bc02aaee4537f5fc57c37ea242bd40c3d8",
+   "origin": "pilot/workbench02/project-ui.mjs (node companion closure)"
+  },
+  "runtime/pilot/workbench02/sitl-contract.mjs": {
+   "sha256": "4bf4612352d6972b6d96995615006eb99a3184ca12b7014e644543be83d19e19",
+   "origin": "pilot/workbench02/sitl-contract.mjs (node companion closure)"
+  },
   "runtime/planning/betaandroid01/fresh/replay.py": {
    "sha256": "e71a62e762e9b792438ba72a94ef28c9a0ac0a85693a617caf4733cf23f12a75",
    "origin": "planning/betaandroid01/fresh/replay.py"
@@ -1152,6 +1335,14 @@
   "runtime/planning/betaandroid01/fresh/runner.py": {
    "sha256": "cea17c5ce92b5f3d9634395717f37864db9df2c7d8ee5c49ecdbdeb888dfd493",
    "origin": "planning/betaandroid01/fresh/runner.py"
+  },
+  "runtime/planning/betaandroid01/product/main-session-codec09c.mjs": {
+   "sha256": "e962605c89939bf0548bc683ab3f8c4fa76c1184efc6ea9b139672c2c9678632",
+   "origin": "planning/betaandroid01/product/main-session-codec09c.mjs (node companion closure)"
+  },
+  "runtime/planning/betaandroid01/terminal.mjs": {
+   "sha256": "f61aa6f8956aa8b1ee42fe511d6d86b5b055388a2d58c5e435b14f4625731d4d",
+   "origin": "planning/betaandroid01/terminal.mjs (node companion closure)"
   },
   "runtime/planning/betaandroid02/archive_index.py": {
    "sha256": "f7865c03a52221ec4561fe7173a642b4e6308d9133500d2954b73673d09a2587",
@@ -1173,6 +1364,10 @@
    "sha256": "7efbb7efc66ca9ed210426bd92a120f3238fcfaab1b830b1d53ba30d479306cf",
    "origin": "planning/betarc01/archive/common_rc01.py"
   },
+  "runtime/planning/betarc01/command_h10/command-result-h10.mjs": {
+   "sha256": "f9be97880862210bf31da1bb36d89df6a1cb11b3c8f82da1a980583c02432773",
+   "origin": "planning/betarc01/command_h10/command-result-h10.mjs (node companion closure)"
+  },
   "runtime/planning/betarc01/continuation_h11/anchor.py": {
    "sha256": "fc4d824d935617688fec46fa315e1258f266d4384398a1a9a464116b72f3a28b",
    "origin": "planning/betarc01/continuation_h11/anchor.py"
@@ -1180,6 +1375,10 @@
   "runtime/planning/betarc01/continuation_h13/anchor.py": {
    "sha256": "496e4e3c9d69346cd3981096c2b9a36905da37b6af1e13e7c81995757b64bb5b",
    "origin": "planning/betarc01/continuation_h13/anchor.py"
+  },
+  "runtime/planning/betarc01/continuation_h13/release-plan-h13.mjs": {
+   "sha256": "8508fe699d5ad03a7222f0f510d4ea1d3607d7aecb51ec1219339e628357009e",
+   "origin": "planning/betarc01/continuation_h13/release-plan-h13.mjs (node companion closure)"
   },
   "runtime/planning/betarc01/diagnostics/package_device01.py": {
    "sha256": "e617e601baa41e7a8b85108e9db152e1ead1d598e18858387f940a2c858123f5",
@@ -1209,6 +1408,122 @@
    "sha256": "1b623c494ab1250af2b40b421863c369dc0201cbab0bfab4403b2b2a09a5f4f2",
    "origin": "planning/betarc01/tar_profile_h7/reader.py"
   },
+  "runtime/planning/betasim-integrated01/product/broker-capture.mjs": {
+   "sha256": "6e65ae4585dbba883570426370c422e11f8cb44e2ed14562bbc0f9fdab373d16",
+   "origin": "planning/betasim-integrated01/product/broker-capture.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/broker-store.mjs": {
+   "sha256": "32baf61785f75f2840502fcec75493dd05898f617425db381b7b3de245938a17",
+   "origin": "planning/betasim-integrated01/product/broker-store.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/capture-schema.mjs": {
+   "sha256": "e979fce50a003a3bd3845e71896bae31ec28eddfc3712e4b35616e9356ea79fb",
+   "origin": "planning/betasim-integrated01/product/capture-schema.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/codec-capabilities09.mjs": {
+   "sha256": "c611d08207c84b017c1445708599f04815ca3d389da4b5ab7c7604e8192a3529",
+   "origin": "planning/betasim-integrated01/product/codec-capabilities09.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/codec-gate09.mjs": {
+   "sha256": "aeef923c4e9bf2860942e1262742d3c7de01c018b408b290b9ca2c4bd6aa0be1",
+   "origin": "planning/betasim-integrated01/product/codec-gate09.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/flight-health.mjs": {
+   "sha256": "db9d620f717917e92f19a698c3b63e4d2edb91702b7c7d9cace002340e94d12d",
+   "origin": "planning/betasim-integrated01/product/flight-health.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/input-journal.mjs": {
+   "sha256": "cd322c43400463a2de2bec46fbebf50c3a011389bdcd6e12a4b9554d1aa33654",
+   "origin": "planning/betasim-integrated01/product/input-journal.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/mission.mjs": {
+   "sha256": "eaf6db7cbe43757f8c122430dca13c7092ea456383e4d319748a233a132105a1",
+   "origin": "planning/betasim-integrated01/product/mission.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/native-clock.mjs": {
+   "sha256": "461d288a142751c4eb62ab533550db66f1dcbfa98b8aa1768d979073cbf2b30c",
+   "origin": "planning/betasim-integrated01/product/native-clock.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/native-cold.mjs": {
+   "sha256": "8be22136ef0ed4a0bd8a68d47b44147ff0bed26cd5b4868be23ed53a8ee8509b",
+   "origin": "planning/betasim-integrated01/product/native-cold.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/native-producer.mjs": {
+   "sha256": "42a2004b06439085c0cb270e0aae965b5d47c30416ae3f8f1329f1be913450a7",
+   "origin": "planning/betasim-integrated01/product/native-producer.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/native-tar.mjs": {
+   "sha256": "f079697c3fc2ba9f35e8e5cbb3435461acc8fdcc1694312f9f7f85043779f851",
+   "origin": "planning/betasim-integrated01/product/native-tar.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/operators.mjs": {
+   "sha256": "2c337d84fe03339239c4b5e60f9b91a6805a6e6b1f2e58e20d8fdbcd08f6b36d",
+   "origin": "planning/betasim-integrated01/product/operators.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/owner.mjs": {
+   "sha256": "bc5fdbdd507700add96098e086a85392c1fa964a0f3c987b79e6571f82415359",
+   "origin": "planning/betasim-integrated01/product/owner.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/package.mjs": {
+   "sha256": "b470ec7021207d2d26faa324afbeada6147de7c311c5c75805371187c01e0329",
+   "origin": "planning/betasim-integrated01/product/package.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/payload-peers.mjs": {
+   "sha256": "43d0943164e76412f7288fa54ce11f4fcc66590faf737706a6c50aa5afac958c",
+   "origin": "planning/betasim-integrated01/product/payload-peers.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/publisher-codec09.mjs": {
+   "sha256": "d1a8e1fb1a61fe0edc5b806d733af2fea491d5279774b5b6f02f1a9d299cd242",
+   "origin": "planning/betasim-integrated01/product/publisher-codec09.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/raw-handoff.mjs": {
+   "sha256": "6f4cf0f9d61b3c32ebafa8409ce39dfd6e8ca19dae0c8f2469f2fe8f91b9a987",
+   "origin": "planning/betasim-integrated01/product/raw-handoff.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/replay-contract.mjs": {
+   "sha256": "c920a3dae9a5738fbee608cacf328036bb4b358bdfdcc6a98567ee6c812c6c44",
+   "origin": "planning/betasim-integrated01/product/replay-contract.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/semantic-journal.mjs": {
+   "sha256": "beea182e496efb56cf980f25e723fe929a1cdffeeda34fe7d6ab6ca18fc2c8b7",
+   "origin": "planning/betasim-integrated01/product/semantic-journal.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/touch-mapping.mjs": {
+   "sha256": "e549f4e134863b1cbab87f92dd29d0dfbe046115caef387917ca716f395bc766",
+   "origin": "planning/betasim-integrated01/product/touch-mapping.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/ui-state.mjs": {
+   "sha256": "18f9d0361670df1c6fb5e7fb4419234a50d956d1396010bbc744d6734034707b",
+   "origin": "planning/betasim-integrated01/product/ui-state.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/video-quality.mjs": {
+   "sha256": "2bf23d6e0efd13cc839e8b121c2e336e03dc06b2f8a94d31608dd56d0ea147e3",
+   "origin": "planning/betasim-integrated01/product/video-quality.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/video-windows.mjs": {
+   "sha256": "c2439432297e29c1b9994c046c88048a14c47a6b8de4a772c538020746d4443e",
+   "origin": "planning/betasim-integrated01/product/video-windows.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/workbench-control.mjs": {
+   "sha256": "d4815c4afb15eb73778c72480495b8419f2f4d2dc97685c8bdc52fc31f231c91",
+   "origin": "planning/betasim-integrated01/product/workbench-control.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/product/writer-client.mjs": {
+   "sha256": "f6fbeba337e1981d0eff2cb8538e1d8251b5dfe978e1caf775cfc1d725c6475a",
+   "origin": "planning/betasim-integrated01/product/writer-client.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/scene/assets.mjs": {
+   "sha256": "766baf7cae0d1540647c0dbd0e68f97b4b0fda079bba2aa2c6568526143b2f69",
+   "origin": "planning/betasim-integrated01/scene/assets.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/scene/observer.mjs": {
+   "sha256": "1fa5d2167235f8683d12e2a5e15b7b20294612f29820fab62158259f874b61ed",
+   "origin": "planning/betasim-integrated01/scene/observer.mjs (node companion closure)"
+  },
+  "runtime/planning/betasim-integrated01/scene/publisher-projection.mjs": {
+   "sha256": "6c8a99d66167bdfc3777afccf87886afedf9311826b154937d85c602bc9c7178",
+   "origin": "planning/betasim-integrated01/scene/publisher-projection.mjs (node companion closure)"
+  },
   "runtime/planning/betasimrc01/control.py": {
    "sha256": "3ff3e39e7368570277246954a5b85612f07afc5576af36f52600fb82718fb415",
    "origin": "planning/betasimrc01/control.py"
@@ -1220,6 +1535,14 @@
   "runtime/planning/betasimrc02/archive_index.py": {
    "sha256": "8d0a20c8ef20538adff1ccedf59ee88c5765565b332d041001fbfbf8d2d35b71",
    "origin": "planning/betasimrc02/archive_index.py"
+  },
+  "runtime/planning/betasimrc02/corpus.mjs": {
+   "sha256": "bb7bdd70a73015d0657777ae66074ad2fc734a7632d358eaab2b420b04050b37",
+   "origin": "planning/betasimrc02/corpus.mjs (node companion closure)"
+  },
+  "runtime/planning/betasimrc02/product/server-codec09c.mjs": {
+   "sha256": "51699e73d19c10c0d4c166e79b4ec4f8df19c444094a91c0fc498af7c288e7a0",
+   "origin": "planning/betasimrc02/product/server-codec09c.mjs (node companion closure)"
   },
   "runtime/planning/betasimrc02/runtime-betasim25-repair02/administrative.py": {
    "sha256": "e2793a24a3ebea6ec73c58f3c0e1efd5e8f424aca4d1808a92a55b86e92e4f2b",
@@ -1273,6 +1596,18 @@
    "sha256": "22c5ee809224c6714ffbdb6ae1775040c25a534b95a450be27012c96f54235fe",
    "origin": "planning/betasimrc02/runtime-betasim25-repair02/lifecycle.py"
   },
+  "runtime/planning/betasimrc02/runtime-betasim25-repair02/node/companion.mjs": {
+   "sha256": "7c9c978f9bbb759cf2a6a00c16f27c3e2c2fbc0760e035000e151d21e80166e6",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/planning/betasimrc02/runtime-betasim25-repair02/node/node-fence.mjs": {
+   "sha256": "410c749c3f78ef490cba982f8526b29ec21c6c806eb92f86ceaaead6014168dd",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/planning/betasimrc02/runtime-betasim25-repair02/node/zip-ingress.mjs": {
+   "sha256": "c81a6daba34851457bceade7d30b5f0d28255876655107b07c01ed67944c42ef",
+   "origin": "capsule-chain:b2efcc484696"
+  },
   "runtime/planning/betasimrc02/runtime-betasim25-repair02/profile_contract.py": {
    "sha256": "29b3efe33a26ec66bddf8f4c02a86a3a998f8097a22c97efbf8b4ff39c1c645b",
    "origin": "planning/betasimrc02/runtime-betasim25-repair02/profile_contract.py"
@@ -1293,9 +1628,45 @@
    "sha256": "2fa9ff1faa05a276d0d9651c073c8c1001b5d10f75e33bfc5f3804065f6cc7e8",
    "origin": "planning/nativejournal17/archive_verifier17.py"
   },
+  "runtime/planning/nativejournal17/native-cold17.mjs": {
+   "sha256": "ac039cf750d668364dc4380fd5fa2b1922078fe6a77e1f8b75fc7ed1bcc05ee2",
+   "origin": "planning/nativejournal17/native-cold17.mjs (node companion closure)"
+  },
+  "runtime/planning/nativejournal17/native-tar17.mjs": {
+   "sha256": "c575566498b561134f734b9911a24a0ed9b5b66cd05820634e3fb4a78402805f",
+   "origin": "planning/nativejournal17/native-tar17.mjs (node companion closure)"
+  },
+  "runtime/planning/nativejournal17/native-unused17.mjs": {
+   "sha256": "28957936b3445208ffd0df600a08e8d7676fa84b78a789727fb0b1528f19a859",
+   "origin": "planning/nativejournal17/native-unused17.mjs (node companion closure)"
+  },
+  "runtime/planning/nativejournal17/product/media-server-codec09.mjs": {
+   "sha256": "faa1496c450ddad565821b37b3cb2e376e4df9c3ec6b6ba675d93def9c68c876",
+   "origin": "planning/nativejournal17/product/media-server-codec09.mjs (node companion closure)"
+  },
   "runtime/planning/nativejournal17/receiver17.py": {
    "sha256": "7849b9d0f235fbca0177c59861df4217ba75e0179077260a2d7a5936be206c6c",
    "origin": "planning/nativejournal17/receiver17.py"
+  },
+  "runtime/planning/nativejournal17/runtime/root-wire-media09c.mjs": {
+   "sha256": "f615f4de19d86838135a8ff1beaa45d1a6a7d49ba781e3f0c99be99b7b2b0352",
+   "origin": "planning/nativejournal17/runtime/root-wire-media09c.mjs (node companion closure)"
+  },
+  "runtime/planning/nativejournal17/runtime/scene-feed.mjs": {
+   "sha256": "a7df4369de8f5fcb70023812649ac3c00e9144eacee41161a0d9d955b91063e5",
+   "origin": "planning/nativejournal17/runtime/scene-feed.mjs (node companion closure)"
+  },
+  "runtime/services/mavlink-definitions.mjs": {
+   "sha256": "04b6be6960843b4473d67f84701ceca3521e8ade3f7a8f0514b417d1d0ebcaaf",
+   "origin": "services/mavlink-definitions.mjs (node companion closure)"
+  },
+  "runtime/services/mavlink.mjs": {
+   "sha256": "5ac7566eb4c5b33bd5bbd22d3ca99ac87e19ea1b70f81b6cafaac27ee3a8b3a3",
+   "origin": "services/mavlink.mjs (node companion closure)"
+  },
+  "runtime/services/sitl.mjs": {
+   "sha256": "a28de515747e025ae829983555c616149a851c4915f9549d97f70a95e5efb1a3",
+   "origin": "services/sitl.mjs (node companion closure)"
   },
   "sim/kernel/kernel.c": {
    "sha256": "417c016475089a4886786c748d27c6b009161c7e543bf6986f0a955daf1d379b",

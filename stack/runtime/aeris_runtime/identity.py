@@ -6,6 +6,11 @@ from .paths import repository
 from pilot.betaintegrated01.runtime.ap_stage import canonical
 DEV_CERT='3b3652341ec954f4640892e73df124f41cbb0efc81ace1d6ba83cfdddd319800'
 def selected(config,candidate_dir=None):
+ from .lane import current
+ if current()=='fast':
+  if candidate_dir is not None:raise ValueError('FAST_LANE_FORBIDS_SEALED_CANDIDATE')
+  from .lane import native_manifest
+  return native_manifest()
  path=Path(candidate_dir or os.environ.get('AERIS_CANDIDATE_DIR',''))
  if not str(path)or str(path)=='.':raise ValueError('EXPLICIT_IMMUTABLE_CANDIDATE_REQUIRED')
  digest=config.get('runtimeCandidateSHA256')

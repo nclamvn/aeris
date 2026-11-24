@@ -4,10 +4,20 @@ Cập nhật 24/11/2026. Đây là điểm vào đầu mỗi phiên làm việc;
 
 ## Đang ở đâu
 
-- Milestone: **M1 · Nền hợp nhất**. A0 xong và đã push (21/11, `3a009b0`). M1.1 xong (24/11): thân chính `stack/`.
+- Milestone: **M1 · Nền hợp nhất**. A0 xong (21/11). M1.1 thân chính `stack/` (24/11, `e7bbc0a`, đã push). M1.2 hai làn chạy và `make check` (24/11).
 - Nhánh: `takeover/2026-11-21`, theo dõi `origin/takeover/2026-11-21`.
 - Trạng thái sản phẩm không đổi: engineering alpha, beta Android–SITL NOT READY, G1–G4 chưa qua. Chưa đổi hành vi mã nào.
 - Kế hoạch: tài liệu "AERIS · Kế hoạch tiếp quản và lộ trình milestone" trong Project AERIS (M1–M4).
+
+## M1.2 đã làm (24/11)
+
+- Hai làn chạy (ADR-116): `AERIS_LANE=fast` cho đường bay host không cần escrow; mặc định vẫn là làn niêm phong. Năm file trong `stack/CHANGES.json`.
+- Bổ sung host companion Node (95 file) vào `stack/`; tổng 394 file niêm phong.
+- `cd stack && make check`: PASS trong khoảng 9 giây (nguồn gốc byte, cú pháp, cổng import, 23 test).
+- Đường bay host import ở làn nhanh với 25 module; toàn bộ 169/189 module, 20 module còn lại chỉ dùng cho làn niêm phong.
+- Phát hiện F-1: lệch dialect MAVLink giữa bộ quan sát Python và codec JS cho 3 message nhiệm vụ. Chưa sửa.
+- Phát hiện kiến trúc: APK đang dùng là vỏ mỏng, logic bay nằm trong host companion trên Mac. Đề xuất ADR-117, chờ chủ dự án.
+- Smoke backend làn nhanh: NOT_CHECKED vì đĩa Mac dưới sàn 10,25 GiB.
 
 ## M1.1 đã làm (24/11)
 
@@ -33,11 +43,11 @@ Cập nhật 24/11/2026. Đây là điểm vào đầu mỗi phiên làm việc;
 - Hệ quả: test JS và mock Python chạy được trong VM. Build APK, SITL Docker và Android emulator phải chạy trên macOS của chủ dự án.
 - Runtime ghi trong mã dùng `python3.14` của Homebrew; VM có 3.10. Tương thích NOT_CHECKED.
 
-## Việc kế tiếp (M1.2)
+## Việc kế tiếp (M1.3, đóng M1)
 
-- Tách gốc mã khỏi gốc dữ liệu (`AERIS_DATA_ROOT`), cho asset đọc được từ file thường, cô lập 9 module chỉ dùng cho làn niêm phong. Mục tiêu: 186/187 import cô lập.
-- Đổi tên `runtime/pilot`, `runtime/planning` thành package có nghĩa; vector vàng MAVLink cho ba codec; `make check`.
-- Chờ chủ dự án chạy `npm test` trên macOS để phân loại 8 ca test hỏng.
+- `make sim-smoke`: đưa `ap_supervisor`, `supervisor`, `emulator` sang làn nhanh; một lệnh chạy cài mới → Activity → SITL → polygon ngắn → hạ cánh → xuất hồ sơ.
+- Đo F-1 trên SITL rồi quyết định sửa bảng dialect.
+- Cần chủ dự án: giải phóng đĩa Mac lên ít nhất 40 GiB; quyết ADR-117; gửi kết quả `npm test` trên macOS.
 
 ## Quy tắc không đổi
 

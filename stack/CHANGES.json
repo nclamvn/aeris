@@ -1,0 +1,37 @@
+{
+ "format": "aeris-stack-change-ledger",
+ "version": 1,
+ "rule": "A file in stack/ must equal its sealed SHA in MANIFEST.json, or appear here with sealedSHA256, currentSHA256 and an ADR. New files have sealedSHA256 null.",
+ "changes": {
+  "runtime/aeris_runtime/foundation/transport.py": {
+   "sealedSHA256": "f0c70689e6886817afba859fb457cf0f39cd77cfbe8133571066278448992bdf",
+   "currentSHA256": "2ab4d617a4f3c7ac2b94256822e63bf8f328f6566416014c99b0d6d896653139",
+   "adr": "ADR-116",
+   "why": "TransportHub selects LocalPublicationBudget in the fast lane; sealed lane still requires MetadataBudget (same type check)."
+  },
+  "runtime/aeris_runtime/backend.py": {
+   "sealedSHA256": "2a13450c811082e1580270603f43bcc52328a416adf1c9864fd36c443143b42d",
+   "currentSHA256": "07ef5dc0a2c27ba574641b0ef7e26d49a407f5384aa75c2f116d9f7637f4ce9b",
+   "adr": "ADR-116",
+   "why": "Import g3_retirement only when a G3 control root is configured; behaviour identical, avoids loading qualification machinery."
+  },
+  "runtime/aeris_runtime/identity.py": {
+   "sealedSHA256": "887a910a8ad7e5342452d64656bda01a5e5d34af8d34417b12a400fed3c5463d",
+   "currentSHA256": "66b8cc487111c584a4c31a7f068b011bc7577d44731a92e3291dc94c870e6320",
+   "adr": "ADR-116",
+   "why": "Fast lane takes native identity from the base candidate manifest cross-checked with stack/MANIFEST.json; sealed lane unchanged."
+  },
+  "runtime/aeris_runtime/lane.py": {
+   "sealedSHA256": null,
+   "currentSHA256": "2aa2e75b42316ff5ff1e7788b41e27a733296961427bdda36a63b224ac9576c2",
+   "adr": "ADR-116",
+   "why": "Lane selector; default sealed."
+  },
+  "runtime/aeris_runtime/fast_budget.py": {
+   "sealedSHA256": null,
+   "currentSHA256": "35cd27cb3f1c51d855497b0a8835a45e31c59dc7bfe9bb91c7bc48bd57c8af68",
+   "adr": "ADR-116",
+   "why": "Fast-lane publication budget with the 250 ms late-publication failure."
+  }
+ }
+}

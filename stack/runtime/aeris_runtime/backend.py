@@ -48,9 +48,11 @@ def main(*, config=None):
         raise ValueError('EVIDENCE_PARENT')
     origin_ns=time.monotonic_ns()
     clock = ClockOwner(out,run,epoch,boot,duration,policy_amendment['amendmentSHA256'],origin_ns=origin_ns)
-    from .g3_retirement import control_path
-    cut_path=control_path(config,'g3-cut-request.json')if config.get('g3ControlRelativeRoot')is not None else None
-    g3_request=control_path(config)if config.get('g3ControlRelativeRoot')is not None else out/'g3-disabled-retirement-request.json'
+    if config.get('g3ControlRelativeRoot')is not None:
+        from .g3_retirement import control_path
+        cut_path=control_path(config,'g3-cut-request.json');g3_request=control_path(config)
+    else:
+        cut_path=None;g3_request=out/'g3-disabled-retirement-request.json'
     hub=TransportHub(out,run,epoch,boot,duration,cut_request_path=cut_path)
     scene=None
     if os.environ.get('AERIS_SCENE_FD') is not None:
