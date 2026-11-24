@@ -1,13 +1,18 @@
 # AERIS · STATE
 
-Cập nhật 21/11/2026. Đây là điểm vào đầu mỗi phiên làm việc; giữ dài tối đa một trang.
+Cập nhật 24/11/2026. Đây là điểm vào đầu mỗi phiên làm việc; giữ dài tối đa một trang.
 
 ## Đang ở đâu
 
-- Mốc hiện tại: **A0 · Bảo toàn tài sản**, phần trong repo đã xong, còn chờ hai quyết định của chủ dự án (push, chuyển bằng chứng).
-- Nhánh làm việc: `takeover/2026-11-21`, tách từ `integration/beta-sim` tại `e8bf9f6`. Chưa push.
-- Trạng thái sản phẩm không đổi: engineering alpha, beta tích hợp Android–SITL NOT READY, G1–G4 chưa qua. A0 không sửa hành vi mã nào.
-- Kế hoạch tổng: tài liệu "AERIS · Kế hoạch tiếp quản và lộ trình milestone" trong Project AERIS (mốc A0–A8).
+- Milestone: **M1 · Nền hợp nhất**. A0 xong và đã push (21/11, `3a009b0`). M1.1 xong (24/11): thân chính `stack/`.
+- Nhánh: `takeover/2026-11-21`, theo dõi `origin/takeover/2026-11-21`.
+- Trạng thái sản phẩm không đổi: engineering alpha, beta Android–SITL NOT READY, G1–G4 chưa qua. Chưa đổi hành vi mã nào.
+- Kế hoạch: tài liệu "AERIS · Kế hoạch tiếp quản và lộ trình milestone" trong Project AERIS (M1–M4).
+
+## M1.1 đã làm (24/11)
+
+- `stack/` dựng từ base `99a987c3…` + chuỗi 10 capsule tới `b2efcc48…`, cộng bao đóng import 60 file và 18 nguồn Android của APK `6ead6b3d…`. 302 file, đúng byte. Xem `stack/README.md`, `docs/ADR-115-ONE-TRUNK.md`.
+- `build_stack.py --check`: 0 sai lệch. Import cô lập: 157/187 module.
 
 ## A0 đã làm (21/11)
 
@@ -28,16 +33,11 @@ Cập nhật 21/11/2026. Đây là điểm vào đầu mỗi phiên làm việc;
 - Hệ quả: test JS và mock Python chạy được trong VM. Build APK, SITL Docker và Android emulator phải chạy trên macOS của chủ dự án.
 - Runtime ghi trong mã dùng `python3.14` của Homebrew; VM có 3.10. Tương thích NOT_CHECKED.
 
-## Chờ chủ dự án
+## Việc kế tiếp (M1.2)
 
-1. Cho phép push `takeover/2026-11-21` lên `origin`.
-2. Cho phép chuyển 36 mục bằng chứng nguội (8,6 GiB) ra ổ ngoài sau khi bản sao đã kiểm SHA. Lưu ý: việc này đưa đĩa trống lên khoảng 31 GiB, chưa tới mục tiêu 40 GiB; phần còn lại nằm ngoài repo.
-3. Chấp nhận mô hình hai làn chạy (A2) và tái cấu trúc repo (A1).
-
-## Việc kế tiếp
-
-- Soạn TIP A1 "Một thân cây". Đầu vào quan trọng nhất: runtime mới nhất không tồn tại dưới dạng một thư mục, xem LIVE-MAP.
-- Xác minh 8 ca test hỏng trên macOS.
+- Tách gốc mã khỏi gốc dữ liệu (`AERIS_DATA_ROOT`), cho asset đọc được từ file thường, cô lập 9 module chỉ dùng cho làn niêm phong. Mục tiêu: 186/187 import cô lập.
+- Đổi tên `runtime/pilot`, `runtime/planning` thành package có nghĩa; vector vàng MAVLink cho ba codec; `make check`.
+- Chờ chủ dự án chạy `npm test` trên macOS để phân loại 8 ca test hỏng.
 
 ## Quy tắc không đổi
 

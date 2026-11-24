@@ -1,0 +1,1305 @@
+{
+ "format": "aeris-stack-manifest",
+ "version": 1,
+ "baseSHA256": "99a987c3efafb146bdd3c241787602e4b4d305ead11ce1e6a21164b9f735656d",
+ "selectedCapsuleSHA256": "b2efcc484696e60b45a69db85201d1f57a5d0860bee938b92455b58e0d045e7e",
+ "chain": [
+  {
+   "level": 0,
+   "dir": "planning/beta-clean-01/a7",
+   "mode": "standalone",
+   "capsuleSHA256": "14864504580ee7b1dc156f882b946dac00ee374e3d16895c3b53414baf20b85e",
+   "delta": 40,
+   "resolved": 40
+  },
+  {
+   "level": 1,
+   "dir": "planning/beta-clean-01/a8",
+   "mode": "standalone",
+   "capsuleSHA256": "762c57d46eaf15ede9bc6dc1a7da830f08d3b471a91e604a2f736146b27670a6",
+   "delta": 41,
+   "resolved": 41
+  },
+  {
+   "level": 2,
+   "dir": "planning/beta-clean-01/a9",
+   "mode": "inherit",
+   "capsuleSHA256": "8b466a64e6a32f6eda692240b2c4e9fb9027efda5d15bc7e2e7de5e50421e1b8",
+   "delta": 15,
+   "resolved": 42
+  },
+  {
+   "level": 3,
+   "dir": "planning/native-e2e01/runtime",
+   "mode": "inherit",
+   "capsuleSHA256": "2f6945fbb9db7185860e35e9180fa1c40620958dc43694c6741f4c984cec0675",
+   "delta": 32,
+   "resolved": 53
+  },
+  {
+   "level": 4,
+   "dir": "planning/native-e2e01r1/runtime",
+   "mode": "inherit",
+   "capsuleSHA256": "3700fffa8d024097de492b705bf26734c9849b6ec20c5a721a369456be8cea9e",
+   "delta": 12,
+   "resolved": 53
+  },
+  {
+   "level": 5,
+   "dir": "planning/native-e2e01r2/runtime",
+   "mode": "inherit",
+   "capsuleSHA256": "48dfc86857ce76bf93ce87614df949789462eae6abbefa1123d798644da159a6",
+   "delta": 16,
+   "resolved": 53
+  },
+  {
+   "level": 6,
+   "dir": "planning/native-e2e01r3/runtime",
+   "mode": "inherit",
+   "capsuleSHA256": "dddc81eaad0d1dd012747af81f2ffdabc5cca0581c4797ed306aac138b02b1dc",
+   "delta": 16,
+   "resolved": 55
+  },
+  {
+   "level": 7,
+   "dir": "planning/native-e2e01r4/runtime",
+   "mode": "inherit",
+   "capsuleSHA256": "e23325f97829dc4905fce3f7f60d4a6b20fcb32083ea1b9e0367f3e3afa85e69",
+   "delta": 10,
+   "resolved": 55
+  },
+  {
+   "level": 8,
+   "dir": "planning/native-e2e02/runtime",
+   "mode": "inherit",
+   "capsuleSHA256": "557965382eb930487daae8b3732043cc0b2e43431dab79792ae8581b17868522",
+   "delta": 17,
+   "resolved": 56
+  },
+  {
+   "level": 9,
+   "dir": "planning/native-console03/runtime",
+   "mode": "inherit",
+   "capsuleSHA256": "b2efcc484696e60b45a69db85201d1f57a5d0860bee938b92455b58e0d045e7e",
+   "delta": 21,
+   "resolved": 59
+  }
+ ],
+ "apkSHA256": "6ead6b3d0173d94a35c77d60748225bf10fb337fc1ed60eee389f1e3c7b8d20f",
+ "apkSourceSHA256": "1cca2e3cbf570e15b287932b6a0cb6106a94170a0893539fd2b104f337c36f25",
+ "counts": {
+  "files": 302,
+  "runtime": 283,
+  "android": 18
+ },
+ "files": {
+  "android/AndroidManifest.xml": {
+   "sha256": "ec0df3ba985045559040047cbaba9127b32f018671e01b35d777fa56d6db265f",
+   "origin": "planning/betaandroid01/native/AndroidManifest.xml (APK 6ead6b3d input archive)"
+  },
+  "android/build.py": {
+   "sha256": "dc3b175727a2c5a79a1b9371b2a432141df96a1ebf4be6180f1f1cd827b673f7",
+   "origin": "planning/betaandroid01/native/build.py (APK 6ead6b3d input archive)"
+  },
+  "android/protocols/journal-lifecycle17.json": {
+   "sha256": "97e72d2202d0538264e6e4e558164ae5461cdfe8e817043530736bc3f311ad24",
+   "origin": "planning/betaandroid01/native/protocols/journal-lifecycle17.json (APK 6ead6b3d input archive)"
+  },
+  "android/protocols/product-protocol.json": {
+   "sha256": "1b989599fe7b2ebd725489110b678ef981c86f35650f4cbf0d1efbf8926f9e6d",
+   "origin": "planning/betaandroid01/native/protocols/product-protocol.json (APK 6ead6b3d input archive)"
+  },
+  "android/src/vn/rtr/aeris/mission/ExportBudget.java": {
+   "sha256": "d595bcbe8d6eb75db07ae848d471d2612e6def7755fb54dd0ec565bb2d1228df",
+   "origin": "planning/betaandroid01/native/src/vn/rtr/aeris/mission/ExportBudget.java (APK 6ead6b3d input archive)"
+  },
+  "android/src/vn/rtr/aeris/mission/FlightPads.java": {
+   "sha256": "948edbe0dcf68e8049e597b2dc875e59e17d4531fed4b72153fc219b822f2dfb",
+   "origin": "planning/betaandroid01/native/src/vn/rtr/aeris/mission/FlightPads.java (APK 6ead6b3d input archive)"
+  },
+  "android/src/vn/rtr/aeris/mission/FreshRegistryReceiver17.java": {
+   "sha256": "505d9467698263fffea81d567159c6aaf7078c7bd38facfa66cdd82e51182cf4",
+   "origin": "planning/betaandroid01/native/src/vn/rtr/aeris/mission/FreshRegistryReceiver17.java (APK 6ead6b3d input archive)"
+  },
+  "android/src/vn/rtr/aeris/mission/InputJournal.java": {
+   "sha256": "c37de5d20ad1480e079306f281783ad306fdeea4ed334b552bd416107ec227c1",
+   "origin": "planning/betaandroid01/native/src/vn/rtr/aeris/mission/InputJournal.java (APK 6ead6b3d input archive)"
+  },
+  "android/src/vn/rtr/aeris/mission/JournalAndroidBoundary17.java": {
+   "sha256": "6683ba68e1711d52ae6a62cbab30984d972516303ca0965f44470f8ed4b57cb4",
+   "origin": "planning/betaandroid01/native/src/vn/rtr/aeris/mission/JournalAndroidBoundary17.java (APK 6ead6b3d input archive)"
+  },
+  "android/src/vn/rtr/aeris/mission/JournalGuard17.java": {
+   "sha256": "c70ef7588d85ceef8240afc4161f5bf7f2e34de2c90d2e013c33732f9666f33d",
+   "origin": "planning/betaandroid01/native/src/vn/rtr/aeris/mission/JournalGuard17.java (APK 6ead6b3d input archive)"
+  },
+  "android/src/vn/rtr/aeris/mission/JournalLifecycle17.java": {
+   "sha256": "78e6778f20912b879f00a44b4c53817207246e76a451cfbb315fbce888ecc011",
+   "origin": "planning/betaandroid01/native/src/vn/rtr/aeris/mission/JournalLifecycle17.java (APK 6ead6b3d input archive)"
+  },
+  "android/src/vn/rtr/aeris/mission/JournalLifecycleReceiver17.java": {
+   "sha256": "db53954dbb833bc67bafc0865866681a8e38dd51d6e35565008dd94c48cd2c7d",
+   "origin": "planning/betaandroid01/native/src/vn/rtr/aeris/mission/JournalLifecycleReceiver17.java (APK 6ead6b3d input archive)"
+  },
+  "android/src/vn/rtr/aeris/mission/JournalRegistry17.java": {
+   "sha256": "1da7f4d21a547aa44330f7306d30916c2f009a9366e6da5c0242de73bcae60eb",
+   "origin": "planning/betaandroid01/native/src/vn/rtr/aeris/mission/JournalRegistry17.java (APK 6ead6b3d input archive)"
+  },
+  "android/src/vn/rtr/aeris/mission/NativeInputBridge.java": {
+   "sha256": "dc439b1c752a919798901679ba656e771a61eaf7b788bf04f469b3833f5a9fac",
+   "origin": "planning/betaandroid01/native/src/vn/rtr/aeris/mission/NativeInputBridge.java (APK 6ead6b3d input archive)"
+  },
+  "android/src/vn/rtr/aeris/mission/OperationGate.java": {
+   "sha256": "b8e455409361b011da166308888b94072164456d007a5811afe2cade075a4321",
+   "origin": "planning/betaandroid01/native/src/vn/rtr/aeris/mission/OperationGate.java (APK 6ead6b3d input archive)"
+  },
+  "android/src/vn/rtr/aeris/mission/ProductActivity.java": {
+   "sha256": "9dcd9b8a6e97fd1ca5fb0a8e50a469a415b3f196c38cf65760a1d5fbdec777e1",
+   "origin": "planning/betaandroid01/native/src/vn/rtr/aeris/mission/ProductActivity.java (APK 6ead6b3d input archive)"
+  },
+  "android/src/vn/rtr/aeris/mission/ProductStatusReceiver.java": {
+   "sha256": "062e4f264c3879ce8c3803055d5dd4769d7c2a857fab0f8ae5667f881cab80e4",
+   "origin": "planning/betaandroid01/native/src/vn/rtr/aeris/mission/ProductStatusReceiver.java (APK 6ead6b3d input archive)"
+  },
+  "android/src/vn/rtr/aeris/mission/WorkspaceStore.java": {
+   "sha256": "1eaffe242e64ef2019789283bed73ccefe88bd4ce0ab2d5e365347bf6708f56c",
+   "origin": "planning/betaandroid01/native/src/vn/rtr/aeris/mission/WorkspaceStore.java (APK 6ead6b3d input archive)"
+  },
+  "runtime/aeris_runtime/__init__.py": {
+   "sha256": "ff1b0c8ef1fe0b59b326ce21194b3b3bc1384e8ae2af79c037f2c9a3f34f486f",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/acceptance_profile.py": {
+   "sha256": "c36e648fb712d9a8659b88082beb08d2d2cf361b280b4997b8185de8472e1852",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/acceptance_rc01.py": {
+   "sha256": "d125645824556da0ca9c42fb060d273af4e1369864e0fbb636cc716980a320a6",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/ack_observer.py": {
+   "sha256": "0c06f90f2288c34795df25c9c5532e992387f5240eafaa35797cc7c3d3fda570",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/admission.py": {
+   "sha256": "90c1e356f9863fe5ab6c2a84557818edbc1746dd8c54f757f51260d72999587b",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/admission_supervisor.py": {
+   "sha256": "b8aef64561775ac1f787b01b8d9ed76b74d22a152932aa9bc259ee3f7a94196f",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/adoption17.py": {
+   "sha256": "c25525414b216f1b632570003e6c6cebc09992b9acbae336072b5099489643fe",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/android.py": {
+   "sha256": "92ff5d4ee8cae8d73f2c7ad08f0103f4122445726b25e6e8efb2c7cccf138503",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/ap_supervisor.py": {
+   "sha256": "9f69449d2e1bca6cbb6d52191d051d43ec05bd6717f204a1d5316a9e869853ea",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/application09.py": {
+   "sha256": "f11001333447ca017e0ded12de8357cfd8f02894e0e7468014dd1e17cb10edd2",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/artifact_storage.py": {
+   "sha256": "17a1888e40c8d68296500b1e276508dfa8e3c2179e1eb8e63d99a74067c99942",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/adoption17-originals.json": {
+   "sha256": "681f842227fcf192ecf52592745b427038d0140400dd3c4585d5b14bee5a9e46",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/continuation-m801-originals.json": {
+   "sha256": "5185dc1b5571255bd91286428b1b2222e03f611792c5570bb6700fedc41279c8",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/current-state08-originals.json": {
+   "sha256": "b8b3913a129c3f0b6c8f57fdb8cfd254a7464a3bf5ae7569788ccd27338f30e2",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/current-state10-originals.json": {
+   "sha256": "20bc65cf74bbb75462e8432665e5b24e981d0f949376834f57f71d59b0bb8606",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/domain-forensic-anchor.json": {
+   "sha256": "bd84153a6532633d78d784a28c53b97c1785074c4d7490c22f01aeeb6670aa63",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/failed-owner-previous-plan.json": {
+   "sha256": "3a21c88d65850aadfc711d803664308c2bcad60ef12e4d27b879188aaa20bd60",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/assets/failed-owner-previous-proof.json": {
+   "sha256": "286802ddfe22e3f8ba7380e3b6861287bf3d0fdeab876f7c380176c3f5298251",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/assets/failed-owner-proof.json": {
+   "sha256": "a8c380bde10e8c0e9b0b53c37a548323de4ef70682358b9144310f0cc6fc1d2e",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/assets/fresh-g1-anchor.json": {
+   "sha256": "c373f2dc11a2203b3f869c75b0ccee712b27e4506bb5adc03b9f8cd9cc5f7953",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/fresh-native-source.json": {
+   "sha256": "2929ea25f36c5f6a2ff7efbc36faf96f0f48c44555c16cd597c52785d85f5170",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/health-h12-prior-originals.json": {
+   "sha256": "b0cf2c54f0c635df452345a7fcc1bdb720ca79847d6c61385ac9d6bb06391c9e",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/history-storage.json": {
+   "sha256": "db264c1d1e96c201a6aa300eff8c4acaf5ca787c5424716690910c8a22e80e55",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/input-roles10.json": {
+   "sha256": "cc74f801af19143cfe050fd47fd6d4c9c6ed5713bf818dbbc9a0f61352336f70",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/integrated-release.json": {
+   "sha256": "314ca6e61ff4031db6bead1d26058cb043cc1932cd91766f118c25e548243bb2",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/assets/legacy-compressed-artifact-cut.json": {
+   "sha256": "8dc342c31bd3b3afc6dae6400c463fca5d826fb1be8b1246987ff2f3eb3b9a10",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/media-engineering-selection.json": {
+   "sha256": "24e28b95ab34ac4f016357ead5a799bf9e541bcac5b0f651a5f0e244ac176a35",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/native-failure-chain.json": {
+   "sha256": "65290ca8060c7794c60449b91d6a4c767a68780da2682e1fb40dd0de6efb6bd2",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/assets/native-failure-plan.json": {
+   "sha256": "9b88e383840f9cbeb35b6b45a07b61eb56f1e76beec3afb3648a9830f1c398bf",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/assets/native-failure-proof.json": {
+   "sha256": "393752b2f48f9454e14fa84ee7dea381a7a3811821f35f3a6c2b8b459ad49fef",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/assets/native-tar-profile-h7.json": {
+   "sha256": "c7fb95a524935f8f5349b3b2a018ce3d9945f7cb8dd41dc58254e228e96fdfae",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/normal-workload-qualification.json": {
+   "sha256": "6bdadbd2ed9599b6b00d1679b05c52fed3bf3bde3712eafc961dd899dfc3930e",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/observer-intervals.txt": {
+   "sha256": "6efcaa33c70bfa1f8d5b5a1cd7a8f715346577fe3d12ed6e013a3bc8e3efcefb",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/owner-handoff.json": {
+   "sha256": "bc954645bff02be295ae5b25012b9597a6b15684ba9a6b0c96186682daaf1208",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/pipeline-writer-pins.json": {
+   "sha256": "f2f04b17f4c90d56336a5c01bd96259aff01a4eebc3f61be0afa5c8e2c03669e",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/assets/product-input-closure.json": {
+   "sha256": "3e41d5e676bfab34600ab5e5f154d2535d7b472134351bb52bee8dd26f362216",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/readonly-probe-intervals-rc01.txt": {
+   "sha256": "61167d5426afc7da3542e68ab7bfdf35de1f6342f80372b57b7cadc5d6fa4e8e",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/reconcile-g103-originals.json": {
+   "sha256": "db6b264ce3f23095b76ffd28dc48ee6bfd7aa01e3ab319e714cc229e65964210",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/recovery06-anchor.json": {
+   "sha256": "0521ab56a8206036286a980e1354e955ffe3d37f5274dd294aa4e6040980905e",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/release-plan-h13.json": {
+   "sha256": "354b0d5954c75426b1b5d5afe94a7598f572e6e5488a7f3d420644dce72cf909",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/assets/release-prior-h13.json": {
+   "sha256": "b21dda2a17511335eed7e7f7321f7ff923d4192125d2476f136f5233bd1d770c",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/resource-policy.json": {
+   "sha256": "8543efd71ee5398e5241c48f1df9eaef1605d1e4776db68b30fc4f672645e5de",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/runtime-boundary.json": {
+   "sha256": "11d3d3fc0d7a68a0c6e5cff5390ffe0c8effb1c302fecc72a6b6f5b9feafa7d7",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/sdk-raw-plans.json": {
+   "sha256": "2419c69fbb669e3f731694d5ea0355cc2c509f65581a2a70775cb23e178e48b6",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/assets/workbench-profiles/nominal/control.parm": {
+   "sha256": "4ea8a33ad4ccf95fbe3f4125bd6ef22c7d663111f2102a1076b2b90887ce47c0",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/workbench-profiles/nominal/typed-profile.json": {
+   "sha256": "b512d14f741505fa0f203fb5d8bc98c9ed4d36b7616f208e4525605d13d610f3",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/assets/workbench-provider.json": {
+   "sha256": "e998ae15a6150d19fdda4f43d0c566c06270db2715a81ab134c675bf3da69947",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/__init__.py": {
+   "sha256": "6aa1d88aef931de22cc15cebb0d88cc7422fc573f8ee4d1fde1a9edc71db8d8a",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/cancellation.py": {
+   "sha256": "632b465c7fc04e5b1e3e9f9cadbcc22b5c50a24b84c83936e00690047c1d64e2",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/checkpoint.py": {
+   "sha256": "e614f398177be098bf110352fe75348da36efc92cf5ed4e70d0b3049d894fe10",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/clock_receiver.py": {
+   "sha256": "ed72d0f0f0f1b641060f2626e4d7fbc9ecaf669037b504b63f1bb8a78f2acb42",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/compact.py": {
+   "sha256": "44857a188808207568855c7af8decc01bf9505fc46fa2ebd6a99fef187fe1c6e",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/confirmation.py": {
+   "sha256": "33fa46ad4c9a9e9bbf461386467054c235e5b0d430db6aa1e9174e2e990efe68",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/control.py": {
+   "sha256": "3b59d7b6286ad232e44241ae76702781f94f1e1303ffddb9db13f43ca9f8da1e",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/geocollect.py": {
+   "sha256": "0848482d495e5f92534b4445d6b50cead2e1ef3ec7550843ef17906e925520ac",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/geography.py": {
+   "sha256": "aaece1777d8da478be87a879a557e966c65d7b7fbb3b7df103f5a2029c9534ef",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/lifecycle.py": {
+   "sha256": "32de9069329283ebfd4f936d87819516879b7944b5bf916e3d08b050e3da2459",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/native_authority.py": {
+   "sha256": "0c58d5a25687b3b83701460078d6c2d80836abb037f79fea8560e834f14fde3f",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/native_chain.py": {
+   "sha256": "f3bc1edb98939c73035666b9506340a1e71ac1dedd73152c77471eea8a98a194",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/native_chain_json.py": {
+   "sha256": "c2baaaa7e51d986fd66d65a1e1bdbd356b573cbdccbab3dec9e0f34b515b5a3d",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/native_release.py": {
+   "sha256": "cc96bc78ca595ef787ef9d399241def2d0e213609d85c1f1a47a612131759d27",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/native_stream.py": {
+   "sha256": "75ecdaa163f9df48d78e9f05bbd53f20df1d767662fd8c616f70557cb0dd6bf9",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/native_wire.py": {
+   "sha256": "2771282eb1a6c8b1417e6d3977c3639024002b9b7c59f249a29f7100a78cc7a7",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/oracles.py": {
+   "sha256": "591485a678b79544c468c8e7240a0de2a123fb9e80199bc5f7d4b4143d907589",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/receiver.py": {
+   "sha256": "516b8485081ce796f761f69beea36ac1ee9ea78a2ecacbe6fcfbb019ebae3ca3",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/rx_group.py": {
+   "sha256": "8727df1a6746d3f5a7847da4a2a17576de8a32dcb1d8c67f1a0940dd1f95a990",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/transactions.py": {
+   "sha256": "511078532bd533519eb178691d79b2acee60f02e6579e7d30d0fc4c3682a00cf",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/transport.py": {
+   "sha256": "b3a391cd167eccd98871dc528b151101ba0ebeb630f136723748568995c67c04",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/verify_capture.py": {
+   "sha256": "f410dc55b3bda9e775c8a3c267f4e451fb627be118741109315453a8b7463922",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit/window.py": {
+   "sha256": "eeca2616dd27a31f1d779b0ff62a0f2395ac7c147c6655d8be9456ac2e1458ce",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/audit_receipt.py": {
+   "sha256": "2b002afda95cd60e45daedf88c9af08213c798a61a330917c9bab8c6eddad811",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/avd_gate.py": {
+   "sha256": "0530b6530df3eb4fa6a40d09b0c60611349d6e3b20b90dae7f42b393b4a8cb81",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/backend.py": {
+   "sha256": "2a13450c811082e1580270603f43bcc52328a416adf1c9864fd36c443143b42d",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/broker_reader.py": {
+   "sha256": "c16352dab66b33138fa434fc57d4e199a4c711f075dd83fa6cb3955dc3482ec6",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/budget_fileio.py": {
+   "sha256": "3b354bd6a2090d02130c2d9ce7c15a99bac5f7ce122276f0e32369a12dd845d5",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/campaign.py": {
+   "sha256": "cc4e7b24082c998a63c92d4cd128d169e1d70438be14ab4c4970f0ed909cbfcd",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/candidate.py": {
+   "sha256": "aeaf619cf172cfecf3e887ac7717985220d1d7a2f93e80dcc22a44fbea7a4777",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/check_metrics.py": {
+   "sha256": "868166275a471a7f75223b415ce4447acf62f2fcae9c553272fd9dd361fbf455",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/cleanup.py": {
+   "sha256": "fad8867b1d8c9612ffd3152abf1a0e9af69dfc37181f7f9ac94eca114447805c",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/command_results_h10.py": {
+   "sha256": "795c725a525393aa4c767a77d14e3779b7c74a5240bf18739f25c37092d3a3c3",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/commands.py": {
+   "sha256": "ef59f0a1906910e180ebb24e08eb625da92194b4198b8cb2e22a93ef12fc812a",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/control_publications.py": {
+   "sha256": "4c24d563946f7ac4acfd4c776a2bbcf7ba782aade873eeab74f5fe9d5aa31dc7",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/current_state08.py": {
+   "sha256": "d9994f5264f11b38c5415eeb251952b0c80ce961e9bfad8085e5755abde7d1cf",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/current_state10.py": {
+   "sha256": "53cffe8fea5e0d7ef9ec0d25468efd619ed4dee57b3b01a541014c983dc9130d",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/darwin_disk11.py": {
+   "sha256": "61e4ce07d203151967c4aefb4d79b33f355d91396621467244ef652e820591a7",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/dependencies.py": {
+   "sha256": "e47b41de6edd6b2ffa073c353f49306062dbefe920a5603d0c4d12dcbe772249",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/diagnostic_job.py": {
+   "sha256": "483046e12506f7c6f9220aa3b5b863cc2bd380f8956ecaf10153a66ba317006d",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/disposal.py": {
+   "sha256": "22e1c9a91804e0c5bc6d69aacfee38d7b87612064d51b7b720cf064222008e90",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/domain_contract.py": {
+   "sha256": "1a21a45d71ae039460882fea106be622806e028ec01acc0908e6f8378c2cb079",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/domain_forensic.py": {
+   "sha256": "91555b773fc3acceb16cd2cb6242301d3d65c3ae60bb523eccc7ed4626e2f484",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/emulator.py": {
+   "sha256": "e590b3e1244dd1b05a00654fbb6848d664ce23150db3f90c861ef85349fd70a9",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/entry.py": {
+   "sha256": "bcf7d4f59a285ade1cb040d41ebf2818a1525ceefbf88aaf46bf7a5582855590",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/escrow_codec.py": {
+   "sha256": "637f7aa8c21e8ebfece33a1e85b3bd56cc8f8c0f3c28b1f8e6eac1061d9501ad",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/evidence_ownership.py": {
+   "sha256": "54c0d104b9ac4a00be47547bf13c1ca40eba5280e17c62f2c5f4eb99ed2f073d",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/factory.py": {
+   "sha256": "ef9fd2e284da5ca2d124f9c8c206bf1dd2c211a5040e57c0d47ce64daa26bc1b",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/failed_owner.py": {
+   "sha256": "34f1fdd67a65357ee858e5a88e30637f7dbe45f5fb3872b2cbf9533f652d1604",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/failed_owner_previous.py": {
+   "sha256": "62c348dcaa92c24101b853bfdea7860b019c97473d071e5e891e328a3f0239c4",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/fault_rc01.py": {
+   "sha256": "993e909b7c7866fd8ab7f05ffed4348c03b594f6170458ad12ae1e99d482f56e",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/fence_component.py": {
+   "sha256": "ce93452e767576fa365321cb4263a93af7d00e0ac56de3f233dcda12b968260e",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/flight_interval.py": {
+   "sha256": "95fe100e4795eed437a3bd9b426f15ecf719445b3e70580ed51ffafb0eda8958",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/forensic_h10.py": {
+   "sha256": "fae2e9f7fa96527f18b8b929fa91274693a0c561c61db11d1124955a3fdd93df",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/forensic_h11.py": {
+   "sha256": "4348ab58d58d0f4fc6bb997075163ac3599ac17d5eaee4b2e918519e4525c16e",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/forensic_h13.py": {
+   "sha256": "d26eca83764a39534e83ec81faa71d2fab32378efb6b0897c1d4d2cd2735ee3c",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/foundation/__init__.py": {
+   "sha256": "97127a3154bb2390757d8a1da743fde5324087db5a3a8b935bd550e3ac909328",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/foundation/ap_stage09.py": {
+   "sha256": "076f06fd593cf600c3709852e4b64fc9a056f50b07885ac5473b13b82aa6bd95",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/foundation/clock_pipeline09.py": {
+   "sha256": "68cf34144caedb8f81a0ed6e399a2bd9be30e88df2c647eff4df096313ad6fb3",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/foundation/clock_socket.py": {
+   "sha256": "d134a6638ad41713adcb11c15e4e6cb7219471be0bae8c46c1ed27e239176a21",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/foundation/delivery.py": {
+   "sha256": "071fd11a084f6f3d25e629d9fb3d093a9d9f0f52af95171b2101f6a9dc5fa57c",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/foundation/diagnostics.py": {
+   "sha256": "c1c7b7cf66ca0fefb0f7e2e59e1b9fbae57f4e3579a61bc4676b7cdfb42bc742",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/foundation/fdm09.py": {
+   "sha256": "e3db3fa32c577bd1d31fc44310fc686b778226129bfbb404805d54717e51c000",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/foundation/frame_adapter.py": {
+   "sha256": "5eec99e9a3329fc4478da3b4edef13c58859f5bcfa2d9eab51c9d202afd37874",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/foundation/frame_core.py": {
+   "sha256": "ad780a13b7a477b22b44d373772c28904a94257e26d6ce90aa2eecce2e9999cb",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/foundation/journal.py": {
+   "sha256": "2e71a3750b0944e191ef2a6808311462cde830642a93a0d56c906115d39e1ebe",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/foundation/journal_base/__init__.py": {
+   "sha256": "050fa7c57dc495bae021d949cfe316a4ab4f5a0d34f1cbbfa6124afeb2319dd5",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/foundation/journal_base/receiver.py": {
+   "sha256": "38fcc3549c29c1633cf782fcb2eae9abe4383980f85747b2225faa0f715ad4b6",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/foundation/journal_base/writer.py": {
+   "sha256": "4174d88dc5251226b349c309abba6368fc20570c2a02b7b1d8b421057e6e4d2e",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/foundation/owner.py": {
+   "sha256": "7cb74a710665ef1abe5560aa81195b8a1ac3bcaac20500f1bab624cd1d71d5aa",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/foundation/owner_base.py": {
+   "sha256": "8acabaee1e48688029dface7012b7283336457e1534c1f96b30e001cd064eb19",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/foundation/profile.py": {
+   "sha256": "d20c8694f2eff8bb8d038135c2a836cc43ad0d4ff519e87cd0b706e2222c938a",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/foundation/transport.py": {
+   "sha256": "f0c70689e6886817afba859fb457cf0f39cd77cfbe8133571066278448992bdf",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/fresh_contract.py": {
+   "sha256": "a85bde1eb52fb7e7dcce8c61664164855f9dbc053c9a7392e3d77c2db2202897",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/fresh_qualification.py": {
+   "sha256": "6a1c1953d5d6a2246ba756b116f0d295adf0a5807361ad586e58b7e7220a5f48",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/fresh_storage.py": {
+   "sha256": "dc4e6bbdbba1f92855ed1008bf47b23ba88ea183a3f0a2fea5bb8a0bc54190e5",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/fresh_transport.py": {
+   "sha256": "792411de5f1b92abd3c60b1caeacf7fb6a40b6eabc9f49b92c607e68cd19ab5e",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/g3_clock.py": {
+   "sha256": "5de1e3536bf77018e6f8af75fe3fa925b26c23235f49426c3a2a9bb16b772b54",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/g3_device.py": {
+   "sha256": "5becc1de6f75d29bdb182a1c7ab7d538efdab4b00264e1126607c50e899af67d",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/g3_lifecycle.py": {
+   "sha256": "df22f7f719ba35596aa94934cdb3f0423f180964b8eff8c9a1af6371409f1225",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/g3_native.py": {
+   "sha256": "ea77dab005109d004f2ea0217aa5604f801d6aa49404c3f8ff51f0bfad9d1d42",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/g3_native_capture.py": {
+   "sha256": "f91746bf4cc0707c57a2e7229dcc421c6569326f78b03574e197f04afab7777e",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/g3_reboot.py": {
+   "sha256": "857755da93bef6c2a68fb27aba70addea753f5f7cb6829809451b3faf8292772",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/g3_retirement.py": {
+   "sha256": "4ae48f7a69f856c8d4ffb51d760de370355b9d94174669d260217f9cdf2e923b",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/guardian_cause11.py": {
+   "sha256": "f21bd53baa07909caf8012e7a9407dad21aae5cfa282845e6c902a1580dc2127",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/guest_sync_h4.py": {
+   "sha256": "f045e066c8ea796962ca600adacb9fd9169ce46ccce0a5076e58cb9f32c0f6fa",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/handoff_model.py": {
+   "sha256": "c672c0b4441e041afafc0d0a22898e68cc3ac9c3065376ea01e2cf7c99522179",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/handoff_registry.py": {
+   "sha256": "40a262cd79dc6e1453cd0a3a0f1755cba8e419d761b1fd33120da459d19d72ef",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/health_stage_h12.py": {
+   "sha256": "8fb0302a1d8bacac31bec82d10a093ac31a33c81763c7d85b7ea126b68ed1ea9",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/history_bridge.py": {
+   "sha256": "269c9a249f9d82d6b0921f2658c6a37d8fd0c2b0994f388ea475d22e3de8861b",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/history_storage.py": {
+   "sha256": "98046e8938d794162c1f18a5e690a4ad4d809f5e0be9ae114e94ae340973cf96",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/host_health.py": {
+   "sha256": "928eaf6f7900a349e616cdafc52e6b8b31adefaf52c11692bc6bcd9fd3580994",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/identity.py": {
+   "sha256": "887a910a8ad7e5342452d64656bda01a5e5d34af8d34417b12a400fed3c5463d",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/input_roles10.py": {
+   "sha256": "69d610a560039125847d59edc67b95369ccd136673313df12b405e187937b9f0",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/install17.py": {
+   "sha256": "97e0f32aa0e1a46d5d883fa5ee9e2d6886f7e6670bf47add9b3fb847bd794ea3",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/installclosure_h4.py": {
+   "sha256": "6dcc9ec4b41e72d21a356153ec33f87a269b8d096d835fab95ae1e8188e718dd",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/integrated_release.py": {
+   "sha256": "b27602ae9d4080d0cd3c1f7ae046a24b19bcbfb94784e6f3df226d381bb46781",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/inventory.py": {
+   "sha256": "140182c67ce3fdef0d41175c19941773c884e4b8d23c97081e1c2723dfeacee7",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/io_broker.py": {
+   "sha256": "4271d4294897e7da98f8d0d0f3e3ca22ee4ce5ecfc669bc7b51ea21f5729c8a0",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/io_conformance.py": {
+   "sha256": "c02bf49e0999a5fa36a54e7c2ce50efa34108f3d1caa9193613942f016da0979",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/ipc_trace10.py": {
+   "sha256": "ac4285e5cec08c7407719f102523131487d423d9de23670e2dc08f803a585fff",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/journey.py": {
+   "sha256": "979bef5dff129e3899d34ecc17d5615fb3553fce878a1bd7bf655023127960cb",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/launch.py": {
+   "sha256": "cb0c4d8efb5e23a35aaaad3ee906ee7d3ef556969c608cfc87151cf7741fb12b",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/launch_namespace.py": {
+   "sha256": "72ef3f51468ce3a78eea9e46d3e15eeeefbfaff664597364c855405ac07d7028",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/lifecycle.py": {
+   "sha256": "4b8f9287857ea1ee0c04d39f61f56eb3e1374c0b684ad8676d5331af3a48222f",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/measurement_h12.py": {
+   "sha256": "51950e87c942a637458e5280e5acdec86c4f1bb6f6d7a689664fd37d4a9713dd",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/member_pack.py": {
+   "sha256": "9a1318dcf1485bd436fe0e9c42fe54195c5f148558b8f50f3aff741daecbf495",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/member_stage.py": {
+   "sha256": "7c3563bab822a2dea7b274cf880a1dd2d6d97da12a6d8aad1c95db8de39b4566",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/metadata_budget.py": {
+   "sha256": "6e5dd0d8fe29b16e84ba56ee94b9756e7505f2b825ac709837e8f8a4ba55b524",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/metadata_campaign.py": {
+   "sha256": "95e24ee62c8486fc11acbfd12aea985cb56a5dcdd22288e1e6b5fc799b9a5dc6",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/mission16.py": {
+   "sha256": "a25bafb74f937569927b32bda7595b80312152c84ec4855178214829cfe0ff38",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/monitor.py": {
+   "sha256": "2901b2a612c3deffc102993f4281903ab0810ee62df9b1a8281a416f7b7f40c5",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/native.py": {
+   "sha256": "40a441092e7b9e4ce93a2a3d8b19794d469377244c4e2d8565369b9d6dd8ff62",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/native17.py": {
+   "sha256": "09a72b610d17e9c368a59bb95b70863635244fa4e423513deb6a64f58d6db149",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/navigation08.py": {
+   "sha256": "f6780fe872d19a27cef1417de13d2d79134dd69c2895a8afe24e3c4e92146979",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/node_alias_h9.py": {
+   "sha256": "bd02d51a1aa64ee794be9ff30a79c44a24ed826195f096ab9bc92748a344527f",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/obligation_reader.py": {
+   "sha256": "2c8813923384ee22df6d75ef2a29d740202c62e8808907df2b6ff4c3cf5e13ad",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/once_reader.py": {
+   "sha256": "d1c6b2f1eabf9be05c62f7819a965b706ccbcb35b0f30776fa4d11e33c11912f",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/once_store.py": {
+   "sha256": "7cef021e9740de89e9eed950625184b2e911943ceaf65360021a3f356159324f",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/operator.py": {
+   "sha256": "8208f8ddccc7a89ceee9876ef77bbc00464d93e8e6b203ab303cd653e1e50e12",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/owned_output.py": {
+   "sha256": "d82b7b4a9e6ccf98bf38490e13607f8ff4de958a0ec995ab7568a57349212117",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/paths.py": {
+   "sha256": "0f69ca49e81290c2c83a2ee54858a8fc6f9ff3fdbff640c84f3cb9a70004d276",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/pipeline_contract.py": {
+   "sha256": "12d0c52d1ae3d4e7e5e726173d6bf1fc7968412846fe4e292ba5f384af31b6a1",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/policy.py": {
+   "sha256": "658e9e75cc21a98845ba6100567e1953d0415f457f03e97ba999913e366c697b",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/polygon_admission.py": {
+   "sha256": "f4323b102e0da19a57d749b89325edbd6d1d423892267334e8faaee2b2538aa2",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/power_worker.py": {
+   "sha256": "6177a13b034a0e3503684246e3513e9716f9a3fd71cd3829a130e08ca0aabed9",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/predecessor15.py": {
+   "sha256": "8617dd3d694ac92e69435bbcc2058252aede7705ae4ebd04f4a5d20c3446f968",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/prepared_admission.py": {
+   "sha256": "39eeb750e76844dd74bd0f4f08fde206f952d382cc1d89afeb6f10d6d35b0005",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/preview10.py": {
+   "sha256": "9fbf559b3bb298d9cf1a3da0a24e5ef3e072e39d4a3dcf62bfa0534a35767f1f",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/product_inputs.py": {
+   "sha256": "9ec127f66fe975cd9563b3aa600f7bc2f638fb6e513a96bdec39b589b4008bc2",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/product_native.py": {
+   "sha256": "680a9548cc4803f3da04841f9d8f17ba6b072f0bc3ecb68b33a7d9cecc31f4bf",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/product_native09.py": {
+   "sha256": "ce1f18c9bdfe51e0b5f5385c77e953729ecd28eb833aa7be76507720693bbda8",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/product_runtime.py": {
+   "sha256": "65cffe8a6677efc90e5509168de7b66609cbe6834d479650b424646b850949d4",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/product_seal.py": {
+   "sha256": "8fc107a5f08ab0f63678d5bb47946b5a1d622ddb0e1a1c2c7795edf24287b83c",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/product_trace15.py": {
+   "sha256": "bb11f2488a87506eb6fb051a119308031f82ccbdd07ae37f9a6bc09529b17128",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/product_types.py": {
+   "sha256": "f9808266ce69f76b15be749d4262db2ea13f2bd5a9e00e610ffbf0f7dba6c9f6",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/product_writer.py": {
+   "sha256": "3af7b4d72201e962fa507c3b1ae425437c8cab8e4c6652bcd72261bce26916e4",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/proofs.py": {
+   "sha256": "5a1d596a2740fb6b72f2a59bb70a30ad9261bf72f647e76945c93a2261171b00",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/public_ui_workload.py": {
+   "sha256": "83b5cdc67d73c4616e2356cd49bd1c58a21b6c5919f42e6d03c8c2c938bcb2ac",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/raw_console.py": {
+   "sha256": "aaf06e7b18be7f1ea1dfafa79f7a993be05003954b798fc5396bb8ae06cc2909",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/raw_console_io.py": {
+   "sha256": "26ae9fe9b24babac7c3491ea9e9a71baca61102bda57e146386f1c200db4d8c8",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/raw_export.py": {
+   "sha256": "e82e48bb4ccfc3c90882c1dced3768e0438a4f37b647711b28a5bc6ceea765c7",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/raw_retention.py": {
+   "sha256": "0993d6e89439ab9d7a95fefa078485cf3699fc990836cbdb85e10a5fbecf51d8",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/rc01.py": {
+   "sha256": "9f23df9bf3a417a47546259ddf029be025b5a2f92092692cc3a09a1bd8add056",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/reboot_rc01.py": {
+   "sha256": "43c30c443b9ed84a708504ab60afb745857b9a6a6a8a44a335af5eb10000e545",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/receipt_codec.py": {
+   "sha256": "59c670c14ce120d433b18f01fcdaa0c38b72174e3dbc2120f43cfdda77db9882",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/reconcile_h11.py": {
+   "sha256": "32d6ee9b2bba9f403d6b6075dccf43bf0faaec125696bad22dee62332d1f0431",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/reconcile_h13.py": {
+   "sha256": "bd450d07b2b016f8747dcc61476905163930111c1c8778784a2856b2911c1ee9",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/reconcile_h6.py": {
+   "sha256": "1eb37e336e7e605337a80b27800c444282183fcb91be4e301322556abb1b1991",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/reconcile_h7.py": {
+   "sha256": "b7c662683b8ff415f186c4e4f78b4ef3b5f3f01ba9836a583d1a53732e682488",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/recovery06.py": {
+   "sha256": "3eed4f5a4a0324ecd89a7d75651b32a6079ebddfd62c30d0900c822dda7b31e3",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/release_plan_h13.py": {
+   "sha256": "37114c885671a70957595fda4ada8db43bf447c1de065a7798e50de053f11581",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/resource_model.py": {
+   "sha256": "0e4d4ae971dd42b9e781c473b768522d4b915a20a459845b9cd5ce243b57f028",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/resources.py": {
+   "sha256": "ade3e89679854638087c93ea7ff01419e915cd10c3657a36c9ad91541a157b6b",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/runtime_zip.py": {
+   "sha256": "49d3b22a64f900a2b9154d3bb1909740ac48df3f90dc2c93e66d91344c429411",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/saf_receiver.py": {
+   "sha256": "41f2dbe8ec63f0863a6b290010133eea15ebcbb65e9abe359578fa8ca0ad040b",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/saf_stream.py": {
+   "sha256": "70ee7780a851ffd1d9ee55a78c6ec865bd7784843fc7c41fd2acd65a5058a1be",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/scene_channel.py": {
+   "sha256": "dd04edb554cf813c7694a7f625745b14266c0093f720e458e9400496b44a065d",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/sdk_only_h5.py": {
+   "sha256": "960075bb7e0a3ef471cf807103737514dd87e8ad198fdfe35f4be86f0e7142f5",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/sdk_raw_console.py": {
+   "sha256": "866f53e045e6fcb26a8accb7d64372ef828191992b8aa9dd72de92ac1a95e712",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/sdk_shutdown05.py": {
+   "sha256": "27ec73b3cf0b8ae219d742a0e78a70d39f7e1c91be511bd00953d3bb0f668f2b",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/selected_history.py": {
+   "sha256": "7ad857e1319db1469411f94bb0e465714f0470805728448208dfa6ee330187ab",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/semantic_journal.py": {
+   "sha256": "1800b4d6381b641ec1eeb1574a9abcc0496fb16220fc86aa9595b8a178f72cc2",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/serving_qos.py": {
+   "sha256": "9ba12d5a553b39fdf6315b1ed4f0b26832fe946682cd140125047fc55cc74dac",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/stage_trace.py": {
+   "sha256": "00ab29f2a02bb2e24474a1f8b676ea61acbebe720193445266d4c049a17a3256",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/startup_budget.py": {
+   "sha256": "f01c8b009fc981b28b0580d34aa75592e38ae0e084e2b5dbb3c2456fe527fc0a",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/state_binding.py": {
+   "sha256": "98dbdbbdc0706391c8e6136fb606fb3131bbab7518867cd1e1f8d8079370a890",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/status15_reader.py": {
+   "sha256": "d18fbaab9de342e9434dc004e71d1c46f450b62fa141c00813accf76467cef35",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/status15_timing.py": {
+   "sha256": "abf0a8f385697700a419ecd7aea68dd90670a90950f9d9ce04b94992c966097b",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/status15_wire.py": {
+   "sha256": "22739f336971b7d38fe05755bf1667dff97c7fa231134cfd844a52b6d1cdd3fe",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/status_socket.py": {
+   "sha256": "94951fa829aa0191f432363b43f9db7c8b5e6ad9c11ee2910cc7a52e8ab95869",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/storage_profile.py": {
+   "sha256": "6616e4b51f4a7111bdef93e185bfd3059cdc0378af42ca48e765ce738933c482",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/aeris_runtime/supervisor.py": {
+   "sha256": "33cd0c1b9588a4eb7556d6ca143f231695bc2a8d52401dfc3565ac4896675776",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/tar_profile_h7.py": {
+   "sha256": "df324b6cd26f349a84c52c722462bb5ded2182e06f40baaed08d1c6dfc7a5f92",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/telemetry.py": {
+   "sha256": "3da8f3c7c892ddad6f4c4c3dc24bdd82678dde817e3a46b8ebe942ea751acbb0",
+   "origin": "base:99a987c3"
+  },
+  "runtime/aeris_runtime/writer_contract_adapter.py": {
+   "sha256": "061a62567be1db466e4cf02aef06a0513c4f48b5bb6946357883ee26fa5e7f35",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/avd-index.ini": {
+   "sha256": "ef842f49a268d590ef50cf82825e9d147bd623984070c25b8f21c99bf43bbde4",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/capsule-policy.py": {
+   "sha256": "8783657ea421e49e0be3fb0a74154ae76033f5633b7f7ad276e675b0f71749e5",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/emulator-spec.json": {
+   "sha256": "39d51d895e9fe41b248f224cf77e899489e17d1bac29a30d033c451c4bca16a6",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/node/companion.mjs": {
+   "sha256": "7c9c978f9bbb759cf2a6a00c16f27c3e2c2fbc0760e035000e151d21e80166e6",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/node/node-fence.mjs": {
+   "sha256": "410c749c3f78ef490cba982f8526b29ec21c6c806eb92f86ceaaead6014168dd",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/node/zip-ingress.mjs": {
+   "sha256": "c81a6daba34851457bceade7d30b5f0d28255876655107b07c01ed67944c42ef",
+   "origin": "capsule-chain:b2efcc484696"
+  },
+  "runtime/pilot/betaintegrated01/clock/correlation.py": {
+   "sha256": "a1ffefb579b9fadf0b5e3a0d738ba9eb1d4256f31a713279352f0330c1f6ed61",
+   "origin": "pilot/betaintegrated01/clock/correlation.py"
+  },
+  "runtime/pilot/betaintegrated01/control01/dialect.json": {
+   "sha256": "2cd026ddec0b1ca8483304de57f4305ca20b12f580c6eb4e62bae0d9f2710777",
+   "origin": "pilot/betaintegrated01/control01/dialect.json"
+  },
+  "runtime/pilot/betaintegrated01/control01/mavlink.py": {
+   "sha256": "8be549e46a64884f48587c34a5f32979b9dc898a60ea2f28c3e664a0b5004aad",
+   "origin": "pilot/betaintegrated01/control01/mavlink.py"
+  },
+  "runtime/pilot/betaintegrated01/control05/bootstrap.py": {
+   "sha256": "cd36a882d9fa95dcd1f717943807d21633cd8708ede988761494635882a11268",
+   "origin": "pilot/betaintegrated01/control05/bootstrap.py"
+  },
+  "runtime/pilot/betaintegrated01/runtime/_sim32_kernel.cpython-314-darwin.so": {
+   "sha256": "3db9ac03292378fa51aa269561befa87c6cd6a7a60e8c176b85d7abc26c84247",
+   "origin": "pilot/betaintegrated01/runtime/_sim32_kernel.cpython-314-darwin.so"
+  },
+  "runtime/pilot/betaintegrated01/runtime/ap_stage.py": {
+   "sha256": "020781fe3cae47a91a5a50f7514a14a9498d6c2e1ea19aa63e0ad48993bbb14a",
+   "origin": "pilot/betaintegrated01/runtime/ap_stage.py"
+  },
+  "runtime/pilot/betaintegrated01/runtime/physics.py": {
+   "sha256": "4975959c968582cabd0057d9166601919c31968d69cc92fde303c1f66c7b4808",
+   "origin": "pilot/betaintegrated01/runtime/physics.py"
+  },
+  "runtime/pilot/betaintegrated01/runtime/physics_reference.py": {
+   "sha256": "6e2c77cc1202a83e5b009b1a06393057546a120ef20d9a8062a5f0bfc98d40c1",
+   "origin": "pilot/betaintegrated01/runtime/physics_reference.py"
+  },
+  "runtime/pilot/mission55/vendor/geographiclib/__init__.py": {
+   "sha256": "5b3f53cb92f7ee965dde15eae8dfd95fb2cc784c61230b8dfc1617da2616eddb",
+   "origin": "pilot/mission55/vendor/geographiclib/__init__.py"
+  },
+  "runtime/pilot/mission55/vendor/geographiclib/accumulator.py": {
+   "sha256": "1cd5e3e6801e6d4f298ce73340847e1b874956818009d0411d31c6f1ed246f20",
+   "origin": "pilot/mission55/vendor/geographiclib/accumulator.py"
+  },
+  "runtime/pilot/mission55/vendor/geographiclib/constants.py": {
+   "sha256": "6d019b467bd76d075be621801dbdd4141f31acc95ec9a0d58c5c547c85a979ba",
+   "origin": "pilot/mission55/vendor/geographiclib/constants.py"
+  },
+  "runtime/pilot/mission55/vendor/geographiclib/geodesic.py": {
+   "sha256": "de0b368a7c66545fca412a89333ede7306ad7bfedbe9f0f5960c251a1b5cc975",
+   "origin": "pilot/mission55/vendor/geographiclib/geodesic.py"
+  },
+  "runtime/pilot/mission55/vendor/geographiclib/geodesiccapability.py": {
+   "sha256": "041ee1a02f07524dd85fddcf2802fc8ad5a92de254b43da2ab811fdf1c30d5fb",
+   "origin": "pilot/mission55/vendor/geographiclib/geodesiccapability.py"
+  },
+  "runtime/pilot/mission55/vendor/geographiclib/geodesicline.py": {
+   "sha256": "1c24656c98dc75ad8542ca0ff6e27a1e78a0b57830d257e103aeb4aa67e8929c",
+   "origin": "pilot/mission55/vendor/geographiclib/geodesicline.py"
+  },
+  "runtime/pilot/mission55/vendor/geographiclib/geomath.py": {
+   "sha256": "3d121a60a6d9a5b97120196d085c8299cc14a0f23d182e4a1f4976446a0ddf2c",
+   "origin": "pilot/mission55/vendor/geographiclib/geomath.py"
+  },
+  "runtime/pilot/mission55/vendor/geographiclib/polygonarea.py": {
+   "sha256": "ee80c19cef18a35b24d22acbf7bd8fced59d42a09ac19100221d016df20a118c",
+   "origin": "pilot/mission55/vendor/geographiclib/polygonarea.py"
+  },
+  "runtime/planning/betaandroid01/fresh/replay.py": {
+   "sha256": "e71a62e762e9b792438ba72a94ef28c9a0ac0a85693a617caf4733cf23f12a75",
+   "origin": "planning/betaandroid01/fresh/replay.py"
+  },
+  "runtime/planning/betaandroid01/fresh/runner.py": {
+   "sha256": "cea17c5ce92b5f3d9634395717f37864db9df2c7d8ee5c49ecdbdeb888dfd493",
+   "origin": "planning/betaandroid01/fresh/runner.py"
+  },
+  "runtime/planning/betaandroid02/archive_index.py": {
+   "sha256": "f7865c03a52221ec4561fe7173a642b4e6308d9133500d2954b73673d09a2587",
+   "origin": "planning/betaandroid02/archive_index.py"
+  },
+  "runtime/planning/betaandroid06/replay.py": {
+   "sha256": "4525dcb08885cdbea51fef191f6d34caea6d0780e76eec2d80264f127f85c9db",
+   "origin": "planning/betaandroid06/replay.py"
+  },
+  "runtime/planning/betarc01/archive/archive_rc01.py": {
+   "sha256": "2068e45f7f0d576717cf3aef526fceac404f9dc517d0f8c878bdbba9706d95ff",
+   "origin": "planning/betarc01/archive/archive_rc01.py"
+  },
+  "runtime/planning/betarc01/archive/closed_sources.py": {
+   "sha256": "9db17a89899e33ec38b91983766e8159ba60594684630524c679d6d76097f7b8",
+   "origin": "planning/betarc01/archive/closed_sources.py"
+  },
+  "runtime/planning/betarc01/archive/common_rc01.py": {
+   "sha256": "7efbb7efc66ca9ed210426bd92a120f3238fcfaab1b830b1d53ba30d479306cf",
+   "origin": "planning/betarc01/archive/common_rc01.py"
+  },
+  "runtime/planning/betarc01/continuation_h11/anchor.py": {
+   "sha256": "fc4d824d935617688fec46fa315e1258f266d4384398a1a9a464116b72f3a28b",
+   "origin": "planning/betarc01/continuation_h11/anchor.py"
+  },
+  "runtime/planning/betarc01/continuation_h13/anchor.py": {
+   "sha256": "496e4e3c9d69346cd3981096c2b9a36905da37b6af1e13e7c81995757b64bb5b",
+   "origin": "planning/betarc01/continuation_h13/anchor.py"
+  },
+  "runtime/planning/betarc01/diagnostics/package_device01.py": {
+   "sha256": "e617e601baa41e7a8b85108e9db152e1ead1d598e18858387f940a2c858123f5",
+   "origin": "planning/betarc01/diagnostics/package_device01.py"
+  },
+  "runtime/planning/betarc01/fresh-registry17/admission.py": {
+   "sha256": "b7b4d5b42a453a58f541f90f538392391716c603b89963e82595af4c124d9269",
+   "origin": "planning/betarc01/fresh-registry17/admission.py"
+  },
+  "runtime/planning/betarc01/fresh-registry17/guarded_transport.py": {
+   "sha256": "cbfe331f5685494b493495964d158f6fffefc3f6545746cf8a0d14bbd2893506",
+   "origin": "planning/betarc01/fresh-registry17/guarded_transport.py"
+  },
+  "runtime/planning/betarc01/fresh-registry17/replay.py": {
+   "sha256": "e71a62e762e9b792438ba72a94ef28c9a0ac0a85693a617caf4733cf23f12a75",
+   "origin": "planning/betarc01/fresh-registry17/replay.py"
+  },
+  "runtime/planning/betarc01/fresh-registry17/runner.py": {
+   "sha256": "cea17c5ce92b5f3d9634395717f37864db9df2c7d8ee5c49ecdbdeb888dfd493",
+   "origin": "planning/betarc01/fresh-registry17/runner.py"
+  },
+  "runtime/planning/betarc01/tar_profile_h7/archive.py": {
+   "sha256": "5ccd54a0b32f2694c0307756c754c99f1e69e0ef286eb2fba406a2f0edc716ba",
+   "origin": "planning/betarc01/tar_profile_h7/archive.py"
+  },
+  "runtime/planning/betarc01/tar_profile_h7/reader.py": {
+   "sha256": "1b623c494ab1250af2b40b421863c369dc0201cbab0bfab4403b2b2a09a5f4f2",
+   "origin": "planning/betarc01/tar_profile_h7/reader.py"
+  },
+  "runtime/planning/betasimrc01/control.py": {
+   "sha256": "3ff3e39e7368570277246954a5b85612f07afc5576af36f52600fb82718fb415",
+   "origin": "planning/betasimrc01/control.py"
+  },
+  "runtime/planning/betasimrc01/genesis.py": {
+   "sha256": "dbd03da945cb84e78c5c378aaea21746ff90bb2788e8a16ba242223112eec981",
+   "origin": "planning/betasimrc01/genesis.py"
+  },
+  "runtime/planning/betasimrc02/archive_index.py": {
+   "sha256": "8d0a20c8ef20538adff1ccedf59ee88c5765565b332d041001fbfbf8d2d35b71",
+   "origin": "planning/betasimrc02/archive_index.py"
+  },
+  "runtime/planning/betasimrc02/runtime-betasim25-repair02/administrative.py": {
+   "sha256": "e2793a24a3ebea6ec73c58f3c0e1efd5e8f424aca4d1808a92a55b86e92e4f2b",
+   "origin": "planning/betasimrc02/runtime-betasim25-repair02/administrative.py"
+  },
+  "runtime/planning/betasimrc02/runtime-betasim25-repair02/bootstrap/admission.py": {
+   "sha256": "ccd1b11574682eda16c29fb3be95a9b3becd92f27eb43b1730b79617248e5218",
+   "origin": "planning/betasimrc02/runtime-betasim25-repair02/bootstrap/admission.py"
+  },
+  "runtime/planning/betasimrc02/runtime-betasim25-repair02/bootstrap/avd_gate.py": {
+   "sha256": "69c82522a52e483a1ef2ea05066d2c123e5d95e18b45760a14aacc1c7f18aab5",
+   "origin": "planning/betasimrc02/runtime-betasim25-repair02/bootstrap/avd_gate.py"
+  },
+  "runtime/planning/betasimrc02/runtime-betasim25-repair02/bootstrap/guarded_transport.py": {
+   "sha256": "530692b1a305f0c683881783cf91a791c052b67d685efe2d0f00db42ceb450c3",
+   "origin": "planning/betasimrc02/runtime-betasim25-repair02/bootstrap/guarded_transport.py"
+  },
+  "runtime/planning/betasimrc02/runtime-betasim25-repair02/diagnostic_pack.py": {
+   "sha256": "7b4326defa2ae4796d2a92bf5cbc3ee72040383859687274c8d5eccb45ff2652",
+   "origin": "planning/betasimrc02/runtime-betasim25-repair02/diagnostic_pack.py"
+  },
+  "runtime/planning/betasimrc02/runtime-betasim25-repair02/driver_loader.py": {
+   "sha256": "7a6dc9cf4401c1a6c629a9ced78e38a482bcbc7bb744ec03b3a63f27c191abce",
+   "origin": "planning/betasimrc02/runtime-betasim25-repair02/driver_loader.py"
+  },
+  "runtime/planning/betasimrc02/runtime-betasim25-repair02/early_epoch.py": {
+   "sha256": "abc34104ca836b147b18b5d312c1728fdad7fd6676f2b5119597f6cc4f662a40",
+   "origin": "planning/betasimrc02/runtime-betasim25-repair02/early_epoch.py"
+  },
+  "runtime/planning/betasimrc02/runtime-betasim25-repair02/entry.py": {
+   "sha256": "05b9ed701a0f6fc701fc5d757e5b4a4d5c5aeabd8adb542e2d00eeaabc0f0291",
+   "origin": "planning/betasimrc02/runtime-betasim25-repair02/entry.py"
+  },
+  "runtime/planning/betasimrc02/runtime-betasim25-repair02/entry_delta.py": {
+   "sha256": "4d73f14dee6a610f83560d3b418b57bbd0075e465f13211f8fa98b894eaf5c14",
+   "origin": "planning/betasimrc02/runtime-betasim25-repair02/entry_delta.py"
+  },
+  "runtime/planning/betasimrc02/runtime-betasim25-repair02/factored_control.py": {
+   "sha256": "c175afea3e394e813d78ba7b752a211c86f20c83c38cdcb88e7185c11299230e",
+   "origin": "planning/betasimrc02/runtime-betasim25-repair02/factored_control.py"
+  },
+  "runtime/planning/betasimrc02/runtime-betasim25-repair02/funding_scope.py": {
+   "sha256": "dd55dd226d20b7731b38ff6281ac36667ec7aac4ba2009b2ca01f57841bac11e",
+   "origin": "planning/betasimrc02/runtime-betasim25-repair02/funding_scope.py"
+  },
+  "runtime/planning/betasimrc02/runtime-betasim25-repair02/history_phase.py": {
+   "sha256": "21f2a891f94016d2cef72666ab94401a2c42e5946d05d25b4ffa912528f53e5b",
+   "origin": "planning/betasimrc02/runtime-betasim25-repair02/history_phase.py"
+  },
+  "runtime/planning/betasimrc02/runtime-betasim25-repair02/lifecycle.py": {
+   "sha256": "22c5ee809224c6714ffbdb6ae1775040c25a534b95a450be27012c96f54235fe",
+   "origin": "planning/betasimrc02/runtime-betasim25-repair02/lifecycle.py"
+  },
+  "runtime/planning/betasimrc02/runtime-betasim25-repair02/profile_contract.py": {
+   "sha256": "29b3efe33a26ec66bddf8f4c02a86a3a998f8097a22c97efbf8b4ff39c1c645b",
+   "origin": "planning/betasimrc02/runtime-betasim25-repair02/profile_contract.py"
+  },
+  "runtime/planning/betasimrc02/runtime-betasim25-repair02/raw_arena.py": {
+   "sha256": "38727e3f9cd2a7bfd4dfb466c0f4b2cdc99c67fcd9b43194b03c260bf99fdfcb",
+   "origin": "planning/betasimrc02/runtime-betasim25-repair02/raw_arena.py"
+  },
+  "runtime/planning/betasimrc02/runtime-betasim25-repair02/reader_contract.py": {
+   "sha256": "2dd21c1ed0fd09862840e3dd3ffed7d39fe28140a33d81e96cd569f7f5fc94c6",
+   "origin": "planning/betasimrc02/runtime-betasim25-repair02/reader_contract.py"
+  },
+  "runtime/planning/betasimrc02/runtime-betasim25-repair02/typed_diagnostic.py": {
+   "sha256": "d0588162657b8138b3cd68ff06b4d4091be1d50074f3f01cab30c4bf2f83f1ea",
+   "origin": "planning/betasimrc02/runtime-betasim25-repair02/typed_diagnostic.py"
+  },
+  "runtime/planning/nativejournal17/archive_verifier17.py": {
+   "sha256": "2fa9ff1faa05a276d0d9651c073c8c1001b5d10f75e33bfc5f3804065f6cc7e8",
+   "origin": "planning/nativejournal17/archive_verifier17.py"
+  },
+  "runtime/planning/nativejournal17/receiver17.py": {
+   "sha256": "7849b9d0f235fbca0177c59861df4217ba75e0179077260a2d7a5936be206c6c",
+   "origin": "planning/nativejournal17/receiver17.py"
+  },
+  "sim/kernel/kernel.c": {
+   "sha256": "417c016475089a4886786c748d27c6b009161c7e543bf6986f0a955daf1d379b",
+   "origin": "pilot/sim32/kernel.c"
+  }
+ }
+}
