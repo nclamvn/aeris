@@ -1,9 +1,0 @@
-# G110 recovery, append only and proof bound
-
-Outcome: preserve the failed producer's original journal, prove a new kernel and the original writer lock, then append an UNUSED close with a nonzero recovery-proof hash. This is not a successful flight or the original producer's normal shutdown. No archive, reset, quota refund, authority restore or APK modification.
-
-Scope is exactly g110's one header-only generation. Replay g110's original STATUS and m2405's complete cold TARs first. Require no intent/outcome, no pending registry transition, exact genesis ancestry, original producer/key/source and all lifetime counters preserved. The helper runs as the actual package UID, opens the existing guard.lock without creation, holds the whole-file FileChannel lock, proves contention with a separate process, and reads the exact originals twice while held. A proof file is published exclusively and fsynced before one append-only CLOSE. No truncation, replacement or automatic retry. Unknown/torn/pending/prepared states stay preserved and block G1.
-
-Mock/JVM fault tests and host replay precede Android. New immutable candidate and slot required; all retained pools remain counted under artifact24MiB/metadata100MiB. Keep HostHealth100ms, writer/UI200ms, clock250ms, existing source/time/disk/power guards. Never edit an old candidate to fit. Pure packaging/admission refusal means no actor; record exact reason. No automatic cap increase. One actual recovery attempt, then cold inspection; only source-bound qualification and a short pass can admit the10minute run.
-
-Single agent switches design/build/verify roles, no independent reviewer claim. Finite repair budget: one implementation plus fault-driven repairs before one held candidate; no Android retry on an uncertain write. LLM/agent performance comparison is not applicable to this deterministic integrity repair.

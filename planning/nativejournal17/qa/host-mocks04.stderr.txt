@@ -1,5 +1,0 @@
-Traceback (most recent call last):
-  File "/Users/os/Downloads/AI technique/aeris/planning/nativejournal17/qa/run-host-mocks17.py", line 13, in <module>
-    if q.returncode:raise RuntimeError('MOCK_COMMAND_FAILED:'+str(q.returncode))
-                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-RuntimeError: MOCK_COMMAND_FAILED:1

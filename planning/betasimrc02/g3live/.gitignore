@@ -1,3 +1,0 @@
-# Compiled helper and its machine-specific build receipt stay in the host CAS.
-/native/native-g3.jar
-/native/helper-build.json

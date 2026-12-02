@@ -1,1 +1,0 @@
-{"case": "audit-full-failure", "conservationVerified": true, "durationNs": 37720792, "fundingDebits": {"monitor": 0}, "guardianPID": 98406, "leaseHeld": true, "logicalBytes": 65984, "mockOnly": true, "pass": true, "phase": "FAILURE_DRAIN", "rows": 64, "sha256": "5cf247b6cf66a02e69d988898851319acd43bf61bc9a45f635146808e44ea46a"}

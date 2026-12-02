@@ -1,9 +1,0 @@
-# SHORTQUAL12: scoped native/SITL qualification
-
-Scope, authorized by the user: exactly six ordered roles, fresh-install → sdk-first → sdk-second → native-gate → unused-maintenance → polygon (180 seconds). Two genuine SDK cold boots and normal exit 0; native survey/preflight/Fly/review qualification before short AUTO. Maintenance is only the existing explicitly selected unused native generations, with verified archive, never deletion of history or the 29 failed leases. No corridor, fault campaign, restart, 10-minute integrated run, retries or implicit expansion. This is short qualification, not full beta/G0–G4.
-
-Safety and authority: seal scope into the candidate manifest, role/config readers, launcher choices, Root/Guardian ingress, Node/backend and execution permits. Reject unsupported roles, foreign SHA, wrong slot and out-of-order use. Bind metadata/raw/disk forecasts to the same six roles. Keep HostHealth100ms, writer200ms, freshness250ms, inventory2s, speedup1/cap500ms, frame/fsync, disk10GiB, power30/20, all source/owner caps, artifact cap42356736/reserve5242880 and metadata101MiB. Retain all old candidates/logs/29 failed leases and ENDURE.
-
-Prove pure scope and lifetime budgets before package. Refine storage allocation only through previously tested exact-byte APFS transactions with full preimage/rollback records and no old plaintext/mode/mtime changes. No cap increase or evidence deletion. Use the unspent one-attempt diagnostic envelope from the non-admitted predecessor, never duplicate a spent attempt.
-
-Bounded work: one implementation/fixture repair pass before seal; at most one real execution per qualified role. Stop at first failing gate, preserve the failure and all actors' output. No long campaign and no automatic retry. Single agent switches specification/build/verify roles; no independent review claimed.

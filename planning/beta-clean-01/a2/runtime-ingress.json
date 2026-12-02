@@ -1,8 +1,0 @@
-{
-  "allSlotsAbsent": true,
-  "candidateSHA256": "3d9c29ade25998d837a22ba918bbc1848a3080232f89df7f6b5da05633beca47",
-  "failure": "[Errno 20] Not a directory: '/Users/os/Downloads/AI technique/aeris/planning/beta-clean-01/a1/polygon-capsule.zip/candidate.json'",
-  "failureType": "NotADirectoryError",
-  "slot": "m5001",
-  "status": "RUNTIME_CONSTRUCTION_REFUSED"
-}

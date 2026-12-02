@@ -1,9 +1,0 @@
-{
-  "status": "SOURCE_PREFLIGHT_TIMEOUT_NO_ACTOR_ADMISSION",
-  "limitSeconds": 90,
-  "slotCreated": false,
-  "registryCreated": false,
-  "noAndroidOrSITLStarted": true,
-  "automaticActorRetry": false,
-  "candidateSHA256": "2f6945fbb9db7185860e35e9180fa1c40620958dc43694c6741f4c984cec0675"
-}

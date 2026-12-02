@@ -1,5 +1,0 @@
-Traceback (most recent call last):
-  File "/Users/os/Downloads/AI technique/aeris/planning/guardian-budget05/test_producers.py", line 124, in <module>
-    if result['exit']!=0:raise RuntimeError(err.decode())
-                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-RuntimeError

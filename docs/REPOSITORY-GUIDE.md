@@ -1,5 +1,7 @@
 # AERIS repository guide
 
+> **02/12/2026:** bố cục đã đổi. Thân chính là `stack/`; các thư mục mốc nằm trong tag `archive/pre-takeover` (ADR-118). Xem README ở gốc repo. Phần dưới là hướng dẫn lịch sử.
+
 Updated 26/10/2026. This private repository contains source, scoped fixtures,
 research and milestone reports. It is not a self-contained production installer
 or a backup of every raw flight capture on the engineering host.

@@ -94,3 +94,12 @@ runtime/test-executions/
 /stack/runtime/pilot/betaintegrated01/runtime/_sim32_kernel.*.so
 !/stack/runtime/pilot/betaintegrated01/runtime/_sim32_kernel.cpython-314-darwin.so
 /runtime/fast-lane/
+
+# 2026-12-02 trunk cleanup (docs/ADR-118-TRUNK-CLEANUP.md). Milestone workspaces are archived
+# in tag archive/pre-takeover and kept byte-for-byte on the evidence host. New work goes to stack/.
+/planning/
+/pilot/
+/aeris_runtime/
+/native/*
+!/native/diagnostic/
+/delivery/*/

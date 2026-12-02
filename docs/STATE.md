@@ -1,13 +1,21 @@
 # AERIS · STATE
 
-Cập nhật 24/11/2026. Đây là điểm vào đầu mỗi phiên làm việc; giữ dài tối đa một trang.
+Cập nhật 02/12/2026. Đây là điểm vào đầu mỗi phiên làm việc; giữ dài tối đa một trang.
 
 ## Đang ở đâu
 
-- Milestone: **M1 · Nền hợp nhất**. A0 xong (21/11). M1.1 thân chính `stack/` (24/11, `e7bbc0a`, đã push). M1.2 hai làn chạy và `make check` (24/11).
+- Milestone: **M1 · Nền hợp nhất**. M1.1 thân chính (24/11), M1.2 hai làn và `make check` (24/11), dọn cây Git (02/12, ADR-118). Còn M1.3.
 - Nhánh: `takeover/2026-11-21`, theo dõi `origin/takeover/2026-11-21`.
 - Trạng thái sản phẩm không đổi: engineering alpha, beta Android–SITL NOT READY, G1–G4 chưa qua. Chưa đổi hành vi mã nào.
 - Kế hoạch: tài liệu "AERIS · Kế hoạch tiếp quản và lộ trình milestone" trong Project AERIS (M1–M4).
+
+## Dọn nợ kỹ thuật (02/12)
+
+- Đánh giá dự án cho nhóm: `docs/ASSESSMENT-2026-12-02.md`.
+- Tag `archive/pre-takeover`; gỡ `planning/`, `pilot/`, `native/` (trừ `diagnostic`), `aeris_runtime/`, `delivery/<thư mục con>` khỏi HEAD. File trên đĩa không đổi. ADR-118.
+- `make -C stack check` chạy được trên bản clone sạch (kiểm byte theo manifest và sổ thay đổi); CI GitHub Actions.
+- Khôi phục lại 145 file bị xóa ngày 27/11 11:00 UTC, khớp blob 145/145. Nguyên nhân chưa rõ.
+- README mới cho nhóm; README cũ ở `docs/history/`.
 
 ## M1.2 đã làm (24/11)
 
