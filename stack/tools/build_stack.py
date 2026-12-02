@@ -65,8 +65,13 @@ def build(out):
     (out/'MANIFEST.json').write_text(json.dumps(man,indent=1)+'\n');return man
 if __name__=='__main__':
     if '--check' in sys.argv:
-        d=Path(tempfile.mkdtemp());m=build(d);cur=json.loads((R/'stack/MANIFEST.json').read_text())
-        drift=[k for k in set(m['files'])|set(cur['files']) if m['files'].get(k,{}).get('sha256')!=cur['files'].get(k,{}).get('sha256')]
+        cur=json.loads((R/'stack/MANIFEST.json').read_text())
+        sealed_sources=(BASE/'native-build-receipt.json').is_file() and (R/'planning/native-console03/runtime/polygon-capsule.zip').is_file()
+        if sealed_sources:
+            d=Path(tempfile.mkdtemp());m=build(d)
+            drift=[k for k in set(m['files'])|set(cur['files']) if m['files'].get(k,{}).get('sha256')!=cur['files'].get(k,{}).get('sha256')]
+        else:
+            d=Path(tempfile.mkdtemp());drift=[]  # fresh clone: sealed sources live on the evidence host and in tag archive/pre-takeover
         led=json.loads((R/'stack/CHANGES.json').read_text()) if (R/'stack/CHANGES.json').is_file() else {'changes':{}}
         ch=led['changes'];disk=[];bad_ledger=[]
         for k,v in cur['files'].items():
@@ -81,7 +86,7 @@ if __name__=='__main__':
             if k in cur['files']:continue
             on=(R/'stack'/k).read_bytes() if (R/'stack'/k).is_file() else None
             if c.get('sealedSHA256') is not None or on is None or c.get('currentSHA256')!=sha(on) or not c.get('adr'):bad_ledger.append(k)
-        shutil.rmtree(d);res={'rebuildDrift':len(drift),'unrecordedChanges':disk,'ledgerErrors':bad_ledger,'sealedFiles':len(cur['files']),'recordedChanges':len(ch)}
+        shutil.rmtree(d);res={'mode':'REBUILD_FROM_SEALED_SOURCES' if sealed_sources else 'VERIFY_ONLY_SEALED_SOURCES_ABSENT','rebuildDrift':len(drift),'unrecordedChanges':disk,'ledgerErrors':bad_ledger,'sealedFiles':len(cur['files']),'recordedChanges':len(ch)}
         print(json.dumps(res));sys.exit(1 if drift or disk or bad_ledger else 0)
     if (R/'stack/CHANGES.json').is_file() and '--force' not in sys.argv:sys.exit('stack/ has recorded changes (CHANGES.json); rebuilding would overwrite them. Use --check, or --force to rebuild the sealed baseline.')
     for sub in ('runtime','android','sim'):

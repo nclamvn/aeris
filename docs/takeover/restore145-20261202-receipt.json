@@ -1,0 +1,1027 @@
+{
+ "format": "aeris-takeover-restore-receipt",
+ "version": 1,
+ "atUTC": "2026-12-02T12:08:44.503933+00:00",
+ "sourceCommit": "f7adc04c86c01a3b520e05c7b8edfbf0b3ac4a65",
+ "observation": "145 tracked files absent from the working tree; parent directory mtimes point to one deletion event on 2026-11-27 11:00 UTC, outside any git or AERIS tool run by Claude. 103 of them were also in the 21/11 restore set.",
+ "count": 145,
+ "bytes": 47600674,
+ "mismatches": 0,
+ "files": [
+  {
+   "path": "app/assets/IBMPlexSans.ttf",
+   "gitBlob": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+   "bytes": 537244,
+   "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+   "match": true
+  },
+  {
+   "path": "delivery/software-slots/2e03fa6535f0ad271a36711e5dab86b5436060e111c4f98efd86508aaf516b44/app/assets/IBMPlexSans.ttf",
+   "gitBlob": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+   "bytes": 537244,
+   "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+   "match": true
+  },
+  {
+   "path": "delivery/software-slots/5e5eb8fc081e7868d65098bbdc83c317a9495da0905ea8fa18903b9c179ace13/app/assets/IBMPlexSans.ttf",
+   "gitBlob": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+   "bytes": 537244,
+   "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+   "match": true
+  },
+  {
+   "path": "delivery/software-slots/6491d77f96ed927981fc370edc54ad6a51283defc461d2f4a0caa0e3c6badee7/app/assets/IBMPlexSans.ttf",
+   "gitBlob": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+   "bytes": 537244,
+   "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+   "match": true
+  },
+  {
+   "path": "delivery/software-slots/797b2a579cb72a2253bb44b19c3a91f1fadf8d48fb15513ad164e25c43a7c710/app/assets/IBMPlexSans.ttf",
+   "gitBlob": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+   "bytes": 537244,
+   "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+   "match": true
+  },
+  {
+   "path": "delivery/software-slots/7e4e15bedc4ed06132924d78d5df6dc88e76ceb9194c8b0e580051f499ad7116/app/assets/IBMPlexSans.ttf",
+   "gitBlob": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+   "bytes": 537244,
+   "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+   "match": true
+  },
+  {
+   "path": "delivery/software-slots/8d7b4005fcc15a8cb7aed9becad984d7bce3ec4c927562482376d286e7525da8/app/assets/IBMPlexSans.ttf",
+   "gitBlob": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+   "bytes": 537244,
+   "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+   "match": true
+  },
+  {
+   "path": "delivery/software-slots/96dab4a65ed85fdf528a3d2eae627449232c06cdfa86ff099d6d96e40bf7fa73/app/assets/IBMPlexSans.ttf",
+   "gitBlob": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+   "bytes": 537244,
+   "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+   "match": true
+  },
+  {
+   "path": "delivery/software-slots/d42d38d5f86380af5f3a9e6344603d0b6a657ea6c90e5392242d23726c86db8e/app/assets/IBMPlexSans.ttf",
+   "gitBlob": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+   "bytes": 537244,
+   "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+   "match": true
+  },
+  {
+   "path": "delivery/software-slots/d8ba4ca8fe832a0f67f503911811dc373bbd07411771264e9ecee1c011a32e0f/app/assets/IBMPlexSans.ttf",
+   "gitBlob": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+   "bytes": 537244,
+   "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+   "match": true
+  },
+  {
+   "path": "delivery/software-slots/fe9fa34b17a160babfb66e96386868e5bb04ddcffcda85df1f7dcc2603db1647/app/assets/IBMPlexSans.ttf",
+   "gitBlob": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+   "bytes": 537244,
+   "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/final-main-1280-day-fly.png",
+   "gitBlob": "c19dd12cf8739aa5a6255d1e66846c6afbd3e891",
+   "bytes": 156885,
+   "sha256": "1962f0e59b06002e36211ec12a3cf5b2ed0ee9513f12874cc093c8d9ad86e6be",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/final-main-1280-night-fly.png",
+   "gitBlob": "756c3c3000a27462d81ad6d9f306e9f87aa445ea",
+   "bytes": 157858,
+   "sha256": "678e45d6028eec514c881e0ec46cbf8768c4b6601e6f02582e2c10c5db446137",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/final-main-1366-day-fly.png",
+   "gitBlob": "6e9483c04c0645abc332a021dbefa3852c4c6778",
+   "bytes": 158369,
+   "sha256": "e49fc5284737b976b6796e4cf5acdc00264ed144a0b569be28be00db1463c8d1",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/final-main-1366-night-fly.png",
+   "gitBlob": "7101ff01d6cc4b55b0493d1fbd475d77d52cff0d",
+   "bytes": 159198,
+   "sha256": "aab1589b7a22d949a3d852a3acdb9b83cf924a5cf6fe205eff334a92d344cdb0",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/final-main-1920-day-fly.png",
+   "gitBlob": "8d02587a5bd0e37b4dc845bb746428e78d5b8f25",
+   "bytes": 290293,
+   "sha256": "0b7ea86ae0efec68bfe32a72b9c79e10c50220508fa5f9e79085ffe63c27dac9",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/final-main-1920-night-fly.png",
+   "gitBlob": "f349d402de71e797d479fb65a89546ddf6412fc8",
+   "bytes": 291706,
+   "sha256": "d85853d449af11264e515dba5e5517472634c6c69a3857fbfd497ea27d8a4713",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/final-main-1920-night-review.png",
+   "gitBlob": "389a5ca305cde8cc876905b6bf9678674da993e3",
+   "bytes": 106053,
+   "sha256": "5f9281e486d4a1df45b7ae4d666f7a0bfdf31816e3454f079a8d2ef29b227b98",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-background-day-bright.png",
+   "gitBlob": "8f779cac20816a4fefbe947a6200322dbe8c5153",
+   "bytes": 102904,
+   "sha256": "c60ed4c43640b36c831baf37f9c01904ec029c510cdcb7edefb00313e33e7c10",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-background-day-busy.png",
+   "gitBlob": "8f779cac20816a4fefbe947a6200322dbe8c5153",
+   "bytes": 102904,
+   "sha256": "c60ed4c43640b36c831baf37f9c01904ec029c510cdcb7edefb00313e33e7c10",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-background-night-busy.png",
+   "gitBlob": "54a44a20d99bbff7a7627d7e574ef5df1ae4bd1e",
+   "bytes": 105250,
+   "sha256": "a3ae61b37a39dd3b46ac4beb502c21415781dc44d47fc8d56906bfa4da71499a",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-main-1280-day-fly.png",
+   "gitBlob": "93f0c4579c1b9d1e54f0f75ea75e8d5744e1eac7",
+   "bytes": 157111,
+   "sha256": "51c597f0f88b19425633b25f731126f15cc5297b021b8a4ccee5b6a08617fec1",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-main-1280-day-preflight.png",
+   "gitBlob": "e43ab3d6e6222b979bef3d31b4b1a18229f704ad",
+   "bytes": 107339,
+   "sha256": "1808756df9d8f866ac305edb831a2d7ce29ccce125e69f13b500a59bd45dec65",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-main-1280-night-fly.png",
+   "gitBlob": "acc9883bcdcc29202d54cba3e14e3623a85df64c",
+   "bytes": 158116,
+   "sha256": "c603e916a6e01289eef0a4f65d1c834e4f69cc4b51c760399d011b9718ae8f7a",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-main-1280-night-plan.png",
+   "gitBlob": "11eb4f7c8fbbf010303bf92155cdf926b2912452",
+   "bytes": 104646,
+   "sha256": "5ba14d4319936103f9af62801cffe7da269484fad6b2df78bf00dee569d209a3",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-main-1280-night-preflight.png",
+   "gitBlob": "42629c8c99925b5d949c66321a28e6ce5f646513",
+   "bytes": 110660,
+   "sha256": "2b5fb1a0a9086ceae29af30e202d47b9b00b707545d8bc70c22e11a5d28d4788",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-main-1280-night-review.png",
+   "gitBlob": "aceb549ffe7ea0b82d9f5b036409deb6a2b50c98",
+   "bytes": 105281,
+   "sha256": "bdde5b90f41272fe60673fb3a4e124b74406d6779ece6093aca9e10631b0101c",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-main-1366-day-fly.png",
+   "gitBlob": "292aec83866ca64b9285a16698d02838f0e46dde",
+   "bytes": 158549,
+   "sha256": "c78a10dac6c07feee012f8f1cbcb83b680cff50cbafc25ec991b5a5f48628d1c",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-main-1366-day-preflight.png",
+   "gitBlob": "1c79e1a1fcee39a21364c9d59a5ae6211d92ab36",
+   "bytes": 105741,
+   "sha256": "2022f14848d00707bc3fbb3300545a448b1545e68215cf3274ea8c6202b8dbec",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-main-1366-night-fly.png",
+   "gitBlob": "b2e31b781714294320a8882cd1ce9e9c06b10a77",
+   "bytes": 159552,
+   "sha256": "e596613f2c6934b7240939c894eb6faa0195b52d03f5a04973fc2a1ed5df628c",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-main-1366-night-plan.png",
+   "gitBlob": "863f349b9dc3e496422c7cc39592cebd08df527b",
+   "bytes": 103782,
+   "sha256": "6eebdc2bc47cf54a5d78218dc2e80162113b840e8d95f3f78aaf760fc13744c2",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-main-1366-night-preflight.png",
+   "gitBlob": "5b0e2fc5d3406bc6e03101ae153a04f8106fed7e",
+   "bytes": 108884,
+   "sha256": "b950f2c48ba70f1441758be77a1dc8e8b94a21ec8aa594f58efb0717c5baea4b",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-main-1366-night-review.png",
+   "gitBlob": "0c3d4201afea7655247a854b8c06ac9c6ce9347c",
+   "bytes": 104315,
+   "sha256": "29e081675c1863fb96ca7337688c2dd2d3184fb998336ea3d98bb5941c80a47f",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-main-1920-day-fly.png",
+   "gitBlob": "85eb147f371cbbc5660fbea1d782e78052484639",
+   "bytes": 290655,
+   "sha256": "51fc9a70750186664c718f1d436b6212342fbfc12c233581b2e1989e27264d36",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-main-1920-day-plan.png",
+   "gitBlob": "1cd349e24afa6ddb18a4423b4e4269311e28f994",
+   "bytes": 151148,
+   "sha256": "7180fa48b8268bf074c611186c1a38ceb058d274f12609ffb8fd04fd0d8e9150",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-main-1920-day-preflight.png",
+   "gitBlob": "03749796fdcd7a5518f4b075da075173c2170a65",
+   "bytes": 162326,
+   "sha256": "71a4066c2c30d87a3e84071c1e807101d44b75fed5dd61b444e7e7c8c39b16e8",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-main-1920-day-review.png",
+   "gitBlob": "2c06d75c6d1af87b36fe268e0e54affd20d910ef",
+   "bytes": 130602,
+   "sha256": "21df0f10499fb66a61a651e1aca60d88d16b03a8d155813e9304d8e96575e752",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-main-1920-night-fly.png",
+   "gitBlob": "14d79de9b44b42618e8003f5041db1e6bdaf6159",
+   "bytes": 292175,
+   "sha256": "212027799ca5554c79a014cb4e42193b57155d495c608d71285b53ff41b00f67",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-main-1920-night-plan.png",
+   "gitBlob": "60be25a251abf256a87867f7b00bc236a744d1fb",
+   "bytes": 156105,
+   "sha256": "4a68f54015d7d7444c28b8be163e3a13dc6cd5888562f8c3f65faa06d0f6f084",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-main-1920-night-preflight.png",
+   "gitBlob": "f7445670a653611bba119e044958c34249dfa560",
+   "bytes": 167544,
+   "sha256": "49e32e442042a1b95c984586e33374599caee036af2384379e304c72c639be3a",
+   "match": true
+  },
+  {
+   "path": "evidence/cockpit85/release-main-1920-night-review.png",
+   "gitBlob": "c0de7fa30e6abfc2c43fc827d2da97020d0d8123",
+   "bytes": 136358,
+   "sha256": "97290a9fd1f87bbbd293a6a8182f1a93a8dc7e13a2bafc9f8785907e96850bbd",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpit03/assets/fonts/Barlow-Bold.ttf",
+   "gitBlob": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+   "bytes": 108220,
+   "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpit03/assets/fonts/Barlow-Medium.ttf",
+   "gitBlob": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+   "bytes": 103536,
+   "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpit03/assets/fonts/Barlow-SemiBold.ttf",
+   "gitBlob": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+   "bytes": 108348,
+   "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpit04/assets/fonts/Barlow-Bold.ttf",
+   "gitBlob": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+   "bytes": 108220,
+   "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpit04/assets/fonts/Barlow-Medium.ttf",
+   "gitBlob": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+   "bytes": 103536,
+   "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpit04/assets/fonts/Barlow-SemiBold.ttf",
+   "gitBlob": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+   "bytes": 108348,
+   "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpit05/assets/fonts/Barlow-Bold.ttf",
+   "gitBlob": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+   "bytes": 108220,
+   "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpit05/assets/fonts/Barlow-Medium.ttf",
+   "gitBlob": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+   "bytes": 103536,
+   "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpit05/assets/fonts/Barlow-SemiBold.ttf",
+   "gitBlob": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+   "bytes": 108348,
+   "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio04/assets/fonts/Barlow-Bold.ttf",
+   "gitBlob": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+   "bytes": 108220,
+   "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio04/assets/fonts/Barlow-Medium.ttf",
+   "gitBlob": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+   "bytes": 103536,
+   "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio04/assets/fonts/Barlow-SemiBold.ttf",
+   "gitBlob": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+   "bytes": 108348,
+   "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio06/assets/fonts/Barlow-Bold.ttf",
+   "gitBlob": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+   "bytes": 108220,
+   "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio06/assets/fonts/Barlow-Medium.ttf",
+   "gitBlob": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+   "bytes": 103536,
+   "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio06/assets/fonts/Barlow-SemiBold.ttf",
+   "gitBlob": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+   "bytes": 108348,
+   "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio07/assets/fonts/Barlow-Bold.ttf",
+   "gitBlob": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+   "bytes": 108220,
+   "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio07/assets/fonts/Barlow-Medium.ttf",
+   "gitBlob": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+   "bytes": 103536,
+   "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio07/assets/fonts/Barlow-SemiBold.ttf",
+   "gitBlob": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+   "bytes": 108348,
+   "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio08/assets/fonts/Barlow-Bold.ttf",
+   "gitBlob": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+   "bytes": 108220,
+   "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio08/assets/fonts/Barlow-Medium.ttf",
+   "gitBlob": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+   "bytes": 103536,
+   "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio08/assets/fonts/Barlow-SemiBold.ttf",
+   "gitBlob": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+   "bytes": 108348,
+   "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio09/assets/fonts/Barlow-Bold.ttf",
+   "gitBlob": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+   "bytes": 108220,
+   "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio09/assets/fonts/Barlow-Medium.ttf",
+   "gitBlob": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+   "bytes": 103536,
+   "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio09/assets/fonts/Barlow-SemiBold.ttf",
+   "gitBlob": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+   "bytes": 108348,
+   "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio10/assets/fonts/Barlow-Bold.ttf",
+   "gitBlob": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+   "bytes": 108220,
+   "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio10/assets/fonts/Barlow-Medium.ttf",
+   "gitBlob": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+   "bytes": 103536,
+   "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio10/assets/fonts/Barlow-SemiBold.ttf",
+   "gitBlob": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+   "bytes": 108348,
+   "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio12/assets/fonts/Barlow-Bold.ttf",
+   "gitBlob": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+   "bytes": 108220,
+   "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio12/assets/fonts/Barlow-Medium.ttf",
+   "gitBlob": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+   "bytes": 103536,
+   "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio12/assets/fonts/Barlow-SemiBold.ttf",
+   "gitBlob": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+   "bytes": 108348,
+   "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio13/assets/fonts/Barlow-Bold.ttf",
+   "gitBlob": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+   "bytes": 108220,
+   "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio13/assets/fonts/Barlow-Medium.ttf",
+   "gitBlob": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+   "bytes": 103536,
+   "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio13/assets/fonts/Barlow-SemiBold.ttf",
+   "gitBlob": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+   "bytes": 108348,
+   "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio14/assets/fonts/Barlow-Bold.ttf",
+   "gitBlob": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+   "bytes": 108220,
+   "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio14/assets/fonts/Barlow-Medium.ttf",
+   "gitBlob": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+   "bytes": 103536,
+   "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+   "match": true
+  },
+  {
+   "path": "native/betaintegrated01/cockpitio14/assets/fonts/Barlow-SemiBold.ttf",
+   "gitBlob": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+   "bytes": 108348,
+   "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+   "match": true
+  },
+  {
+   "path": "native/betasim-integrated01/assets/fonts/Barlow-Bold.ttf",
+   "gitBlob": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+   "bytes": 108220,
+   "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+   "match": true
+  },
+  {
+   "path": "native/betasim-integrated01/assets/fonts/Barlow-Medium.ttf",
+   "gitBlob": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+   "bytes": 103536,
+   "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+   "match": true
+  },
+  {
+   "path": "native/betasim-integrated01/assets/fonts/Barlow-SemiBold.ttf",
+   "gitBlob": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+   "bytes": 108348,
+   "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+   "match": true
+  },
+  {
+   "path": "native/cockpit66/assets/Barlow-Bold.ttf",
+   "gitBlob": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+   "bytes": 108220,
+   "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+   "match": true
+  },
+  {
+   "path": "native/cockpit66/assets/Barlow-Medium.ttf",
+   "gitBlob": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+   "bytes": 103536,
+   "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+   "match": true
+  },
+  {
+   "path": "native/cockpit66/assets/Barlow-SemiBold.ttf",
+   "gitBlob": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+   "bytes": 108348,
+   "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+   "match": true
+  },
+  {
+   "path": "native/cockpit81/assets/assets/camera-concept.png",
+   "gitBlob": "aaa6234a23a72d0638e6668dc0899ec7eaee5983",
+   "bytes": 2876179,
+   "sha256": "30711d10afa3661c75c6e589f1930466765604cb2a426eb3288f80662c67f39d",
+   "match": true
+  },
+  {
+   "path": "native/cockpit81/assets/fonts/Barlow-Bold.ttf",
+   "gitBlob": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+   "bytes": 108220,
+   "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+   "match": true
+  },
+  {
+   "path": "native/cockpit81/assets/fonts/Barlow-Medium.ttf",
+   "gitBlob": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+   "bytes": 103536,
+   "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+   "match": true
+  },
+  {
+   "path": "native/cockpit81/assets/fonts/Barlow-SemiBold.ttf",
+   "gitBlob": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+   "bytes": 108348,
+   "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+   "match": true
+  },
+  {
+   "path": "native/cockpit81/assets/workflow/preflight/definitions.mjs",
+   "gitBlob": "c1b7823e0d92ee77a62fda2de6747f528d4dba74",
+   "bytes": 300461,
+   "sha256": "b881e15a33e92634ded232fc25b43693e558b662a36dd82571300899d261da7d",
+   "match": true
+  },
+  {
+   "path": "native/cockpit82/assets/assets/camera-concept.png",
+   "gitBlob": "aaa6234a23a72d0638e6668dc0899ec7eaee5983",
+   "bytes": 2876179,
+   "sha256": "30711d10afa3661c75c6e589f1930466765604cb2a426eb3288f80662c67f39d",
+   "match": true
+  },
+  {
+   "path": "native/cockpit82/assets/fonts/Barlow-Bold.ttf",
+   "gitBlob": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+   "bytes": 108220,
+   "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+   "match": true
+  },
+  {
+   "path": "native/cockpit82/assets/fonts/Barlow-Medium.ttf",
+   "gitBlob": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+   "bytes": 103536,
+   "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+   "match": true
+  },
+  {
+   "path": "native/cockpit82/assets/fonts/Barlow-SemiBold.ttf",
+   "gitBlob": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+   "bytes": 108348,
+   "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+   "match": true
+  },
+  {
+   "path": "native/cockpit82/assets/workflow/preflight/definitions.mjs",
+   "gitBlob": "c1b7823e0d92ee77a62fda2de6747f528d4dba74",
+   "bytes": 300461,
+   "sha256": "b881e15a33e92634ded232fc25b43693e558b662a36dd82571300899d261da7d",
+   "match": true
+  },
+  {
+   "path": "native/cockpit85/assets/assets/camera-concept.png",
+   "gitBlob": "aaa6234a23a72d0638e6668dc0899ec7eaee5983",
+   "bytes": 2876179,
+   "sha256": "30711d10afa3661c75c6e589f1930466765604cb2a426eb3288f80662c67f39d",
+   "match": true
+  },
+  {
+   "path": "native/cockpit85/assets/fonts/Barlow-Bold.ttf",
+   "gitBlob": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+   "bytes": 108220,
+   "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+   "match": true
+  },
+  {
+   "path": "native/cockpit85/assets/fonts/Barlow-Medium.ttf",
+   "gitBlob": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+   "bytes": 103536,
+   "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+   "match": true
+  },
+  {
+   "path": "native/cockpit85/assets/fonts/Barlow-SemiBold.ttf",
+   "gitBlob": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+   "bytes": 108348,
+   "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+   "match": true
+  },
+  {
+   "path": "native/cockpit85/assets/workflow/preflight/definitions.mjs",
+   "gitBlob": "c1b7823e0d92ee77a62fda2de6747f528d4dba74",
+   "bytes": 300461,
+   "sha256": "b881e15a33e92634ded232fc25b43693e558b662a36dd82571300899d261da7d",
+   "match": true
+  },
+  {
+   "path": "native/crew02/assets/assets/camera-concept.png",
+   "gitBlob": "aaa6234a23a72d0638e6668dc0899ec7eaee5983",
+   "bytes": 2876179,
+   "sha256": "30711d10afa3661c75c6e589f1930466765604cb2a426eb3288f80662c67f39d",
+   "match": true
+  },
+  {
+   "path": "native/crew02/assets/direct95/vendor/pilot/apstream40/definitions.mjs",
+   "gitBlob": "c1b7823e0d92ee77a62fda2de6747f528d4dba74",
+   "bytes": 300461,
+   "sha256": "b881e15a33e92634ded232fc25b43693e558b662a36dd82571300899d261da7d",
+   "match": true
+  },
+  {
+   "path": "native/crew02/assets/fonts/Barlow-Bold.ttf",
+   "gitBlob": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+   "bytes": 108220,
+   "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+   "match": true
+  },
+  {
+   "path": "native/crew02/assets/fonts/Barlow-Medium.ttf",
+   "gitBlob": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+   "bytes": 103536,
+   "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+   "match": true
+  },
+  {
+   "path": "native/crew02/assets/fonts/Barlow-SemiBold.ttf",
+   "gitBlob": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+   "bytes": 108348,
+   "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+   "match": true
+  },
+  {
+   "path": "native/crew02/assets/workflow/preflight/definitions.mjs",
+   "gitBlob": "c1b7823e0d92ee77a62fda2de6747f528d4dba74",
+   "bytes": 300461,
+   "sha256": "b881e15a33e92634ded232fc25b43693e558b662a36dd82571300899d261da7d",
+   "match": true
+  },
+  {
+   "path": "native/mission-runtime/assets/fonts/Barlow-Bold.ttf",
+   "gitBlob": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+   "bytes": 108220,
+   "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+   "match": true
+  },
+  {
+   "path": "native/mission-runtime/assets/fonts/Barlow-Medium.ttf",
+   "gitBlob": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+   "bytes": 103536,
+   "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+   "match": true
+  },
+  {
+   "path": "native/mission-runtime/assets/fonts/Barlow-SemiBold.ttf",
+   "gitBlob": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+   "bytes": 108348,
+   "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+   "match": true
+  },
+  {
+   "path": "native/native83/assets/assets/camera-concept.png",
+   "gitBlob": "aaa6234a23a72d0638e6668dc0899ec7eaee5983",
+   "bytes": 2876179,
+   "sha256": "30711d10afa3661c75c6e589f1930466765604cb2a426eb3288f80662c67f39d",
+   "match": true
+  },
+  {
+   "path": "native/native83/assets/fonts/Barlow-Bold.ttf",
+   "gitBlob": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+   "bytes": 108220,
+   "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+   "match": true
+  },
+  {
+   "path": "native/native83/assets/fonts/Barlow-Medium.ttf",
+   "gitBlob": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+   "bytes": 103536,
+   "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+   "match": true
+  },
+  {
+   "path": "native/native83/assets/fonts/Barlow-SemiBold.ttf",
+   "gitBlob": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+   "bytes": 108348,
+   "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+   "match": true
+  },
+  {
+   "path": "native/native83/assets/workflow/preflight/definitions.mjs",
+   "gitBlob": "c1b7823e0d92ee77a62fda2de6747f528d4dba74",
+   "bytes": 300461,
+   "sha256": "b881e15a33e92634ded232fc25b43693e558b662a36dd82571300899d261da7d",
+   "match": true
+  },
+  {
+   "path": "native/native84/assets/assets/camera-concept.png",
+   "gitBlob": "aaa6234a23a72d0638e6668dc0899ec7eaee5983",
+   "bytes": 2876179,
+   "sha256": "30711d10afa3661c75c6e589f1930466765604cb2a426eb3288f80662c67f39d",
+   "match": true
+  },
+  {
+   "path": "native/native84/assets/fonts/Barlow-Bold.ttf",
+   "gitBlob": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+   "bytes": 108220,
+   "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+   "match": true
+  },
+  {
+   "path": "native/native84/assets/fonts/Barlow-Medium.ttf",
+   "gitBlob": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+   "bytes": 103536,
+   "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+   "match": true
+  },
+  {
+   "path": "native/native84/assets/fonts/Barlow-SemiBold.ttf",
+   "gitBlob": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+   "bytes": 108348,
+   "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+   "match": true
+  },
+  {
+   "path": "native/native84/assets/workflow/preflight/definitions.mjs",
+   "gitBlob": "c1b7823e0d92ee77a62fda2de6747f528d4dba74",
+   "bytes": 300461,
+   "sha256": "b881e15a33e92634ded232fc25b43693e558b662a36dd82571300899d261da7d",
+   "match": true
+  },
+  {
+   "path": "native/native98verify/assets/assets/camera-concept.png",
+   "gitBlob": "aaa6234a23a72d0638e6668dc0899ec7eaee5983",
+   "bytes": 2876179,
+   "sha256": "30711d10afa3661c75c6e589f1930466765604cb2a426eb3288f80662c67f39d",
+   "match": true
+  },
+  {
+   "path": "native/preflight44/assets/IBMPlexSans.ttf",
+   "gitBlob": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+   "bytes": 537244,
+   "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+   "match": true
+  },
+  {
+   "path": "native/preflight44/preflight/definitions.mjs",
+   "gitBlob": "c1b7823e0d92ee77a62fda2de6747f528d4dba74",
+   "bytes": 300461,
+   "sha256": "b881e15a33e92634ded232fc25b43693e558b662a36dd82571300899d261da7d",
+   "match": true
+  },
+  {
+   "path": "pilot/apstream40/definitions.mjs",
+   "gitBlob": "c1b7823e0d92ee77a62fda2de6747f528d4dba74",
+   "bytes": 300461,
+   "sha256": "b881e15a33e92634ded232fc25b43693e558b662a36dd82571300899d261da7d",
+   "match": true
+  },
+  {
+   "path": "pilot/field02/flight/vendor/apstream40-definitions.mjs",
+   "gitBlob": "c1b7823e0d92ee77a62fda2de6747f528d4dba74",
+   "bytes": 300461,
+   "sha256": "b881e15a33e92634ded232fc25b43693e558b662a36dd82571300899d261da7d",
+   "match": true
+  },
+  {
+   "path": "pilot/visual56/assets/fonts/Barlow-Bold.ttf",
+   "gitBlob": "2f20cbe667ca5cd871410dc50dc4b1a30c1d6267",
+   "bytes": 108220,
+   "sha256": "84e6a4d61e7c3e21f3c50ea6a4f7e5303a3467864c038be6ea3759bab8d547f9",
+   "match": true
+  },
+  {
+   "path": "pilot/visual56/assets/fonts/Barlow-Medium.ttf",
+   "gitBlob": "d546e7a376da63b119bfbf67bc3e8bdee0172316",
+   "bytes": 103536,
+   "sha256": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+   "match": true
+  },
+  {
+   "path": "pilot/visual56/assets/fonts/Barlow-SemiBold.ttf",
+   "gitBlob": "7c974a4aa67c689a4b2a844b48f624cb4eeaa6bd",
+   "bytes": 108348,
+   "sha256": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+   "match": true
+  },
+  {
+   "path": "planning/betaintegrated01/m0/dependencies/intake/native/cockpit85/assets/assets/camera-concept.png",
+   "gitBlob": "aaa6234a23a72d0638e6668dc0899ec7eaee5983",
+   "bytes": 2876179,
+   "sha256": "30711d10afa3661c75c6e589f1930466765604cb2a426eb3288f80662c67f39d",
+   "match": true
+  },
+  {
+   "path": "planning/betaintegrated01/m0/dependencies/intake/pilot/apstream40/definitions.mjs",
+   "gitBlob": "c1b7823e0d92ee77a62fda2de6747f528d4dba74",
+   "bytes": 300461,
+   "sha256": "b881e15a33e92634ded232fc25b43693e558b662a36dd82571300899d261da7d",
+   "match": true
+  },
+  {
+   "path": "research/gcs34/ui2/airspace-1280.png",
+   "gitBlob": "59a58282ed490e89faf3d76de92396f121e98c67",
+   "bytes": 182107,
+   "sha256": "89ac0db802e98dd4a80f84a8bb315facdac151ad623825e7f9f8dd67f1c4daa4",
+   "match": true
+  },
+  {
+   "path": "research/gcs34/ui2/battery-1280.png",
+   "gitBlob": "a14846ae42dd8d8b27044c20ef8e5be4a76bd3a7",
+   "bytes": 180405,
+   "sha256": "dcf5116cc4a7382abc7be7060764d50a7459799f0fdf595b847c2bcb5812c8c7",
+   "match": true
+  },
+  {
+   "path": "research/gcs34/ui2/fly-normal-1280.png",
+   "gitBlob": "a1abb3939f100bfab168550c9dd877352366030d",
+   "bytes": 180326,
+   "sha256": "f591489fd085c1ea028d83b0ae5ca8fd784483f136a2bec1798c52833eb5d488",
+   "match": true
+  },
+  {
+   "path": "research/gcs34/ui2/link-1280.png",
+   "gitBlob": "2035d4506ebe010258ac2548b8b4084c9ba3cb31",
+   "bytes": 181211,
+   "sha256": "71025397aab1f9c23c53d9c32189ba685e745effac2486420a813daeeef3fdd6",
+   "match": true
+  },
+  {
+   "path": "research/gcs34/ui2/unknown-1280.png",
+   "gitBlob": "29a3cf4037fb4d536899ad12d665da0a77fc3b2b",
+   "bytes": 180954,
+   "sha256": "f2bde97d815821ad8d83094ce6da0dd24601a90651cd32912cc5beda2b005775",
+   "match": true
+  },
+  {
+   "path": "research/gcs34/ui2/video-1280.png",
+   "gitBlob": "632b65e4d7d46f5fb4d571b22862664e2c21a92e",
+   "bytes": 176586,
+   "sha256": "95d706f116fcba47cd1004a34f313d3217438c91e77aad9e7f4f25bfa3b8397f",
+   "match": true
+  },
+  {
+   "path": "research/gcs34/ui3/airspace-1280.png",
+   "gitBlob": "59a58282ed490e89faf3d76de92396f121e98c67",
+   "bytes": 182107,
+   "sha256": "89ac0db802e98dd4a80f84a8bb315facdac151ad623825e7f9f8dd67f1c4daa4",
+   "match": true
+  },
+  {
+   "path": "research/gcs34/ui3/battery-1280.png",
+   "gitBlob": "a14846ae42dd8d8b27044c20ef8e5be4a76bd3a7",
+   "bytes": 180405,
+   "sha256": "dcf5116cc4a7382abc7be7060764d50a7459799f0fdf595b847c2bcb5812c8c7",
+   "match": true
+  },
+  {
+   "path": "research/gcs34/ui3/fly-normal-1280.png",
+   "gitBlob": "a1abb3939f100bfab168550c9dd877352366030d",
+   "bytes": 180326,
+   "sha256": "f591489fd085c1ea028d83b0ae5ca8fd784483f136a2bec1798c52833eb5d488",
+   "match": true
+  },
+  {
+   "path": "research/gcs34/ui3/link-1280.png",
+   "gitBlob": "2035d4506ebe010258ac2548b8b4084c9ba3cb31",
+   "bytes": 181211,
+   "sha256": "71025397aab1f9c23c53d9c32189ba685e745effac2486420a813daeeef3fdd6",
+   "match": true
+  },
+  {
+   "path": "research/gcs34/ui3/unknown-1280.png",
+   "gitBlob": "29a3cf4037fb4d536899ad12d665da0a77fc3b2b",
+   "bytes": 180954,
+   "sha256": "f2bde97d815821ad8d83094ce6da0dd24601a90651cd32912cc5beda2b005775",
+   "match": true
+  },
+  {
+   "path": "research/gcs34/ui3/video-1280.png",
+   "gitBlob": "632b65e4d7d46f5fb4d571b22862664e2c21a92e",
+   "bytes": 176586,
+   "sha256": "95d706f116fcba47cd1004a34f313d3217438c91e77aad9e7f4f25bfa3b8397f",
+   "match": true
+  },
+  {
+   "path": "research/gcs34/ui4/airspace-1280.png",
+   "gitBlob": "59a58282ed490e89faf3d76de92396f121e98c67",
+   "bytes": 182107,
+   "sha256": "89ac0db802e98dd4a80f84a8bb315facdac151ad623825e7f9f8dd67f1c4daa4",
+   "match": true
+  },
+  {
+   "path": "research/gcs34/ui4/battery-1280.png",
+   "gitBlob": "a14846ae42dd8d8b27044c20ef8e5be4a76bd3a7",
+   "bytes": 180405,
+   "sha256": "dcf5116cc4a7382abc7be7060764d50a7459799f0fdf595b847c2bcb5812c8c7",
+   "match": true
+  },
+  {
+   "path": "research/gcs34/ui4/fly-normal-1280.png",
+   "gitBlob": "a1abb3939f100bfab168550c9dd877352366030d",
+   "bytes": 180326,
+   "sha256": "f591489fd085c1ea028d83b0ae5ca8fd784483f136a2bec1798c52833eb5d488",
+   "match": true
+  },
+  {
+   "path": "research/gcs34/ui4/mobile-360.png",
+   "gitBlob": "e8faa4c2c2064921df367a832b5d57331409fd90",
+   "bytes": 131090,
+   "sha256": "29d044d716b104e9343bac5ecb7e6546780da5b76cbab4d5ebe721731f6d1a35",
+   "match": true
+  },
+  {
+   "path": "research/gcs34/ui4/unknown-1280.png",
+   "gitBlob": "29a3cf4037fb4d536899ad12d665da0a77fc3b2b",
+   "bytes": 180954,
+   "sha256": "f2bde97d815821ad8d83094ce6da0dd24601a90651cd32912cc5beda2b005775",
+   "match": true
+  },
+  {
+   "path": "research/gcs34/ui4/video-1280.png",
+   "gitBlob": "632b65e4d7d46f5fb4d571b22862664e2c21a92e",
+   "bytes": 176586,
+   "sha256": "95d706f116fcba47cd1004a34f313d3217438c91e77aad9e7f4f25bfa3b8397f",
+   "match": true
+  }
+ ]
+}

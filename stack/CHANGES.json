@@ -32,6 +32,12 @@
    "currentSHA256": "35cd27cb3f1c51d855497b0a8835a45e31c59dc7bfe9bb91c7bc48bd57c8af68",
    "adr": "ADR-116",
    "why": "Fast-lane publication budget with the 250 ms late-publication failure."
+  },
+  "runtime/aeris_runtime/paths.py": {
+   "sealedSHA256": "0f69ca49e81290c2c83a2ee54858a8fc6f9ff3fdbff640c84f3cb9a70004d276",
+   "currentSHA256": "18e5e96a51bd01b31122b29ad3efbb50c59e70a247fc41d795847a74d11a5a7d",
+   "adr": "ADR-116",
+   "why": "Fast lane may use stack/runtime as its root without the legacy native/mission-runtime directory (fresh clone, CI). Sealed lane check unchanged."
   }
  }
 }

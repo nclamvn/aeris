@@ -2,7 +2,7 @@
 import os,sys,time,threading,tempfile,unittest,importlib
 from pathlib import Path
 S=Path(__file__).resolve().parents[1];R=S.parent;sys.path.insert(0,str(S/'runtime'))
-os.environ.setdefault('AERIS_REPOSITORY_ROOT',str(R))
+if (R/'native/mission-runtime').is_dir():os.environ.setdefault('AERIS_REPOSITORY_ROOT',str(R))
 for k in ('AERIS_LANE','AERIS_CANDIDATE_DIR','AERIS_FAST_EVIDENCE','AERIS_METADATA_BUDGET'):os.environ.pop(k,None)
 from aeris_runtime import lane
 from aeris_runtime.fast_budget import LocalPublicationBudget
@@ -63,6 +63,8 @@ class Transport(unittest.TestCase):
     def test_fast_lane_never_loads_metadata_budget(self):
         os.environ['AERIS_LANE']='fast';self.hub(publication_budget=LocalPublicationBudget(self.root))
         self.assertNotIn('aeris_runtime.metadata_budget',sys.modules)
+BASE_PRESENT=(R/'evidence/nativejournal17/candidates'/lane.BASE_SHA256/'candidate.json').is_file()
+@unittest.skipUnless(BASE_PRESENT,'base candidate lives on the evidence host only')
 class Identity(unittest.TestCase):
     def tearDown(self):os.environ.pop('AERIS_LANE',None)
     def test_fast_identity_is_the_shipped_apk(self):
